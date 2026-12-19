@@ -1,0 +1,559 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2550200-text/nala-the-gamester.html">
+<link rel="prev" href="the-five-tall-sons-of-pandu.html">
+<link rel="next" href="the-pool-of-enchantment.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. NALA THE GAMESTER - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-nala-the-gamester" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. NALA THE GAMESTER
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Indian Story Book (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-story-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE INDIAN STORY BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramas-quest.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. RAMA’S QUEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gentle-conqueror.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE GENTLE CONQUEROR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-tall-sons-of-pandu.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE FIVE TALL SONS OF PANDU
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. NALA THE GAMESTER
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="nala-the-gamester.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. NALA THE GAMESTER
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-nala-the-gamester" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 NALA THE GAMESTER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-pool-of-enchantment.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE POOL OF ENCHANTMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-wonderful.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PRINCE WONDERFUL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-nala-the-gamester" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 NALA THE GAMESTER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-nala-the-gamester">Chapter 4: NALA THE GAMESTER<a class="headerlink" href="#chapter-4-nala-the-gamester" title="Permanent link">&para;</a></h1>
+<h2 id="41-nala-the-gamester">4.1 NALA THE GAMESTER<a class="headerlink" href="#41-nala-the-gamester" title="Permanent link">&para;</a></h2>
+<p>STORY IV The Tale of the ‘‘Bull and the Cows ’”’</p>
+<p>119 THERE was once a prince named Nala who was strong and stately, brave and virtuous, pure in heart and wise in counsel; but he loved the rattle of the dice as he loved the roll of drums.</p>
+<p>Now the fame of his valour and virtue came to the ears of King Bhima, who had three brave sons as well as a very beautiful daughter named Damayanti; and the princess thought much on these things, wondering whether she would know this peerless prince when they should meet. Nala heard too of the beauty and grace of Damayanti, and he heard about her so often that he began to feel a great desire to see the princess with his own eyes.</p>
+<p>One day he was wandering through the grounds of his palace when he saw some swans near a lake, and with the instinct of the hunter strong within him he crept softly forward and seized one of them by the wing.</p>
+<p>To his great wonder the bird spoke to him.<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">1</a></sup> flew to the garden of the princess, where she was amusing herself with a group of merry companions. It flew down to her, and in a playful mood she gave chase to it. When it had drawn her away from her maiden friends it flew down to her and said, ‘‘ Nala is the pearl of princes as thou art the loveliest of princesses. It is fitting that you should one day call him lord.”</p>
+<p>“‘Go, dear bird,”’ said the princess, ‘‘and whisper a like message in the ear of Nala.” And the bird flew away on its errand.</p>
+<p>From that day onward there was no peace of mind for Damayanti; and when her father saw how changed she was, he proclaimed a festival for his daughter, that she might, according to the princely custom of the time and country, choose a husband from among the princes who presented themselves at her father’s court. The messengers of the king went far and wide, and soon the roads to Bhima’s royal city were thronged with countless fighting men, with stately steeds and lordly elephants bearing princes and rulers from afar. Among the brilliant company came Nala, splendid in his strength and youthful beauty, confident in heart and fearing nothing, for he did not know that among his rivals were four of the mightiest of the gods themselves.</p>
+<p>As he pressed onward he saw these Shining Ones coming down to earth in golden chariots. He bowed before them, asked their will, and to his pain was bidden to go to Damayanti and ask her to which of the four she would choose to be given as a bride.</p>
+<p>In a moment he found himself transported by their power to the palace of the princess, who sat among her maidens preparing for the coming festival.</p>
+<p>“ Fairest Prince,” said Damayanti, rising to her feet, while her knees trembled and her voice faltered sorely, “my heart is filled with joy to see you. But tell me, how did you enter the palace, which is so strictly guarded ? ”</p>
+<p>““ Beauteous Princess,” said the prince, ‘I am Nala and the messenger of the mightiest of the Shining Ones. Choose from the four the god to whom you shall be given.”</p>
+<p>Now as he named the four the princess bowed her head in reverence. Then raising her blushing face she said, ‘““I am yours, O Prince. Pledge yourself to me.”</p>
+<p>‘With the Shining Ones as your suitors,” said the prince sadly but eagerly, ‘“‘ how can a man dare to speak of himself ? Lift up your heart and stretch forth your hand to take the high honour which is offered to you.”</p>
+<p>‘The Shining Ones have my reverence,”’ said the princess, “‘ but Prince Nala has my heart.”</p>
+<p>‘‘ How can the messenger plead his own cause ?”’ asked Nala, though a little doubtfully. Then all at once the face of Damayanti brightened, and clasping her hands she said</p>
+<p>“T see a way. Let the Shining Ones follow the custom, come with yourself to my festival, and there will I make free choice, according to my right. And my free choice shall fall on you, my prince.”</p>
+<p>With this message in his ears and joy in his heart Nala returned to the waiting gods and told his story. Then the five moved onward to obey the summons of King Bhima to the festival.</p>
+<p>The monarch had prepared a great court with gilded pillars and with seats arranged in accordance with the rank of the several suitors. When all were seated in due order the princess entered and a hush fell upon the great assembly. She moved gracefully to her place, and while the titles and dignities of the suitors were proclaimed in due order she looked eagerly among the glittering throng for the face and form of her beloved Nala.</p>
+<p>To her surprise she saw among the company five princes, each of whom she knew to be Nala himself. Her perplexity grew as she looked from one to the other, and she whispered to herself, ‘“ How shall I tell him whom my soul desireth?” Then she looked again and yet again, but still her amazement and distress increased, until at last she clasped her hands together and silently but fervently prayed the Shining Ones to make known to her the prince of her choice. She knew only too well that four of the five had only the appearance of Nala and that they were the gods themselves.</p>
+<p>Then the Shining Ones took pity upon her distress and made themselves known by signs which were unmistakable.</p>
+<p>They stood without a shadow ; their eyelids did not move, however brightly the sun shone ; their faces, in spite of the heat, showed no sign of sweat; when they moved, they glided over the ground without touching it; the flowers upon their brows bore no dust. But Nala cast his shadow ; his robes were stained with dust; the flowers of his garland were beginning to fade; the sweat stood in great beads upon his forehead; his feet trod the solid earth, and in the strong light of the sun his eyelids fell and rose.</p>
+<p>In a moment the princess knew her mortal lover, and with a cry of joy she said, ‘“‘ I know thee, Nala, and I claim thee as my chosen lord and husband.”</p>
+<p>When Damayanti had made known her choice, the other suitors were generous enough to wish Prince Nala joy, and even the Shining Ones cried out; “Well done!” Then the happy prince pledged his word to be true and loyal to Damayanti while the breath endured within his body ; and the Shining Ones gave him many wondrous marriage gifts.</p>
+<p>He was to have the power to see with his own eyes the god to whom he offered sacrifice. Help was to be sent to him whenever he should call for it in prayer. He was to have skill in cooking, and whenever he spoke in times of heat the breeze was to spring up and ripple all the waters. ‘These and other gifts having been bestowed at the wedding feast, the Shining Ones departed and Nala took his bride to her new home.</p>
+<p>III</p>
+<p>For some years the prince and princess lived in great happiness, while Savitri, the Bringer of Gifts, sent to them first a son and then, a greater boon still, a daughter who promised in time to become a second Damayanti. But now their happiness was destined to be overcast, for Kali, the brooding god of evil and malice, envied Nala the brightness of his life, and vowed to bring upon him and upon his faithful wife a doom both swift and terrible.</p>
+<p>“IT will bring his kingdom down to the dust,” said Kali. “I will break the bond of love between him and his wife, and I will do all this by means of the love of the dice, which only slumbers in Prince Nala’s heart.” Then he wrought in such a manner upon the mind of Nala that the fever of chance and hazard entered into the blood of the prince and prepared him for his fall.</p>
+<p>At that moment Nala was in the company of his brother Pushkara, to whom Kali, unseen, suggested that he should challenge the prince to a game of chance with the object of taking from him all he possessed. Then Pushkara took the dice-box containing the ivory cubes, a large one named the ‘*Bull’’ and smaller ones known as the ‘‘ Cows,” and, seating himself near his brother, said, ‘“ Play with me, brother, at the game of the ‘Bull and Cows.’”’ At first the noble prince refused, but being urged again consented roughly, and the game began in earnest.</p>
+<p>But Nala did not know that Kali was hidden within the ‘“ Bull”!</p>
+<p>Such a game could have but one ending! Nala lost his jewels and his personal ornaments ; next the rich and ponderous vessels of gold which adorned his royal palace; then his chariots and the horses that he loved with all the strength of his warrior heart ; and at last his robes of royalty, rich with cloth of gold and gems of shining light.</p>
+<p>And still the fever of chance and hazard was unsubdued ; nay it increased with each successive loss, for at each throw of the dice he hoped to win again what he had lost.</p>
+<p>For Nala did not know that Kali was hidden within the “ Bull”!</p>
+<p>News of the game was brought to the people of the city, and they came in crowds to the palace gate to show their sorrow for what they called the sickness of the well-loved master. Then word was brought to the princess of their presence, and she went herself to her husband to tell him that the chief men of his city desired to speak with him.</p>
+<p>But the fever of chance and hazard burnt so fiercely in the blood of Nala that he would not speak a word to his trembling wife; and when this was told to the counsellors at the gate they hung their heads in sorrow and said to one another, ““Our master is himself no longer.” Then they went away, sad at heart, while the foolish game went on and the brother of the prince won and won again.</p>
+<p>For even yet Nala did not know that Kali was hidden within the “ Bull”!</p>
+<p>Damayanti sat in her chamber brooding over her sorrow, angry at the fault and weakness of her lord, but loving him even better than before. Then, suddenly, a bright thought came to her, and, calling her nurse, she told her to summon the ministers of state to a council in the king’s name. At once they came to the palace, but Nala would not come to them, and they sat in the council hall filled with dismay.</p>
+<p>Then Damayanti called the prince’s charioteer and begged him, with the consent of the counsellors, to take her two children to her father’s house. This was done while the foolish game went on and on until nothing was left to Nala but Damayanti herself.</p>
+<p>“* Shall we play for the princess ?”” mocked Pushkara, but Nala rose, threw aside his royal robe, and went out from the palace in the single garment of a beggar. And at his side walked Damayanti, meanly clad and filled with sorrow. So they passed through the gates of the city into the forest, and Pushkara, the new monarch, sent out a herald to proclaim that any who should offer help to Nala would meet with instant death.</p>
+<p>The people of Nala’s royal city were obedient to Pushkara’s command and gave no help to the outcasts, who wandered from place to place, cold and weary, footsore and hungry. Then Nala urged his wife to leave him, and eagerly explained how she would be able to find her way through the forest to the home of Bhima, her royal father.</p>
+<p>For the first time Damayanti showed signs of weakness and distress. The loss of wealth, power, happiness, even of her children, had not broken her spirit ; but that Nala whom she loved so well should think her willing to leave him in his sore need bowed her head to the earth, and the first tears that she had shed during this unhappy time fell into the dust upon which her lord lay prone in his weakness. “Nay,” she said gently, “in all sickness of heart there is no better medicine than love.</p>
+<p>“Yet,” she added, “if you think it well that I should go to my own people, I will do as you desire, but only hand in hand with you, my lord and master.”</p>
+<p>But Nala answered, ‘‘ Never shall I return as an outcast to the court of your father, where I carried off my bride in the face of gods and men.”</p>
+<p>So they wandered onward, always hand in hand, until they came to a deserted hut and crept within its shelter to rest. ‘There they lay down and slept.</p>
+<p>But the sleep of Nala was troubled and distressed, and after a while he woke to face the thoughts that haunted him. If the princess would not leave him for her good, he must leave her for the same reason.</p>
+<p>Thus he debated within himself, while Damayanti slept serenely, for her mind was untroubled by any doubt as to what she ought to do ; and she felt at rest in the assurance that Nala in his grief still loved her better than his own soul. So she could sleep like a child while he kept anxious watch.</p>
+<p>At last he rose and left the hut, but he came back to gaze once more upon the sleeping princess. Thrice he went away and thrice returned for one last look. Then, with his lips compressed and his eyes tightly closed in agony, he broke away and ran at great speed through the forest.</p>
+<p>The princess awoke from her profound and dreamless sleep refreshed and happy ; but when she found that she was alone a sudden terror seized her.</p>
+<p>“* Nala,” she cried, “‘ my lord and master, why hast thou left me?” ‘Then she laughed gently, assuring herself that it was all a jest, and she called out playfully to her husband thinking that he was hiding not far away. But there was no answer to her call.</p>
+<p>She rose to her feet, staggered out of the hut, and ran back and forward crying out as if she had been driven mad by her grief. But ina short time this fury spent itself and she began to blame her selfishness. Surely Nala was in danger somewhere and in need of her help while she, the faithless one, spent precious time in useless wailing ; and with this thought in her heart she plunged into the depths of the forest.</p>
+<p>But as she ran blindly on with stumbling feet through the tangled undergrowth a great snake seized her and wrapped its hideous coils about her body. “‘ Nala,” she cried, ‘‘ Nala, helpme! For if I die what will my lord do who has such sore need of me? And when he comes again to health and wealth how will he enjoy these good things without me?”</p>
+<p>At that moment a hunter passing through the forest heard her cries of distress and with an arrow from his bow killed the snake and set the princess free. With graceful words and queenly gesture Damayanti thanked him and quickly went on her way again pursuing her desperate search. The hunter warned her of wild beasts, and the warning filled her heart with terror lest her lord should have already become the prey of some of them. For herself she had little fear, and indeed it seemed as if her unselfish love was a greater protection to her than a legion of armed men ; for she stepped out with such confidence and bore herself with such a queenly grace that the fiercest beasts of that dark forest dared not venture near her. And ever as she went onward she called upon her lost one in the hope that he might hear and come to her once again. But there was no sound in reply, and only the growls and cries of hungry wild beasts broke the silence of the forest.</p>
+<p>All at once Damayanti came face to face with a prowling tiger. “‘ I’ll speak with him,” she said to herself, ‘‘ and ask him whether he has seen my prince. And if he has not seen him, perhaps he will put an end to my misery.” So she spoke in gentle accents to the fierce beast, which turned as if stricken with awe and wonder, and made his way through the tall grasses to the river, which shone in the sunlight through the reeds.</p>
+<p>Then the princess sank upon her knees and prayed to the gods for guidance. She spoke most of Nala, and as she described his gentleness and manliness, his kingly power and wisdom, his love for herself and his constant care of her, fresh courage seemed to rise within her fainting heart and she felt strong once more and able to pursue her search again. On she went to the northward, travelling for three nights and days in fruitless search, until she came at last to a cool grove in the forest, a paradise of restfulness and peace, where a number of holy men had made their home.</p>
+<p>The hermits were filled with amazement when she came among them, but seemed to know instinctively that she was a queen among women; and they bowed reverently before her while they spoke words of welcome and encouragement, asking her in all simplicity whether she were a goddess of the wood or of the stream.</p>
+<p>“IT am no goddess,” said Damayanti, “ but a woman, the daughter of King Bhima and the wife of the mighty Nala.” For now the princess had quite forgotten the weakness of her husband and remembered only his royal state and the kingly nobility of his heart and soul; and once more she found strength and encouragement as she described him to these holy men and sang his praises with shining eyes and blushing cheeks.</p>
+<p>“Fear not, princess,” said the most reverend of that hermit band. ‘ Before long you shall see Nala, and see him restored to health and wealth and happiness, and Nala shall have you once again as the sharer of his joy and his helpmeet in the government of his kingdom.”</p>
+<p>Now as the old man spoke he and his company vanished from the sight of the princess and instead of the pleasant hermitage she saw before her only the dark gloomy glades of the forest. For a long time the princess gazed around her in bewilderment and then went on her way again till she came to a beautiful tree which bears a name meaning “ the end of sorrow.” ‘The name reminded her of her need, and she spoke softly to the tree, for she felt impelled to pretend that the inhuman things of the forest were her companions to save her wearied brain from the madness of lonely despair. Passing onward once again she came upon a company of merchants with horses, elephants, and waggons making their way across a stream. She came suddenly among these men, and they gazed at her in great amazement. Some thought that she was a goddess of the woods, and falling on their knees before her begged her favour upon their enterprise.. Others were afraid of her and ran away in their fear, while others again mocked at her and roughly told her to make known her name and her purpose.</p>
+<p>The princess spoke gently to the leader of the caravan and asked the question which was now the<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">2</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">3</a></sup> seek. We are passing onward, and for your protection, princess, you are welcome to go with us.” And weary with her loneliness Damayanti joined the band of merchants. But one night while the company was resting a herd of wild elephants set upon them and trampled many of them to death. Others escaped into the forest, though some fell dead with fear, and the whole company was dispersed and scattered. Then some blamed the princess for this misfortune and began to search for her to put her to death, if indeed the elephants had not already killed her in their mad stampede. But Damayanti, hidden beneath a fallen tent, heard what they said, and effecting her escape she wandered on once more into the forest, until she came to a great clearing where stood a royal city shining gloriously in the sunlight.</p>
+<p>Weary and footsore, clad in a single ragged garment, the princess passed through the streets of the city followed by a crowd of wondering and mocking children, until she came to the gateway of the king’s palace. Now at that moment the king’s mother was walking upon the roof with her attendants, and when she saw Damayanti with a jostling crowd around her, and knew from her gait that she was of noble birth, she sent a messenger to her begging her to come within the palace; and there the wandering princess told part of her sad story, concluding, as she always did, with loving praise of Nala. For whenever she spoke of him to a third person she forgot all his weakness, and in piteous tones told only of his love and loyalty, his manliness and steadfast purpose, his kingly power and wisdom. This alone sustained her in her time of trouble, this alone was to her thirsting and sorely-tried spirit a source of never-failing refreshment and consolation.</p>
+<p>The royal mother begged her to stay with her for a time while she sent messengers in every direction to search for the lost prince. Damayanti consented, and was conducted at once to the king’s daughter, who was of her own age; and this princess led her gently to her own apartments, where she was given the duties of one of the ladies-in-waiting.</p>
+<p>We must now return to Nala. When he ran into the depths of the forest, he saw a flaming fire, from the heart of which came a voice which said, “Come hither, Prince, and fear not.”” Then without hesitation he sprang through the flames and found a great serpent lying on the ground.</p>
+<p>‘“*T am the snake Karkolaka,”’ it said, ‘‘ doomed to lie here until Nala shall come by. I promise to help you if you will help me. Grasp me without fear and carry me hence.”</p>
+<p>Nala laid his hand upon the great reptile, which at once shrank to a finger’s length. He lifted it up, and as he did so the fire went out. ‘‘ Do not lay me down,” said the snake, ‘“‘ but take ten steps forward.” Nala obeyed, and at the tenth step the serpent stung him.</p>
+<p>Nala flung it down and it rose from the earth not a reptilebutaman. ‘ You have now within your veins, O Prince,” he said, “‘ a venom that will torture the evil spirit which possesses you until he leaves you free. Fear not; seek the city of the Raja Rituparna and take service with him as a charioteer—thy name for the time to be Vahuka. Ask him to teach you his skill in numbers in return for your knowledge of horsemanship. ‘Thus shall you learn the wisdom which can cope even with Kali, and in due time you shall be restored to your children, your wife, and your kingdom.”</p>
+<p>Then the strange magician gave to Nala a magic robe and disappeared from sight. The prince set out with a light step and a lighter heart, and in the space of ten days came to the city of Rituparna, where he took service as a charioteer under the name of Vahuka.</p>
+<p>‘“‘ Make my horses like the wind for speed,”’ said the Raja, ‘‘ and great wealth and comfort shall be thine.”</p>
+<p>And Nala put forth all his skill, in return for which Rituparna gave him wealth as he had promised and such bodily comfort as can be given by one man to another. But comfort of heart he could not give, for Nala’s longing for Damayanti was at times almost more than he could bear.</p>
+<p>One day his kindly companion Jivala overheard him giving expression to his longing and questioned him upon the cause of his evident trouble. Then Nala told him a story of a man who had a noble wife and lost her through his own cowardly weakness, and as he drew near to the end of the tale, he suddenly confessed that he himself was the subject of the story; and his friend was full of sympathy and did his best to comfort him, but to little purpose.</p>
+<p>VII</p>
+<p>Meanwhile the Raja Bhima, the father of Damayanti, had never ceased to search for the lost prince and princess, promising rich rewards to any who should bring him news of them. Messengers were sent far and wide, but for a long time the steadfast search was unavailing, until one day one of these envoys came to the city where Damayanti had taken refuge and chanced to see her in the company of the Raja’s daughter. She looked worn and weary with fruitless longing, and of her surpassing beauty only the brightness of her eyes and her grace of movement now remained.</p>
+<p>“It is indeed the princess herself,” said the messenger. ‘‘ No man can mistake that nameless grace in spite of woe and weariness. Ah, noblest, loveliest, best! You wear no royal robe but that of constancy, no jewel but that of undying love.</p>
+<p>“J will speak to her,” he went on, and reverently approaching the princess he said</p>
+<p>““O wife of Nala, I am Sudeva, your brother’s friend and your royal father’s messenger, sent to bring you home.”</p>
+<p>The eyes of the princess brightened, and eager questions broke from her lips. “Is there news of Nala? Are my children well, my father, my brother ?” Then it was told to the mother of the Raja that Damayanti was engaged in eager conversation with a stranger and she summoned the man to her presence. There he was bidden to tell all he knew of the strange lady—for Damayanti had only told part of her story to her new friends in the palace—and, seating himself before the royal mother, he told the story of the prince and princess so far as it was known to himself. As the piteous tale was unfolded the eyes of the listener glistened with unshed tears of love and sympathy ; and when it was ended she consoled the sorrowing princess with womanly tenderness and gave orders that she should be at once conveyed with fitting dignity to Bhima’s royal city.</p>
+<p>So Damayanti was brought amid quiet rejoicing back to her father’s house, where she found her children, father, mother, brothers, and kinsfolk all well and eager to ease her sorrowing heart. She greeted them tenderly and graciously, but when the first glow of happiness was past Damayanti knew only too well that except she could find Nala life had no further joy or solace for her.</p>
+<p>So the Raja Bhima redoubled his efforts to obtain news of the missing prince ; and he sent messengers of proved wisdom and valour to question all men as to his whereabouts, giving them a sentence which they were to speak without variation when making any inquiry, so that the words might become well known throughout the land and be repeated so often that they might haply some day hit the mark and bring the wanderer home. And the words were ‘‘ By every husband nourished and protected</p>
+<p>Should every wife be. Think upon the wood !”</p>
+<p>The messengers passed through forests and woodlands, towns, cities, and villages, visiting the most remote haunts of hermits and lonely huts of shepherds, ever asking for news of Nala.</p>
+<p>After a long time a messenger returned to Damayanti. “One day I came,” he said, “to the city of Rituparna, where I spoke the sentence which was given me. Now in the train of the Raja was a charioteer whose name was Vahuka, who had great skill in horsemanship, and he having heard my story spoke these words to me: “‘ Although her lord forsook her, she’ll not yield</p>
+<p>To wrath, even against that vile offender.”</p>
+<p>The eyes of the listening princess grew suddenly tender, and graciously thanking the messenger she sought out Sudeva who had found her in her loneliness and said to him</p>
+<p>“Go to the city of Rituparna and say that without delay a second Swayamvara will be held in Bhima’s royal city, and a second time Damayanti will choose a husband, since no one knows whether Nala is alive or dead.”</p>
+<p>Sudeva set out at once for the city of Rituparna, and, hearing the news, the Raja bade his charioteer prepare to make the journey on the next day. Then the heart of Vahuka was filled with anguish and dismay, which was soon succeeded by indignation at the princess for what he considered her disloyalty. But, obedient to his master, he prepared the chariot for the journey, and he drove so swiftly to the festival that Rituparna was filled with amazement and said to himself, “‘ Surely no charioteer ever drove so well since Nala himself held the reins.”</p>
+<p>He watched the man as he drove with admiration not unmixed with envy at his skill; and, eager to show that he too was a master of a difficult art, he said to Vahuka as he drove swiftly onward</p>
+<p>““ How many leaves and fruits have fallen from yonder tree ?”</p>
+<p>“IT know not,” was the answer.</p>
+<p>“Of leaves, one hundred and one,” said the Raja, “‘ and of nuts five score.”</p>
+<p>“That is indeed wonderful,” said the charioteer, “and I will stop to test the truth of your saying.”</p>
+<p>Then without heeding his master’s anger at the delay he checked the horses, counted the leaves and nuts and found the number exact. He climbed again into the chariot, and said, “Prince, I have skill with horses and you with numbers. Let us make exchange of gifts.”</p>
+<p>The Raja, filled with admiration at the manly strength and skill of his charioteer, at once consented to make the exchange and imparted to Vahuka by a kind of magic power his knowledge of numbers. Now as soon as Nala felt that he had mastered the art a wonderful change took place; for the evil spirit Kali who had ruled his life and poisoned all his thoughts forsook him and stood in visible shape trembling before him.</p>
+<p>‘““Have mercy, great King,” said the god of chance and hazard. “ Spare me in the righteousness of your wrath, and it shall be that in future years the mention of your name will be the salvation of all those who fall into the hands of Kali.”</p>
+<p>Then the evil spirit, who had only been seen by Nala, disappeared from sight, and the prince, mounting the chariot once again, urged the horses onward, swifter than before. His heart was light and his head was held aloft. But, piteous to tell, he had no longer the glorious figure of manly strength which had in the old days won the heart of the beautiful princess ; for his body was gnarled and twisted from exposure and privation so that it was certain that he would not be known in the great festival of Damayanti’s choosing.</p>
+<p>But as Nala entered the city the trampling of his horses and the rattle of his chariot-wheels recalled to the mind of many the exploits of horsemanship for which he had been famous of old; and even the princess in her bower was reminded by the sound of her lost lord and master.</p>
+<p>“‘T shall see him to-day,” she said, as she clasped her hands to her bosom, “ and, if not, I shall surely die.”</p>
+<p>VIII</p>
+<p>Now Damayanti had not told her father that she had sent any message to the city of Rituparna, and when the Raja went to greet the monarch Bhima the latter was greatly surprised to see him and to learn at what a desperate speed he had performed the journey to the city. But he did not question his guest as to the reason for his visit, and Rituparna was conducted to his retiring chamber with the courtesy and honour due to his rank. Meanwhile Vahuka took his chariot to the stables, unharnessed and groomed the horses, and then sat down, alone and forgotten, upon the driving seat.</p>
+<p>The princess had watched the chariot as it drew near to the window of her bower, and was much surprised to see that it was driven by a misshapen charioteer. So when the Raja had himself retired to rest she sent_a maid for the man, intending to question him. For, strange to say, in spite of his withered arm and stooping form she felt that he was in some way connected with the story of her loss. But she was so disturbed and full of trembling apprehension, of fear mixed with unreasoning joy that as the maid turned to do her bidding she called her back again and told her to question the man herself.</p>
+<p>In a few moments the handmaiden returned and told what she had heard—that the man was the charioteer of Rituparna but that he seemed to know more than others knew of the story of Nala and Damayanti. Then the princess told her handmaiden to keep a close watch upon Vahuka and to see that on no account was he given fire or water. The girl followed the commands of her mistress very closely and soon returned with widely-opened eyes of wonder.</p>
+<p>““ What had she seen?” “The man was surely more than mortal. When he came to a low doorway he did not stoop, but the lintel raised itself of its own accord ; when he wanted water, if he looked at the pots, they filled at once to the brim; and when he wished to cook he obtained fire instantly by holding out a knot of withered grass in the rays of the sun. And, strangest of all, he had taken up some withered flowers and as he idly played with them they became as fresh as the blossoms of the springtime.”</p>
+<p>By this time the princess was convinced that the man was Nala himself, and she sent her handmaid to bring her from the kitchen some of the meat which the strange charioteer had cooked. The girl did so, unknown to the man, and when Damayanti had seen and tasted the food she broke out into laughing and weeping, declaring in piteous tones that the man must be Nala himself.</p>
+<p>Next she sent to him by a nurse his own two children, whom he clasped within his arms and embraced with tears of love and yearning. Then, seeing the eyes of Damayanti’s handmaid upon him, he excused himself for his show of feeling by saying that the little ones were wondrously like his own !</p>
+<p>When this was told to the princess she was still further convinced, though the altered form of Nala caused her to entertain a doubt. She now begged permission of her father to speak to the charioteer, and in a few moments Nala stood before her with beating heart and eyes filled with tears,</p>
+<p>For a while Damayanti could not speak, but when she had conquered her emotion she said</p>
+<p>“Did you ever know a man, Vahuka, who left his wife alone in the woods?” ‘Then she stopped, while the ready tears coursed down her cheeks and fell upon her folded hands.</p>
+<p>“Not I, but Kali who possessed me,”’ said the prince, no longer seeking to conceal his identity. ** But now the evil spirit is gone,”’ he went on, ‘‘ and the end of all our unhappiness is in sight. Yet tell me first how you could bear to send out messengers for a second festival of choosing ?”’</p>
+<p>A tender and somewhat mischievous smile broke on the face of Damayanti. ‘‘ My lord,” she said, in pleading tones, happy in his jealousy, “ it was only my woman’s wit which prompted the plan. Did I not know that you would bring the chariot of Rituparna first within these walls ?”</p>
+<p>Then, wonder of wonders, Nala, having called to memory the great snake which he had delivered from the fire, was suddenly changed into his proper form and stood before his princess strong and vigorous, kingly and handsome. In a moment husband and wife were clasped in each other’s arms.</p>
+<p>For a long time they sat without speaking, and then they began the story of their wanderings, which lasted for many hours. When it was ended the face and form of Damayanti were changed and seemed to take an added beauty from remembrance of the love and loyalty of her lord.</p>
+<p>After a month of rest and peace Nala prepared to set out for his own city, driving a splendid car which Bhima had given to him, and accompanied by a train of sixteen elephants, fifty horsemen, and six hundred foot soldiers. As soon as he came to his palace he sought out Pushkara, who, knowing that the prince had now all knowledge of numbers and divine power over chance and hazard won for himself by his sufferings, gave up the inheritance which he had won by no valour of his own.</p>
+<p>So Nala was restored to wealth and happiness, freed from the gamester’s restless craving, and blessed once more with the loving companionship of Damayanti and her children.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0136.jpg" alt="Page 136 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="812">
+<figcaption><strong>Scan page 136.</strong> Page 136 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0137.jpg" alt="Page 137 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="812">
+<figcaption><strong>Scan page 137.</strong> Page 137 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0138.jpg" alt="Page 138 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="814">
+<figcaption><strong>Scan page 138.</strong> Page 138 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="812">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0148.jpg" alt="Page 148 of the scan: a picture, a plate or a page with little text." loading="lazy" width="595" height="815">
+<figcaption><strong>Scan page 148.</strong> Page 148 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0149.jpg" alt="Page 149 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="812">
+<figcaption><strong>Scan page 149.</strong> Page 149 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0167.jpg" alt="Page 167 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="812">
+<figcaption><strong>Scan page 167.</strong> Page 167 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 136–167 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Indian_Story_Book:_Containing_Tales_from_Th.../nid=2550200">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p140-1">
+<p>Kill me not, O Prince,” it said, ‘‘and I will sing your praises in the ear of Damayanti.”</p>
+<p>The prince set the bird free, and without delay it&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>whole of her life.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>Hast thou seen Nala, my king? Quick, tell me, and if thou canst, bring me comfort.”</p>
+<p>‘“‘ We saw many evil beasts in the forest,”’ said the captain, ‘‘ but we neither saw nor heard of him you&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-five-tall-sons-of-pandu.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. THE FIVE TALL SONS OF PANDU">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. THE FIVE TALL SONS OF PANDU
+</div>
+</div>
+</a>
+<a href="the-pool-of-enchantment.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. THE POOL OF ENCHANTMENT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. THE POOL OF ENCHANTMENT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

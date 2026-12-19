@@ -1,0 +1,612 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-ernet-dli-2015-40655-text/book-i.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="book-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. BOOK I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-book-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. BOOK I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vishnu Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vishnu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE VISHNU PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. BOOK I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. BOOK I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-book-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BOOK I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-book-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BOOK I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-book-i">Chapter 1: BOOK I<a class="headerlink" href="#chapter-1-book-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-book-i">1.1 BOOK I<a class="headerlink" href="#11-book-i" title="Permanent link">&para;</a></h2>
+<p>Invocation. Maitreya inquires of his teacher, Pardsara, the origin and nature of the universe. Pardsara performs a rite to destroy the demons: reproved by Vasishtha, he desists:-</p>
+<p>Pulastya appears, and bestows upon him divine knowledge:</p>
+<p>he repeats the Vishnu Purdia. Vishiu the origin, existence, and end of all things.</p>
+<p>CHAPTER II. Prayer of Parasara to Vishnu. Successive narration of the Vishiu</p>
+<p>Puriua. Explanation of Vasudeva: his existence before creation: his first manifestations. Description of Pradhana or the chief principle of things. Cosmogony. Of Prékiita or material creation; of time; of the active cause. Development of _ effects; Mahat; Aharhkdra; Tanmitras; elements; objects of sense; senses; of the mundane egg. Vishnu the same as</p>
+<p>Brahma the creator, Vishiiu the preserver, Rudra the destroyer.</p>
+<p>CHAPTER II. Measure of time. Moments or Kishthas, &amp;c.; day and night; - fortnight, month, year, divine year: Yugas or ages: Mahdyuga or great age: day of Brahma: periods of the Manus: a Man- *wantara: night of Brahma and destruction of the world: a year of Brahma: his life: a Kalpa: a Pardrdha: the past or Padma</p>
+<p>Kalpa: the present or Vardha.</p>
+<p>CHAPTER IV. Nardyaa’s appearance, in the beginning of the Kalpa, as the</p>
+<p>Varaha or boar: Prithivi (Earth) addresses him: he raises the world from beneath the waters: hymned by Sanandana and the Yogins. The earth floats on the ocean: divided into seven zones. The lower spheres of the universe restored. Creation renewed.</p>
+<p>CHAPTER V. Vishnu, as Brahmé, creates the world. General characteristics of creation. Brahma meditates, and gives origin to immovable things, animals, gods, men. Specific creation of nine kinds:</p>
+<p>Mahat, Tanmatra, Aindriya, inanimate objects, animals, gods, men, Anugraha, and Kaumara. More particular account of creation. Origin of different orders of beings from Brahma’s body under different conditions, and of the Vedas from his mouths. All things created again as they existed in a former</p>
+<p>Kalpa.</p>
+<p>CHAPTER VI.; Origin of the four castes: their primitive state. Progress of society. Different kinds of grain. Efficacy of sacrifice. Duties of men: regions assigned them after death.</p>
+<p>CHAPTER VII. Creation continued. Production of the mind-born sons of Brahmi;</p>
+<p>of the Prajapatis; of Sanandana and others; of Rudra and the eleven Rudras; of the Manu Swayambhuva and his wife Satarupa; of their children. The daughters of Daksha, and their marriage to Dharma and others. The progeny of Dharma and</p>
+<p>Adharma. The perpetual succession of worlds, and different modes of mundane dissolution.</p>
+<p>CHAPTER VIII. Origin of Rudra: his becoming eight Rudras: their wives and children, The posterity of Bhiigu. Account of Sri in conjunction with Vishnu. (Sacrifice of Daksha.)</p>
+<p>CITAPTER IX. Legend of Lakshmi. Durvisas gives a garland to Indra; he treats it disrespectfully, and is cursed by the Muni. The power of the gods impaired: they are oppressed by the Dinavas, and have recourse to Vishiu. The churning of the ocean. Praises<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">1</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">2</a></sup></p>
+<p>CHAPTER XV. The world overrun with trees: they are destroyed by the Prache- - tasas. Soma pacifies them, and gives them Marishd to wife:</p>
+<p>her story: the daughter of the nymph Pramloché. Legend of Karidu. Mérishd’s former history. Daksha the son of the</p>
+<p>Prachetasas: his different characters: his sons: his daughters: "their marriages and progeny ; allusion to Prahlada, his descendant.</p>
+<p>CHAPTER XVI. Inquiries of Maitreya respecting the history of Prahldda.</p>
+<p>CHAPTER XVII. Legend of Prahlada. Hiranyakaégipn the sovereign of the universe:</p>
+<p>the gods dispersed, or in servitude to him: Prahlada, his son, remaitis devoted to Vishnu: questioned by his father, he praises</p>
+<p>Vishnu: Hiranyakasipu orders him to be put to death, but in vain: his repeated deliverance: he teaches his companions to adore Vishnu.</p>
+<p>_ CHAPTER XVIII. Hirashyakadipu’ 8 reiterated attempts to destroy his son: their being always frustrated.</p>
+<p>CHAPTER XIX. Dialogue between Prahlada and his father: he is cast from the top of the palace unhurt: baffles the incantations of Sambara:</p>
+<p>heis thrown, fettercd, into the sea: he praises Vishiiu. ©</p>
+<p>CHAPTER XX. Vishtiu appears to Prahlada. Hiranyakasipu relents, and is reconciled to his son: he is put to death by Vishnu as the Nrisimba; Prahlada becomes king of the Daltyaey his posterity:</p>
+<p>fruit of hearing his Story.</p>
+<p>CHAPTER XXI. Families of the Daityas. Descendants of Kaéyapa by Danu.</p>
+<p>Children of Kaégyapa by his other wives. Birth of the Mératas, the sons of Diti.</p>
+<p>. CHAPTER XXII. Dominion over different provinces of creation assigned to different beings. Universality of Vishiiu. Four varieties of spiritual contemplation. Two conditions of spirit. The perceptible _ attributes of Vishnu types of his imperceptible properties.<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">3</a></sup> and Pushkara: of the oceans separating them: of the tides: of ’ the confines of the earth: the Lokiloka mountain. Extent of . the whole.</p>
+<p>CHAPTER v.</p>
+<p>CHAPTER X. Names of the twelve Adityas. Names of the Rishis, Gandharvas,</p>
+<p>Apsarasas, Yakshas, Uragas, and Rakshasas, who attend the chariot of the sun in each month of the year. Their respective functions.; . CHAPTER XVI.. “Bibhe returns to his disciple, and perfects him in divine knowledge. “Phe same recommended to the Raja, by Bharata, who, thereupon, obtains final liberation. Consequences of hearing this legend.</p>
+<p>BOOK Ii.</p>
+<p>CHAPTER I. Account of the several Manus and Manwantaras. Swirochisha the second Manu: the divinities, the Indra, the seven Rishis, of his period, and his sons. Similar details of Auttami, Tamasa,</p>
+<p>Raivata, Chikshusha, and Vaivaswata. The forms of Vishnu, as the preserver, in each Manwantara. The meaning of Vishiu.</p>
+<p>. CHAPTER II. Of the seven future Manus and Manwantaras. Story of Sanjné and</p>
+<p>Chhayd, wives of the sun. Savarni, son of Chhayd, the eighth</p>
+<p>Manu. His successors, with the divinities, &amp;c. of their respecfive periods. Appearance of Vishiiu in each of the four Yugas.</p>
+<p>CHAPTER III.. Division of the Veda into four portions, by a Vyasa, in every</p>
+<p>Dwapara age. List of the twenty-eight Vydsas of the present</p>
+<p>Manwantara. Meaning of the word Brahma.</p>
+<p>CHAPTER IV. Division of the-Veda, in the last Dwapara age, by the Vydésa</p>
+<p>Ktishiia Dwaipayana. Paila made reader of the Rich&gt; Vaigam-.</p>
+<p>payana, of the Yajus; Jaimini, of the Sdman; and Sumantu, of the Atharvan. Suta appoluted to teach the historical poems.</p>
+<p>Origin of the four parts of the Veda, Sarhhitds of the Rig-veda.</p>
+<p>. CHAPTER V. Divisions of the Yajur-veda. Story of Ydjnavalkya: forced ta _ Give up what he has learned: picked up by others, forming</p>
+<p>‘the Taittiriya- yajus. Yéjnavalkya worships the oun who communicates to.him the Vajasaneyi:yajus.</p>
+<p>CHAPTER VI. Divisions of the Sdma-veda: of the Atharva-veda. Four Pauranik</p>
+<p>Sarhhités. Names of the eighteen Purdtias. Branches of knowledge. Classes of Rishis.</p>
+<p>CHAPTER VII. By what means men are exempted from the authority of Yama, as narrated by Bhishma to Nakula. Dialogue between Yama and one of his attendants. Worshippers of Vishnu not subject to Yama. How they are to be known.,</p>
+<p>CHAPTER VIII. How Vishnu is to be worshipped, as related by Aurva to Sagara.</p>
+<p>Duties of the four castes, severally and in common: also in time of distress.</p>
+<p>i CHAPTER IX. Duties of the religious student, householder, hermit, and mendicant.</p>
+<p>CHAPTER X. Ceremonies to be observed at the birth and naming of a child.</p>
+<p>Of marrying, or leading a religious life. Choice of a wife.</p>
+<p>Different modes of marrying.</p>
+<p>CHAPTER XI. Of the Sadachiras or perpetual obligations of a householder. Daily purifications, ablutions, libations, and oblations: hospitality: obsequial rites: ceremonies to be observed at meals, at morning and evening worship, and on going to rest. . CHAPTER XII. Miscellaneous obligations, purificatory, ceremonial, and moral.</p>
+<p>CHAPTER XII. Of ridding or rites in honour of ancestors, to be performed on occasions of rejoicing. Obsequial ceremonies. Of the Ekoddishta or monthly Sriddha, and the Sapiidana or annual one.</p>
+<p>By whom to be performed.</p>
+<p>CHAPTER XIV. Of ‘geeional Sriddhas or obsequial ceremonies: when most effi- * -eacious, and at what ‘places.</p>
+<p>CHAPTER XV. What Brahmans are to be entertained at Sriddhas. Different prayers to be recited. Offerings of i to be presented to deceased ancestors.</p>
+<p>CHAPTER XVI. Things proper to be offered, as food, to deceased ancestors: prohibited things. Circumstances vitiating a Srdddha: how to be avoided. Song of the Pitris or progenitors, heard by Ikshwaku.</p>
+<p>CHAPTER XVII. Of heretics, or those who reject the authority of the Vedas: their origin, as described by Vasishtha to Bhishma: the gods, defeated by the Daityas, praise Vishnu: .an illusory being, or</p>
+<p>Buddha, produced from his body.</p>
+<p>CHAPTER XVIII, Buddha goes to the earth and teaches the Duaityas to contemn the Vedas: his sceptical doctrines: his prohibition of animal sacrifices. Meaning of the term Bauddha. Jainas and Bauddhas:</p>
+<p>their tenets. The Daityas lose their power, and are overcome by the gods. Meaning of the term Nagna. Consequences of neglect of duty. Story of Satadhanu and his wife Saivys.</p>
+<p>Communion with heretics to be shunned.</p>
+<p>BOOK IV.</p>
+<p>CHAPTER I. Dynasties of kings. Origin of the solar dynasty from Brahmi.</p>
+<p>Sons of the Manu Vaivaswata, Transformations. of Na or</p>
+<p>Sudyumna. Descendants of the sons of Vaivaswat: those of</p>
+<p>Nedishfa. Greatness of Marutta. ‘Kings of VaidéH. Descendants of Saryati. Legend of Raivata: his daughier Revati married to Balardma.</p>
+<p>CHAPTER II. Dispersion of Revata’s descendants: those of ‘Dhtishfa: those of Nabhaga. Birth of Ikshwaku, the son of Vaivaswata: his sons. Line of Vikukshi. Legend of Kakutstha; of Dhundhumara; of Yuvandgwa; of Méndhdtti: his daughters married to Saubhari.</p>
+<p>CHAPTER III. ‘Saubhari and his wives adopt an ascetic life.“ Descendants of - Mandhatti. Legend of Narmadé and Purukutsa. Legend of</p>
+<p>Trisanku. Bihu driven from his kingdom by the Haihayas and Talajanghas. Birth of Sagara: he conquers the barbarians, - imposes upon them distinguishing usages, and excludes them from offerings to fire and the study of the Vedas.</p>
+<p>CHAPTER IV. The progeny of Sagara: their wickedness: he performs an Aswamedha: the horse stolen by Kapila: found by Sagara’s sons, who are all destroyed by the sage: the horse recovered by</p>
+<p>Amsumat: his descendants. Legend of Mitrasaha or Kalmishapdda, the son of Suddsa. Legend of Khatwanga. Birth of</p>
+<p>Rama and the other sons of Dasaratha. Epitome of the history of Rama: his descendants, and those of his brothers. Line of</p>
+<p>Kusa. Brihadbala, the last, killed in the Great War.</p>
+<p>CHAPTER V. Kings of Mithild. Legend of Nimi, the son of Ikshwaku. Birth of</p>
+<p>Janaka. Sacrifice of Siradhwaja. Origin of Sité. Descendants of Kusgadhwaja. Krita the last of the Maithila princes.</p>
+<p>CHAPTER VI. Kings of the lunar dynasty. Origin: of Soma or the moon: he carries off Tard, the wife of Brihaspati: war between the gods and Asuras, in consequence: appeased by Brahma. Birth of</p>
+<p>Budha: married to Ilé, daughter of. Vaivaswata. Legend of his son Purdravas and the nymph Urvasi: the former institutes offerings with fire: ascends to the sphere of the Gandharvas.</p>
+<p>CHAPTER VIL Sons of Purtravas. Descendants of Amavasu. Indra born as ' Gadhi. Legend of Richika and Satyavati. Birth of Jamadagni and Viswamitra. Paragurdma the son of the former. (Legend " of Paraguréma.) Sunahgepha and others, the sons of Viswé-<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">4</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">5</a></sup></p>
+<p>Satrdjit gives it to Prasena, who is killed by a lion: the lion killed by. the bear Jaémbavat. Kiéishna, suspected of killing</p>
+<p>Prasena, goes to -look for him in the forests: traces the bear to his cave: fights with him for the jewel: the contest prolonged: supposed, by his companions, to be slain: he overthrows</p>
+<p>Jambavat and marries his daughter Jdmbavati: returns, with her and the jewel, to Dwérakd: restores the jewel to Satrajit and marries his daughter Satyabhima. Satrajit murdered by</p>
+<p>Satadhanwan: avenged by Krishia. Quarrel between Kfishia and Balardéma. Akrtira possessed of the jewel: leaves Dwaraka.</p>
+<p>Public calamities. Meeting of the Yadavas. Story of Akrura’s birth: he is invited to return: accused, by Kfishna, of having the Syamantaka jewel: produces it in full assembly: it remains in his charge: Krishiia acquitted of having purloined it.</p>
+<p>CHAPTER XIV. Descendants of Sini, of Anamitra, of Swaphalka and Chitraka, of</p>
+<p>Andhaka. The children of Devaka and Ugrasena. ‘The descendants of Bhajamana, Children of Sura: his son Vasudeva:</p>
+<p>his daughter Prith’ married to Pardu: her children, Yudhishthira and his brothers; also Karia, by Aditya. The sons of</p>
+<p>Péidu by Madri. Husbands and children of Stra’s other daughters. Previous births of. Sigupala.</p>
+<p>CHAPTER XV. Explanation of the reason why Sigupéla, in his previous births as Hiranyakasipu and Ravana, was not identified with Vishnu, on being slain by him, and was so identified, when killed as</p>
+<p>Sigupdla. The wives of Vasudeva: his children: Balaréma and Ktishia his sons by Devaki: born, apparently, of Rohini and Yasodé. The wives and children of Krishna Multitude of the descendants of Yadu.</p>
+<p>CHAPTER XVI. Descendants of Turvasu.</p>
+<p>CHAPTER XVII. Descendants of Druhyu..</p>
+<p>CHAPTER XVII. Descendants of Anu. Countries and towns named after some of them, as Anga, Banga, and others.</p>
+<p>CHAPTER XIX. ‘Descendants of Puru. Birth of Bharata, the son of Dushyanta:</p>
+<p>his sons killed: adopts Bharadwaja or Vitatha. Hastin, founder of Hastindpura. Sons of Ajamidha, and the races derived from them, as Panchdlas, &amp;c. Kripa and Kripi found by Sdntanu.</p>
+<p>Descendants of Rikeha, the son of Ajamidha. Kurukshetra named from Kuru. Jardsandha and others, kings-of Magadha.</p>
+<p>CHAPTER XX. Descendants of Kuru. Devdpi abdicatés the throne: assumed by</p>
+<p>Sintanu: he is confirmed by the Brahmans: Bhishma his son by Ganga: his other sons. Birth of Dhtitardshira, Pando, and Vidura. The hundred sons of Dhfitardshtra. The five sons of Pandu: married to Draupadi: their posterity. Parikshit, the grandson of Arjuna, the reigning king.</p>
+<p>CHAPTER XXI. _ Future kings. Descendants of Parikshit, ending with Kshemaka.</p>
+<p>CHAPTER XXII.. Future kings of the family of Ikshwéku, ending with Sumitra.</p>
+<p>CHAPTER XXIII. Future kings of Magadha, descendants of Btihadratha.</p>
+<p>CHAPTER XXIV. Fature kings of Magadhaé. Five princes of the line of Pradyota.</p>
+<p>Ten Saigundgas, Nine Nandas. Ten Mauryas. Ten Sungas.</p>
+<p>Four Kariwas. Thirty Andhrabhtityas. Kings of various tribes and castes, and périods of their rule. Agcendancy of barbarians.<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">6</a></sup></p>
+<p>of the Kali, and return of the Kiite, age. Duration of the</p>
+<p>Kali. Verses chanted by Earth, and communicated by Asita to Janaka. End of the fourth book.</p>
+<p>BOOK. V.</p>
+<p>CHAPTER I. The death of Karhsa announced. Earth, oppressed by the Daityas, applies to the gods. They accompany her to Vishnu, who promises to give her relief. Karhsa imprisons Vasudeva and</p>
+<p>Devaki. ‘Vishnu’s instructions to Yoganidra.</p>
+<p>CHAPTER II. The conception of Devaki: her appearance: she: is praised by the gods.</p>
+<p>CHAPTER III. Birth of Kfishna: conveyed by Vasudeva to Mathura, and. exchanged with the new-born daughter of Yasodd. Kaihsa attempts to destroy the latter, who becomes Yoganidra,</p>
+<p>‘CHAPTER IV... Kanhsa addresses his friends, announces their danger, and ‘orders male children to be put to death.</p>
+<p>CHAPTER V. Nanda returns, with the infants Ktishia and Balarama, to Gokula.</p>
+<p>Putand killed by the former. Prayers of Nanda and Yasodd.</p>
+<p>CHAPTER VI. Krishna overturns a waggon: casts down two trees. The Gopas depart to Vrinddvana. Sports of the boys. Description of the season of the rains.</p>
+<p>CHAPTER VII. Ktishiia combats the serpent Kéliya: alarm of his parents and companions: he overcomes the serpent, and is propitiated by him:</p>
+<p>commands him to depart from the Yamuna river to the ocean. The de demon Dhenuka destroyed by Rama.</p>
+<p>CHAPTER I 1x. Sports ‘of the boys in the forest. Pralamba the Asura comes i _ amongst them: is destroyed by Rdma, at the command of. \: Ktishia.</p>
+<p>CHAPTER X. Description of autumn. Krishna dissuades Nanda from. worshipping Indra: recommends him and the Gopas to worship cattle and the mountains.</p>
+<p>CHAPTER XI. Indra, offended by the loss of his offerings, causes heavy rains to deluge Gokula. Krishria holds up the mountain Govardhana, to shelter the cowherds and their cattle.</p>
+<p>CHAPTER XI, Indra comes to Gokula: praises Ktishna, and makes him prince</p>
+<p>‘over the cattle. Krishia promises to befriend Arjuna,</p>
+<p>CHAPTER XIII. -Ktishtia praised by the cowherds: his sports with the Gopis: \~ their imitation and love of him. The Rasa dance.</p>
+<p>; . ; CHAPTER XIV.: ‘Ktishiia kills the demon Arishfa, in the form of a bull.</p>
+<p>CHAPTER XV. Karhea informed by Narada of the existence of Ktishna and . Balaréma: he sends Kesin to destroy them, and Akrura, to “bring them to Mathurd..</p>
+<p>- CHAPTER XVI. Kosi, in. the form of a horse, slain by Krishna: hell is praised . by Nérada.</p>
+<p>CHAPTER XVII. Akrira’s meditation on Ktishia: his arrival at Somnis: his delight;</p>
+<p>at secing Kfishia and his brother.</p>
+<p>CHAPTER XVIII. Grief of the Gopis on the departure of Krishna and Balardma with Akrura: their leaving Gokula. Akrira bathes in the</p>
+<p>Yamuna; beholds thé divine forms of the two youths, and praises Vishiu.</p>
+<p>CHAPTER XIX. Akrara conveys Krishta apd Rama near to Mathura, and leaves them: they enter the town. Insolence of Karhsa’s washerman:</p>
+<p>Krishna kills him. Civility of a flower-seller: Ktishia gives ~ him his benediction.,<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">7</a></sup></p>
+<p>CHAPTER XXIII. Birth of Kalayavana: he advances against Mathurd. Krishna builds Dwdrakd, and sends thither the Yadava tribe: he leads</p>
+<p>Kiilayavana into the eave of Muchukunda: the latter awakes, consumes the Yavana king, and praises Krishia.</p>
+<p>CHAPTER XXIV. Muchukunda goes to perform penance. ..Krishna takes the army and treasures of Kdlayavana, and repairs, with them, to Dwarakd.</p>
+<p>Balardma visits Vraja: inquiries of its inhabitants after Kiishna.</p>
+<p>CHAPTER XXV.. Balarama finds wine in the hollow of a tree; becomes incbriated;</p>
+<p>commands the Yamund to come to him, and, on her refusal, drags’ her out of her course: Lakshmi gives him ornaments and a dress: he returns to Dwdraké and marries Revati.</p>
+<p>CHAPTER XXVI., Ktishna carries off Rukmini: the princes who come to rescuc her repulsed by Balariéma. Rukmin overthrown, but, spared by<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">8</a></sup> He liberates the princesses made captive by Naraka, sends to Dwdraka, and goes to Swarga, with Satyabhama. 4 CHAPTER XXX. Kiishtia restores her earrings to Aditi, and is praised by her: he visits the gardens of Indra, and, at the desire of Satyabhama, carries off the Parijata tree. Sachi excites Indra to its rescue.</p>
+<p>Conflict between the gods and Ktishiia, who defeats them.</p>
+<p>Satyabhama derides them. They praise Krishna.</p>
+<p>CHAPTER XXXI. Krishna, with Indra’s consent, takes the Parijata tree to Dwaraka;</p>
+<p>marries the princesses rescued from Naraka.</p>
+<p>CHAPTER XXXII. Children of Ktishta, Usha, the daughter of Baia, sees Aniruddha in a dream, and becomes enamoured of him.</p>
+<p>CHAPTER XXXII. Bana solicits Siva for war: finds Aniruddha in the palace, and makes him prisoner. Ktishia, Balaréma, and Pradyamna come to his rescue. Siva and Skanda aid Bana: the former is disabled; the latter, put to flight. Bana encounters Ktishia, who cuts off all his arms, and is about to put him to death. Siva intercedes, and Ktisbia spares his life. Vishiu and Siva are the same.</p>
+<p>CHAPTER XXXIV. Paundraka, a Vasudeva, asaumes the insignia and style of Krishiia, supported by the king of Kasi. Krishna marches against and destroys them. The son of the king sends a magical being against Krishna: destroyed by his discus, which also sets Benares on fire, and consumes it and its inhabitants.</p>
+<p>CHAPTER XXXV. Samba carries off the daughter of Duryodhana, but is taken prisoner. Balaréma comes to Hastinipura, and demands his liberation: it is refused: in his. wrath, he drags the city towards him, to throw it into the river. The Kuru chiefs give up Sémba and his wife.</p>
+<p>CHAPTER XXXVI. The Asura Dwivida, in the form of an ape, destroyed by Balarama.</p>
+<p>CHAPTER XXXVII. Destruction of the Ydédavas. Samba and others deceive and ridicule the Rishis. The former bears an iron pestle: it is broken, and thrown into the sea. The Yadavas go to Prabhasa, by desire of Ktishnia: they quarrel and fight, and all perish. The great serpent Sesha issues from the mouth of Rama. Kiishia is shot by a hunter, and again becomes one with universal spirit. ‘</p>
+<p>CHAPTER XXXVIII.. Arjuna comes to Dwaraka, and burns the dead, and takes away the surviving inhabitants. Commencement of the Kali age.</p>
+<p>Shepherds and thieves attack Arjuna, and carry off the women and wealth. Arjuna regrets the loss of his prowess to Vyasa;</p>
+<p>who consoles him, and tells him the story of Ashfdvakra’s cursing the Apsarasas. Arjuna and his brothers place Parikshit on the throne, and go to the forests. End of the fifth book.</p>
+<p>BOOK VI.</p>
+<p>CHAPTER I. Of the dissolution of the world: the four ages: the decline of all things, and deterioration of mankind, in the Kali age.</p>
+<p>CHAPTER II. Redeeming properties of the Kali age. Devotion to Vishiu sufficient to salvation, in that age, for all castes and persons. Three different kinds of dissolution. Duration of a Parktdha.</p>
+<p>The clepsydra or vessel for measuring time. The dissolution that occurs at the end of a day of Brahma.</p>
+<p>CHAPTER IV. Continuation of the account of the first kind of dissolution. Of the second kind, or elemental dissolution; of all being resolved into primary spirit.</p>
+<p>CHAPTER V. The third kind of dissolution, or final liberation from existence.</p>
+<p>Evils of worldly life. ‘Sufferings in infancy, manhood, old age.</p>
+<p>Pains of hell. Imperfect felicity of heaven. Exemption from birth desirable by the wise. The nature of spirit ‘or god.</p>
+<p>Meaning of the terms Bhagavat and Vasudeva,</p>
+<p>CHAPTER VI. Means of attaining liberation. Anecdotes of Khandikya and</p>
+<p>Kesidhwaja. The former instructs the latter bow to atone for permitting the death of a cow. Kesidhwaja offers him a re-quital, and he desires to be instructed in spiritual knowledge.</p>
+<p>CHAPTER VIL Kesidhwaja describes the nature of ignorance, and the benefits of the Yoga or contemplative‘ devotion. Of the novice and the adept in the performance of the Yoga. How it is performed. The first stage, proficiency in acts of restraint and moral duty: the second, particular mode of sitting: the third,</p>
+<p>Pranayama, modes of breathing: the fourth, Pratyahara, restraint of thought: the fifth, apprehension of spirit: the sixth, retention of the idea. Meditation on the individual and universal forms of Vishiiu. Acquirement of knowledge. Final liberation. Conclasion of the diahigyt. f ie oe ane Re-hearing it: how hsyre ome Conelucapitnlation of the- a; ‘merit of ding prayer.</p>
+<p><em>Scan pages 132–153 of the <a href="https://archive.org/details/in.ernet.dli.2015.40655">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p134-1">
+<p>of Sri.</p>
+<p>CHAPTER X. The descendants of the daughters of Daksha married to the Rishis.</p>
+<p>[Skt.] XI. Legend of Dhruva, the son of Uttanapada: he is unkindly treated&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>by his father’s second wife: applies to his mother: her advice: he resolves to engage in religious exercises: sces the seven Rishis, who recommend him to propitiate Vishnu..</p>
+<p>CHAPTER XII. Dhruva commences a course of religious austerities. Unsuccessful attempts of Indra and his ministers to distract Dhruva’s attention: they appeal to Vishnu, who allays their fears, and appears to Dhruva. Dhruva praises Vishiiu, and is raised to the skies, as the pole-star.</p>
+<p>CHAPTER XIII. Posterity of Dhruva. Legend of Vena: his impiety: he is put to death by the Rishis. Anarchy ensues. The production of Nishida and Prithu: the latter the first king. The origin of of Stita and Magadha: they enumerate the duties of kings. Prithu compels Earth to acknowledge his authority: he levels it:. introduces cultivation: erccts cities. Earth called, after him, Prithivi: typified as a cow.</p>
+<p>CHAPTER XIV. Descendants of Prithu. Legend of the Prachetasas: they are desired, by their father, to multiply mankind, by worshipping Vishnu: they plunge into the sca, and meditate on and praise him: he appears, and granta their wishes.&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Vishnu everything. Merit of hearing the first book of the Vishnu Purana.</p>
+<p>BOOK IL.</p>
+<p>CHAPTER I. Descendants of Priyavrata, the eldest son of Swayambhuva Manu: his ten sons: three adopt a religious life; the others become kings of the seven Dwipas or isles of the earth. Agnidhra, king of Jambu-dwipa, divides it into nine portions, which he distributes amongst his sons. Na&amp;bhi, king of the south, suc- - eveded by Rishabha, and he, by Bharata: India named, after him, Bharata: his descendants reign during the Swayambhuva Manwantara.</p>
+<p>CHAPTER II. Description of the earth, The seven Dwipas and seven seas. Jambu-dwipa. Mount Meru: its extent and boundaries. Extent of Ilaviita. Groves, lakes, and branches of Meru. Cities of the gods. Rivers. The forms of Vishtiu worshipped in different Varshas.</p>
+<p>CHAPTER III. Description of Bharata-varsha: extent: chief mountains: nine divisions: principal rivers and mountains of Bharata proper: principal nations: superiority over other Varshas, especially as the seat of religious acts.. (Topographical lists.)</p>
+<p>CHAPTER IV. Account of kings, divisions, mountains, rivers, and inhabitants of the other Dwipas, viz., Plaksha, Salmala, Kuga, Krauncha, Saka, Of the seven regions of Padtdla, below the earth. Narada’s-praises of Patéla. Account of the serpent Sesha. First teacher of astronomy and astrology. CHAPTER, VI. Of the different hells, or divisions of Naraka, below Patala: the crimes punished in them, respectively: efficacy of expiation: meditation on Vishtiu the most effective expiation. CHAPTER VII. Extent and situation of the seven spheres, viz. earth, sky, planets, - Mahar-loka , Jand-loka, Tapo-loka, and Satya-loka. Of the egg of Brahmd, and its elementary envelopes. Of the influence of the energy of Vishnu. CHAPTER VIII. Description of the sun: his chariot; its two axles: his horses. - The cities of the regents of the cardinal points. ‘Ihe sun’s course: nature of his rays: his path along the ecliptic. Length of day and night. Divisions of time: equinoxes and solstices, months, years, the cyclical Yuga or age of five years. Northern and southern declinations.: Saints on the Lokdéloka mountain. Celestial paths of the Pitiis, gods, Vishnu. Origin of Gangé,. and separation, on the top of Meru, into four great rivers. CHAPTER IX. Planetary system, under the type of a Siguméra or porpoise. - The ° earth nourished by the sun. Of*rain whilst the’ sun shines. - Of rain from clouds. Rain the support of vegetation, and, thence, ‘of-animal life. Narayana the support ofall beings, CHAPTER XI. The sun distinct from, and supreme over, the attendants on his car: identical with the three Vedas and with Vishnu: his fuictions. CHAPTER XII. Description of the moon: his chariot, horses, and course: fed by the sun: drained, periodically, of ambrosia by the progenitors and. gods. The chariots and horses of the planets: kept in their orbits by aerial chains attached to Dhruva, Typical members of the planetary porpoise. Vasudeva alone real. CHAPTER XIII. Legend of Bharata. Bharata abdicates his throne and becomes an ascetic: cherishes a fawn, and becomes so much attached to it, as to neglect his devotions: he dies: his successive births: works in the fields, and is pressed, as a palankin-bearer, for the Raja of Sauvira: rebuked for his awkwardness: his réply: dialogue between him and the king. . CHAPTER XIV. Dialogue continued. Bharata expounds the nature of existence, the end of life, and the identification of individual with universal spirit. oo CHAPTER XV. Bharata relates the story of Ribhu and Nidégha. The latter, the pupil of the former, becomes a prince, and is visited by his ‘preceptor, who explains to him the principles of unity, and departs. -&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>mitra, forming the Kaugika race.</p>
+<p>CHAPTER VIII. Sons of Ayus. Line of Kshatravriddha, or kings of Kasi. Former</p>
+<p>birth of Dhanwantari. Various names of Pratardana. Great-</p>
+<p>ness of Alarka.,</p>
+<p>CHAPTER IX. Descendants of Raji, son of Ayus: Indra resigns his throne ta</p>
+<p>him: claimed, after his death, by his sons, who apostatize from</p>
+<p>the religion of the Vedas, and are destroyed by Indra. Descend-</p>
+<p>ants of Pratikehatra, son of Kshatraviiddha.</p>
+<p>CHAPTER X. The sons of Nahusha. The sons of Yayati: he is cursed by Sukra: ‘wishes his sons to exchange their vigour for his infirmities.</p>
+<p>Puru alone consents. Yayati restores him his youth: divides</p>
+<p>the earth amongst his sons, under the supremacy of Piru.</p>
+<p>CHAPTER XI. The Yadava race, or descendants of Yadu. Kirttavirya obtains&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>boon from Dattatreya: takes Ravana prisoner: is killed by</p>
+<p>Parasurdma: his descendants.</p>
+<p>CHAPTER XI. Descendants of Kroshiri. Jydmagha’s connubial affection for his</p>
+<p>wife Saivyd: their descendants kings of Vidarbha and Chedi.</p>
+<p>CHAPTER [Skt.] Sons of Sattwata. Bhoja princes of Miittikavati. Surya the friend.</p>
+<p>of Satrajit: appears to him in gf bodily form: gives him the _Syamantaka gem: its brilliance and. marvellous properties.&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Different races in different regions. Period of universal iniquity and decay. Coming of Vishria as Kalki. Destruction of the wicked, and restoration of the practices of the Vedas. End&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>CHAPTER XX. Ktishta and Balardma meet Kubja; she is made straight by t the former: they proceed to the palace. Kitishna breaks a bow intended for a trial of arms. Karisa’s orders to his servants. Public games. Krishna and his brother enter the arena: the former wrestles with Chinura, the latter, with Mushtika, the king’s wrestlers; who are both killed. Kiishtia attacks ‘and slays Karhsa: he and Balaréma do homage to Vasudeva and Devaki: the former praises Ktishna.</p>
+<p>CHAPTER XXI. Ktishtia encourages his parents; places Ugrasena on the throne; _ becomes the pupil of Sdndipani, .whose son -he recovers from the sea: he kills the marine demon Panchajana, and makes a horn of his shell.</p>
+<p>CHAPTER XXII. Jardsandha besieges Mathurd 5 is defeated, but repeatedly renews . the attack.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>Ktishtia, founds Bhojakafa, Pradyumha born of Rukmiti.</p>
+<p>CHAPTER XXVII. _ Pradyumna stolen by Sambara j thrown into the sea, and swallowed</p>
+<p>by a fish; found by Mayddevi:* he kills Sambara, marries</p>
+<p>Mayadevi, and returns, with her, to Dwaraki. Joy of Rukmiti</p>
+<p>and Krishna.</p>
+<p>‘CHAPTER, XXVIII. Wives of Ktishia. Pradyumna has Aniruddha: nuptials of the</p>
+<p>latter. . Balarama, beat at dice, becomes incensed, and co</p>
+<p>Rukmin and others.</p>
+<p>CHAPTER XXIX. Indra comes to Dwaraki, and reports to Krishna the tyranny of</p>
+<p>Naraka. Kfishtia goes to his city, and puts him to death.</p>
+<p>Earth gives the earrings of Aditi to Ktishia, and praises him.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="book-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. BOOK II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. BOOK II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

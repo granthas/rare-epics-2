@@ -1,0 +1,660 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-13852-text/on-the-language-and-the-metres-used-in-the-granth.html">
+<link rel="prev" href="on-the-composition-of-the-granth.html">
+<link rel="next" href="translation-of-the-adi-granth.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#on-the-language-and-the-metres-used-in-the-granth_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ON THE LANGUAGE AND THE METRES USED IN THE GRANTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Adi granth (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adi-granth.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ADI GRANTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-essays.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY ESSAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="janam-sakhi-of-baba-nanak-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+JANAM-SAKHI OF BABA NANAK. A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="janam-sakhi-of-baba-nanak-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+JANAM-SAKHI OF BABA NANAK. B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sketch-of-the-life-of-the-other-sikh-gurus.html" class="md-nav__link">
+<span class="md-ellipsis">
+SKETCH OF THE LIFE OF THE OTHER SIKH GURUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sketch-of-the-religion-of-the-sikhs.html" class="md-nav__link">
+<span class="md-ellipsis">
+SKETCH OF THE RELIGION OF THE SIKHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-composition-of-the-granth.html" class="md-nav__link">
+<span class="md-ellipsis">
+ON THE COMPOSITION OF THE GRANTH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ON THE LANGUAGE AND THE METRES USED IN THE GRANTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-the-language-and-the-metres-used-in-the-granth.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ON THE LANGUAGE AND THE METRES USED IN THE GRANTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-the-language-and-the-metres-used-in-the-granth_1" class="md-nav__link">
+<span class="md-ellipsis">
+ON THE LANGUAGE AND THE METRES USED IN THE GRANTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-adi-granth.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TRANSLATION OF THE ADI GRANTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-the-language-and-the-metres-used-in-the-granth_1" class="md-nav__link">
+<span class="md-ellipsis">
+ON THE LANGUAGE AND THE METRES USED IN THE GRANTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="on-the-language-and-the-metres-used-in-the-granth">ON THE LANGUAGE AND THE METRES USED IN THE GRANTH<a class="headerlink" href="#on-the-language-and-the-metres-used-in-the-granth" title="Permanent link">&para;</a></h1>
+<h2 id="on-the-language-and-the-metres-used-in-the-granth_1">ON THE LANGUAGE AND THE METRES USED IN THE GRANTH<a class="headerlink" href="#on-the-language-and-the-metres-used-in-the-granth_1" title="Permanent link">&para;</a></h2>
+<p>a linguistic point of view, of the greatest interest to us, as it is a real treasury of the old Hindut dialects, specimens of which have been preserved therein which are not to be found anywhere else. The Granth contains sufficient materials, which will enable us to investigate those old and now cbsolete dialects, from which the modern idioms have had their origin, so that the gap, which hitherto existed between the older Prakrit dialects and the modern languages of the Arian stock, may, by a careful comparative study of the same, be fairly filled up. It is to be regretted, that the oldest and therefore most interesting specimens of the language of medineval India are comparatively few in number.</p>
+<p>Very likely the oldest writer in the collection of the Granth is Namdér, who is also considered the oldest Marathi poet; he lived about the fourteenth century of our era, though we have no materials at hand, by which we might be enabled to fix his time more accurately. We know from the Bhakta-mala, that he was a native of the Dekhan and lived in the town of Pandharpor (in the Bhakta-mala written GETUT and FETT), being the illegitimate child of a daughter of Vamdev and by profession a calico-printer (not a tailor, as Molesworth will have it). The peculiarities of the modern Marathi are already visible in his compositions, though not in such a degree os in the verses cited by Molesworth in his Marithi-English Dictionary, Introduction, p. xxvi, so that the suspicion arises, that either the verses of Namdév, as far as received into the Granth, were adapted to the Hindui, or that the verses cited by Molesworth were adapted to the modern Maratht. In order to illustrate his style and its peculiar grammatical features, we subjoin here a few lines taken from Rag Gauyt y (Tranal. p. 489)</p>
+<p>PSL UMS STSRUS BH TIS WS TA BS |i dure |i atdt &amp; afaat fas gu ate feentia araras Stans vas ufeq ws 3 wafs 3B ve ufe afe Ws oH aT 149</p>
+<p>"By God stones are caused to swim. How should not men by the order of Rim cross?</p>
+<p>(1). Seizing the raft the whore, the hump-backed woman without beauty, the hunter and Ajamal were brought across.</p>
+<p>The man who struck the feet (of Krishna) became emancipated. I am a sacrifice to the man, (who)</p>
+<p>utters: Rim!” We have perhaps in Yet the inflectional 4 of Marathi nouns of the first declension, but the Instrumental case-affix # is not yet added (nor is it in Hindui), the Formative as auch serving as Instrumental,</p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. CERI the same as in Sindht. ga is the Maratht qat, how? In 3TghHes we have a participle past passive, formed by the affix f-alé, the conjunctive vowel # of the modern Marathi being lengthened to 7, and at the same time a short qsound added = @rfcm; but by the side of such formations we find also the regular Hindut form of the participle past, like @p. The pronoun of the first person singular is TE, how, and not 4f, as now in Marathi. Nearly all the postpositions are still wanting, so that pieces of this kind are extremely difficult to translate. " About the same time lived the Brahman ‘Jrilécan, who was likewise an inhabitant of the Dekhan, as may be safely concluded from the peouliarities of his style, which resembles very closely that of Namdéy. We subjoin here a sample of the same taken from the Sint Rig (Transl. p- 127, TO. TY.):</p>
+<p>fous vig Ufe steer ret afe afa so 3 Yea atfgan ag su faafe afoot at srihws Fare 1 3 nia We ufs une sfemn T teins aawaT</p>
+<p>SU a3 2S gals HaTaS! fa asa H VAs wie Wy</p>
+<p>(3). On a difficult, terrible road thou must go, () man, (whither) sun and moon do not penetrate.</p>
+<p>The infatuation of the Miya is then forgotten (by thee), when thou hast left behind the world.</p>
+<p>(4). To-day he has become manifest in my mind, Dharm-riu has been seen.</p>
+<p>His very strong hands break in pieces (men), before him I cannot abide. We meet here likewise with the forms Stare, WHS by the side of SfPrHT, which we have noticed in Nimdév.</p>
+<p>Jaidéev (Jayadéva), though the time in which he lived has hitherto not yet been fixed with certainty, ‘belongs in all likelihood nlso to the fourteenth. century. Wilson, who enumerates him with the disciples of Riminand, is apparently mistaken, as the Bhakta-mali nowhere states that Jaidéy was a disciple of Raminand, which it certainly would have done if any tradition to this purport had been current among the Vaishnavas. But we consider it equally wrong, if Lassen (Gita-govinda, Prolegomena, p. iv.) is inclined to date back the Gita-govinda to the twelfth century of our era (about 1150); against such a supposition his own Prakrit verses, as preserved in the Granth, speak too strongly, which decidedly bear the stamp of a later age. Only the following piece of Jaidéy, which is a curious mixture of Sanskrit and the vulgar tongue, is contained in the Granth (Rag Gijri, Sri Jaidév)</p>
+<p>usatfz use wafit afs anfz ste oF a usez 33 vefafs ud viz fefs wound 19</p>
+<p>Jes oH ara HaHa afys ssufent a vafs F Wasa 3 WAH Halla wae Sioa u sors festa wan vatsa Wa tears afys fas 0</p>
+<p>Se 33 are aufgnt usa was faz ui 2 safe fyafe vats 7 fzfafa aresa 0 sfm ave Wohys WoHst Sy BzIs HGS 1 3 ufa sus fan faazeet fox FauAT AAT was fa via fe za fe suAT IY afez aizts wy aa ave fafa us 0</p>
+<p>Ave nif sa Hee Se BS AGG TS WY xxiv ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. (1). The primeval Spirit (is) incomparable,’ first, steeped in love. Joyful,? far from nature, though in thought penetrating all. Only the name of Rim is beautiful. Utter (the name) consisting of the essence of nectar! By the remembrance of which* there is no burning* (m the heart), neither fear of birth, the trouble of old age (and) death. (2). (If) thou desirest the discomfiture® of Yama and the others, (know): fame (and) welfare (are to)</p>
+<p>the doer of meritorious works, In the present, past and future time he is equally continuing,’ he is extremely propitious and tender. (3). Greediness and the other (vices), looking upon another's wife (and) what (is) twofold conduct</p>
+<p>( = duality). Having given up all bad works flee to the asylum of the diseus-holder, 0 foolish one! (4). Devotion to Hari (must be) (in one’s) heart only; what is the use of works (and) words? of</p>
+<p>Yig, of sacrifice, of alms and austerity ? (4). Mutter: ‘Govind, G6vind,” O man! this 1s the step to every perfection.</p>
+<p>Juidév (says): the coming’ of that (mam) is fruitful,” all (his) regeneration ia gone. Of Ramanand also, who lived towards the end of the fourteenth or the beginning of the fifteenth century, one piece only is contained in the Granth. It is found in the Rig Basant and runs thus:</p>
+<p>aa arent 3 ufs or dyn Hat fos 3 ve wa SfeS Vit i sors</p>
+<p>Us STSt Bou aify oF qua estes aa wadt ars 4</p>
+<p>Wd RIEbH Su WS Weta us Ufs sfoS FT aS AAT Ot</p>
+<p>Sz usa aa 23 Afe u Gor 36 wre WE hor a of afs qa 8 ufsardt 3 1 fais axe fare gu are Ha ht</p>
+<p>STAT HHT TAS YUH Ws TT AST are Sle FsH 19</p>
+<p>Where shall it be gone, Sir? colour is applied to (my) house (= body).</p>
+<p>My reasoning faculty does not move, my mind has become lame.</p>
+<p>' All the MSS, read : ATU, bot there mast he some mistake or another in this word; very likely it is miswritten for: mara (Sansk. aya, « changing with o, and @ with i, 15 in many other instances). 1 waar as: heing excessive joy; 33 is shortened from ya-</p>
+<p>27 must here (asin c. 3) be separated from ARG; it is the Prakrit relative nenter =], but the Anusvira is very frequently not written in the Granth,</p>
+<p>. zafs, instead of Tats, from the Sansk. root , garta. intransitively used here.</p>
+<p>‘SSTSG, discomfiture = Sansk. (TTA, v being frequently exchanged for the semi-vowel y.</p>
+<p>‘ watgut (sam-abya) =Sansk. @A and Way, in later Hindui aq.</p>
+<p>u mifeé (=THTPeAHT), the participle past need as a substantive: the coming.</p>
+<p>* Ags = Sunsk. HAZ, blown, budded (like 2 Mower) = fruitful, bearing its fruit. It is an idiomatic expression: “ the destiny of a man buds,” éc,.if comes to its fulfilment.</p>
+<p>ON THE LANGUAGE AND THE METEES USED IN THE GRANTH. cLEy</p>
+<p>{1}. One day excessive joy has sprung up (in my) mind,</p>
+<p>Having rubbed very fragrant sandal-perfume' (on my body).</p>
+<p>The Brahm, (which) I go? to worship,’</p>
+<p>That Brahm was shown (to me) by the Guru (as being) in (my) very mind,</p>
+<p>(2). Where one goes, there (in) water (and) stone</p>
+<p>Thou art remaining brimful, being contained in all.</p>
+<p>All the Védas (and) Puranas I have searched through,"</p>
+<p>One should go there, if he is not here, (they say).</p>
+<p>(8). 0 true Guru, Tam thy sacrifice,</p>
+<p>By whom all my restless * errors were eut off.</p>
+<p>The Lord of Riminand, Brahm, is sporting (in all).</p>
+<p>The word of the Guru cuts off crores of worke. The idiom of Ramanand is already that of the old Hindut and in no particular differing from the style of Kabir and his co-disciples, who in their numerous writings have delivered to us the language spoken in those days in the valley of the Ganges,,</p>
+<p>Wanak and his successors in the Guruship were all Panjabis, but it is remarkable, that their idiom does not differ so much from the Hindut of those days in a grammatical point of view, as the modern Panjabi does from the Hindi.’ But we must not rashly conclude from this fact, that the Panjabi of those days was cssentinlly the same as the Hindu, and that the peculiar grammatical forms of the Panjabi were developed in a later period, for such an assumption is disproved by the old Janam-Sikhi of Babi Nanak, which is written in the regular Panjabi, a dialect which differs considerably from the Hinduj, as it uses pronominal suffixes and other grammatical forms, which are quite unknown in Hindui and only to be found in the cognate Sindhi, to which it approaches far more than to the Hindul. It is therefore almost certain, that Ninak and his successors employed in their writings purposely the Hindul idiom, following the example of Kabir and the other Bhagats, who had raised the Hindnt too kind of standard for religious compositions, and by employing which they could make themselves understood to nearly all the devotees of India, whereas the proper sat (or wal) a perfume, made of sandal-wood, therefore generally : awe anr.</p>
+<p>are, first person of the present tense: I go or use to go; the older form of the verb is GTeRAT, later Det.</p>
+<p>"WHS Boe ifs. 2ifv is an old Hindni Dative-postfix (shortened from @Tf), identical with the modern Az or Alz-</p>
+<p>“ saTehit, the old Prikrit passive, which is still in frequent use in the old Hindul.</p>
+<p>® Sf, participle past conjunctive of SfIET (Hindi STAT), to look ont for.</p>
+<p>* faqs, Sonsk. faareq; in Hindoi fags has the sense of “yneasy, restless” (not of “ imperfect, deficient,” os in Sanskrit).</p>
+<p>* Tn order to prevent any mistake as to the nomenclature, we add here, that we understand by the old Hindwi the idiom of the old Bhagats, such as Kabir and his contemporaries; by Hindui the later Hindui of the times of Govind Singh and therenbout, as this idiom differs already in many essential points from the old Hindut. By Hindi we mean the modern idiom since the beginning of our century and as spoken at present. There is of course no cssentinl difference between Hiadui ond Hindi as regards the signification of the two adjectives, “Aindui” being derived from “Aindi,” a Hindi, and “Aindi" from the Arable noun “ Aine,” India, but the two adjectives are very convenient to designate different periods of the development of the language of the Hindis in Hindastin proper. Where we do not find it necessary to distinguish between the older and Inter Hindui, we comprehend the language of both periods under the general term Hindui, in contradistinction to the modern Hiaddi. exxvi ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. Panjabt was only intelligible to the people of the Panjab. The idiom of the Sikh Gurus however is not the pure Hindut, but a sort of mixture of both dialects, as they frequently introduce provincialisms, which give a peculiar colouring to their diction, but at the same time bring it nearer home to the understanding of their countrymen. The Granth of Govind Singh is composed in pura Hindut, as he received his early education in Hindiistin, but it has thereby become nearly unintelligible to the Sikhs of the Panjib, to whom it must be translated, if anything is to be explained to them from it.</p>
+<p>It would exceed the limits of these remarks, were we to enter more fully into the peculiarities of the idiom of the Granth, which can only be treated in a grammatical analysis of the same. A few hints, which in a great measure also refer to the old Hindui, may suffice here. The general impression, which we receive from the study of the Granth, is, that the grammatical forms of the language are not yet firmly fixed, but are rather in a state of transition, the genius of the language apparently endeavouring to build up a new structure out of the ruing of the Prakrit, which had gone to pieces. We find therefore a number of forms promiscuously employed, as usage had not yet decided for a few select ones. ‘This is manifest not only in the inflexion of the nouns, for which a new way had to be found out, the old Prakrit terminations having almost totally been lost in the progress of time, but also in that of the verbe.</p>
+<p>As regards the declensional process of the nouns, most of them have still a vocalic termination (w, 6, 1), which is very closely to be attended to, as the right understanding of a sentence frequently depends on the vocalic termination of the noun or nouns. In later MSS. the final vowels are frequently dropped, as the copyists had no longer a right understanding of their grammatical relation, or carelessly exchanged, so that a sentence becomes easily confused thereby. This is especially the case with the Locative singular, which ends in # (if the noun in the Nominative terminate in w), and the Ablative singular, which may likewise end in f (in the modern Panjabi in 7), where the final vowel in inferior copies is not seldom either dropped altogether or confounded with “‘w,” which represents the Nominative. The Nominative ploral is variously formed and in like manner the Formative singular and plural, the details of which we must forego here.</p>
+<p>The case-affixes ond postpositions' are manifold, as may be expected at the time of the reconstruction of a shattered language. In the Genitive we find the affixes ff Ai and myf@ asi, which are peculiar to the old Hindui, and the inflected affixes qT ha, Sat Aerd, BT cd, Ala, BT ra (aleo ZT ra), the Panjabt Zy dé, and even the Sindhi 4Zy sand. In the Dative the postpositions a kaw, @ ko, J ka (ki), TI haku, TI kah, F kai,* BY He (os in Sindhi), the thai, aris thani, &amp; thai; special Panj&amp;bi forms are ae nau, % nit (ni), % nd; the Genitive case-atiix fir Ar is, 98 in Prikrit, also used for the Dative, and peculiar to the old Hinduol. Tho dcewssfive is either identical with the Nominative or expressed by the Dative case-signs. In the Adatire we find the affixes fT Ai, 7 At, J hu, ¢ é, ni au, fz i, ut 1, and the postpositions fant Kiahu, &amp; da, Qv2T thavahu, W the (=thd), F tai, @ 26 (=23), otc. In the Locatice singular we meet with the affix i, in the<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">1</a></sup></p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH... exxvii Locatice plural with the affix 1 (now pronounced 1), or the Locative is expreseed by means of postpositions, as: 3 mai, Wtfa mahi, fefs vidi, etc. The Jnstrumental is generally expressed by the Formative (without a case-sign) or by the affix “i,” which outwardly coincides with the Ablative. But the postpositions and the case-signs generally are as yet very sparingly used, the noun is usually put in the Formative, and the reader has to find out for himeelf its grammatical connexion; in many sentences not a single case-sign is to be met with, so that the translation can only be made according to conjecture. This unsettled state of the language often occasions very great perplexities,</p>
+<p>The verb is as yet very little developed. Generally three tenses only are in use: the Present (in the later Hindui the Present indefinite and in Hindi the Subjunctive),' the Preterite, and the Future. Of the Imperfect I have found only a few curious forms; the Perfect and Pluperfect, which very seldom occur, are compound tenses.</p>
+<p>The Present tense offers a great variety of personal terminations, many of which coincide, the Anusvira being generally dropped in the writing of the Granth, so that the person can in many instances only be found out by the context. The Future offers two forms, one of which is made up by the terminations ¥T, af. af, etc., corresponding to the Prikrit terminations warfa. wate. watz, etc., and the other of which is a compound tense, as now used in Hindi and Hindiistint (see my Sindh! Grammar, p. 291, annotation).</p>
+<p>The Preterite is made up either by means of the participle past alone or by personal terminations added to it (as in Sindht).</p>
+<p>There is still a regular passive voice for the Present, Imperative, Future, and partly also for the Preterite, which has been lost already (with a few exceptions) in the later Hindui, which shows the first attempts to make up for it by having recourse to a composition.</p>
+<p>There is not only a participle present active, formed by the terminations “ antd," “ani,” “ atu,” “qi” “ta" or “da,” but also a participle present passive, formed by the termination ‘ fatw,” “sat.” The participle past offers still the older form “ia” (16 faw); many are also directly taken over from the Prakrit without any further assimilation. To this must be added, that pronominal suffixes are not unfrequently connected with the verb, especially in the Preterite, more rarely so with the noun. In Sindhi this is still very common and quite a peculiar feature of this idiom, but in the later Hindui only a few traces of it are to be met with, and in Hindi and Hindistini it is altogether unknown.</p>
+<p>From these few remarks it may be inferred, that the idiom of the Granth is well worth a closer investigation, as we shall thereby get a clearer insight into the formation of the modern North-Indian yernaculars, the peculiarities of which cannot be fully laid open without going back to the source from which they have sprung, and which has fortunately been preserved to us in the Granth.</p>
+<p>The whole Granth is written in verses, as the Hindis have very little taste for prose-compositions. The artificial measures of Sanskrit poetry are all discarded; the metres that are used in the Granth, are either old Prakrit metres or later inventions, perhaps of the poets themselves. There are two leading principles in Hindui poetry, viz.: the verses are measured by quantity only, te. by the</p>
+<p>' This mood (though originally the Present tense) is in our modern Hindi and Hindistini grammars generally called the Aorist, which is quite an inappropriate appellation. In native Hindustani grammars it is designated by glee, as it in some way corresponds to the Arabic guide, which De Sacy translated by Aorist, Thence it was applied also to the Hindi and Hindiistani. But it was quite lost sight of that the technical terms of Arabic grammar cannot be properly applied to the Hindiistani verb, which in its conjugation is totally different from the Arabic verb; and if the Maulavis term this tense or rather mood (ns it is now) gslte, the Arabic not offering a more suitable appellation, we at any rate must not render it by<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">2</a></sup> CXETIli .ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. the number of moras (not by number of syllables or fixed feet), and they must rhyme together; the metres are therefore all so-called maéra ¢handas (regulated by quantity), as they are intended for singing’ or a rhythmical recitation. The greatest attention is paid to the rhyme, as in our modern poetry; and if the poet cannot command it readily, the last word is tortured into it and thereby frequently so disfigured, that its original form 1 hardly recognisable.</p>
+<p>It cannot be our object here to give a full description of all the metres employed in the Granth, as this would carry us beyond the limits of a preliminary discourse; we must content ourselves with laying down here the general rules and giving a survey of the most common metres, which will enable the student to find out by scanning those fancy metres of some poets, te which no name has been given in the Granth, as very likely no name was known for them, whereas the usual metres are always indicated by their appropriate names. The Sikhs themselves seem now to have lost all knowledge of the metrical laws of the Granth, for I never met a person who could give me the least clue to them, and the learned Brahmans disdain to read the Granth.</p>
+<p>The length of the syllables is determined by allotting to a short syllable one mitri or kala, ie. mora, and to a long syllable two mitris. A syllable is long either by nature (asd, 1, @, , 6, ai, au) or by position (when a naturally short vowel is followed either by a double or a conjunct consonant); but if the second part of a conjunct consonant be a semi-vowel, a &amp;, p, 4 or A, the pre-eeding vowel may remain short, if the metre requires it. On the other hand, a single consonant may be dowSled, in order to gain a long syllable; this is especially the case, if it be originally doubled in Prakrit; for instance faq tisn may also be pronounced tissu (Prikrit faq). To this circumstance especial attention must be paid, as the doubling of a consonant is never indicated in the writing of the Granth, not even in such cases where in common pronunciation it is still doubled.</p>
+<p>A diphthong may again be severed into two short syllables, as ai =a-i, av = a-u, wherever required by the metre. A naturally long vowel may be pronounced short; this is especially the case with @ and 6, which may be considered as anceps, as in Prikrit; even the diphthongs ai and aw may be rendered short under the pressure of the metre. On the other hand, the poets take the liberty of lengthening a short vowel, whenever necessary for the sake of the metre, not only at the end of a verse or hemistich, but also in the midst of a verse, though this is comparatively seldom the case. Two vowels may be contracted into one, especially ¢ with a following vowel, ¢ being changed in this case into the semi-vowel y, a3 iv = yu; even a short and a long vowel may be contracted, as at to af (short or long, as the metre may require it).</p>
+<p>Another point, which must well be attended to, is, that the pronunciation of the Hindot differs greatly in poetry from that usual in prose. In prose the consonants are now frequently mute, and so always a final consonant containing short a; but in scanning a verse, no vowel is, as a rule, to be passed over; even a conjunct consonant must now and then be separated into its constituent parts (by the insertion of i or 2), in order to gain the necessary number of mitriis.</p>
+<p>1—THE DOHA (or DOHRA)* AND SORATTHA.</p>
+<p>The Dobra, which is comparatively little used in the Granth, is a distich, the two verses of which rhyme at the end. Each verse consists of twenty-four mitris, which are distributed into feet (ajay) of G++ 443 and 6 + 4+ -1 mitris respectively, there being a caesura at the end of every</p>
+<p>In the Granth the key-note (Wfq) is therefore generally added, as the verses of the Granth are still sung in the public worship of the Sikhs, especially in the Har-mandar at Amritsar, accompanied by stringed musical instruments.</p>
+<p>* Sanskrit faqat, Prakrit zat: dohara (usually now pronounced dohra) is the diminutive of it. The Doha is an old Prakrit metro, os it is already found in Kalidisa’s Vikramérvasi (edited by Bollensen, St. Petersburg, 1546), p. 55 and p. d73.</p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. cae first hemistich. The syllables of a whole Dobra may therefore be from forty-eight short onea to twenty-three long and two short ones, the final mitri of each verse being always short. We subjoin here two Dohras of Tég-bahadur (Transl. p. 708), in order to show their scansion.</p>
+<p>us ezwG wa we ze a ts Sunifen bala chutkid bandana paré kathi na hé|ta upali aa aig wa Gz of a wa fae do wren kaha ninaka aba S|ta hari|j goja jim ho[hu sabi || v. 53.</p>
+<p>af mn afs sfa av 3¢ a faafoG aren sang! sakh&amp; abhi taji| gad koa na mnibjhyd si[tha az ama fou foufs 2 Gwe my and kahu niimaka iha bipalti mai || t#kw @ka| raghu niijtha || v. 54, The Sdrattha is the reverse of the Dobra, the smaller half preceding the longer one; it is very seldom met with in the Granth.</p>
+<p>2.—THE DUPADA:</p>
+<p>The Dupada is of very frequent occurrence in the Granth; it consists usually of a distich of two verses, which rhyme at the end, each verse containing thirty-four mitris, and being divided by a cacsura into two equal hemistichs. The verse is distributed into feet of 2x 6+4+5-+2 Kalis, the last syllable always being long. We subjoin an example taken from Rag Gauri, Mah, V., Sabd 115, 2 (Transl. p. 291):</p>
+<p>Ziat ara mara agat QR ares ats fust fost i dina najtha analtha karan’ mai |j sajana mijta piti mahitarija 17 -4+17= &#36;4 K.</p>
+<p>gas wes fost afs sraat 3S ane as wis Gods darana Kavala hirdai gahi nana(ka bhai eigara santa pi[ri utari|a 17 +17 = 94 K.</p>
+<p>' 68K. The Dupada presents many varieties. One kind consists of only one verse, the two hemistichs af which rhyme together, and are also written as separate verses and counted as such. In this case the verse is scanned by 6+4+4+5+42)6+44442=33 Kalas, or by 6+ 4+342)/64+4+44 4+2=31 Kalas, the lnst syllable always being long. Now and then we meet with Dupadis, which alternately contain 34, 33 and 31 Kalas. Usually a Rahiu also is added, scanned in the same way, but counted os a separate verse. We subjoin here an example, taken from Rig Gauri, Mah. V., Sabd 114 (Transl. p. 291):</p>
+<p>am 3 as yas sttiss fan 3 feentati ane a rima kG balla pirajna bhai tité brith’ na bid|pai kali ||</p>
+<p>6444342)6+4444+2=15 + 16= 31 K.</p>
+<p>' Sanskrit faqet- Colebrooke, Miscellaneous Essays, ed. Cowell, vol. ii. p. 85, note 1, states, that the Dwipadika has in each verse twenty-eight mitras; but such a metre is not to be found in the Granth, nk ON THE LANGUAGE AND THE METRES USED IN THE GRANTH.</p>
+<p>AR fs xa vfs wet a &amp; zest onfu vast 19 jo jo Gtalvai dilsn hari maji od 05 karjti Sjpi karali</p>
+<p>64+44542)6444442=17+4 16=39K.</p>
+<p>fara toys ufs aereti ama ufs aa fass aret 2 nindaka ki prabha pati gavali || ninaka hari guna nir|bhaa ga|f ||</p>
+<p>6444342) 644444215 4 16=31K.</p>
+<p>&#36;3—THE TIPADA (or TRIPADA).</p>
+<p>The Tipada is essentially the same as the Dupadi. It consists, as a rule, of « stanza of three distichs, to which generally a Rahiu is added; the rhyme generally varies in every distich. There is a considerable variety in the scansion, some distichs being scanned by 645-4 4-4-2 and 6+ 5 444 2=17+ 17 or 34 Kalis, others by 64+ 5+ 4+ 1land64+45+4-+ 1 = 16+ 16 or 32 Kalas, the last syllable in this case being short. We subjoin a Tipadi of Kabir, taken from Rag Gauri, Kabir 19 (Transl. p. 464):</p>
+<p>gon faG uretit ait Sf ius 2 om Stn § afena</p>
+<p>Kangana sya paliai. nahi tali manu d2 rijmn lia hai mojli</p>
+<p>164 16=32 E.</p>
+<p>ure afs am mruat afs aifaen a aofe astfe Rat wa arise gore a aba méhi ra|mu apuod kari janjya |) sahoji eubbaji méra manu miaolyi</p>
+<p>17+17=34 EK.</p>
+<p>yok afa azfa nis a wfeernam safs Be wis aifeaTie brahamai kathi| kathi antu|na paija {/ rama bhagati| baithe ghajr [A</p>
+<p>17+ 17=— 64 KE.</p>
+<p>aa wits des ufs fsaniti dee ama safs fan sritis kahu kabira Gangala malti Ga|gi |) kévala ralma bhagati nija bhalgt</p>
+<p>7 +17 = 34 E.</p>
+<p>4—THE CAUPADA.</p>
+<p>The Caupada is in very frequent use in Hindnt poetry, the greatest part of the Granth being composed in this metre. In the Ramayan of Tulst-dis the Caupadi is usually a stanza of four tetrustichs, each of which consists of two distichs, the two verses of each distich again always rhyming at the end, Each verse contains sixteen mitris, the distich therefore thirty-two. There ia o caesura in each verse after the sixth, seventh, eighth, ninth or tenth mora; the last syllable of a verse is generally long, but it may be also short! We eubjoin here a tetrastich from Tulst-lis (Hindul edition of Tuls-ias Ramiyan, Medical Hall Press, Benares, 1869), p. 329, last Caupal:<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">3</a></sup></p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. oxxxi ma ama od aa Sati waaq titted faatara iyé bharata singa saba liga jj krisatanu sti raghu| bira biydga</p>
+<p>16+ 16= 32 K, arazaafae oqfs sram nea ony oafe uit wy aaa bamadéva basishtha muni nayaka || dékh@ prabhu mahi dhari dhanu siyaka</p>
+<p>164+ 16=32 EK. In the Granth also the Caupadi consists, as a rule, of four tetrastichs, each containing two distichs of thirty-two miitras severally, one or two Rahiius, consisting of one distich, being usuully added to the stanza. We subjoin an example taken from Rig Gauri, Mah. IIL, 1 (Transl. p. 222);</p>
+<p>afs fufet ufs der Twat Afe fass atu guri miliai hari méla hoi || ape méli| milivai sot jj 16 + 16, aa ys as fafa ant w&amp;n we 8S wafe vets 19 méra prabha sabha bidhi ipé jinai hukamé méle sabdi pathinai || 16+ 16, afs a 2 sf gy s@ wis ah as df aafen sore n sati gura kai bhai bhramu bhau jai || bhai rajai saga rangi samai || 16 4 16.</p>
+<p>afs fafeeit ufs ufs &lt;a astfeu at ys stat stats adt wien guri miliai hari mani vasai subhii || méri prabhu bhira kimati nahi pai || 16 + 16.</p>
+<p>wate wed ws B UTsTeTs WHat YS BwH ByAAUTTI® sabdi salahai antu na paraviru || méri prabhu bakhsé bakhsanahara || 16 + 16 K. But there are also many Caupadis in the Granth consisting only of one distich and a half or even of one distich with one or two Rahiius added. In this case all the three verses of the tetrastich must have the same rhyme. 2g. Rag Gauri, Mah. Y., I. (Tranal. p. 246);</p>
+<p>faa fafa gas 3s Bar srt fae web ufs ava wordt i sore 0 kina bidhi kusala hatu méri-bhat kya palai hari rima sahil |] 16 4+ 16 K.</p>
+<p>gas a fafo Wt as wafers azo dea erire kusala na grihi| méri sabha maa || iité mandara| sundara thai || 16 + 16 K.</p>
+<p>¥2 refs Waa TelfeHT 4 jhiithé lilaéi janamu gavaia || 16 K. Example of a tetrastich consisting only of one distich, Rig Gauri, Mah. V., X XTX. (Tranal. p. 261):</p>
+<p>Ruste wt austin sfe esa fsa fat ws seat849 jo paris sot apana j6 taji chddana fisu sya manu radani 16 +16 K.</p>
+<p>6.—THE PANJPADA.</p>
+<p>The Panjpadi occurs but rarely in the Granth. It consists commonly of five distichs, each of which has its own rhyme; one or two Rahius may be added to them. Occasionally the stanza contains also six distichs with one or two Rahiius in addition. There is a great variety of the Panjpada, as nearly every distich differs from the other im the number of the mitris; the distichs éxxxii ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. are scanned by 15-+ 15, 16416, 17+ 17, or even 20+ 20 Kalas, there being a caesura in every verse after the seventh, eighth, ninth or tenth mora,</p>
+<p>As examples may serve, Rag Asi, Mah. IL, XXIIL, a Panjpada consisting of six distichs with a Rahiu after the first distich (Transl. p, 503): yo zéu Wo as adi WT JA SW ayes Bars mba katamba mobu sabha kira || mahu tuma tajahu sagala yekara || 15 + 15 = 30 K. Rr ng saH sad gu isn are am fet se aston ses mahi ira bharima tajaha tama bira || sida nami ridai ravai sarira || 16 + 16 = 32 K. as Diffie S wy su wf ama 32 stat wisuy gara dikhia 12 japu tapu kamahi || nimohu titel na thai pai 16+ 16=32 K. Panjpada of Kabir, Rag Gauri, XV. (Transl. p. 462): fa we 3fs mofs sfe6 dati yess Wau TE su at dtaTI4 jya jala éhqi bahari bhaid mina jj piraba janama haa tipa ki hind || 17-+17=34 K. Panjpada of Kabir, Rig Gauri, L. (Transl. p. 474): tesa? fra slfs 3 ae? Wat aig Sz 3 Weel Ys DHTST IG pévakarai dina Giri hai sshurarai jana |j andha léka na janat| marakha ini 204+20=40 K.</p>
+<p>6.—THE ASTPADI:</p>
+<p>The Astpadt, which is very extensively employed in the Granth, is a stanza consisting usually of eight, and occasionally of more distichs, the two verses of each distich rhyming together at the end. ‘There are also Astpadis, the strophes of which consist of two distichs or of three verses severally, in which latter case all the three verses must have the same end-rhyme. The single verses are scanned by 26 or 24 moras, with a caesura after the thirteenth mora, so that a distich contains either 50 or 49 Kalas. ‘To every Astpadl one or two Ruhiius may be added, which are never counted.</p>
+<p>Eg. Astpadi, consisting of distichs, Sirt Rag, Mah, ITL., IL. (Transl. p. 90):</p>
+<p>w6R za wret owe 33 of fsa anfen haa mai karma kamavadé jama dandu lagai tina ii || 134+ 13=26 K.</p>
+<p>fa afs ma fefs a Gua 1 ufs ast fee ofe9 ji sati guru sivanl 6&amp; ubare hari sé? lva lai 18+4+11= 24K.</p>
+<p>50 K.</p>
+<p>us 3 weufe ara faonfe 0 mana ré garmukhi nimu dhiai || 13 K, ufs usta aa3 fefean fsat aaafs arfa aarfe i ware dhiri pirabi kartai likhia tind gurmati nimi samii 134+ 13=26 K, fea afs aa usstfS &amp; oredt arfa 2 ort ste 1 vina sati gura pratiti na aval nami na lago bhin || 13411 = 24 K.</p>
+<p>aus we #8 uredt zu wfe ae wafzie sipansi sukkha na pival dukha mahi savai samii 13-4 11 = 24 K.</p>
+<p>48 K.</p>
+<p>' ‘The Chapai is not to be found in the Granth, but is much employed by Govind Singh.</p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. ext Astpadi consisting of two distichs severally, Sirt Rig, Mah. V., L, 1 (Transl. p. 96):</p>
+<p>a a@ we ufs ut 0 Uet af a Ife ji kou muskala ati banai hot koi na déi 18411=24K.</p>
+<p>sm we zawat aw fs sft Ws 1</p>
+<p>Yagi hoe dusmani sika bhi bhajji khallé 134+ 11 = 24 K.</p>
+<p>as oS mma Se) AS mTASTE sabbha bhajjai isara gukai sabhu isaran 134+11=24 K.</p>
+<p>fefs ure Ga wequa st a st agi titi vai Ssu parbrahamu lagai na tatti vu || 194+ 11=24 K,</p>
+<p>96 K.</p>
+<p>7.—THE SLOK.</p>
+<p>The Slok used in the Granth is not to be confounded with the epic Sanskrit Shlok consisting of 16 + 16 syllables, the word Sl6k being-taken in the Granth in the more general sense of o stanza. The Slok of the Granth consists usually of one distich, but also of a triplet, or two or three distichs, which rhyme at the end, there being a caesura jn each verse after the twelfth mora; the whole verse is scanned by 124 10 = 22 moras.</p>
+<p>Eg. Slok of Kabir I. (Transl. p. 671):</p>
+<p>aita Wat fawast saat Gufs 34 ti</p>
+<p>Kabica mari cimarant rasna Gpari rimu || 124+10=22 K.</p>
+<p>aif wet are sms sta wy faq</p>
+<p>Sdi jugadr sagala bhagta ta ko sukbu bisramu || 12+ 10= 22 K.</p>
+<p>44 K. Japji, S1Gk at the end of it (Transl. p. 13);</p>
+<p>pavana guri pani pita mati dharti mahatn || 12 4+ 10 = 22 K.</p>
+<p>oe ow 7 fzea afs zie zt zie YS ane WT!</p>
+<p>divisz iti dui dat diya khélai sagala jagatu 124+10—22 K.</p>
+<p>Shanrvinn ufsardinn ets wH yf dangyaia baryaia vical dharma hadini 12 4+ 10 = 22 K.</p>
+<p>qaat mr mat 7 AR F You karimt pd pnt ke népai ké din || 124+ 10 = 22 K.</p>
+<p>fast am foanfoand ae aaafs unto u jint nima dhinia gad samakati ghalt 12410 =22 K.</p>
+<p>aiaz 3 wy Gus Fst eet afeu ninaka t2 mukha ujalé ket chugt nali 124+10=22 K.</p>
+<p>132 K.</p>
+<p>Remark. In the Bhig of the Granth (see p. ccxxi) there are some Slake by Nanak and Arjun called HST aoafyst- As they are neither Sanskrit Shléks mor composed in the Shlika metre, exrxxiy ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. the question is, what is meant by How aoafyst? The easiest solution would be to understand by it the Sanskriti metre, which is much used in Prakrit. In Prakrit poetry the Sanskriti is a stanza consisting of four verses, which together contain the number of 96 moras, each verse averaging between 18 and 28 moras. Very likely by the word Ha#f_St o variation of this metre is intended, as those Slike in the Granth do not contain the same number of moras.</p>
+<p>The Slok of Mah. I. is scanned by 2x 54+5+4+4= 28 Kalas, as:</p>
+<p>ufa wasa afm ui fas wafa wre Farol pari pusta/ka sandhia badam || sila pijalst bagula sajmidham 14 + 14=28 K, ufy wa fasus ards Sue fsa fasts mukhi jhitha bibhikana siram |j traipala uhila bijcdram || 144+ 14 = 28 K. The whole first Slék contains five verses of this kind and consequently 5 x 28 = 140 Kalis.</p>
+<p>The WSy ATAf_St of Mab. V. are scanned in a different way, as shown by the first Slok, whith runs thus: ass wet aia fust ada ufast fase avi katana mata katanda pita || Katanda banith bindda sutaha|) 4444443=15</p>
+<p>444443=15)= 29 &amp; as oss Ws fs te ws WwW zu 31 katanta bhrata mita hijta bandhava || katanéa mohu kalfamba 8 4+ 9-4+4-4+4=15)_ oy.</p>
+<p>44+4+4=12)— ais sus ast at hs fact zfs katanta capala mohant ripam || pékhanté tyigam kardti 44+34+444=15)_ok</p>
+<p>&#36;p444o19—27 E wis a sme fawss arse Say wes sATI Tahanti sangs Dhigviina simirant jl ninaka |Iabdhyam aeouta tanaha 4 + 9+ 4-+4=15)_ 59 x</p>
+<p>44+44443=15)—</p>
+<p>114 K, Tn this Sl5k the first and fourth, and the second and third verse rhyme together, and have also the came number of moras. Whatever be therefore understood by wea ATA, 80 much is evident, that they have no uniform metre, as the Sliks also vary considerably in the number of verses.</p>
+<p>8.—THE DAKHANA,</p>
+<p>The Dakhani is a couplet of two verses, which rhyme at the end, each verso being divided by a cacsura into two hemistichs after the twelfth mora, the whole verse containing 12 4+ 10 = 22 Kalas, which may be distributed into Ganas of 54+4+45|34+4+45. As regards the number of moras, the Dakhoni therefore coincides with the Slik (see sub. 7), the only difference being, that the Dakhani is always restricted to one couplet. In the Granth the Dakhani is always found in connexion with the so-called Chant (see the next following metre), which it usually precedes.</p>
+<p>We subjoin two Dakhanis, from Sirt Rag, Chant I., 1, 2, Mah. V. (Transl. p. 109):</p>
+<p>vs way at fist va fee Few hatha majhihu mi pirl post kin didaru 12+ 10=22 K.</p>
+<p>a wearet Sse «AAT YS mT I santa sirayat labhané nanaka priga adhiru 12+ 10= 22 K.</p>
+<p>44K.</p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. oxxxt ugt was am @ art die frei dhiyt majanu sidha khé al thie kripala) 124 10=22K,</p>
+<p>Su wswe aaufs w we laddhé habbhé thikayé ninaka hari dhanu mila 12 4+ 10 = 22 K.</p>
+<p>44 K.</p>
+<p>9.—THE CHANT.</p>
+<p>Chant (Z3) is in the Granth the name of a stanza, which consists of three couplets, each couplet having its own rhyme, Each verse of the couplet contains 28 moras, being scanned by 8 +8+68+ 4, with a caesura after the sixteenth mora, the whole couplet therefore 28+ 28= 56 moras. Eg. Siri Rig, Chant, Mah. V., I. (III.) (Transl. p. 109):</p>
+<p>was was faé lifs' ffs dasa ufs ones Wes</p>
+<p>Garana kamala siu piriti riti || santana mani ijvae jiu 28 K.</p>
+<p>zs sve faudifs waifs zat av osTee We u 56 K.</p>
+<p>duitti bhia bipriti aniti || dasa naha bhajvaé jiu 28 K, zial au stee fas zoned fea fs tow fee atu dasi naha bhavad binu darsivaé || ika khina dhiraja kiu karai 28 K.</p>
+<p>am fagat 3a aa diat we fas west fre adi 56 K.</p>
+<p>nima bihana tanu manu hind jj jala binu mathull jia marai || 28 K.</p>
+<p>firs WS flee ys aus «ote am dfn fate arez 0 mili mérai piire prana adharé || guna sidha sangi mili gavaé || 28 K.</p>
+<p>wiag F aemit of a aaqu owfs sfs nife wareds 56K.</p>
+<p>ninaka ké sua|mi dhari anugrahu | mani tani anki sa|mivaé |j 28 KE.</p>
+<p>168 K,</p>
+<p>10.—THE PAURL.</p>
+<p>The Pauri (ua is on an average a stanza of five verses (though it may also contain more or less) which all rhyme together at the end, and are divided by a caesura into two hemistichs. In the Granth the Pauri usually follows after one or two Sloks and constitutes in connexion with the Blak of Sloka the so-called Far, which is therefore a mixed stanza, The verses of the Paurt are therefore, os a rule, scanned in the same way as the Sl0k, viz. by 124 10 moras, which may, as in the Dakhon’, be distributed into Ganas of 54-443) 3+ 4 + 3.</p>
+<p>We subjoin a Pauyi taken from Sir? Rag, Var I., Moh. ILI. (Transl. p, 113):</p>
+<p>afa fet vast fez fea Zr ofsu hari ikké karti ikku ikké dibinu hari 12+ 10 = 22 K.</p>
+<p>afa fox zt naz fes of a fefs ofan hari ikkasal dihai amara ikko hari ditt. dbar: 124 10 = 29 K.<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">4</a></sup> OIExvi ON THE LANGUAGE AND THE METRES USED IN THE GRANTH.</p>
+<p>ufs fsa fas aot afs sa gu sé zfs afon hari fisa binu koi nahi |) dara bhramu bhau din kari |j 12+ 10 = 92 K.</p>
+<p>ufs f8 % mente fa 3a 38 aofs fot hari tisai nd ealahi jij tudhu rakhai bahari ghari 12+ 10= 22 K.</p>
+<p>ufs fra 4 Sfevfeare a ufs afr s@ four 3sfsn hari fisa nd hoi dayalu sd || hari japi bhan bikhamu tari 124+10=22 K.</p>
+<p>110 E. But the metre of the Pauri may also differ from that of the Sldk, as in fact any metre may be optionally employed as well in the SIGk as in the Paurt, so that the appellation of Slék and Panyi is quite indefinite and by no means implies a fixed or uniform metre. The safest thing is always to trace the metre by scanning. We subjoin here an example of a Slok and Pauyi taken from Rig Gaur!, Bivanakhri, Mah. V., XX XV. (Transl. p. 370), in order to prove this. The Slok is scanned by 25 moras, distributed into Ganas of 4+ 6+ 6 || 6+ 3 Kalas, whereas the Pauyi is scanned by 32 moras, distributed into Ganas of 2x6+4+644 Kalis. In the Pauri the hemistichs are occasionally written separately (aa verses) and rhyme then together, the end-rhyme being in this case dispensed with.</p>
+<p>aiazt ata ama wuonfien aisfs avfs df ninaka nimu nimu|japu japii || antari bahari rangi /4+646|/64+3=25 K.</p>
+<p>afs us Guzfann asz oarfo am afin guri pirjai upadé|sia naraku || nahi sadha sangi 44646] 64+3=25 K.</p>
+<p>50 K dat sofa usfs 3 anitiwmt 2 ufs sfa arm wait manna nara|ki parahi 12 nahi || ji kai mani tani nima balsibi 2x64+644=32K. ama fawa aeafy 2 wusu fay wien ufs a Gfe ws 1 nama nidbajnu gurmukhi j6 japaté || bikhu miyi mahi na Gi| khapaté 2x64+6+4—32K. famta ast statism 4 afs VA wai annika|ra na hota ti kabu || nimu mantra guri dina ji kahu 2x646+4=32K faq fama ufs afys usin so UH. alaq MATT Fs 0 nidha nidhina hari amrita pire taha bajé ninaka onhada| tire] 2% 6+64+4—39K, las K.</p>
+<p>11—THE SAVAYYA (or SAVAIA).</p>
+<p>The Savayyi is a stanza of different length, as it may contain one, two or three couplets, now and then even more. On an average the single verae is scanned by 2% 8+ 8+8+8 or &#36;2 moras, the cacsura dividing the same into two equal hemistichs; but there are also verses of &amp; +8] 8+ 6, §+8 845 and 848] 8+ 4 moras, We meet also with verses consisting only of 8+8+8</p>
+<p>ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. xexek or8+8+4 moras; in thisYoase the verse is not divided by a cacsura. The couplets composing the Savayyi have either one Yommon or each their own end-rhyme, occasionally also the hemistichs rhyme together, especially when the stanza consists only of one couplet.</p>
+<p>An example of a regular Savayy&amp; is the stanza quoted on page xcv, which we will transcribe here in order to show its scansion, pai gahé tumaré jabba té tabba || t@ kadchu akhn taré' nahi inyd 848 8-+8— 32 K.</p>
+<p>rima rahima * purfina kardna || anéka kabé mata zka’na minyd 848 84.8= 32K.</p>
+<p>simrita sastara véda sabhe babu || bhéda kahé hama cka na janyd 848 8+8— 32 K.</p>
+<p>siri aspana‘ kripi tumari kara || mai na kahy6 sabha tahi padhinyd || &#36;48 || 8-+S = 32 K.</p>
+<p>128 K, We insert here a Savayyi consisting of two couplets, each verso of which contains 88 8 oe and 84-8 || 84-5 moras respectively. Savalé referring to Mah. I. (Transl, p. 694): mee as van Wg wu ws Yes festa wHT Asn givau guna parama guril sukha sigara durta nivirana sabia saré 8+6]8+6=30 EK. Sella mets wists we fs ame wit waa fens va 4 gavahi gambbira dhira mati sigara || jgT jangama dhyinudharé || 848) 8+6=30 K. arefs figtie sas yfrerizs arise ga fafa aiaG 0 givahi indradi bhagata prabilidifka fitma rasu jimi janio 8+8||/84+5=29K., kabi kalasu jasu ga|van gura ninaka || raja jogu jini manio 84+8)8+5= a0 E</p>
+<p>118 K.</p>
+<p>12.—THE GATHA.</p>
+<p>The Githa, of which only a small piece (of 24 stanzas by Arjun) is to be found in the Granth, is not the usual Arya metre, consisting of 74 feet respectively and containing 30 + 27 = 47 Kallis, but comprehends a number of the many varieties of that metre, which have come into use in the later Prikrit and ore destitute of the end-rhyme, for which they substitute an internal rhyme after the twelfth mora, though not always. Each stanza must therefore be scanned by itself, in onder to determine the exact metre. We subjoin here os examples the first two Gathis.</p>
+<p>The first Githi is a couplet scanned by 29 + 29 = 58 Kaliis and called Figtti, as karpira puhapa su|gandha || parsa manukhya déham malipam || 12-4 17= 29 K.</p>
+<p>wa odfas zain oataa mafe mata aoTaca majja rudhira dur|gandha || ninake atthi garbépa| agyinand «12 + 17 = 29 K.</p>
+<p>58 K.*</p>
+<p>' In the text on p, xev 3@ has fallen out.</p>
+<p>* ‘The original has only GUTH, but the metre requires data, which is also justified by the grammar, as it is the Vocative. * In the text there is a misprint on p. xev, 08 ta must be read instead of maar.</p>
+<p>* Though written In the original A AUTS, on i must here be inserted in the conjunct consonant sr, in<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">5</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">6</a></sup> Casi ON THE LANGUAGE AND THE METRES USED IN THE GRANTH. The second Gath’ is a couplet scanned by 27 + 29 and called Candrika, 93:</p>
+<p>ugar usdfs anata Ztu Su fa dsad pramins prajanti akisaha dipa loa ai khandanaha || 9 154+ 12=27 K.</p>
+<p>waa fa sta aie fast ay a fags gatbina naina bharéna ninaka bina eidhi na sidhyaté || 12 +17 = 29 K.</p>
+<p>56 K. The name of the metre is always added in the Granth, where it is a conventional metre, as stated already ; where it is not added, it is more or less a fancy metre of the poct. Such stanzas are designated by the Sikhs by the general appellation of “ Paurt.”</p>
+<p>TRANSLATION OF THE ADI GRANTH.</p>
+<p>The true name is the creator, the Spirit without fear, without enmity, having a timeless form, not produced from the womb.’</p>
+<p>By the favour of the Gura!</p>
+<p>At the beginning is the True one, at the beginning of the Yug is the True one."</p>
+<p><em>Scan pages 135–151 of the <a href="https://archive.org/details/in.gov.ignca.13852">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p139-1">
+<p>Case-affixes we call those remnants of the old Prakrit case-terminations, which are still usually connected with the noun itself; postpositions we call those adverbial nouns, which are now employed to make up for the cases and which are still written separately. To the affixes we must also add QT] 4a and its derivatives, though they are now always written as separate words, as they are originally an affix (Sansk, a) and inflected (for they turn the noun, which they follow, properly into an adjective). Under “ case-signs we comprehend both affixes and postpositions.</p>
+<p>? ‘That the Hindi and Hindiistini Ae (@ Ua) is really a Dative-postposition, is sufficiently borne out by the Hindui; some disputed points in Hindistini grammar are to be setiled accordingly, irrespectively of the decisions of the Maulavis, who have no idea of the oll Hindui.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>dorist,” as this term conveys a different meaning altogether.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Colebrooke states, fc. p. 85, that each verse (i.e. distich) contains thirty moments (seven times 4 -F 2) and terminated by a long syllable. ‘This is wrong, as shown by the example quoted from Tulsi-dis, the Ramayan of whom he seems not to have examined himself.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>Though the word is written here uits, it must be read piriti, for the sake of the metre.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>in order to get the necessary number of moras.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>As regaris the distribution of the feet there are always 4+ 4-- 4 in the first Pada, in the second Pada we hove 34+5+4- 4, but in the fourth Pada 4+ 3+ 5+-5.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-the-composition-of-the-granth.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ON THE COMPOSITION OF THE GRANTH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ON THE COMPOSITION OF THE GRANTH
+</div>
+</div>
+</a>
+<a href="translation-of-the-adi-granth.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. TRANSLATION OF THE ADI GRANTH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. TRANSLATION OF THE ADI GRANTH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

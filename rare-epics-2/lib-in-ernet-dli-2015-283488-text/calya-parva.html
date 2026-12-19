@@ -1,0 +1,431 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-ernet-dli-2015-283488-text/calya-parva.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="section-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. CALYA PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-calya-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. CALYA PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-v-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA-V. 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. CALYA PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="calya-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. CALYA PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-calya-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CALYA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XLII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-liv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section LIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lv.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section LV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section LXIV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-calya-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CALYA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-calya-parva">Chapter 1: CALYA PARVA<a class="headerlink" href="#chapter-1-calya-parva" title="Permanent link">&para;</a></h1>
+<h2 id="11-calya-parva">1.1 CALYA PARVA<a class="headerlink" href="#11-calya-parva" title="Permanent link">&para;</a></h2>
+<p>Huving bowed down unto Narayana, and Nara the most exalted of male beings, and the goddess Saraswati, must the word Java be uttered.</p>
+<p>Janamejaya said—“After Karna had thus been slain in battle by Savyasachin, what did the small (unslaugh tered) remnant of the Kauravas did, O regenerate one ?! Beholding the army (of the Pandavas) swelling with might and energy, what behaviour did the Kuru prince Suyodhana adopt towards the Pandavas, thinking it suitable to the hour ?? I desire to hear all this! Tell me, O foremost of regenerate ones! I am never satiated with listening to the grand feats of my ancestors !’8;</p>
+<p>Vaigampayana said—‘ After the fall of Karna, O king, Dhritaérashtra’s son Suyodhana was plunged deep into an ocean of grief and saw despair on every side* Indulging in incessant lamentations, saying,—Alas, Oh Karna, Alas, Oh Karna,—he proceeded with great difficulty to his camp, accompanied by the unslaughtered remnant of the kings on his side.® Thinking of the slaughter of the Suta’s son, he could’ not obtain peace of mind, though comforted by those kings with excellent reasons inculeated by the scriptures,® Regarding © Destiny and Necessity to be all-powerful, the Kuru king firmly “resolved on battle.” Having duly made Calya the generalissimo of his forces, that bull among kings, O monarch, proceeded for battle, accompanied by that unslaughtered remnant of his forces Then, O chief of Bharata’s race, a terrible battle took place between the troops of the Kurus and those of the Pandavas, resembling that between the gods and the Asuras.’ Then Calya, O monarch, having made a great carnage in battle, at last lost a large number of his troops and was ‘slain by Yudhishthira at midday.'?. Then king Duryodhana, having lost all. his friends and kinsmen, fled away from the field of battle and penetrated into the depths of a terrible Take from fear of his enemies.’*’ On the afternoon of that day, Bhimasena, causing the lake to be encompassed by many mighty car-warriors, summoned Duryodhana and having obliged him to come out, slew him speedily, putting forth hig strength.’? After Duryodhana’s slaughter, the three car-warriors (of the Kuru side) that were still unslain (viz, A¢watthiman and Kripa and Kritavarman), filled with rage, O monarch, slaughtered the Panch&amp;la troops in the night.® On the next morning, Sanjaya, having set out from the camp, entered the city (the Kuru capital), cheerless and filled with grief and sorrow.’* Having entered the city, the Suta San- Jaya, raising his arms in grief, and with limbs trembling, en- ‘tered the palace of the king.’® Filled with grief, O. tiger ‘among men, he wept aloud, saying,—Alas, O king! Alas, all of us are ruined by the slaughter of that high-souled monarch !!® Alas, Time is all-powerful, and crooked in his course, since all our allies, endued with might equal to that of Cakra himself, have been slain by the Pandavas 1’*—Seeing Sanjaya come back to the city, O king, in that distressful plight, all the prope, O best of kings, filled with great anxiety, wept loudly, saying,—Alas, Oh king !*—The whole city, O tiger among \~-taen, including the very children, hearing of Duryodhana’s death, sent forth notes of lamentation from every side. We then beheld all the men and women running about, deeply aflicted with grief, their senses gone, and resembling people that are demented.*® The Suta Sanjaya then, deeply agitated, entered the abode of the king and beheld that foremost of monarchs, that lord of men, having wisdom for his eyes."</p>
+<p>* The Bombay edition reads the first line of 17. differently. If that reading be accepted, the translation would run,—Destiny is all-powerful, Q king, and prowess is fruitless !—T, Beholding the sinless monarch, that chief of Bharata’s race, seated, surrounded by his daughters-in-law and Gandhari and Vidura and by other friends and kinsmen that were always his well-wishers,” and engaged in thinking on that very subject, viz., the death of Karna, the Suta Sanjaya, with heart filled with grief, @ Janamejaya, weepingly and in a voice choked with tears, said unto him,—I am Sanjaya, O tiger: among men! I bow to thee, O bull of Bharata’s race !*°* The ruler of the Madras, viz, Calya, hath been slain! Simi larly Suvala’s son Cakuni, and Uluka, O tiger among men, that valiant son of the gamester (Cakuni), have been slain !?* Allthe Sumsaptakas, the Kamvojas together with the Cakas, the Mlechhas, the Mountaineers, and the Yavanas, have alsobeen slain % The Easterners have been slain, O monarch,. and all the Southerners! The Northerners have al! been slain, as also the Westerners, O ruler of men?’ All the kings and all the princes have been slain, O monarch! King Duryodhana also has been slain by the son of Pandu after the manner ‘he had vowed”? With his thighs broken, O monarch, he lieth now on the dust, covered with blood. Dhrishtadyumna also hath been slain, O king, as also the unvanquished Cikhandin 2 WUttamaujas and Yudhamanyu, O king, and the Prabhadrakas, and those tigers among men, viz., the Panchdlas; — and the Chedis,. have been destroyed.” Thy sons have all been: slain as also the (five) sons of Draupadi, O Bharata! The heroic and mighty son of Karna, viz., Vrishasena, hath been slainé! All the men (that had been assembled) have been: slain. All the elephants have been destroyed. Ail the car-warriors, O'tiger among men, and.all the steeds, have fallen in battle.8* Very few are alive on thy side, O lord! In consequence of the Pandavas and the Kauravas having encountered: each other;®* the world, stupified by Time, now consists of only women! On the side of the Pandavas seven: are alive, while _ amongst the Dhrtarashtras three are so.** They are the five (Pandava) brothers, and Vasudeva, and Satyaki, and Kripa, and Kritavarman, and Drona’s son, that foremost of victors.° These three car-warriors, O monarch, ‘are all that: ‘survive, O best of kings, of all the Akshauhinis mustered: om stot &#36;l cniAledeionberaaauinenioh thy side, O ruler of men !* These are the sirvivors, O monarch, the rest have perished! Making Duryodhana and his hostility (towards the Pandavas) the cause, the whole world, it seems, hath been destroyed, O bull of Bharata’s race, by Time ! 737</p>
+<p>Vaigampayana continued—‘Hearing these cruel words, Dhritarashtra, that ruler of men, fell down, O monarch, on the Earth, deprived of his senses.** As soon as the king fell down, Vidura also, of great fame, O monarch, afflicted with sorrow on account of the king’s distress, fell down on. the Earth. Gandhari also, O best of kings, and all the Kuru ladies, suddenly fell down on the ground, hearing those cruel words. ‘That entire conclave of royal persons remained lying on the ground, deprived of their senses and raving deliriously, “Tike figures painted on a large piece of canvas.*! Then king Dhritarashtra, that lord of Earth, afflicted with the calamity represented by the death of his sons, slowly and with difficulty regained his life-breaths.*?_ Having recovered his senses, the king, with trembling limbs and sorrowful heart, turned his face on every side, and said these words unto Kshattri (Vidura) :**—O learned Kshatri, O thou of great wisdom, thou, O bull of Bharata’s race, ar’ now my refuge! I am lord less and destitute of all my sons !**—Having said these, he once more fell down, deprived of his senses. Beholding him fallen, all his kinsmen, that were present there,*® sprinkled cold water over him and fanned him with fans. Comforted after a _ long while, that lord of Earth,’* afflicted with sorrow on account of the death of his sons, remained silent, sighing heavily, O monarch, like a snake put into a jar.*? Sanjaya also wept aloud, beholding the king so afflicted, All the ladies too, with Gandhari of great celebrity, did the same.® After a long while, O best of men, Dhritarashtra, having repeatedly swooned, addressed Vidura, saying,#°—Let all the ladies retire, as also Gandhari of great fame, and all these friends! My mind hath become greatly unsettled !°—Thus addressed, Vidura, repeated- _ ly trembling, slowly dismissed the ladies, O bull of Bharata’s _xacg!" All those ladies retired, O chief of the Bharatas, as algo all. those friends, behulding the king deeply afflicted,** Then Sanjaya cheerlessly looked at the king, O scorcher of foes, who, having recovered his senses, was weeping in great affliction.*® With joined hands, Vidura then, in sweet words, comforted that ruler of men who was sighing incessantly.”5*</p>
+<p>SEction IT,</p>
+<p>Vaigampayana said—‘After the ladies had been dismissed, Dhritarashtra, the son of Amvika, plunged into grief. greater than that which had afflicted him before, began, O monarch, to indulge in lamentations? Exhaling breaths that resembled smoke, and repeatedly waving his arms, and reflecting a little, O monarch, he said these words,*</p>
+<p>“Dhritarashtra said—‘Alas, O Suta, the intelligence. is fraught with great grief that I hear from thee, viz. that the Pandavas are all safe and have suffered no loss in battle! Without doubt, my hard heart is made of the essence of thunder, since it breaketh not upon hearing of the fall of my sons !* Thinking of their ages, O Sanjaya, and of their sports in childhood, and learning today that all of them have perished, my heart seems to break into pieces !* Although in consequence of my blindness I never saw their forms, still I cherished a great love for them in consequence of the affection one feels for his children.6 Hearing that they had passed out. of childhood and entered the period of youth and then of early manhood, I became exceedingly glad, O sinless one!’ Hearing today that they have been slain and divested of prosperity and energy, I fail to obtain peace of mind, being overwhelmed with grief on account of the distress that has overtaken them !? - Come, come, O king of kings, to me that am without a protector now! Deprived of thee, O mighty-armed one, what will be my plight?? Why, O sire, abandoning all the assembled kings dost thou lie on the bare ground, deprived of life, like an ordinary and wretched king ?°. Having been, O monarch, the refuge of kinsmen and friends, where dost thou go now, O hero, abandoning me that am blind and old?" Where now, O king, is that compassion of thine, that love, and that respectfulnéss ? Invincible as thou wert ‘in battle, how, alas, ‘hast a aide eben sue BN ike HT thou been slain by the Parthas ?"* Who will now, after I will have waked from sleep at the proper hour, repeatedly address: me in such endearing and respectful words as—O futher, O father—O great king,—O Lord of the world !*—and affectionately clasping my neck with moistened eyes, will seek my orders, saying,—Command me, O thou of Kuru’s race !—Address me, O son, in that sweet language once more !* O dear child, I heard even these words from thy lips, viz.— This wide Earth is as much ours as it is of Pritha’s son !'* Bhagadatta and Kripa and Calya and the two princes of Avanti and Jayadratha and Bhurigravas and Cala and Somadatta and Valhika'® and Acwatth&amp;man and the chief of the Bhojas and the mighty prince of Magadha and Vrihadvala and: the ruler of the Kacis and Cakuni the son of Suvala'? and. many thousands of Mlecchas and Cakas and Yavanas, and Sudakshina the ruler of the Kamvojas and the king of the Trigartas'® and the grandsire Bhishma and Bharadwaja’s son and: Gotama’s son and Crutayush and Ayutayush and Catayush of great energy,"® and Jalasandha and Rishyagringa’s son and the - Rakshasa Alayudha, and the mighty-armed Alamvusha an&amp; the great car-warrior Suvahu,’°—these and numerous other kings, O best of monarchs, have taken up arms for my sake, prepared to cast away their very lives in great battle !* Stationed on the field amidst these, and surrounded by my brothers, I will fight against all the Parthas and the P&amp;nchilas*? and the Chredis, O tiger among kings, and the sons of Draupadi and Satyaki and Kunti-Bhoja and the Rakshasa Ghatotkacha ?* Even one amongst these, O king, excited with rage,’is able to resist in battle the Pandavas rushing towards him !* What need I say then of all these heroes, every one of whom has wrongs to avenge on the Pandavas, when united together? All these, O monarch, will fight with the. followers of the Pandavas and will slay them in battle.® Karna alone, with myself, will slay the Pandavas. All the heroic kings will then live under my sway.** He who is. their eader, viz. the mighty Vasudeva, will not, he has told me, \~ put on mail for them, O king ?’—Even in this way, O Suta, did Duryodhana often use to speak to me! Hearing what he said, I believed that the Pandavas would be slain in battle.2? When, however, my sons, stationed in the midst of those heroes, and exerting themselves vigorously in battle, have all been slain, what can it be but Destiny?​?? When that lord of the world, viz., the valiant Bhishma, having encountered Cikhandin, met with his death like a lion meeting with his at the hands of a jackal, whatican it be but Destiny 2° When the Brahmana Drona, that master of all weapons offensive and defensive, has been slain by the Pandavas in battle, what can it be but Destiny ?** When Bhuricravas has been slain in battle, as also Somadatta and king Valhika, what can it be but Destiny #* When Bhagadatta, skilled in fighting from the backs of elephants, has been slain, and when Jayadratha hath been slain, what can it be but Destiny 7° When Su« dakshina has been slain, and Jalasandha of Puru’s race, as also Crutayush and Ayut&amp;yush, what can it be but Destiny ?** The mighty Pandya, that foremost of all wielders of weapons, has been slain in battle by the Pandavas. What can it be but Destiny ?** When Vrihadvala has been slain and the mighty king of the Magadhas, and the valiant Ugr&amp;yudha, that type of all bowmen,** when the two princes of Avanti (viz. Vinda and Anuvinda) have been slain, and the ruler also of the Trigartas, as also the numerous Samsaptakas, what can it be but Destiny 7°’ When king Alamvusha, and the Rakshasa Alayudha, and Rishyacringa’s son, have been slain, what can it be but Destiny ?** When the Nar&amp;yanas have been slain, as also the Gopalas, those troops that were invincible in . battle, and many thousands of Aflecchas, what can it be but Destiny 2%? When Cakuni the son of Suvala, and the mighty Uluka, called the gamester’s son, that hero at the head of his forces, have been slain, what can it be but Destiny “° When innumerable high-souled herves, accomplished in all kinds of weapons offensive and defensive, and endued with prowess equal to that of Cakra himself, have been slain, O Suta,*! when Kshatriyas hailing from diverse realms, O Sanjaya, have all been slain in battle, what can it be but Destiny? Endued with great might, my sons and grandsons have been slain, as also my friends and byethren, What can ij be but Destiny * With out doubt, man takes his birth, subject to Destiny. That man who is possessed of good fortune meets with good“ I am bereft of good fortune, and, therefore, am deprived of my children, O Sanjaya! Old as Iam, how shall I now submit to the sway of enemies 7** Ido not think anything else than exile into the woods to be good for me, O lord! Deprived of relatives and kinsmen as Iam, I will go into the woods." Nothing else than an exile into the woods can be better for me who am fallen into this plight and who am shorn of my wings, O Sanjaya 7 When Duryodhana has been slain, when Calya has been slain, when Dusc&amp;sana and Vivingga and the mighty Vikarna have been slain,*® how shall I be able to. bear the roars of that Bhimasena who hath alone slain a hundred sons of mine in battle 7° He will frequently speak of the slaughter of Duryodhana in my hearing. Burning with grief and sorrow, I shall not be able to bear his cruel words? "8°</p>
+<p>Vaicampayana continued,—“Even thus that king, burning with grief and deprived of relatives and kinsmen, repeatedly swooned, overwhelmed with sorrow on account of the death - of his sons®! Having wept for a long while, Dhritarashtra, the son of Amvika, breathed heavy and hot sighs at the thought of his defeat.s* Overwhelmed with sorrow, and burning with grief, that bull .of Bharata’s race once more enquired of his charioteer Sanjaya the son of Gavalgana the details of what had happened.**</p>
+<p>“Dhritarashtra said,—‘After Bhishma and Drona had been slain and the Suta’s son also overthrown, whom did my warriors make their generalissimo ?* The Pandavas are slaying - without any delay every one whom my warriors are making their generalissimo in battle.* Bhishma was slain at the van of battle by the diadem-decked Arjuna in the very sight of ye all! Byven thus was Drona slain in the sight of ye all 8* Even thus was the Suta’s son, the valiant Karna, slain by Arjuna in the sight of all the kings!’ Long before, the high-souled Vidura had told me that through the fault of Duryodhana, the population of the Earth would be exterminated. There are gome fools that do not see things even though they cast their eyes On them, Those words of Vidura have been even so unto my foolish self.®° What Vidura of righteous soul, conversait with the attributes of everything, then said, hath turned out exactly, for the words he uttered were nothing but the truth. Afflicted by fate, I did not then act according to those words, The fruits of that evil course have now manifested themselves, Describe them to me, O son of Gavalgana, ence more ! Wha became the head of our army after Karna’s fall? Who was that car-warrior who proceeded against Arjuna and Vasudeva 2 Who were they that protected the right wheel of the ruler of the Madras in battle? Who protected the left wheel of that hero when he went to battle? Who also guarded his rear ?** How, when all of you were together, could the mighty king of the Madras, as also my son, be slain, O Sanjaya, by the Pandavas ?** Tell me the details of the great destruction of the Bharatas. Tell me how my son Duryodhana fell in battle !** Tell me how all the P&amp;nchadlas with their followers, and Dhrishtadyumna and Cikhandin and the five sons of Draupadi, fell !°° Tell me how the (five) Pandavas and the two Satwatas (viz, Krishna and Sityaki), and Kripa and Kritavarman and Drona’s son, have escaped with life !*’ I desire to hear everything about the manner in which the battle occurred and the kind of battle it was! Thou art skilled, O Sanjaya, in narration, Tell me everything !’ 8</p>
+<p>Srctron ITI.</p>
+<p>“Sanjaya said,—Hear, O king, with attention how that great carnage of the Kurus and the Pandavas occurred when they encountered each other.’ After the Suta’s son had been slain by the illustrious son of Pandu, and after the troops had been repeatedly rallied and had repeatedly fled away,® and after x terrible carnage had taken place, O foremost of men, of human beings in battle subsequent to Karna’s death, Partha began to utter leonine roars. At that time a great fear entered the hearts of thy sons? Indeed, after Karna’s death, there was no warrior in thy army who could set his heart upon rallying the troops or displaying his prowess.* They then looked like ship-wreckod merchants on the fathomless ocean without a raft to save themselves. When their protector was slain by the diadem-decked Arjuna, they were like persons on the wide sea desirous of reaching some shore of safety. Indeed, O king, after the slaughter of the Suta’s son, thy troops, struck with panic and mangled with arrows, were like unprotected men desirous of a protector or like a herd of deer afflicted by a lion.® Vanquished by Savyasichin, they retired in the evening, like bulls with broken horns or snakes shorn of their fangs.’ Their foremost of heroes slain, themselves thrown into confusion and mangled with keen arrows, thy sons, O king, upon the slaughter of the Suta’s son, fled away in fear® Deprived of weapons and coats of mail, all of them lost their senses and knew not in which direction to fly. Casting their eyes on all sides in fear, many of them began to slaughter ‘one another.® Many fell down or became pale, thinking,— It is me whom Vibhutsu is pursuing !—It is me whom Vrikodara is pursuing /”—Some riding on fleet steeds, some on fleet cars, and some on fleet elephants, many great car-war- -riors fled away from fear, abandoning the foot-soldiers.* Cars -avere broken by elephants, horsemen were crushed by great -ear-warriors, and bands of foot were smashed and slain by bodies of horse, as these fled away from the field’® After the fall of the Suta’s son, thy troops became like stragglers ‘from a caravan in a forest abounding with robbers and beasts .of prey? Some elephants whose riders had been slain, and -others whose trunks had been cut off, afflicted with fear, Yeheld the whole world to be full of Partha.* Beholding this troops flying away afflicted with the fear of Bhimasena, Duryodhana then, with cries of Oh and Alas, addressed his driver, saying*—If I take up my post at the rear of the army, armed with my bow, Partha then will never be able to transgress me, Urge the steeds, therefore, with speed.® When I will put forth my valor in battle, Dhananjaya the son of Kunti will not venture to transgress me like the cean never venturing to transgress its continents.” Today, slaying Arjuna with Govinda, and the proud Vrikodara, and the rest of my foes, I will free myself from the debt I owe to Karna,’*—Hearing these words of the Kuru king so becoming a hero and an honorable man, his driver slowly urged those steeds adorned with trappings of gold.’ At that time many brave warriors deprived of elephants and steeds and cars, and five and twenty thousand foot, OQ sire, proceeded slowly (for battle).° Then Bhimasena, filled with wrath, and Dhrishtadyumna the son of Prishata, encompassing those troops with the assistance of four kinds of forces, destroyed them with shafts.** All of them fought vigorously with Bhima and Prishata’s son. Many amongst them challenged the two Pandava heroes, mentioning their names.” Surrounded by them in battle, Bhima became enraged with them. Quickly descending from his car, he began to fight, armed with his mace.*® Relying on the might of his own arms, Vrikodara the son of Kunti, who was on his car, observant of the rules of fair fight, did not fight with those foes who were on the ground.** Armed then with that heavy mace of his that was made entirely _of iron and adorned with gold and equipt with a sling, and that resembled the Destroyer himself as he becomes at theend of the Yuga, Bhima slew them all like Yama slaughtering creatures with his club.** Those foot-soldiers, excited with great rage, having lost their friends and kinsmen, were prepared to throw away their lives, and rushed in that battle; towards Bhima like insects towards a blazing fire.** Indeed; those warriors, filled with rage and invincible in battle, ap-- proaching Bhimasena, suddenly perished like living creatures: at the glance of the Destroyer.” Armed with sword and mace, Bhima careered like a hawk and slaughtered those five and twenty thousand warriors of thine.”* Having slain that brave division, the mighty Bhima, of prowess incapable of being: baffled, once more stood, with Dhrishtadyumna before him?* Meanwhile Dhananjaya of great energy proceeded towards the car-division (of the Kurus). The twin sons of Madri and the mighty car-warrior Satyaki, all endued with great strength, cheerfully rushed against Cakuni with great speed from desire of slaying him.®® Having slain with keen shafts the numerous. cavalry of Cakuni, those Paindava heroes quickly rushed against Cakuni himself, whereupon a fierce battle was fought there.* Then Dhananjaya, O- king, penetrated into the midst of the car~ — division of the Kauravas, stretching his bow Gandiva celebrated over the three worlds.®? Beholding that car having white steeds yoked unto it and owning Krishna for its driver coming towards them, with Arjuna as the warrior on it, thy troops fled away in fear.2* Deprived of cars and steeds and pierced with shafts from every side, five and twenty thousand foot-soldiers proceeded towards Partha and surrounded him.** Then that mighty car-warrior amongst the Panchalas, (viz., Dhrishtadyumna) with Bhimasena at his head, speedily slew that brave division and stood tirumphant.** Theson of the Panchala king, viz., the celebrated Dhrishtadyumna, was a mighty bowman possessed of great beauty and a crusher of large bands of foes.** At sight of Dhrishtadyumna unto whose car were yoked steeds white as pigeons and whose standard was made of a lofty Kovidara, thy troops fled away in fear” The celebrated sons of Madri, with Satyakiamong them, engaged in the pursuit of the Gandhara king who. was quick in the use of weapons, speedily appeared to our view.’ Chekiténa and Cikhandin and the (five) sons of Draupadi, O sire, having slain a large number of thy troops, blew their conchs.*? Beholding all thy troops flying away with their faces from the field, those (Pandava) heroes pursued and smote them like bulls pursuing vanquished bulls.“ Then the mighty Savyasachin the son of Pandu, beholding a remnant of thy army still keeping their ground, became filled with rage, O king!*t Suddenly, O mon- -arch, he shrouded that remnant of thy forces with arrows. The - dust, however, that was then raised, enveloped the scene, in consequence of which we could not see anything.*? Darkness ‘also spread over the scene and the field of battle was covered with arrows. Thy troops, O monarch, then fled away in fear on. all sides.** When his army was thus broken, the Kuru king, O monarch, rushed against both friends and foes.** Then Duryodhana challenged all the Pandavas to battle, O chief of Bharatia’s race, like the Asura Valiin days of yore challenging all the —celestials.*® The Pandavas then, uniting together and filled with rage, upbraiding him repeatedly and shooting diverse weapons, rushed against the roaring Duryodhana.** The latter, however, fearlessly smote his foes with shafts, The prowess that we then saw of thy son was exceedingly wonderful,” since all the Pandavas together were unable to transgress him. At this time Duryodhana beheld, staying ata little distance from him, his troops, exceedingly mangled with shafts, and prepared to fly away. Rallying them then, O monarch, thy son, resolved on battle and desirous of gladdening them, addressed those warriors, saying,**-**—TI do not see that spot on plain or mountain whither, if ye fly, the Pandavas will not slay ye! What use then in flight 75° The Pandava army hath now been’ reduced to asmail remnant. The two Krishnas have been exceedingly mangled. If all of us make astand here, we are certain to have victory.5* If, however, ye fly away, breaking your array, the Pandavas, pursuing your sinful selves, will slay ye all! Death in battle, therefore, is for our good !** Death in the field of battle while engaged in fight according to Kshatriya practices, is pleasant. Such death produces no kind of grief, By encountering such a death, a person enjoys eternal happiness in the other world.®? Let. all the Kshatriyas assembled here listen to me! It were better that they should even submit to the power of the angry Bhimasena than that they should abandon the duties practiced by them from the days of their ancestors §* There is no act more sinful fora Kshatriya than flight from battle! Ye Kauravas, there is not a better path to heaven than the duty of battle !§* The warrior acquires in a day regions of bliss (in the other world) that take many long years for others to acquire !—Fulfilling those words of the king, the great Kshatriya car-warriors®* once more rushed against the Pandavas, unable to endure their defeat and firmly resolved to put forth their prowess.’ Then commenced a battle once more, that was exceedingly fierce, between thy troops and the enemy, and that resembled the one between the gods and the Asuras.** Thy son Duryodhana then, O monarch: with all his troops, rushed against the Pandavas headed oa Yudhishthira,’ ”® Section IV.</p>
+<p><em>Scan pages 19–31 of the <a href="https://archive.org/details/in.ernet.dli.2015.283488">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="section-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Section IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Section IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,448 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-3070578-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-dice-match.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales from the Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-from-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+TALES FROM THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-dice-match.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DICE MATCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birth-of-sakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE BIRTH OF SAKUNTALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-bhisma.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE DEATH OF BHISMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-the-flood.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE LEGEND OF THE FLOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-savitri.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE STORY OF SAVITRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-the-dead.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VISION OF THE DEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-descent-into-hell.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DESCENT INTO HELL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>HE Mahabharata and the Ramdyana have often been compared to the Jitad and the Odyssey,</p>
+<p>The resemblance is at best only superficial; perhaps it would never have been made had it not been that all four works belong to the epic order of poetry and that the European scholar naturally thinks in terms of Homer. It is true that the Mahabharata deals with the conflagration of a great war set alight by relatively trivial causes ; itis true that the Ramayana tells of the wanderings of an exile. But Panis dead; the Galilean has conquered. Zeus and Apollo, Achilles and Odysseus remain as splendid creations of the poetic genius to remind us of the glory that was Greece. The epics of India have a deeper meaning for to-day. They are living and throbbing in the lives of the people of India, even of those illiterate masses that toil in the fields or maintain a drab existence in the ghettos of the towns. To such as these the famous old stories are the music and the colour of life. They are the perennial fount from which the oft-repeated draughts never quench an insatiable thirst. In the kings’ palaces and in the peasants’ huts you may still hear the grand legends of the Great War and the pathetic sufferings of Rama and his queen intoned, as the manner of India is, to an enraptured audience. They speak to the people of India as Homer never can to any people of Europe to-day. As Professor Oldenberg has said: “‘ The Mabdbbdrata is the strongest link between old and new India, the India of the Aryan and of the Hindu. If one were to name a single been the greater attraction to European scholars. The charm and variety of its characters, the nobility and dignity even of those arrayed on the losing side, which represents the Powers of Darkness, and above all the human interest of the plot, give it an advantage over the Ramdyana, in which supernatural demons that change their shape at will, magic cars that fly through the air, and monkeys that leap from India to Ceylon are of the essence of the narrative. That, however, is not how India thinks. There Rama is the popular idol. Little temples are built to him in many a village street, and if the supreme figure of Krishna takes an even higher place in the Hindu theocracy, it is Rama who comes nearer to the people’s heart and who is, as it were, their familiar spirit. Draupadi, the heroine of the Mahabhdrata, is no whit behind Sita in all that, according to Hindu conceptions, is best in womanhood, yet it is Sita that in every Hindu home is the type and exemplar for Indian mothers and daughters. It is admitted that the Ramdyana is the more perfect work of art in that it fulfils more completely Matthew Arnold’s postulate that “‘the subject of the epic poem must be some ome great complex action.” Like the Odyssey, it keeps steadily in view the adventures of Rama in exile as its main theme and as its underlying conception the presentation of the ideal man and the ideal woman. The Mahabhérata, grander in conception, loses, in artistic value at any rate, by reason of the mass of disquisitions with which the original poem has been overloaded by later and probably inferior hands in the interests of the Brahman priesthood and to suit the changing religions of India. Swollen by these inventions, the portentous volumes are enough to damp the spirit of the most ardent who, starting off gaily upon their journey, are soon faced by the deserts of Levitical doctrine and the morasses of primitive speculation interesting only to the antiquarian. Nevertheless, imbedded in much that is dross, we may find many nuggets of pure gold which, but for the hand of the later editors, we should have missed. Apart from the “ Bhagavadgita,”? or Lord’s Song, which Indians claim to be the finest philosophical poem extant, and which, as all critics agree, is an interpolation, may it not be that we should have lost also the exquisite but quite irrelevant story of Savitri, whose noble devotion won back her husband’s soul from death, the tender and pathetic romance of Damayanti, who sought her erring husband through three years of suffering, and even the quaint legend which gives us the Hindu version of that universal tradition, the Flood?</p>
+<p>How ancient the epic is and to what date should be ascribed the events of which it treats are matters which have greatly exercised Sanskrit scholars. It is now generally recognised that there is historical foundation for the great battle in which the chiefs of the various petty States of the North were ranged on one side or the other, but opinion of its date varies between the extremes of 3100 and 950 3B.c. The orthodox Indian opinion, anxious perhaps to exalt the antiquity of its civilisation, clings to the former, relying for proof mainly upon the calculations of Indian astronomers, who place the beginning of the Kali (or Iron) Age of the Hindus, coincident as all agree with the battle, in the year 3101 B.c. Professor Washburn Hopkins accepts Mr. Pargiter’s conclusion based upon genealogical data that the war took place in 1100 B.c., but Mr. Pargiter himself, in his latest published work, calculates that the most probable date was about 950. We are not here concerned to examine the arguments, but to marvel at the strength of the tradition. For all authorities are agreed that the earliest version of the poem cannot be ascribed to a date earlier than 500 3.c., and the most recent conclusion is that “negative evidence in India makes it improbable that any epic existed earlier than the fourth century 3.c.” Even if we adopt the latest conjectural date for the battle, the traditional material for the epic must have been handed on for some five centuries—a sufficient testimony to the marvellous memories of the Indian story-tellers and to the hold which the story of the Pandus and the Kurus has had upon the imagination of the Indian people.</p>
+<p>And the tradition whether of Mahbdbhérata or of Ramayana was surely a simple one, the outgrowth of those ancient sagas sung by the royal minstrels whose function it was to hymn the knightly deeds of their patron’s line. We may hold, with Sir Rabindranath Tagore, that the origin of the Great War was not in truth a mere scramble for a little part of territorial sovereignty, but the clash of ideals, of the static ideas of the Brahmans, rooted in ceremonial observance and the Vedas and of the progressive creed of the warrior Kshatriyas whose life was movement and who were founded upon the social relations of man to man leading to the gospel of love. But farther than that we cannot go with him. Are we to read allegory into all these old sagas of the minstrels? Are we to believe that the hand of Penelope was only to be won by the true Teacher who alone could hit the gold of Truth with the bow of Conviction, not even to be bent by the multitude of false teachers? So do the thinkers of to-day read their own ideas into the stirring ballads of their forefathers, and in so doing destroy all their human interest.</p>
+<p>For, in truth, the interest of these epic stories lies for us in the Indian conception of character.</p>
+<p>And in studying the character of the Indian figures on the canvas we have to bear in mind the peculiarity of the Indian ideal. Rightly is Yudishtira the son of Dharma, god of Justice; to the European mind he seems to be the rather colourless leader of the type of Agamemnon, a leader who is neither Commander-in-Chief of his own forces nor the outstanding warrior among them. His conduct in accepting the challenge to gamble and his recklessness in the actual match seem to modern readers inexcusable. But we have lately been reminded that Dharma is a wide term, including not only the ethical ideas of justice and righteousness but conformity in every detail with the code of honour and with scrupulous religious observance. To be generous and even lavish in gifts to Brahmans, to perform the sacrifices with due regard to the niceties of ritual, to accept a challenge which the knightly code forbade the King to refuse—these were acts of piety which took their place side by side with morality. The Mahdbhérata indicates very clearly what are the qualities that befit a king. In these Yudishtira is thought to have excelled. They formed the supreme virtue. That is why at the last, when the brothers are taking the final journey that ends in the Heaven of Indra, he alone reaches the gates and is offered admittance when all the others must undergo the purification of Purgatory. That is why he is given the preference even over Arjuna, the sun-bright youth, the darling of Krishna, glorious in the splendour of perfect form, matchless wielder of the celestial bow which, like Roland’s Durendal and Siegfried’s Nothung, has received the special name of Gandiva. In strong contrast stands out the figure of Bhima, who flames through the world in ungovernable paroxysms of rage, kneading his victims into shapeless masses of flesh and drinking the heart’s blood of the Prince who has insulted Draupadi. He it is who ends the war by breaking the thighs of Duryodhana, the leading Kuru, and characteristically he leaves his victim in his dying agonies on the field. Bhima and Yudishtira together represent the transition which was slowly going on as the epic took final shape; the one is the barbaric type of a primitive civilisation in which brute force is the predominant quality, the other the gentler type of the more settled order when law is taking the place of mere physical strength and society is settling down on the lines of caste and the predominance of the Brahmans to be evolved into the India as we know it to-day.</p>
+<p>That some kind of transition was going on is more strikingly shown in the puzzling figure of Krishna. For the Mahabhérata records a battle of mortal men, always of the heroic type but always human. The gods do not take part in it as Athene, Aphrodite, Ares, and indirectly Apollo fight for their respective sides in the Iiiad. Krishna appears now as the warrior-king of Dwarka, who in the end pays the last human penalty, now as the blazing avatar of Vishnu who is above all mortal laws. The two lines of thought would seem to be distinct, but in the course of sectarian editing they have become so interwoven that it is hard to disentangle them. Krishna enters the war strictly as a non-combatant; he drives the chariot of Arjuna as Athene drove Diomed. But his advice on more than one occasion overstepped the bounds of the chivalrous code, and the later editors seem to have felt that such conduct did not conform to his divine character, for excuses, feeble enough to modern critics, are offered to cover up these lapses.</p>
+<p>But the main ethical interest of the Mahabharata is centred in that magnificent conception of the Hindu perfect man which has never been equalled in the whole range of epic poetry, the character of Bhisma. ‘ Entbehren sollst du, sollst entbehren ! ” cries Mephistopheles to Faust; there are draughts of the cup of life which a man must forgo. Bhisma is the embodiment of active renunciation. He is not merely content to do without what cannot be had ; he deliberately puts the cup of life from him. He renounces the world when, to avoid dissension, he yields the kingdom, his by right, to his half-brother ; he renounces the flesh when, lest dissension should spring up in the coming generation, he denies himself the chance of begetting a son, and how great was that sacrifice only a Hindu knows; he renounces the Tempter when he remains loyal to the losing cause, and finally life itself since by a special gift of the gods he can choose the time of his own death. Wise in counsel, pure in life, loyal to friends and foes, valiant in fight, Bhisma the Terrible is in all epic poetry the one example of the “verray parfit gentil Knight.” And yet with this exception it is the treatment of the female characters that has for us the most abiding interest. In the Sutras a daughter is “a source of misery,” and in later literature there are many contemptuous references to women, but these are of the earth earthy, soiled with the faults of everyday life. The women of the epics are held in the highest honour; they are the ideals of womanhood of the same family as Beatrice Portinari. When Yudishtira gambles away kingdom, liberty, brothers and finally Draupadi, it is the last that is the bitterest sting of all, and it is because of the insult to her that Bhima wreaks such terrible vengeance on his foes. Filial piety—one of the greatest of all virtues in Hindu eyes—is exhibited equally to the mother as to the father, but the keynote of all female virtue is fidelity to the husband. In the two conspicuous cases of Sita and Damayanti a voice from heaven is needed to convince the doubting husband of his wife’s fidelity, and Sita and Draupadi, Damayanti and Savitri are held up to our admiration as examples of the faithful wife accompanying her husband in his adversities and sharing his sufferings. More remarkable still is the ascription to the woman of the réle of saviour. A great writer has reminded us that in Shakespeare it is the woman who saves the situation created by the man’s folly. Is it strange or is it only the insight of genius that the same ° idea has been brought out by Vyasa, the reputed author</p>
+<p>And perish utterly. I see, I see, estruction come upon thee and thy house,</p>
+<p>Horror of darkness and the wrath of God,</p>
+<p>Weeping and gtief and lamentation sore.</p>
+<p>Remember, Prince, how when Duryodhana</p>
+<p>Was born, a jackal screamed within the halls; He is the jackal whom thou cherishest, Wilt thou give tigers for a jackal, or Peacocks for crows for so these Pandavas Transcend in glory all the Kuru lords, Send not thy princes to the dark abodes Of Yama: stay thine hand; for even the high Gods cannot strive against these Péndavas. Let them depart, let them depart in peace And let this shamefy] play at dice be done.” But Dritir4shtra answered not a word.</p>
+<p>But now the King, being stript of all his wealth And beggared by the wiles of Sékhuni, Cried in ungovernable rage, “ Base wretch, Unfairly hast thou won, and by thy guile Stolen our wealth 3 yet is the victory Half won, for we are Masters of our souls We brethren ; yet will I adventure this, And on the cast I stake our liberties,”</p>
+<p>So once again the dice were thrown, and stil] The same triumphant answer, “ T have won.” Then spake in humbler mood Yudishtira;<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">1</a></sup></p>
+<p>TALES FROM THE</p>
+<p>MAHABHARATA D and dejected in the Kuru halls, With his four brothers sat Yudishtira, Deprived of wealth and power and liberty. had chanced that Prince Duryodhana on a visit to the Pandu realm eeing that their wealth and power were great, zized with envy and devised a plot by to gather all unto himself. o returning to his father’s house nessages : “‘ Come now and see our halls, ordly halls which we have built, and play ndly game of dice with us your friends.” iwhen he heard, with doubtful mien the King \:d to the messenger and answered, “ Sir, it not. Who sent this message ? Who olay with us?”’? And he: “ My message comes Dritirashtra’s self, and in his halls among gamblers is the Gandhava King, ni; yet I counsel thee, be warned, rere is guile beneath and base deceit, And evil cometh of this dice-playing.” Then swore the King that he would go and yet Wholly refrain from dice; “ but if,” said he, * S4khuni challenge me before the Kings, Needs must I play, for so my royal word Is pledged, nor can I then undo my oath.”</p>
+<p>So journeyed they to Dritirashtra’s realm In royal splendour, and in friendly guise Were greeted by the Kauravas ; so passed In pleasant talk the evening, and at night They rested on soft couches to the sound Of lutes and the sweet songs of singing girls.</p>
+<p>And on the morrow, when the halls were set And all the kings enthroned, Duryodhana Cried, “ Cousin, play a friendly match with me, For I will stake much wealth, and S4khuni Will throw the dice.” But King Yudishtira “Let be; this gambling is a foolish sport For Kshatriyas victory or death in battle, These count I worth the winning, either fate Is glorious; but I count it as a.sin To filch from others by some base deceit Their riches. Yet if thou hast set thy mind Upon this game, I swore a royal oath That I would not refuse. Enough! begin!” So on the one side staked Yudishtira A goodly chain of pearls, churned from the sea, And on the other Lord Duryodhana Cried, “ Win these jewels if thou wilt.” And so the dice were cast and Sakhuni, Laughing a little laugh, said, “‘ 1 have won.”</p>
+<p>Whereat the King, for a new lust of play</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0010.jpg" alt="Page 10 of the scan: a picture, a plate or a page with little text." loading="lazy" width="454" height="729">
+<figcaption><strong>Scan page 10.</strong> Page 10 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0018.jpg" alt="Page 18 of the scan: a picture, a plate or a page with little text." loading="lazy" width="454" height="729">
+<figcaption><strong>Scan page 18.</strong> Page 18 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–20 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_from_the_Mahabharata/nid=3070578">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p17-1">
+<p>Sir, we are now your slaves ; yet is there one, And that the choicest jewel of them all,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-dice-match.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE DICE MATCH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE DICE MATCH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

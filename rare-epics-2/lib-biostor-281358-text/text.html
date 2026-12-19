@@ -1,0 +1,679 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-biostor-281358-text/text.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-bwb-c0-bxm-611-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#on-the-geography-of-india-in-the-reign-of-akbar" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">On the Geography of India in to Reign of Akbar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-the-geography-of-india-in-the-reign-of-akbar" class="md-nav__link">
+<span class="md-ellipsis">
+On the Geography of India in the Reign of Akbar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-the-geography-of-india-in-the-reign-of-akbar" class="md-nav__link">
+<span class="md-ellipsis">
+On the Geography of India in the Reign of Akbar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="on-the-geography-of-india-in-the-reign-of-akbar">On the Geography of India in the Reign of Akbar<a class="headerlink" href="#on-the-geography-of-india-in-the-reign-of-akbar" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 1–1 of the <a href="https://archive.org/details/biostor-281358">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>1884.] J. Beames—On the Geography of India in the Reign of Akbar. 215</p>
+<p>On the Geography of India in the Reign of Akbar.—By JouN BEAMES,</p>
+<p>B. C. S. (With a Map.)</p>
+<p>No. I. Subah Avadh (Oudh).</p>
+<p>The object of this series of papers is to reconstruct as far as possible the map of the Mughal empire at the time of the first great settlement of the financial and political administration effected in A. D. 1582 by R4j4 Todar Mal.</p>
+<p>The details of this important operation—the basis of all subsequent settlements—are preserved to us in the Ain-i-Akbari, the Persian text of which has been fixed and published by the late Professor Blochmanmn. He did not live long enough to translate the whole work, and as the valuable notes which he had collected for the second volume, (in which the details of Todar Mal’s settlement are given), have been lost; the greater portion of the work has to be done over again. The continuation of the translation has been entrusted by the Society to other hands, and I therefore refrain from encroaching on that ground. But I presume there is'no objection to my extracting from the Persian text such details as are necessary for my purpose and supplying such comments as may be required for their elucidation. There is room for many workers in the vast and as yet imperfectly explored mine of the Ain. On the present occasion I shall confine myself to geography, reserving for a larger work on which IT am engaged references to the Muhammadan historians and ‘other authorities.</p>
+<p>The dominions which Akbar either ruled, or claimed to rule, were divided, as we learn from the Ain, into twelve provinces, to which His Majesty gave the name of Stbahs. These were Tlahabad. Ajmir. Bangilah. Liahor. Agrah. Ahmadabad. Dihli. Multan. Avadh. Bihar. Kabul. Malwah. to which were subsequently added three more, viz. :—</p>
+<p>Birar. Khéndesh. Ahmadnagar. making a total of fifteen.</p>
+<p>Abul Fazl gives a chapter to each Subah, and takes them in geographical order, beginning with Bangédlah (Bengal) in the extreme east, and going westwards. I have departed from this order for the following reasons.</p>
+<p>The Subah of Bangalah is by far the largest of all, and as it was not at the time of Todar Mal’s settlement actually under the sway of the 916 J. Beames— On the Geography of India in the Reign of Akbar. [No. 2, Dehli emperor, the details given in the Ain are less full than those of other Subahs. Moreover, owing to various causes which I need not explain in this place, the changes that have occurred since the sixteenth century are more numerous and perplexing than in any part of India For Bengal we have some of Blochmann’s work, a general sketch of the extent and position of the nineteen sarkérs, and detailed identification of two or three of them.* I am now engaged in working out the rest, but 1 am not yet quite ready with Bengal, and though I have received much assistance from the Collectors of the various districts—which I take this opportunity of gratefully acknowledging—TI fear some time must elapse before the whole sarkar will be fully reconstructed.</p>
+<p>Bihar was not undertaken by Blochmann, but T have nearly finished my identification, and hope to publish it shortly.</p>
+<p>T1ah4bad, Agrah, Dihli and all those parts of Subahs which were included in the North West Provinces in 1844 have been worked out by Sir H. Elliot and may be found at Vol. II, p. 82 of his Races of the N. W. P. (my edition) and those parts left untouched by him I am now working out.</p>
+<p>Under these circumstances I have thought it better to begin with Oudh, as I have been able to complete my work on that Subah. Oudh was not British territory when Elliot wrote, and he has therefore omitted it from his lists, with the exception of Gorakhpur, which has all along formed part of the N. W. P.</p>
+<p>The materials which I have used are chiefly the reports of the recent settlements of the various districts, supplemented by much valuable information scattered here and there in the Oudlh Gazetteer. The settlement reports being official publications are not generally accessible to the learned public either in India or Europe, they contain much curious and useful information, and in respect of the old names of estates and parganalis give data not usually procurable, being derived from local tradition, the histories of the great families, and the records preserved by the Kéntngoes or fiscal recorders, an office founded by the Mughal Emperors and which has survived to our own times. I have thought it might be serviceable to students to publish in the Society’s Journal material at present virtually buried in the Settlement Reports, and to bring together into one general view the scattered notices to be found in the Gazetteer. The accompanying map is an attempt at making our knowledge of the subject precise and definite.<sup id="fnref:p2-1"><a class="footnote-ref" href="#fn:p2-1">1</a></sup> 1884.7 J. Beames—On the Geography of India in the Reign of Akbar. 217</p>
+<p>‘I. Sarkar Avadh.* 21 mahals. Area 2,796,206 bighas 19 biswas. Revenue 40,956,347 dams mnakdi, 1,680,247 dams sayurghal.</p>
+<p>Castes various. 1,340 cavalry, 23 elephants,</p>
+<p>31,700 infantry. 1. Avadh ba haveli. 6 mahals. 38,2495. 175. 2,008,366d. 1,58,741s.</p>
+<p>Brahmans and Kunbis. 50 horse, 500 foot. 2. Ambodhi. Has a fort of burnt brick 2,82,097 bighas, 1,298,7244.</p>
+<p>7,318s. Bais. 30 horse, 700 foot. 3. TIbrahimibad. 19,3380. 8b. 445,417d. 103,806s. Ansaris. 4, Inhoni. Has a fort of burnt brick. 74,0900. 126,847d. Chauhang recently converted to Islam (nau muslim). 100 horse, 2000 foot. 9. Pachchhimrath. 289,0850. 4,247,104d. 38,885s. Rajputs of the</p>
+<p>Bachhil and Gahlot clans 20 horse, 500 foot. 6. Bilahri. Has a fort of burnt brick. 15,8590. 815,831d. Bachgotis. 50 horse, 2000 foot. 7. Basodhi. 31,1880. 505,473d. 1,500s. Bachgotis. 20 horse, 500 foot. 8. Thana Bhadanw. 8,703b. 2b. 427,509d. 36,172s. Bachgotis.</p>
+<p>1000 foot. 9. DBaktaha. 44,4015. 385,0084. 3,960s. Bachgotis. 500 foot. 10. Daryabad. Has a fort of burnt brick. 487,0140. 5,369,521d.</p>
+<p>226,371s. Rajputs of the Chauhdn and</p>
+<p>Raikwar clans. 100 horse. 2000 foot. 11. Rudauli. Fort of burnt brick. 351,533b. 3,248,680d. 249,083s.</p>
+<p>Chauhan and Bais Rajputs. 50 horse, 2000 foot. 12. Sailak. Fort of burnt brick. ©571,071b. 4,723,209d. 200,945s.</p>
+<p>Raikwar Rajputs. 100 horse, 2000 foot. 13. Sultanptr. Fort of burnt brick. 75,8930. 3,832,530d. 98,967s.</p>
+<p>Bachgotis. 300 horse, 8 elephants, 7000 foot. 14. Satanpar. Fort of burnt brick. 80,1540. 1,600,741d. 109,788s.</p>
+<p>Bais converted to Islam Bachgotis, Joshis</p>
+<p>(?). 300 horse, 4000 foot. 15. Sabihah. 104,7800. 1,609,293d. 87,200s. Rajputs. 30 horse,</p>
+<p>1000 foot. 16. Sarwépdli. 58,1700. 1,210,335d. 48,107s. Bachgotis. 1000 foot,<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">2</a></sup> 218 J. Beames— On the Geography of India in the Reign of Akbar. [No. 2,</p>
+<p>17. Satrikh. 37,0410. 11,26,295d. 92,695s. Ansaris. 20 horse, 1000 foot.</p>
+<p>18. Giarichh. 79,1580. 3,773,417d. 3,782s. Raikwirs. 50 horse,</p>
+<p>1,070, foot. ‘</p>
+<p>19. Kishni. Fort of burnt brick, 25,6745. 1,339,286d. 123,847s.</p>
+<p>Rajputs, 3 elephants. 1,500 foot.</p>
+<p>20. Mangalsi. 116,401. 1,360,753d. 86,504s. Sombansis. 20 horse,</p>
+<p>1000 foot.</p>
+<p>21. Naipur. 5,9975. 308,788d. 2,945s. Castes various. 500 foot.</p>
+<p>[Nore. Inthe above list the name of the mahal (i. q. parganah) comes first, then the cultivated area in bighas and biswas. Next the revenue in dams (40 = 1 akbarshahi rupee) then the ‘saytrghal” or rent-free lands ;* then the prevailing caste or clan of the inhabitants, and the contingent of troops both horse and foot. The abbreviations are explained by this note. ]</p>
+<p>Of these 21 mahals those numbered 1, 4, 5, 7, 10, 15, 17, 18, 20, are still in existence under the same names and probably with nearly the same boundaries as in Akbar’s time.</p>
+<p>The following require some explanation.</p>
+<p>2. Ambodhi, now written Amorha, is on the left bank of the Ghogra and is now in the district of Basti in the N. W, Provinces. In the Gonda S. R.+ p. 11 itis said to have included Bamhanipair, but this is a mistake as “ Bambhanparah” occurs in the Ain as one of the mahals of Sarkdr Gorakhpur. Ambodha, however, appears to have included the southern part of the present parganah of Nawabganj on the left bank of the Ghogra facing the city of Ajodhya.</p>
+<p>3. Ibrahimdbdd is now only a village in parganah Satrikh. O. G. ii.</p>
+<p>6. Bilahri is now the northern portion of parganah Sultanptr and is called Baraunsa, see below No. 13.</p>
+<p>8. Appears to be now known as Tappah Asl. O. G. iii. 457 where there is a partial reconstruction of this and some other sarkars taken from the Sultanpir S. R. by Mr. A. F. Millett, C. S. I have followed this officer’s guidance almost entirely, as far as it goes.</p>
+<p>9. Baktaha is not traceable. Mr. Millett says it is now Baksaha in Bara Banki district, but this latter is not mentioned either in the Bara Banki S. R. (which is meagre on this subject) or in the O. G.</p>
+<p>11. Rudauli is still in existence but is smaller than in Akbar’s time, when it included the present Khandansa parganah to the south-east.<sup id="fnref:p4-1"><a class="footnote-ref" href="#fn:p4-1">3</a></sup> 1884.7 J. Beames—On the Geography of India in the Reign of Akbar. 219</p>
+<p>12. Sailak presents some difficulty. In O. G. i. 92, it is said to have comprised the present parganahs of Bado Sarl, Ramnagar and Muhammadpur, as well as a tract described as Lélpur-Rémpitr-Mathurd, which probably is on the tongue of land at the junction of the Ghogra and Chauka rivers now in South Kundri parganah. But if this is correct it is difficult to understand where to put the Bhitauli parganah of Sarkar Lakhnau. Hither Sailak must have consisted of two parts, one (Bado Sarai) lying to the south of Bhitauli, and another consisting of the remaining parganahs to the north of it, or else Bhitauli must have been cut in two by Sailak. In the map I have adopted the latter supposition which seems more in accordance with the history. The two parganahs of Bhitauli and Sailak are, however, very much mixed up throughout the Muhammadan period, indeed they are occasionally spoken of as identical, and 1 shall be glad if any local officer will throw some light on the subject. Unfortunately the author of the Bdra Banki S. R. omits all historical and geographical details, and the Gazetteer does not supply the omission. The portion of this Subah which is included in Bara Banki is consequently the most difficult of all to restore.</p>
+<p>13. Sultianptir was that part of the present parganah of that name which lies on the right bank of the Gumti, that part which is on the left bank was formerly known as Bilahri- (see No. 6) a name which includes also Baraunsa. The southern portion is known as FRI Miranpur or Kathot, a name not found in the Ain.</p>
+<p>14. Satanpur and Kishm (No. 19) now compose Paranal Jagdispir in Sultanpir district.</p>
+<p>16. Sarwapali is now Amsin in Faizabad district.</p>
+<p>19. See No. 14.</p>
+<p>21. T cannot find this place. Mr. Millett in his valuable reconstruction of this Sarkdr has omitted Nos. 20 and 21. In O. G. i. 462 it is said to be the same as Iltifatganj, but the position of this place is not indicated.</p>
+<p>Three modern parganahs in this part of the country (Bara Banki again !) are obscure.</p>
+<p>1. Mawai Maholara. This seems from O. (. ii. 494 to have been created out of parts of Rudauli and Basorhi, and I have accordingly in ‘the map divided it between them.</p>
+<p>ii. Surajpir. Lies between Daryabdd of Sarkar Audh and Siddhaur of Sarkar Lakhnau. In the O. G. in two places (iii. 332, and iii 447) it is said to have been in existence under that name in the time of Akbar, but it does not occur in the Ain. It appears to have been included under Daryabad and I have while waiting for further information shewn it so in the map.</p>
+<p>mi. Partdbganj. This is admittedly a modern parganah, and I have 220 J. Beames—On the Geography of India in the Revgn of Akbar. [No. 2, included it under Satrikh, the area of which seems to be considerably smaller now than it was under Akbar.</p>
+<p>The Sarkar of Avadh or Audh, as thus reconstructed, was a tolerably compact tract of about 90 miles in length lying principally on the right bank of the Chauka and Ghogra, but including also a strip of varying width on the left or northern bank of the latter. The breadth varies very much, and owing to the want of details for Bara Banki cannot be exactly stated. At its north-western end it is much mixed up with parts of Sarkars Lalkhnau and Bahraich, and two detached portions of the former Sarkdr, one consisting of parganah Siddhaur, the other of parganahs Isauli and Garh Amethi, are included in it on its south-western side. On the south it marches with Sarkiars Manikpur and Jaunpar of the Subah of Tlahabad.</p>
+<p>In the endeavour to depict accurately the exterior and interior boundaries I have felt this difficulty that though parganahs bearing the same names as these in the Ain are still extant, it is far from certain that the boundaries were the same as now. The areas given in the Ain only refer to cultivated land, and the exact size of Akbar’s bigha is somewhat uncertain. The map can therefore only claim to be an approximation, though probably a very close approximation, to the actual facts of A. D. 1582.</p>
+<p>II. Sarka’r Gorakhpu’r.</p>
+<p>Twenty-four mahals. 244,283. 135. 11,926,790d. 51,2355. Castes various. 1,010 horse, 22,000 foot.</p>
+<p>1. Atraulad. Fort of burnt brick. 32,0520. 1,397,367d. 6,935s. Afghan Mianas. 50 horse, 1,500 foot.</p>
+<p>Anhaula. 4,114. 175. 201,120d. 2,170s. Bisens, horse. 400 foot.</p>
+<p>3. Bindikpar. Fort of burnt brick. 13,8570. 70. 6,00,000d. Surajbansi Rajputs. 400 horse, 3000 foot.</p>
+<p>Bambhanparah. 6,6880. 414,194d. Rajpats. 2000 foot.</p>
+<p>Bhanwaparah. 3,1050. 150. 155,900d. Bisens. 200 foot.</p>
+<p>6. Tilpar. Fort of burnt brick. 9,005b. 175. 4,00,000d. Strajbansi Rajputs. 100 horse, 2000 foot.</p>
+<p>7. Chiliparah. Fort of burnt brick. 6,0360. 140. 289,302d. Ré&amp;jputs. 2000 foot.</p>
+<p>8. Daryaparah. Fort of burnt brick. 31,3575. 195. 1,517,078d.</p>
+<p>5,067s. Bisens. 60 horse, 400 foot.</p>
+<p>9. Dewaparah and Kotlah. 2 mahals. 16,1946. 175. 717,840.</p>
+<p>Bisens. 20 horse, 2000 foot.</p>
+<p>10. Rihl. 33,1830. 195. 1,618,074d. 20,873s. Bisen Réjputs. 1000 foot. 1884.1 J. Beames—On the Geography of India in the Reign of Akbar. 221 11. Rastlpdr and Ghausi. 2 mahals. 4,2000. 622,030d. Sombansis.</p>
+<p>500 foot. 12. Ramgarh and Gauri. 2 mahals. 10,7266. 485,943d. Sombansis. Included in Bindikptr. 13. Gorakhpar ba haveli. Has a fort of burnt brick, on the banks of the river Rapti. 12,6560. 567,385d.</p>
+<p>3919s. Surajbansis. 40 horse, 200 foot.</p>
+<p>14. Katihld. Fort of burnt brick. 9000. 125. 40,000d. Bisens.</p>
+<p>30u horse, 200. foot. 15. Kihldpdrah. Fort of burnt brick. 16,0120. 425,845d. Bansis</p>
+<p>(?) 20 horse, 300 foot.</p>
+<p>16. Mahauli. Fort of burnt brick. 2,5230. 617,256d. Bisens. 2000 foot.</p>
+<p>17. Mandwah. 1,909. 190. 452,321d. Sombansis. 20 horse, 500 foot.</p>
+<p>18. Mandlah. 1,2525. 6b. 51,1004.</p>
+<p>19. Maghar and Ratanpr. 2 mahals. Fort of burnt brick. 26,0620.</p>
+<p>1,352,685d. 16,771s. Bisen and Bais. 2000 foot.</p>
+<p>The above list 1s taken from the Persian text, and differs in some particulars from Elliot’s (Races of N. W. P. Vol. II, p. 119). It also gives the area and revenue and other details omitted by Elliot. The following remarks are necessary for its elucidation.</p>
+<p>1. Atrauld. The correct name is Utrauld or perhaps strictly Uttarauld. Akbar’s parganah includes the modern parganahs of Utrauld, Sadullahnagar and Barhaparah on the eastern frontier of the Gonda district (Gonda S. R. p. 11, O. G. s. r. Utraula, iii. 574).</p>
+<p>8. Daryaparah is the spelling in the text and no variants are given by Blochmann. The parganah which is still extant is, however, now called Dhuridparah. In the map I have given the name as it is in the Persian text, which of course might also read Dury4parah as no vowels are given,</p>
+<p>9. Dewapérah and Kotlah. So in the text, but Kotlah &amp;li,S is an easy and probable mistake for Kohanah &amp;l2,S. The real name appears to be Dewiparah Kuhanah which I have shewn on the map after Elliot's explanation. It covers all the east of the Gorakhptr district.</p>
+<p>10. Rihli comprises the northern parganahs of Mankaptr, Mah4dewd and Nawabganj. Probably, as suggested under Amorh4 in Sarkar Audh, a portion of Nawdbganj belonged to that parganah. See Gonda S. R. p. 11.</p>
+<p>12. Ramgarh and Gauri appear to have included all the forest tract north of the Rapti, the northern parganahs of Balrdmpir and Tulsiptir.</p>
+<p>15. Kihlipirah may be, as Elliot suggests, a mistake for Rihlipdrah, 222 J. Beames—On the Geography of India in the Reign of Akbar. [No. 2, an extant parganah. It is no argument against this that to read Rihlaparah would disturb the alphabetical order in which the mahals are given ; for I have found a considerable number of such errors in other Subah lists in the Ain.</p>
+<p>18. Mandlah cannot be traced.</p>
+<p>The remaining mahals of this Sarkar are still extant.</p>
+<p>Sarkar (Gorakhpar thus stretches from the Gandak to the Ghogra, and includes the modern Districts of Gorakhpur and Basti in the N. W. Provinces and the greater part of Gonda in Audh. The western boundary where it marches with Sarkar Bahraich is however extremely indefinite, and the same may be said of the northern boundary. Hven in the present day a very large portion of this tract is covered by - dense forests, and this must have been the case to a much greater extent in the sixteenth century. The very small areas given for parganahs which stretch for scores and scores of miles prove this, and historical proofs are not wanting to confirm the impression. Consequently the boundaries of the different mahals in the north of this Sarkar cannot be restored with any approach to accuracy, and I have therefore not attempted to lay them down on the map ; this omission is less to be regretted when it is considered that there were certainly no definite boundaries in Todar Mal’s time. There were clearings in the forest here and there, which were loosely grouped together under some local name taken from the residence of the Hindu chief or Afghan adventurer who was powerful in those parts. The dominions (if we may use the térm) of these chiefs varied constantly as mahals or towns were taken and retaken by contending forces in the petty wars and raids that were constantly going on.</p>
+<p>ITI. Sarka’r Bahraich.</p>
+<p>11 Mahals. Area 18,23,235b. 8b. 2,41,20,525d. 466,482s. Castes various. 1170 horse, 14,000 foot.</p>
+<p>1. Bahraich ba haveli. Fort of burnt brick on the banks of the river Saraii. 697,2310. 9,139,141d. 402,111s. Rajputs.</p>
+<p>600 horse 4,500 foot.</p>
+<p>9. Bahrah. 9260. 37,135d. XKahnah. 500 foot.</p>
+<p>3. Husamptr. Fort of burnt brick. 157,4150. 3,707,035. 1,601s.</p>
+<p>Raikwars, Bhales and a sept of Bisens. 70 horse,</p>
+<p>900 foot.</p>
+<p>4. Dankdon. 84,4366. 440,562d. Janwars. 2,000 foot.</p>
+<p>5. Rajhat. 4,0640. 110. 166,780d. Janwars. 1000 foot.</p>
+<p>6. Sanjhauli. 124,8100. 877,007d. Janwir Rajputs.</p>
+<p>7. Sultdnplr. 58,1460. 166,001. Janwirs. 700 foot. 1884.) J. Beames—On the Geography of Lidia in the Reign of Akbar. 223</p>
+<p>8. Fakhrpur. Fort of burnt brick. 191,7206. 3,157,8764.</p>
+<p>06,035s. Raikwars, 150 horse, 2,000 foot.</p>
+<p>V. Firozdbid. Fort of burnt brick. 108,601. 1,933,079d. 4,107s.</p>
+<p>Tunwar Rajpats. 200 horse, 8,000 foot.</p>
+<p>10. Kila’ Nawagarh. 417,6010. 2,140,757d. Various castes.</p>
+<p>o0 horse, 1,000 foot.</p>
+<p>11. Kahronsa. Fort of burnt brick. 28,4895. 175. 1,315,0514.</p>
+<p>2,628s. Bais. 100 horse, 1,000 foot.</p>
+<p>All the mahals of this Sarkar are either still extant under their old names, or distinctly traceable. The Settlement Officer of this district Mr. H. S. Boys, C. S. has effected a very complete reconstruction of the Sarkar accompanied by a clear map. 1 have filled in the boundaries on my own map from those given by Mr. Boys. One or two points, however, call for notice.</p>
+<p>1. The figures for area and revenue given in the S. R. do not agree with those in Blochmann’s text. Mr. Boys probably worked on Gladwin’s translation which is not always correct. I have given the correct figures above. The mahal of Bahraich included the modern parganah of that name, and Akona (except a small portion north-east of the Rapti) all but 133 villages of Naupéra, all but the trans-Rapti pation of Charda and Bhinga this side of the Rapti.</p>
+<p>2. Bahrah included the rest of Bhinga and 77 villages now in Nipal.</p>
+<p>3. Husimptr now known as Hisamptr is still extant, but it was larger formerly, including a considerable tract to the south-east now in the Gonda district, while on the north it included some estates now in Pakhrpir,</p>
+<p>4. Dankdon now called Dangdoi (for which 5031s in Blochmann’s text is possibly a copyist’s error) comprised the rest of Akona, the rest of Bhinga, and the northern part of Tulsipar. Its boundaries were probably never very clearly defined.</p>
+<p>5. Rajhat is, all but a few villages, now in the Nipal tara.</p>
+<p>6. Sanjhauli, written by Boys Sijauli, contained some villages now in Nipal.</p>
+<p>7. Sultidnpur is an enclave in Bahraich and also included a few villages now belonging to Nipal.</p>
+<p>10. Kila’ Nawdgarh. This comprised the modern parganahs of Tambtr, north and south Kundri in Sitapir and apparently parts of Dhaurahra and Firozdbad in Kher, but its boundaries are not very clear. It seems generally speaking to have occupied the whole Doab between the Kauriala and Chaunkd rivers, except a small portion at the extreme south which belonged to Sailak or Bhitaul.</p>
+<p>11. Kahronséd is a difficult mahal to restore. The local settlement 224 J. Beames—On the Geography of India in the Reign of Akbar. [No. 2, officers who have had the advantage of consulting the Kanungos, the records of the great families, and other local sources of information have been followed in my map, but the exact boundaries for this, as for all parganahs beyond the Ghogra are probably now not determinable.</p>
+<p>The Sarkar appears to have occupied all the western portion of the trans-Ghogra country; its boundaries on the Gorakhpir side are very uncertain. An immense proportion of it was jungle with scattered settlements of Junwar, Raikwar and other Rajput clans here and there. It stretched far up into the Nipal Tarai and much of it was only nominally under Musalmén sway, the revenue derived from the northern mahals was very small, and the hill chieftains appear constantly to have levied even that. There was also, however, a long narrow slip on the right bank of the Chauka which yielded a much better revenue and was much prized as is shewn by the frequency with which it changed hands under royal grants.</p>
+<p>IV. Sarkar Khaira’ba’d.</p>
+<p>22 mahals. 1,987,7006. 6b. 43,644,381d. 171,342s. Castes various.</p>
+<p>1,160 horse, 27,800 foot.</p>
+<p>1. Barwar Anjanah. 79,6700. 70. 4,325,237d. 107,079s. Réjputs and Brahmans. 50 horse, 2,000 foot.</p>
+<p>2. Biswah. Fort of burnt brick. 135,1195. 3,545,643d. 107,916s.</p>
+<p>Béchhil Rajputs. 30 horse, 1000 foot.</p>
+<p>3. Pali. 144.6275. 1,849,270d. 37,945s. Asanin (?P). 30 horse,</p>
+<p>1000 foot.</p>
+<p>4. Bawan. 56,1560. 1,161,235d. 62,488s. ~Asanin (?). 20 horse,</p>
+<p>1000 foot.</p>
+<p>5. Basrah. 60,0630. Castes various. 300 foot.</p>
+<p>6. Bhurwirah. Fort of burnt brick. 89715. 18b. 435,4304.</p>
+<p>Ahanin (?). 50 horse, 2,500 foot.</p>
+<p>7. Bisara. 21,7400. 676,066d. Bachhils, 200 foot.</p>
+<p>Paila. 9810. 145. 48,202d. Ahanin (?) 200 foot.</p>
+<p>9. Chhitidpar. 64,7060. 1,765,641d. 41,094s. Gaur Rajputs. 50 horse, 700 foot.</p>
+<p>10. Khairabad ba Haveli. 2 mahals. Fort of burnt brick.</p>
+<p>159,072b. 6,161,234d. 174,191s. Brahmans, 50 horse, 2000 foot.</p>
+<p>11. Sdndi. Fort of burnt brick. 211,804. 3,055,339d. 195,1006s.</p>
+<p>Sombansis. 20 horse 2000 foot.</p>
+<p>12. Sarah. 28,8320. 2,091,983d. 8,666s. Chanhdns. 60 horse, 500</p>
+<p>4 foot.</p>
+<p>13. Sadrptr. 120,698b. 831,175d. 15,581s. Janwdirs and Béchhils,<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">4</a></sup> 1884.7] J. Beames—Oun the Geography of India in the Reign of Akbar. 225</p>
+<p>14. Gopimau. Fort of burnt brick. 1,07,3680. 5b. 5,620,466d.</p>
+<p>562,037s. Rajputs Kunwar (var. lect. Bisen and</p>
+<p>Kunwar). 100 horse, 3000 foot.</p>
+<p>15. Kheri. Fort of burnt brick. 260,1685. 3,250,522d. 50,522.</p>
+<p>Bisen Rajptts and Janwars. 60 horse, 1,500 foot.</p>
+<p>16. Khairigarh. One of the strongest forts in Hindustdn, and it has six forts of brick plastered with lime at a short distance from it. 43,0520. 7b. 1,829,3274.</p>
+<p>Bais, Bisen, and Bachhil and Kahanah (?). 300 horse, 1,500 foot.</p>
+<p>17. Kharkhila. 15,8155. 165. 473,727d. Asin (?). 20 horse, 500 foot.</p>
+<p>18. Khankatmau. 3,05756.11b.235,656d. Castes various. 400 foot.</p>
+<p>19. Laharpar. 208,2880. 3,029,479d. 209,079s. Brahmans. 50 horse, 1000 foot. '</p>
+<p>20. Machhrahtah. 71,0690. 2,112,176d. 2,430s. Bachhil Rajputs.</p>
+<p>30 horse, 2000 foot.</p>
+<p>21. Nimkhar. Fort of burnt brick. 58,7750. 180. 3,566,055.</p>
+<p>66,055d. Ahirs. 100 horse, 1,500 foot.</p>
+<p>22. Harganw. 66,9520. 200,000d. 26,385s. Brahmans. 20 horse,</p>
+<p>500 foot.</p>
+<p>In this sarkar all the mahals have been identified by the settlement officers of the Hardoi, Sitaptr, and Kher: districts, but nearly all of them call for some explanation.</p>
+<p>1. Barwar Anjanah was a large tract of mostly uninhabited forest country which included the present parganahs of Alamnagar, Pihdni- Padarua in the Hardoi district and Pasgdnw, Muhamdi, Magdaptr, Aurangabad, and Atwa-Piparid in Kheri. It is said that the second name is properly Anjinah ‘unknown ” so-called from the wild nature of the country, but this is doubtful. It was one large estate held by the Sayyids of Barwar. [In tracing the divisions of Akbar through the pages of the Settlement reports and the Gazetteer I have been much impeded by the tact that the writers are all deeply terested in the history of the great proprietary clans and only give geographical notices under those heads, so that one has to hunt up a parganah through a dozen notices. ]</p>
+<p>3. Pali included the present parganahs of Shahabad and Pachhohd and part of Saromannagar and Katiari.</p>
+<p>5. Basrah, was apparently a very small parganah and 1t 1s re-markable that no revenue is assigned to it in the text. It is not to be found on the map nor is it cations in the O. G.</p>
+<p>6. Bhurwarah, a vast and undefined mahal which appears to have included the present parganahs of Bhir, Haidarabad, Aliganj and por- 926 J. Beames— On the Geography of India in the Reign of Akbar. [No. 2, Laps also Palid across the Chauké or so much of it as was inhabited at that time. In the north of the Kheri district we get into the jungles again as in Bahrdich and exact boundaries are not to be expected.</p>
+<p>7. Bisard, there is a small parganah of this name west of parganah Kheri, there is no notice of it in the O. G. unless perhaps it may be alluded to casually in some of the long accounts of Rajpit and other clans of which that work is full, to the exclusion of more precise information.</p>
+<p>8. Paila still extant, it included also Karanpar to the north.</p>
+<p>9. Chhitiapar is the old name of Sitaptr.</p>
+<p>11. Sandi appears to have included so much of Katiari as was not in Pali, but where the line is to be drawn is not known.</p>
+<p>17. Kharkhild, The spelling is that of Blochmann’s text, but it appears it should be Karkhila and not Khar. The modern name is Karaond, and the first syllable is said to be the Sanskrit kare = a hand; there is a legend about a Raja who lost his hands and had them restored by bathing in a sacred tank at this place.</p>
+<p>18. Khankhatmau is now in the Farukhibid district of the N. W. P.</p>
+<p>21. Nimkhdr. There is now no parganah of this name though the ancient and sacred town of Nimkhar or Nimsir is still in existence. This large estate comprised the modern parganahs of Aurangabad, Misrikh, Maholi, Kasta-Abganw, and Sikandarabid forming a long narrow strip running from north to south in the Sitdptr and Kheri districts.</p>
+<p>The remaining parganahs are still extant and probably very nearly their former extent, though there have been here and there a few transfers of villages from one to another.</p>
+<p>In Nos. 3,4, 6, and 17, the ruling clan is given as Asanin or Ahanin with variants Asin and Ahin. TI would read in all these cases Ahbans. In the Persian character yadw] or ¢pai2} is very like La and may easily have been mistaken for it. The Ahbans were a powerful proprietary tribe in western Oudh for many centuries. I am in doubt as to the name &amp;4S in No. 16. It may be for is Khumbi. There are one or two parganahs unaccounted for in the Ain. These are:</p>
+<p>I. Barwan, between Pili and Sdndi. In the Hardoi S. R. p. 95 1t 1s said that Barwan is mentioned in the Ain and the writer gives its area and revenue. I do not know where he got this information as there 1s no mention of Barwan in Blochmann’s text, nor is there any mahal having the area or revenue quoted in the S. R.</p>
+<p>II. Chandra. In the Sitapir S. R. p. 85 it is stated that the old name of this parganah was Haveli. But the Haveli or home connty of this Sarkdr is Khairabad which is separated from Chandra by Nimkhar and Sitaplir. Some changes of villages from one parganah to another 1884.1 J. Beames—On the Geography of India in the Reign of Akbar. 227 have occurred since Akbar’s time, and it is possible that Chandra may have formed part of the Haveli mahal of Khairabad. I have shewn it in the map as uncertain.</p>
+<p>IV. Gundlamau. This parganah is not in the Ain and my authorities give no information on the subject. I presume it was part of the great Nimkhdr estate but have shewn it in the map as uncertain.</p>
+<p>This Sarkar it will be seen includes the whole of western Oudh. In the southern part the mahals are generally clearly traceable and well defined, but in the north the great submontane forest appears to have been only sparsely peopled and to lay down definite boundary lines on the map would not only be impossible, but would convey an erroneous impression by making precise divisions which were not in existence in the time of Akbar. Kheri on its northern side, Khairigarh and Bhurwara have therefore been left unmarked by boundary lines and I am very doubtful about the northern boundary of Killd Nawagarh and Firozabad which adjoin them.</p>
+<p>It only remains to observe that special interest attaches to Laharptr in this Sarkdr from its being the birthplace of the illustrious financier Raja Todar Mal, the author of the great revenue settlement whose features we are now endeavouring to restore.</p>
+<p>V. Sarkar Lakhnau.</p>
+<p>55 mahals. 3,307,4260. 2b. 80,716,160d. 4,572,526s. Castes various.</p>
+<p>2,680 horse, 36 elephants, 83,450 foot.</p>
+<p>1. Abethi. Fort of burnt brick. 117,3816. 3,076,480d. 3,002,17s.</p>
+<p>Ansaris. 300 horse, 20 elephants, 2,000 foot.</p>
+<p>9. Unidm. Has a brick fort. 61,0456. 2,012,372d. 2,537,475s.</p>
+<p>Sayyids. 50 horse, 4,000 foot.</p>
+<p>3 Isauli. Fort of burnt brick on the banks of the river Gadi.</p>
+<p>1,670,093b. 4,208,046d. 240,846s. Bachgoti</p>
+<p>Rajptats. 50 horse, 2,000 foot.</p>
+<p>4. Asewan. 57,726b. 830,625d. 63,421s. Bais and Chandel.</p>
+<p>10 horse, 500 foot.</p>
+<p>5. Asoha. 25,0270. 509,901d. Abanin (?). 400 foot.</p>
+<p>Unchhganw. 33,1220. 417,957d. Bais. 100 horse, 2,000 foot.</p>
+<p>Bilgranw. Fort of burnt brick. 5,124,1130. 356,892d. Sayyids and Bais. 20 horse, 1,000 foot.</p>
+<p>8. Bangarmau. Brick fort. 242,2015. 3,802,122d. 151,481s,</p>
+<p>Gahlot Rajputs. 2,000 foot.</p>
+<p>9. Bijlor. 80,581b. 2,505,047d. 193,961s. Chauhins. 30 horse,</p>
+<p>1,000 foot.</p>
+<p>10. Bari. 70,5900. 1,284,799d. 51,560s. Bais. 30 horse, 1,000 foot. 228 J. Beames— On the Geography of India in the Reign of Akbar. [No. 2, Bahrimau. 19,4096. 3b. 591,406d. Bais. 20 horse, 500 foot. Pingwén. 34,727b. 420,832d. 12,730s. Bais. 500 foot. Bithauli. 8,736b. 8,194s. 340,191d. Rajputs and Jats. 200 foot. Panhan. 8,945b. 267,809d. Bais. 300 foot. Parsandan. 9,1115. 237,537d. Rajputs and Khumbis. 200 foot. Pitan. 5,6210. 214,255d. Brahmans and Khumbis. 400 foot. Tara Shikaur. 9,3570. 123,534d. Brahmans. 300 foot. Jhalotar. 61,7740. 1,123,176d. 21,441s. Chandels. 20 horse,</p>
+<p>2,000 foot. Dewe. Fort of burnt brick. 88,6380. 1,933,837d. 174,207s.</p>
+<p>Rajputs. 30 horse, 2,000 foot. Deorakh. 13,3400. 9b. 689,536d. Bais. 100 horse, 1,500 foot. Dadrah. 10,7966. 73,7374. Rajptts. 50 foot. Rambharpur. Fort of burnt brick. 75,4900. 2,425,775.</p>
+<p>79,2255. Bais and Brahmans. 100 horse,</p>
+<p>2,000 foot. Ramkot. Fort of burnt brick. 9,7900. 267,099d. Rajputs.</p>
+<p>200 foot. Sandilah. Fort of burnt brick. 3,937,2000. 10,623,901d.</p>
+<p>837,245s. Gahlots and Bichils. 100 horse,</p>
+<p>9,000 foot. Saipar. 39,0830. 150. 2,625,3884. 27,736s. Chandel Réjputs.</p>
+<p>40 horse, 1,000 foot. Sarosi. 25,7100. 1,239,767d. 1,567s. Chandel Rdjputs. 20 horse, 1,000 foot. Satanpur. 60,6000. 1,028,800d. 10,192s. Bais and Brahmans.</p>
+<p>50 horse, 2,000 foot. Sihdli. 13,0650. 694,707d. 130,216s. Rajputs. 10 horse, 500 foot. Sidhaur. 35,7946. 1,692,281d. 313,022s. Afghans (?) and</p>
+<p>Ré4jputs. 100 horse, 1,000 foot. Sidhapuar. 9,3716. 40. 505,0184. Bais. 150 horse, 1,500 foot. Sandi. 7,852b. 9b. 392,313d. 13,792s. Rajputs. 1,000 foot. Saron. 95,5760. 210,316d. 2,858s. Rajputs and Khumbis.</p>
+<p>100 foot. Fatihpur. Fort of burnt brick. 19,8300. 3,161,440d. Shekhzddas and Rajputs. 200 horse, 5 elephants,</p>
+<p>2,000 foot. Fatihpar Chaurdsi. 1059525. 909,176d. 6,594s. Rajputs and</p>
+<p>(') Chandels. 10 horse, 500 foot. 1884.] J. Beames—On the Geography of India in the Reign of Akbar. 229</p>
+<p>Garh Ambithi. Fort of burnt brick. 47,3565. 1,800,0004</p>
+<p>Bahmangoti Rajputs. 250 horse, 8 elephants,</p>
+<p>9,500 foot.</p>
+<p>Kursi. Fort of burnt brick. 80,8175. 1,693,844d. 62,919s.</p>
+<p>Rajputs. 60 horse, 3 elephant, 2,000 foot.</p>
+<p>Kakori. Fort of burnt brick. 31,5740. 1,134,432d. 14,430s.</p>
+<p>Bisen Rajputs. 30 horse, 500 foot.</p>
+<p>Kahanjarah. 22,3000. 818,472d. Bais. 100 horse, 2,000 foot.</p>
+<p>Ghatampar. 27,3900. 552,561d. Brahmans. 500 foot.</p>
+<p>Kachh Ando. 22,0660. 430,596d. 4,460s. Chandels. 500 foot.</p>
+<p>Garanda. 4,803. 334,769.</p>
+<p>Kéambhi. 5,9400. 267,089d. Rajputs. 400 foot.</p>
+<p>Lakhnau ba Haveli. 91,7226. 1,746,771d. 241,195s. Shekhzadahs, Brahmans, and Kayaths. 200 horse,</p>
+<p>3,000 foot.</p>
+<p>Lashkar. 16,7940. 167,529. Bais. 4,000 foot.</p>
+<p>Malihdbdd. Fort of burnt brick. 169,2695. 4,479,250d.</p>
+<p>108,545s. Bais. 30 horse, 2,000 foot.</p>
+<p>Malawah., 83,0220. 3,598,713d. 222,038s. Bais. 30 horse,</p>
+<p>2,000 foot.</p>
+<p>Mohdn. Fort of burnt brick. 60,9900. 1,996,673d. 198,484s.</p>
+<p>Bais Rajputs. 30 horse, 2,000 foot.</p>
+<p>Moranw. Brick fort. 68,8470. 1,698,444d. 4,806s. Bais Rajputs. 150 horse, 2,000 foot.</p>
+<p>Madidnw. 49,4225. 1,136,613d. 32,900s. Baswir and Barkala (?). 30 horse, 500 foot.</p>
+<p>Mahonah. 50,8950. 977,860d. 8,805s. Rajputs. 50 horse, 2000 foot.</p>
+<p>Manwi. Fort of burnt brick. 29,5000. 771,372d. 13,767s.</p>
+<p>Musalmans and Rajputs. 2,000 foot..</p>
+<p>Makraid. 17,9595. 576,200d. 5,247s. Bais Rajputs. 1,000 foot.</p>
+<p>Hadhah. Brick fort. 11,7346. 359,748d. 6,026s. Brahmans.</p>
+<p>300 foot.</p>
+<p>Haihar. 13,1090. 329,735d. Bais. 30 horse, 500 foot.</p>
+<p>The greater number of the mahals in this sarkar are still extant and have been identified by Mr. Millett in the Sultanpir S. R. Those portions which lie in the Bara Bank: district present some difficulties owing to the absence of all historical data from the S. R. of that district ; the writer of which says he leaves such matters to the compiler of the Oudh Gazetteer. The O. G., however, merely copies the scanty notes of the S. R., so we are left in the dark. 230 J. Beames— On the Geography of India vn the Reign of Akbar. [No. 2,</p>
+<p>1. Abethi is now spelt Amethi. The original word appears to have been Ambishthi which would give either spelling in its Prakrit form. The parganah is now known as Mohanlilganj, the town retains the old name.</p>
+<p>5. Asohd 1s now combined into one parganah with Parsandan No. 15.</p>
+<p>6. Unchhganw. This mahal with Tara Singhaur (which appears to be the true reading for Bard Shikaur of Blochmann’s text) No. 17 and Sidhiptr No. 30, has since Akbar’s time been made into the one parganah of Daundia Khera.</p>
+<p>7. Bilgranw or -gram is the site of the famous battle in A.D. 1540 where Humayun was defeated by Sher Shah. The mahal included the modern parganah of Bangar. O. G.I. 223.</p>
+<p>9. Bijlor is now written Bijnor. The I, however, is right, as the original word seems to have been Bijliptar.</p>
+<p>11. Bahrimau or Pahrimau was the old name of Pirnagar.</p>
+<p>12. Pingwin or Bangwan I cannot find anywhere. Perhaps the local officers can enlighten me.</p>
+<p>13. Bithauli. Spelt in the O. G. Bhitauli. The town is on the Doab between the Gogra and Chauka but it is difficult to define the boundaries of this mahal and Sailak in Sarkar Avadh (vide supra).</p>
+<p>20. Deorakh. This mahal also I cannot find. °°</p>
+<p>21. Dadrah appears to account for a portion of the blank space in the Bara Banki district not covered (as far as can be seen) by any name in the Ain. This space is now divided betweeen the Nawabganj and Partibganj parganahs both of which, however, are of very recent creation.</p>
+<p>22. Rambhirpur is now called Purw4, the last half of the old name Rambhirpurwd with the Eastern Hindi lengthened nominative.</p>
+<p>23. Ramkot lies all by itself in the middle of Khairabad. This Sarkar has several detached portions besides Ramkot, viz., Garh Amethi and Isauli in S. Avadh, Hardoi in S. Manikpur and perhaps Bithauli in Bahraich.</p>
+<p>24. Sandila appears to have included Balamau. O. G. I. 209.</p>
+<p>25. Saipur is also known as Safiptr.</p>
+<p>26. Saron the old name of Sikandarpur near Unao.</p>
+<p>27. Satanpur the old name of Khiron.</p>
+<p>28. Sihali, still a town in parganah Fattihpur of Bara Banki.</p>
+<p>31. Sandi, now called Sissaindi, this is probably the proper name for which Sandi is a copyist’s error.</p>
+<p>38. Kahanjarah, not traceable.</p>
+<p>41. Garand, probably the same as Gundwa or Gonda. The text AR may be an crror for ANS 1884.1] J. Beames— Ou the Geography of India in the Reign of Akbar. 231</p>
+<p>42. Kumbhi, not traceable.</p>
+<p>44. Lashkar said to be for Nisgarh, which is said to be a well-known village (Sultanpur S. R. s. v.) the position, however, is not stated.</p>
+<p>48. Moranw is now spelt Mauranwén, an E. Hindi dialectic form.</p>
+<p>49. Madianw now Madianwan. This is now included in Mahona.</p>
+<p>94. Haihar is not traceable.</p>
+<p>All the others are still extant. Modern parganahs not in the Ain, and not clearly identifiable are Nawabganj, Partabganj, Surajpur and Mawai Maholard, the last of which, however, probably belonged to Sarkar Avadh.</p>
+<p>This Sarkér, the richest and most cultivated of the whole, occupies the south-west portion of the Subah with certain outlying patches, and includes within its boundaries the enclave of Satrikh.</p>
+<p>The Dastirs, which appear to have been somewhat similar to modern Districts (see Elliot, Races of N. W. P., Vol. II, p. 201) are as follows (Ain, Text, Vol. I, p. 352.)</p>
+<p>Sarkar Avadh. 19 mahals, 2 of which are included in Khairabad.</p>
+<p>These two, however, are not specified. All the mahals of the Sarkar except two form the 1st dastir. Ibrahimabad alone forms the 2nd dastir, and Kishni alone the 3rd.</p>
+<p>Sarkéir Bahraich. Firozabid and Sultanptar lst dastar. Kahronsa, ond dasttr, and all the rest the 3rd.</p>
+<p>Sarkar Khairdbdd. 1st d. Haveli, Bisara, Biswah, Basrah, Chitiapar, Khairigarh, Saduptr, Kher, Karkhila,</p>
+<p>Liharpur, Machhrahtd, and Hargaon.</p>
+<p>ond d. Pali, Barwar-Anjani, Bawan, Sandi,</p>
+<p>Sarah, Gopamau, and Nimlkdr.</p>
+<p>3rd d. Bhurwarah and Paila.</p>
+<p>Sarkar Gorakhptr. Constituted one dastir.</p>
+<p>Sarkar Lakhnau. 2 dasttrs. Uném, Bilgram, Bangarmau, Hardoi,</p>
+<p>Sultdnpir, Fatihpur-Chaurdsi, Kachhand and</p>
+<p>Malawah form one dastir, and all the rest the other.</p>
+<p>I have excluded from this review all those portions of the present province of Oudh which did not lie within the Subah of that name. These will be dealt with under Subah I1ihdbas. They are parts of Rai Bareli, Partabgarli (nearly the whole), Sultinpar and Faizibdd. It will be seen that there are a good number of uncertain points, and my map cannot be accepted as anything but a first attempt. I trust, however, that it will be useful in one way ; it is not until you come to construct a - map, and find vourself forced to account for every inch of the tract included, that you find out the gaps in your information. These 1 have now indicated, and I conclude with again expressing a hope that local officers interested in the history of the province will come forward with information which may clear up all the doubtful points. Baiswdrt Folk Songs collected by BABU JocunprA NATH RAR, Ghdzipur.</p>
+<p>(Contributed by W. Irving, Esq. C. 8.)</p>
+<p>[The following songs are composed in the Baiswdri dialect, with a slight admixture of Western BhojplGri. They were collected by Bab J. N. Rae in the town of Ghazipur. He says that he took them down, exactly as repeated, from the mouths of women of the lower castes, such as Kahdrs, etc. Some songs were obtained from Gathaks or male professional singers, who recited them, and whose words were taken down. The Bharthari song was obtained from the dictation of a Gosain mendicant.—The text has been edited by Mr. G. A. Grierson, C. S., who has added a few motes, distingmished by his initials (G. A. G.). The translations have also been amended in several places, where they re-presented the original either incorrectly or too freely.—1n.]</p>
+<p>IQ |BIET IMA</p>
+<p>HSS HHT ga ule</p>
+<p>HEAT WITT AES «1 IW</p>
+<p>WSs sig faspmrs</p>
+<p>Td # wid Sule uf 9a)</p>
+<p>Tag wea AlfE WA</p>
+<p>WIS A1 &amp;1 Tenfe</p>
+<p>® Baar yaad @° efzar 83</p>
+<p>HE Heaa] JI</p>
+<p>&lt;6q ET JT A SCA BAT</p>
+<p>FEIT TSH &amp; Gre</p>
+<p>WIS HI HT T(E</p>
+<p>Nore. ¥S is more usually Wes, and is possibly incorrect. qf is a dialectic form of 5fe. G. A. G.</p>
+<p>Translation.</p>
+<p>1, O sister-in-law, dress me in a bordered garment.</p>
+<p>My brother did not even utter a word [lit speak with his mouth],</p>
+<p><em>Scan pages 1–18 of the <a href="https://archive.org/details/biostor-281358">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p2-1">
+<p>See his articles on the Geography and History of Bengalin J. A. S. B. Vol. XLII, p. 209 ; Vol. XLIII, p. 280; Vol. XLIV, p. 275 and in Appendix to Hunter’'s Statistical Account of the 24 Parganas District.&#160;<a class="footnote-backref" href="#fnref:p2-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p3-1">
+<p>Translated from the Persian text of the Ain-i-Akbari, Blochmann’s Ed. Vol, 11, p. 435.&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p4-1">
+<p>See Blochmann’s Translation of the Ain, p. 268. t S. R. stands for Settlement Report, O. G. for Oudh Gazetteer.&#160;<a class="footnote-backref" href="#fnref:p4-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>horse, 500 foot.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-bwb-c0-bxm-611-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

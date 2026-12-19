@@ -1,0 +1,638 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2641335-text/lecture-v.html">
+<link rel="prev" href="lecture-iv.html">
+<link rel="next" href="lecture-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. LECTURE V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-lecture-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The History and Literature of Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-theories-in-india-before-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. RELIGIOUS THEORIES IN INDIA BEFORE BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO LECTURE II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-lecture-v">Chapter 5: LECTURE V<a class="headerlink" href="#chapter-5-lecture-v" title="Permanent link">&para;</a></h1>
+<h2 id="51-lecture-v">5.1 LECTURE V<a class="headerlink" href="#51-lecture-v" title="Permanent link">&para;</a></h2>
+<p>Tue Secret or Bupoxuism</p>
+<p>Part I1.—The Wheel of Life and Arahatship We can now, 1 think, venture on an explanation of the Wheel of Life with which we opened the last lecture. You will recollect that I read you a list of the successive links in the circumference of that wheel, an ancient picture of which has been discovered in Ajanta. It was the discovery of the chain of causation depicted on this wheel, which, in the Vinaya account of the attainment of Buddhahood, is said to be one result of the Buddha's extraordinary insight. And the chain of causation itself is a kind of summary of the way in which the real facts of existence presented themselves to the Buddha's mind. We had yesterday a description of the Noble Eightfold Path, and of the Ten Fetters which the Buddhist has to break. But why should he go along the path? Why should he break the fetters? What is the prison-house in which he is chained up? What is the goal to which he hopes the path will carry him?</p>
+<p>The answers to these questions must occupy us today. The salvation the Buddhist secks cannot be accurately described cither as a salvation from hell, or as a salvation from sin. The Indian belief in transmigration made the belief in a hell (and for the matter of that, in a heaven, in the Christian sense) impossible. All the beings in all the heavens and hells would necessarily die (as we should say), fall from that state (as the Indians would say), when the causal efficacy of the Karma which put them there had been exhausted. The terrible thing was not a re-birth in hell so much as the far more staggering and terrifying’ conception that there was no escape from the round of transmigration at all. A being in a state of misery, or in a state of happiness, might be perfectly sure that that state would sooner or Jater come to an end; but it would come to an end only by the commencement of another state, of another birth. And that birth would be inevitably attended by all the results inherent in the limitations of individuality. And the struggle necessary to keep the individuality alive would bring with it fresh cares and troubles, old age and death, grief, lamentations, wailings, and despair. ‘This is the evil to be avoided.</p>
+<p>Arahatship is no doubt an end in itself. It is a state of bliss unspeakable. But it is also an escape from the whirlpool of re-births, and it is as a salvation fromr that, that it is put forward as the goal to be sought for, the aim to be realised. And the wheel of life is an attempt to describe the real causes which keep men bound in the whirlpool of re-births.</p>
+<p>This belief in the whirlpool of re-births was part of the dominant creed at the time when the Buddha worked out his system. The theologies had their theory of escape from it—a theory only made workable by the introduction of a deus ex machina, The Buddha was bound to give his answer too. It is # kind of necessary argumentum ad hominem. But though the doctrine of Arahatship can be considered on its merits, apart from the theory of transmigration, yet the Wheel of Life also is none the less a part, and an important part, of his system. 3</p>
+<p>Aviyja—ignorance—is the first link in the chain of causation. It is the picture of Avijja which stands hardby the first spoke in the wheel of life. ‘The symbol in the Ajanta fresco is a blind camel led by a driver. In the Tibetan picture it is simply a blind man feeling his way with a stick. And in the reproduction of a Japanese illustration of the wheel, published last year by Bastian of Berlin, the figure is a demon. In any case, what is meant is, that it is Ignorance which is the cause of Individuality. ‘To attempt to explain what lies behind this enigmatic expression would occupy the rest of my time, nor even then perhaps would the mystery be satisfactorily cleared up. The course of reasoning is analogous to that by which a modern European philosopher secks to find the explanation of life in the “unconscious will to live"; and you may understand Avijja, for our present purpose, as a productive unconscious ignorance.</p>
+<p>The second link is the Sanxtaras, or conformations (literally, Confections). In the Dialogues they are divided into three—thought, word, and deed.* But in the Abhidhamma and in the later books, they are divided into fifty-two divisions of thought, word, and deed, and mean practically all those immaterial qualities and capabilities which go to make up the individual. They are represented in the Ajanta fresco, by a potter working at his wheel, surrounded by pots; in the later Tibetan — by p~ wheel and the pots without the potter; and in the still later Japanese picture, by the potter's wheel alone, om , y</p>
+<p>It is curious that, as is pointed out by Waddell, this is precisely the Egyptian symbol of the Creator. It represents no doubt the shaping of the crude and formless mental aggregates by the Karma, and an old Sanskrit poem sheds light upon it when it says:</p>
+<p>“Our mind is-but a lump of clay</p>
+<p>Which Fate, grim potter, holds</p>
+<p>On sorrow's wheel that rolls alway,</p>
+<p>And, as he pleases, moulds,”</p>
+<p>The third is Viwnana, or Consciousness, represented in the fresco and the apanese picture by an ape; in the Tibetan counterpart, by an ape climbing a tree, The</p>
+<p>‘See my wife's article in the Journal R.A. S., 1894, p, 325. Tibetan lamas explain this as showing the rudimentary being becoming anthropoid, but still an unreasoning, automaton. I am very doubtful of the validity of this explanation; but there can, I think, be no question that the stage typified is the first rise of consciousness.</p>
+<p>The fourth link is Nama-rura, or Name and, Form, nted on the fresco by two figures, the meaning of which I cannot make out. In the Tibetan picture, it is a boat crossing a stream; and in the Japanese, the same with a man in the boat, The idea is no doubt that of a man crossing the occan of life, He has now acquired a name and outward form, and has started om an earthly career as a man, endowed with self-consciousness and all the capacities of a sentient individual.*</p>
+<p>The fifth is the Sat-avatana, the six “provinces” or “territories,” i.¢., of the senses to wit, our five senses and the mind (or mano), regarded as izself an organ of sense.” These are represented in the fresco as the mask of a face, with eyes, nose, ears, and mouth, and with blank eyetockets in the forchead to represent the inner sense or mind. This face is, as it were, ‘““The Empty House of the Senses,” and is represented in the Tibetan picture by a house with six windows; and in the Japanese, by the figure of a man.</p>
+<p>The sixth link is Paasso, or Contact, which, in the fresco, is unfortunately missing, but is represented in the Tibetan picture by a man seated with an arrow cntering the eye. The idea, no doubt, is, that for a sense-perception to be complete you must have the objectimpression from without, as well as the sense-organ to receive the impression.</p>
+<p>The seventh link in the chain is Venana, or Sensa-</p>
+<p>2 That the word “name” should imply mind is due to the pre-Buddhistic use of the word, the result of the superstition that a man's name was a part cf iis personality. dion, ¢ffaced in the fresco, but represented in both the Tibetan and Japanese pictures by lovers embracing.</p>
+<p>Then we have Tanna, or Thirst, also effaced in the fresco, but represented in the two pictures by a man drinking. That craving should follow from sensation, ard sensation from contact, is perfectly simple; and has been well illustrated by Sir Edwin Arnold's lines in The Light of Asia: “Trishna, that thirst which makes the living drink</p>
+<p>Deeper and deeper and deeper of the false salt waves,</p>
+<p>Whereon they float,—pleasures, ambition, wealth,</p>
+<p>Praise, fame.or domination, conquest, love,</p>
+<p>Rich meats and robes and fair abodes and pride</p>
+<p>OF ancient lines, and lust of days, and strife</p>
+<p>To live, and sins that flow from strife, some sweet,</p>
+<p>Some bitter. Thus Life's thirst quenches itself</p>
+<p>With draughts which double thirst."</p>
+<p>The ninth link is Uravana—literally, Grasping — represented in the Tibetan picture by a man picking flowers. It typifies the attachment to worldly things which the human being ignorantly grasps at, supposing they will quench this craving thirst which has arisen from sensation.</p>
+<p>Now the tenth link is Buava, literally, “Becoming,” the tendency to be. This idea, the symbol for which is effaced in the fresco and indistinct in the Japanese, is represented in the Tibetan picture by a pregnant woman; and the eleventh link—Jan, Birth,—is represented by the birth of a child. The idea, no doubt, is that it is the grasping disposition which leads to re-birth. So Plato in his simile of re-birth’ (in the Phaedo) represents the soul, which should rise to heaven, as dragged down into reexistence by the steed Epithumia, that is, craving or appetite; and he explains this by «saying:<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">1</a></sup> “Through craving after the corporeal, which never leaves them, they are imprisoned finally in another body,” etc. He then goes on to give examples, and winds up with the absolutely Indian saying, that “He who is a philosopher, or lover of learning, and is entirely pure at departing, is alone permitted to attain to the divine nature.” As I have quoted the whole passage, together with its context, in my Hibbert Lectures, pp. 95—98, I will only remind you here of this curious coincidence between Eastern and Western thought.</p>
+<p>The twelfth and last link in the chain of causation is simply the inevitable result of the eleventh—the old age, decay, and death, with the accompanying grief, which follow upon each new birth,</p>
+<p>The whole picture of this wheel or chain of causation seems to me to be an attempt at expressing what happens in every human life. I do not think that each. separate link is necessarily intended+ to follow the pre-ceding one in time. It is not intended, e.g., that link. No. 3 is necessarily posterior in time to link No. 2. There is a dependence of each one of these links upon the other, but the dependence is not always of the same kind, either of time or of cause and effect. This has been well pointed out by H. C. Warren in a very suggestive article in the Journal of the American Oriental Society for 1893. But the interpretation of the wheel is not yet, to my mind, entirely satisfactory, The text only lies at present before us in the extremely curt phraseology of the passage I have read; and no commentary upon it is as yet accessible. And even when we have the help of further passages in the Pali, the whole subject will have to be studied by someone more intimately acquainted with the history of philosophic conceptions than I can claim to be. My wife has pointed out. in the Journal of the Roya! Asiatic Society for 1894 (p. &#36;88), that, in the Orphic theogony, we come across the notion of rebirth considered as a weary unending circle of birth, a wheel of fate huklos lex geneseos, ho tes moiras trochos). From this vel the wal longs to escape, and entreats the gods, especially Dionysos, for release from the wheel. Again, in the verses inscribed on one of the three golden tunereal tablets dug up near the site of Sybaris, it is said, “And thus 1 escape from the cycle, the smisery-laden,</p>
+<p>Pindar, Empedokles, and Plato, as is well known, all entertained the notion of repeated re-birth in this world, which, according to the later writers, often induded in its phases incarnation as an animal or even as a vegetable. It is possible that all three derived. this notion from Pythagoras, and throughout there runs the Orphic (and also the Buddhist) idea of each rebirth being a stage in a course of moral evolution and effort after purification. Empedokles, however, sees not a wheel, but rather a wilsome road or roads of life. Garbe, in his book which 1 quoted in the first lecture, the just published Sankhya Philosophie, repeats his opinion exin the Monist of January, '1894, that the Greeks did actually borrow, in other respects, from the Indian philosophers. And von Schroeder, in his treatise Pythavas und die Inder, seems to me to have quite clearly made out his case in favour of a borrowing by Pytha- A It is at least certain that the students of ancient philosophy will do well to study more carefully than hitherto the Indian parallels; and I hope I shall therefore be excused for having turned aside, in this connection, to notice a few of the most interesti</p>
+<p>What is at least certain is that the Buddhist, like the Vedantist, the Sankhya, and the Greek views just referred to (as well as in the Celtic parallels quoted in my Hibbert Lecturers, pp. 76. 77), looked upon salvation, not as an escape from sin or hell, but from this unending, hopeless wheel of life, on which the ordinary man was being relentlessly whirled round. All the Indian philosophies unite in supposing ignorance to be the origin of the whole evil, the great enemy to be conqwered. But they differ in their view as to what the destruction of this ignorance will bring about. According to the Vedantist, an insight into the pregnant fact that the soul of man is identical with the great soul, the First Cause of all, will lead to a union between God and the “soul,” which has only been temporarily interrupted or obscured by the conditions of individuality. &#36;0 Plato, as we have seen, says that it is only the philosopher, entirely pure at departing, who is permitted to attain to the divine nature.</p>
+<p>Buddhism has gone a step beyond this. It holds also that that destruction of ignorance is the way of escape from the wheel of life, but the escape is not</p>
+<p>, and, of course, in the Buddhist system, could not be reached. in a union with God to be attained only in an afterlife. The victory to be gained by the des truction of ignorance is, in Gotama’s view, a vi which can be gained and enjoyed in this life, and in this life only. ‘This is what is meant by the Buddhist ideal of Arahatship—the life of a man made perfect by insight, the life of a man who has travelled along the “Noble eightfold path” and broken ali the ‘‘Fetters,” and carried out in its entirety, the Buddhist system of self-culture and self-control, The Christian analogue to this state of mind (which, in English books on Buddhism, is usually called Nirvana), is the advent of the Kingdom of Heaven within a man, the “peace that understanding.”</p>
+<p>As I have reminded you in the last lecture the meaning of the phrase Nirvana, is literally the ‘‘going out”; and it is used, in its primary sense, of the going out of the flame of a lamp. In its secondary ethical sense it signifies (not, of course, the going out of a “soul,” nor the going out of life), but the going out of the threefold fire of lust, ill-will, and delusion or dulness or stupidity. But it involves the going out also of that “‘Upadana” or grasping, which would lead to the formation, in another birth, of a new individual. This point is dealt with at greater length in my manual, Buddhism, pp. 110—115, where (already in 1877) this view of the real meaning of Nirvana, since confirmed by the publication of the texts, was first put who were concerned above all things in esca ing from the whirlpool of re-births. “‘Arahatship will save you: you can save yourselves by Arahatship.”</p>
+<p>We find a precisely similar state of things when, in the Tevijja Sutta,* the two young Brahmins come to him and ask him to shew them the way to a union with God, with Brahma, “Very well,” says the reformer, ‘1 will shew you.” And he gives a long exposition of Arahatship. ‘That is the way.” ~</p>
+<p>In both cases the exposition of Arahatship is clear enough. ‘The obscurities begin with the reasoning which endeavours to adapt so untheological a position lo a solution of difficulties really based on the current theologies. It is all very well to complain how much easier it would have been simply to deny the facts (the facts of the whirlpool of re-births, and the union with God) rather than to attempt to reconcile them with the new doctrine of Arahatship. But that course of action could have led to only one result. Buddhism would have died in its birth. In any case Gotama adopted the opportunist position, and seems to have thought the reconciliation both clear and complete. And though it is, in my opinion, neither the one nor the other in our present state of knowledge, it is surely wiser to suspend our judgment as to the logical adequacy of the reasonings put forth till the publication of the other half of the texts shall have put us in possession of all the matetials on which a judgment should really be formed.</p>
+<p>‘Translated in my Dialogues of the Buddha, 1. 298-320. J ' ‘</p>
+<p>What we have at present ascertained is that, in both cases, Arahatship is the Buddhist solution of the puzzle put. Now as to what constitutes Arahatship we had, in the last lecture, descriptive lists, and discussions of their details. It will be advisable, on this central and most important point of Buddhism, to quote more fully the actual words of the carly Buddhist writers.</p>
+<p>The Buddhist poems reach their highest level of beauty when they attempt to describe the glory of this state of victory over the world, and over birth and death, of an inward peace that can never be shaken, of a joy that can never be ruffled. Thus, when Kassapa, a distinguished Brahmin teacher, had left all to join the new leader, and. the people were astonished at it, be is asked, in the presence of the multitude, to explain the nature of the change that has come over him:</p>
+<p>What hast thou seen, O thou of Uruvela,</p>
+<p>That thou, for penances so far renowned,</p>
+<p>Forsakest thus thy sacrificial fire?</p>
+<p>I ask thee, Kassapa, the meaning of this thing.</p>
+<p>How comes it that thine altar lies deserted?</p>
+<p>What is it, in the world of men or gods,</p>
+<p>That thy heart longs for? Tell me that, Kassapa!” And the convert answers:</p>
+<p>“That state of peace I saw, wherein the roots</p>
+<p>Of ever fresh re-birth are all destroyed, and greed</p>
+<p>And hatred and delusion all have ceased,</p>
+<p>That state from lust for future life set free,</p>
+<p>That changeth not, can ne'er be led to change.</p>
+<p>My mind saw that! What care I for those rites?*</p>
+<p>The following two poems are taken from the Sutta Nipata, from the same collection that contained the</p>
+<p>® Maha Vagga i., 22, 4. ballad, already quoted above, about the first meeting of Gotama and King Bimbisara.</p>
+<p>Dikuniya Sutta 1. Hot steams my food. My cows are milked.</p>
+<p>—So said the herdsman Dhaniyathe banks of the Mahi</p>
+<p>With equals and with friends I dwell.</p>
+<p>Right well is my trim cottage thatched,</p>
+<p>And on my hearth the fire burns bright. So let the rain pour down now, if it likes, to-night! ‘2. Cool is my mind. No fallow land lies there*</p>
+<p>—So said the Exalted One—</p>
+<p>For one night only, as I wander on,</p>
+<p>1 dwell upon the banks of the Mahi.</p>
+<p>My lodging’s open to the sky. The fires</p>
+<p>Are out (for in my heart the flames</p>
+<p>Of Lust, Ill-will, and Dulness burn no more). So let the rain pour down now, if it likes, to-night! g. There are no gadflies here. My kine</p>
+<p>—So said the herdsman Dhaniya—</p>
+<p>Are roaming thro’ the meadows rich with grass;</p>
+<p>Well can they bear the fickle rain god's. blows. ‘So let the rain pour down now, if it likes, to-night! 4. My basket raft was woven well together</p>
+<p>—So said the Exalted One—</p>
+<p>Crossed over now, I've reached the farther bank</p>
+<p>And overcome the floods (the Lust of Sense</p>
+<p>The Lust of Life, Delusion, Ignorance). So let the rain pour down now, if it likes, to-night! 5. Obedient is my wife, no wanton she,</p>
+<p>—So said the herdsman Dhaniya—</p>
+<p>Long has she dwelt with me, my well beloved,</p>
+<p>* On the five fallow lands of the mind see Majjhima Nikaya, i., 107.</p>
+<p>1 hear no evil thing in her against me. So let the rain pour down now, if it likes, to-night! 45. Obedient is my heart, wholly set free,</p>
+<p>—So said the Exalted One—</p>
+<p>Long has it been watched over, well subdued,</p>
+<p>No evil thing is found within my breast. So let the rain pour down now, if it likes, to-night! 7. On my own earnings do I live at ease,</p>
+<p>—So said the herdsman Dhaniya—</p>
+<p>My boys are all about me, strong in health,</p>
+<p>I hear no evil thing in them against me. So let the rain pour down now, if it likes, to-night! 8. No man can call me servant, and I wander</p>
+<p>—So said the Exalted One—</p>
+<p>At will, o'er all the earth, on what I find.</p>
+<p>I feel no need of wages, or of gain. So let the rain pour down now, if it likes, to-night! ‘9, I've barren cows and sucking calves,</p>
+<p>—So said the herdsman Dhaniya—</p>
+<p>And cows in calf, and heifers sleek,</p>
+<p>And a strong bull, lord o'er the cows. So let the rain pour down now, if it likes, to-night! 10. No barren cows have I, nor sucking calves,</p>
+<p>—So said the Exalted One—</p>
+<p>No cows in calf, nor heifers sleek,</p>
+<p>Nor a strong bull, lord o’er the cows. So let the rain pour down now, if it likes, to-night! 1). The stakes are driven in, nothing can shake them,</p>
+<p>—So said the herdsman Dhaniya-—</p>
+<p>The ropes of Munja grass are new and strong,</p>
+<p>No calves could break them loose, and stray. ‘So let the rain pour down now, if it likes, to-night! 12. I've broken all the bonds loose, like a bull,</p>
+<p>Or like the lordly elephant, calm in his strength,</p>
+<p>Contemning the weak strands of jungle rope.</p>
+<p>I ne'er again shall enter the dark womb. So jet the rain pour down now, if it likes, to-night!, 13, Then lo! a thundercloud, filling the hollows,</p>
+<p>And the high ground, that moment poured rain,</p>
+<p>And Dbaniya the herdsman, as he heard</p>
+<p>The god's rain rushing, yielded him, and said; 14. O, great the gain that has accrued to us,</p>
+<p>In that we met the Exalted One to-day!</p>
+<p>In thee of the seeing eye we put our trust.</p>
+<p>Be thou, O mighty Sage, a teacher to us.</p>
+<p>My wife and I will be obedient;</p>
+<p>Under the Happy One we both will lead</p>
+<p>A holy life, and pass beyond old age and death,.</p>
+<p>And put an end, for aye, to every pain! 15. The man with sons takes pride in sons,</p>
+<p>—So said Mara, the Evil One—</p>
+<p>The man with kine takes joy in kine.</p>
+<p>Lusts, evil, and Karma bring delights to menj.</p>
+<p>He, who has none of these, has no delights. 16. He, who has sons, has sorrow in his sons,</p>
+<p>—So said the Exalted One— ~</p>
+<p>He, who has kine, has trouble with his kine.</p>
+<p>Lusts, evil, and Karma are the source of care;:</p>
+<p>He, who has none of these, is not careworn.</p>
+<p>Dhaniya Sutta is ended.</p>
+<p>Utthana Stutta 1. Rise! sit up! what is the use of sleeping?</p>
+<p>How can sleep wait upon the sick at heart?</p>
+<p>Upor sick men pierced with the dart of care,</p>
+<p>In whose sad heart the dart is rankling still?’ “2, Rouse yourselves then, sit up! and steadfastly</p>
+<p>Train yourselves, learn, for the sweet sake of peace!</p>
+<p>Let not the King of Death, knowing you indolent</p>
+<p>Befool you, fallen into his deadly power! &#36;. That dinging bond in which both gods and men,</p>
+<p>Craving with wants, stand caught,—-O, conquer that!</p>
+<p>Let not the moment pass! For those who let</p>
+<p>The moment pass them, mourn in states of woe?* 4, Carelessness is dust and dirt, and carelessness</p>
+<p>On carelessness heaped up, defiles the mind.</p>
+<p>By earnestness and wisdom let the wise</p>
+<p>Draw out the dart that rankles in his heart.’</p>
+<p>Utthana Sutta is ended.</p>
+<p>Here is a passage descriptive of the bliss of the Nirvana of Arahatship:</p>
+<p>“Let us live happily then, free from hatred among the hating! Among men who hate let us dwell free from ill-will!</p>
+<p>“Let us live happily then, free from ailments among the ailing! Among men sick at heart let us ‘dwell free from repining!</p>
+<p>“Let us live happily then, free from care among the «areworn! Among men devoured by eagerness let us be free from excitement!</p>
+<p>* See Jataka, i., 369.</p>
+<p>* The two last lines of this verse recur at Thera Gatha, 404, and at Theri Gatha, 5.</p>
+<p>* This verse is attributed to the son of the Malunkya woman in the Thera Gatha, 404.</p>
+<p>“Let us live happily then, we who have no hindrances! We shall be like the bright gods who feed upon ha . ye</p>
+<p>In a later prose description of the kind of feelings that lead a man to seck after Nirvana, we find the words —it is King Milinda who is speaking to Nagasena the Buddhist—</p>
+<p>“Venerable Nagasena, your people say: ‘Nirvana is not past, nor future, nor present, nor produced, nor not produced, nor produceable.’ In that case, Nagasena, does the man who, having ordered his life aright, realise Nirvana, realise something already produced, or does he himself produce it first, and then realise it?"</p>
+<p>“Neither the one, O King, nor the other. And, nevertheless, O King, that essence of Nirvana which he, so ordering his life aright, realises—that exists.”</p>
+<p>‘Do not, venerable Nagasena, clear up this puzzle by making it dark! Make it open and plain as you elucidate it. With a will, strenuous in endeavour, pour out upon it all that has been taught you. It is a point on which this people is bewildered, plunged in perplexity, lost in doubt. Dissipate this guilty uncertainty; it pieroes like a dart.”</p>
+<p>“That principle of Nirvana, O King, so peaceful, 80 blissful, so delicate, exists. And it is that which he who orders his life t, ing the idea of thin according to the teachings or the Conquerors, waln by his wisdom—even a pupil, by his knowledge, makes himself, according to the instruction of his teacher, master of an art,</p>
+<p>“And if you ask: ‘How is Nirvana to be known?’ it is by freedom from distress and danger, by confidence, by peace, by calm, by bliss, by happiness, by delicacy, by purity, by freshness. . ..</p>
+<p>“And if again you should ask: ‘How does he who</p>
+<p>1° Dhamma Pada, verses 197-200. orders his life aright realise that Nirvana?’ I should reply: ‘He, O King, who orders his life aright grasps the truth as to the development of all things, and when he is doing so he perceives therein birth, he old age, he perceives disease, he perceives death. But he perceives not therein, whether in the beginning or the middle or the end, anything worthy of being laid hold of as lasting satisfaction . . . And discontent arises in his mind when he thus finds nothing fit to be relied on as lasting satisfaction, and a fever takes possession of his body, and without a refuge of protection, hopeless, he becomes weary of repeated lives. .. . And in the mind arises: ‘All on fire is this endless becoming, burning and of all these conditions, the getting rid of all these defects (of lusts, of evil, and of Karma), the end of cravings, the absence of passion, peace, Nirvana!’</p>
+<p>“And therewith docs his mind leap forward into that state in which there is no becoming, and then has he found peace, then does he exult and rejoice at the thought: ‘A refuge have I gained at last!’ Just, O King, as a man who, venturing into a strange land, has lost his way, on becoming aware of a path, free from jungle. that will lead him home, bounds forward along it, contented in mind, exulting and rejoicing at the thought: ‘I have found the way at lastt’—Just so in him who thus perceives the insecurity of transitory births there arises the thought: ‘All on fire is this endless becoming, burning and blazing! Full of pain is it and despair! If only one could reach a state in which there were no becoming, there would there be calm, that would be sweet—the cessation of all these conditions, the get ting rid of all these defects, the end of craving, the absence of passion, peace, Nirvana!’ And therewith does his mind leap forward into that state in which there is no becoming, and then has he found peace, then does he exult and rejoice at the thought: ‘A refuge have I found at Jast!" And he strives with might and main along that path, searches it out, accustoms himself thoroughly to it; w that end does he make firm his self-n, to that end does he hold fast in effort, to that end does he remain steadfast in love toward all beings in all the worlds; and still to chat does he direct his mind again and again, until, gone far beyond the transitory, he gains the Real, the highest fruit of Arahatship. when he has gained that, O King, the man who has ottered his life aright has realised, seen face to face, Nirvanal"™*</p>
+<p>Then after this discussion as to the time at which, and the manner by which, Nirvana can be obtained, the author goes on to discuss where Nirvana is stored up. The answer is that there is no such place, and the discussion then goes on:</p>
+<p>“Venerable Nagasena, let it be granted that there is no place where Nirvana is stored up. But is there any place on which a man may stand and, by ordering his life aright. realise Nirvana?” * “Yes, O King, there is such a place.”</p>
+<p>“Which, then, Nagasena, is that place?”</p>
+<p>“Virtue, O King, is the place, For if grounded in virtue, and careful in attention—whether in the land of the Scythians or the Greeks, whether in China or in Tartary, whether in Alexandria or Nikumba, whether in Benares or in Kosala, whether in Kashmir or in Gandhara, whether on a mountain top or in the highest heavens—wheresoever he may be, the man who orders his life aright will attain Nirvana.”</p>
+<p>* Questions of King Milinda, vol. it., pp. 195-201,</p>
+<p>12 Questions of King Milinda, pp. 202-204.</p>
+<p>We have several descriptions in the older books of ahe man who has. actually attained this Nirvana of Arabatship. But there are none of them, so far as I know, that purport to contain the whole description. Perhaps we may find this in the Visuddhi Magga, or Path of Purity, now being edited and translated by Henry, C. Warren. We have a more complete characterisation of the ideal Buddhist Recluse (which comes to much the same thing) in a work later than the Canon:</p>
+<p>“Just, O King, as a lotus flower of glorious, pure, and high descent and origin is glossy, soft, desinable, sweet-smelling, longed for, loved, and praised, untarfished by the water or the mud, graced with tiny petals and filaments and pericarps, the resort of many bets, a child of the clear, cold stream, just so is that disciple of the Noble Ones endowed with the thirty Graces. And what are the thirty?</p>
+<p>“1. His heart is full of affectionate, soft, and tender love.</p>
+<p>“2, Evil is killed, destroyed, cast out from within him.</p>
+<p>“8 and 4. Pride and self-righteousness are put an end to and cast down,</p>
+<p>“5, Stable and strong and established and undeviating is his self-confidence.</p>
+<p>“6, He enters into the enjoyment of the heart's refreshment, the highly praised and desirable peace and Dliss of the ecstasies of contemplation fully felt.</p>
+<p>“7, He exhales the most excellent and unequalled sweet savour of righteousness of life.</p>
+<p>“8. Near is he and dear to gods and men alike.</p>
+<p>“9, Exalted by the best of beings, the Arahat Noble Ones themselves.</p>
+<p>“10. Gods and men delight to honour him.</p>
+<p>“V1. The enlightened, wise, and learned approve. ¢steem, and appreciate him.</p>
+<p>“12. Untarnished is he by the love either of this world or the next.</p>
+<p>“13. He sees the danger in the smallest, most inificant offence.</p>
+<p>14. Rich is he in the best of wealth—the wealth that is the fruit of the Path, the wealth of those who are seeking the highest of the Attainments.;</p>
+<p>“15. He is in receipt, in full measure, of the four requisites of a recluse (food, lodging, clothing, and medicine).</p>
+<p>"16. He lives without a home, addicted to that best austerity that is dependent on meditation.</p>
+<p>“17. He has unravelled the whole net of evil. He has broken and burst through, doubled up and utterly destroyed, the possibility of rebirth in any of the five future states,</p>
+<p>"18, He has broken and burst through the five obstacles to the highest life in this world (lust, malice, sloth, pride, and doubt).</p>
+<p>“19. He is unalterable in character.</p>
+<p>“20. He is excellent in conduct.</p>
+<p>“21. He transgresses none of the rules as to the four requisites of a recluse.</p>
+<p>“22. He has passed beyond all perplexity.</p>
+<p>‘28. His mind is set upon complete emancipation.</p>
+<p>“24. He has seen the truth.</p>
+<p>"25. The sure and steadfast place of refuge from all fear has he gained.</p>
+<p>“96. The seven evil inclinations (to Iust, and malice, and heresy, and doubt, and pride, and desire for future life, and ignorance) are rooted out in him.</p>
+<p>“27. He has reached the end of the Great Evils (lust, future life, delusion, and ignorance),</p>
+<p>28, 29. He abounds in peace, and the bliss of the ecstasies of contemplation.</p>
+<p>“&#36;0. He is endowed with all the virtues a recluse should have.</p>
+<p>“These, O King, are the thirty Graces he is adorned withal.""?*</p>
+<p>I might go on quoting such passages, but they would weary you, and I must find time to mention the thirty-seven constituent elements of Arahatship.</p>
+<p>The word itself means “‘the-state-of-one-who-isworthy,” or ‘‘noble,” and this state of mind is divided in the oldest books, into these thirty-seven constituent parts. They are called the Medicines Discovered by the Great Physician.**. “OF all the medicines found in all the world, Many in number, various in their powers, Not one equals this medicine of the Truth, Drink that, O brethren. Drink, and drinking,—live! “For having drunk that medicine of the Truth, Ye shall have passed beyond old age, and death And—evil, lusts, and Karma rooted out— Thoughtful and seeing, ye shall be at rest!"</p>
+<p>Or, to put it in another way: Just before Gotama died, he is said’* to have convened a special meeting of the Order, and to have said:</p>
+<p>“When then, O Brethren, are the dispositions which, when I had perceived, I made known to you; which, when you have mastered, it behoves you to practise, meditate upon, and spread abroad, in order that pure religion may last long and be perpetuated, in order that it may continue to be for the good and happiness of the great multitude, out of pity for the world, to the good and the gain and the weal of gods * and men? They are these:</p>
+<p>13 Questions of King Milinda, ii., pp. 271-273.<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">2</a></sup><sup id="fnref:p138-2"><a class="footnote-ref" href="#fn:p138-2">3</a></sup></p>
+<p>The Four Earnest Meditations.</p>
+<p>The Fourfold Great Struggle against Error.</p>
+<p>The Four Roads to Saintship.</p>
+<p>The Five Moral Powers.</p>
+<p>The Five Organs of Spiriwal Sense.</p>
+<p>The Seven Kinds of Wisdom, and</p>
+<p>The Noble Eightfold Path.</p>
+<p>“Behold, now, O Brethren, I exhort you, saying:</p>
+<p>“All component things must grow old. Work out “your salvation with diligence. The final passing away of the Tathagata will take place before long. At the end of three months from this time the Tathagata will die. “My age is now full ripe; my life draws to its close. I leave you, I depart, relying on myself alone. Be earnest then, O brethren, active, full of thought; Be steadfast in resolve! Keep watch over your own hearts. Who wearies not, but holds fast to this truth and law, Shall cross this sea of life, shall make an end of griefI”""*</p>
+<p>Now 1 very deeply regret that, being obliged to put the whole of the higher Buddhism into two lectures, I am precluded from dealing at any length with any of the cabove thirty-seven details. I am painfully aware how uninteresting such bare lists are apt to be, when the full ‘meaning implied by the pregnant terms enumerated is not completely brought out and illustrated by examples drawn from similar systems in the West. But I have endeavoured, so far as in me lies, to bring out, in what I have already said, the essential points of the deeper view of life which lies behind all Buddhism; and I can only venture to trouble you now with a few general ° remarks on this system of ethical discipline.</p>
+<p>And first I would observe that the whole system is<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">4</a></sup> based on intellectual activity. It is mo doubt often related in the Buddhist books, and must often have, happened, that an eloquent address on the impermanence of all things, on the delusions of self, on the vanity of carthly things (wealth, power, and renown),. will have led to the conversion of some hearer whose personal experienge had prepared him for the recep tion of the sath} But though, in that way, a hearer may, in the eloquent words of the passage I have read you from the Milinda, have leaped forward along the way and arrived by a sudden flash of insight at some, even advanced, stage of the Noble Path; still it was required of him to keep up a constant intellectual activity in order to hold fast what he had attained, and reach out to further things beyond.</p>
+<p>Secondly, at is throughout regarded that wrong, belief, the nursing of delusions, the dulness which cannot open its eyes to the deep realities of life, are in themselves ethically wrong; that to believe a lie is an obstacle to any advance along the path, and that the Arahat has ‘to be constantly steadfast and earnest in keeping his views whole and sound.</p>
+<p>Thirdly, that it is the greatest mistake to suppose that the suppression of desire is a part of the higher Buddhism. it is really just the contrary. Evil desires are, no doubt, to be sup d. It is true that some of the desires which in ern Western life are held to be natural, and worthy of satisfaction, such as the desire for a wife and family, for wealth and power and titles, are, in Arahatship, regarded as obstacles to the attainment of the goal, But to the Buddhist layman the satisfaction of these desires is freely permitted and even regulated by precept; and it is at least an open question whether we could not match every expression as to the suppression of such desires with equivalents from the teachings of Western prophets. Even with regard to the sexual relations Gotama finds himself in agreement with many earnest Christian writers. It is at all events certain, that the ideal is not one of mere quietism, but of intellectual activity and of exalted desire, not only entertained, but reached and enjoyed. ‘Entering the Order did not mean,” as my wife has said in the article already quoted, ‘‘mere mortification of feeling or deadening of energies. It was a diversion of both into new channels. The Arahats are as exalted and virtually as hedonistic in their aspirations as any Christian saint, Of them too, Matthew Arnold could have said:</p>
+<p>“Ye like angels appear</p>
+<p>Radiant with ardour divine,</p>
+<p>Beacons of hope ye appear,</p>
+<p>Languor is not in your heart,</p>
+<p>Weakness is not in your work,</p>
+<p>Weariness not on your brow.”</p>
+<p>‘The fourth point is the joyousness of the Arahat, springing more especially from the emancipation of heart to which he has attained, and on which so much stress is laid. ‘Thus, in the Mahaparinibbana Sutta (a few pages after Gotama, on the eve of his decease, has insisted on his disciples being a lamp unto themselves), the Blessed One says: * “It is through not understanding and grasping four conditions, O Brethren, that we have had to run so long, to wander so long, in this weary path of transmigration—both you and I. And what are these four? When noble conduct is realised and known, and noble meditation and noble wisdom, and noble freedom, is realised and known, then is the craving for becoming rooted out, that which leads to renewed life is destroyed, and there is no more birth. Righteousness, earnest thought, wisdom and freedom sublime, ‘These are the truths realised by Gotama far-renowned. Knowing them, he the knower, proclaimed the wuth to the brethren; The Master with eye divine, the quencher of grief must die”**</p>
+<p>The emancipation of heart is one of the “'Seven Jewels” of the Blessed One, and describing it, the author of the Mii:nda says:**</p>
+<p>“There is one diadem that is the chief of all, and that is this diadem of Emancipation of heart! “All the people thac dwell in a house look up To their Lord when he wears his crown of The wide world of the gods and of men looks up To the wearer of Freedom's diadem!"”</p>
+<p>It was the ‘‘gentle liberty” of a higher, wider law by which to regulate and concentrate their lives, that all those who had realised the doctrine of impermanence were to strive after, The emancipation was no doubt an emancipation from delusions; the freedom did not extend to license to revert to the errors which they had renounced, or to embrace, in intellectual anarchism, any analoguous errors in their ethical development. But within those limits, which must have been clear to you from the earlier part of this lecture, there was perfect freedom from dogma, perfect liberty of thought.</p>
+<p>But I am not concerned to defend the accuracy, or the completeness, or the adequacy of the solution put forward by Gotama of the problem of practical ethics. It is true that in my humble opinion no historian can be an adequate historian without sympathy, and indeed I confess I should not have devoted my life to the study of Buddhism, had I not felt the intrinsic worth of much that Gotama laid down. And it is at least interesting to remember that Gotama was the only man of our own</p>
+<p>* Book of the Great Decease, iv., 2.<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">5</a></sup> race, the only Aryan, who can rank as the founder of a great religion, Not only so, but the whole intellectual and religious development of which Buddhism is the final outcome was distinctively Aryan, and Buddhism is the one essentially Aryan faith.</p>
+<p>But we do not need to go back 2,500 years to seck for truth. We have to fight out the problem of ethics for ourselves and for our own times. The point I stand. here to submit to your consideration, is that the study of ethics, and especially the study of ethical theory in the West, has hitherto resulted in a deplorable failure through irreconcilable logomachies and the barrenness, of speculation cut off from actual fact. The only tue method of ethical inquiry is surely the historical method. As the President of Cornell University in his. “Ethical Import of Darwinism" has so ably put it:</p>
+<p>‘How is ethics as a science possible? If it is ever to rise above the analytic procedure of logic, it can only be by becoming one of the historical sciences, Given the earilest morality of which we have any written record, to trace from it, through progressive the morality of to-day—that is the Bayne and only problem, which can fall within the scope of a truly scientific ethic. The discovery of these historical’ sequences constitutes the peculiarity of the science, which, like every other, presupposes observation, analysis, and classification.”</p>
+<p>Surely this is the sound gospel, and I cannot be: wrong in maintaining that the study of Buddhism should be considered a necessary part of any ethical course, and should not be dismissed in a page or two, but receive its due proportion in the historical perspective of ethical evolution. I venture to appeal, therefore, in conclusion, to the friends of higher education: in America, to recognise the importance of finding = in their curriculum for the proper treatment of this most interesting and suggestive study. es</p>
+<p><em>Scan pages 119–143 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_History_and_Literature_of_Buddhism/nid=2641335">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p123-1">
+<p>Light of Asia, p, 165.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>Milinda, ii., 218.&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-2">
+<p>Jn the Maha Parinibhana Sutia, translated in my Buddhist Suttas, p. 60.&#160;<a class="footnote-backref" href="#fnref:p138-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>Book of the Great Decease, iii., 65, translated in my Buddhist Suttas, pp. 62, 63.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>Milinda ii,, p. 224.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. LECTURE IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV
+</div>
+</div>
+</a>
+<a href="lecture-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. LECTURE VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. LECTURE VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,533 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-ernet-dli-2015-232988-text/notes-by-professor-leumann.html">
+<link rel="prev" href="story-of-kanakaratha.html">
+<link rel="next" href="index-of-names.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES BY PROFESSOR LEUMANN. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-by-professor-leumann_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES BY PROFESSOR LEUMANN.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Kathākośa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kathakoca.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE KATHÁKOCA;
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kathakoca-or.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE KATHÁKOÇA; / OR,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-the-two-hermits-that-requartdown-a-deluge-on-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. STORY OF THE TWO HERMITS THAT REQUARTDOWN A DELUGE ON THE CITY OF KUNILL BUNUNCHUP JUNKLING +-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-acoradatta-and-his-son-cripati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. STORY OF ACORADATTA AND HIS SON CRIPATI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-the-brahman-vasudeva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. STORY OF THE BRAHMAN VASUDEVA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-prince-yacobhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. STORY OF PRINCE YACOBHADRA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-prince-sanatrumira.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. STORY OF PRINCE SANATRUMIRA.*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-amaradatta-and-mitrananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STORY OF AMARADATTA AND MITRANANDA,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-the-wise-minister-jnanagarbha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STORY OF THE WISE MINISTER JNANAGARBHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="previous-history-of-kulavalaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PREVIOUS HISTORY OF KÚLAVÁLAKA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-kanakaratha.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STORY OF KANAKARATHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES BY PROFESSOR LEUMANN.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-by-professor-leumann.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES BY PROFESSOR LEUMANN.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-by-professor-leumann_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES BY PROFESSOR LEUMANN.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-by-professor-leumann_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES BY PROFESSOR LEUMANN.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-by-professor-leumann">NOTES BY PROFESSOR LEUMANN.<a class="headerlink" href="#notes-by-professor-leumann" title="Permanent link">&para;</a></h1>
+<h2 id="notes-by-professor-leumann_1">NOTES BY PROFESSOR LEUMANN.<a class="headerlink" href="#notes-by-professor-leumann_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 259–269 of the <a href="https://archive.org/details/in.ernet.dli.2015.232988">original scan</a>.</em></p>
+<p><sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">1</a></sup><sup id="fnref:p259-2"><a class="footnote-ref" href="#fn:p259-2">2</a></sup></p>
+<p>234 he can only offer flowers to the Yak-ha for enabling him to obtain the</p>
+<p>But even this he wished not to do, as his creed is not to ane merit. worship anyone except the Jina. So the request of the Yaksha is only a trial to see whether Dhanada is really faithful to the Jina or not. And this is the general character of the Yakshas in the Jain legends, viz., to try the eved, and then to<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">3</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">4</a></sup> give an exact reference where to find the 'twenty-sixth story'</p>
+<p>The last phrase, ' Here follows the story of Açokadatta,' is certainly in its place here, as other stories are introduced in a similar way."</p>
+<p>Also Bendall's MS. has got it. P. 7, H. 10, ff. The same story, without the tales inserted in it,is found in the comments on 'Avaçyaka-mry.,' vin., 162, 13 The man here, instead of trying suicide, simply becomes a Jaina monk, and, on reaching Northern Mathurá, makes his friend do the P 17, I. 17. Before 'went' insert 'obtained the universal know ledge [kevalajnåna] and." P. 18*. The story which, by Jacobi, has been drawn' from Devendra's commentary on "Uttarádhyayana-sutra,' iv., occurs also m the commentary on 'Avaçyaka-niryukti,' xvii. 45 (... 'Uttarádhy - mrvukti.' verse 318), P 18, Il. 32-34. The original seems to have a cloka line (or an Arva line?):</p>
+<p>Bhadre'san raja tara guganwenkto, mammukhat idum radati. emendation. [C inserts trian before radate. For iday, my text has cum_{mu} = C, H, T.] P. 20 *. The passage is: bhartur antyaradhanam kurayamana We should expect bluiturum, She made her husband fulfil his final reconciliation with all." P. 21 *.</p>
+<p>The arghicen suns are mentioned, e.g., in 'Aupapäuka Sutra,' § 56, p. 61, f. P. 21 J. Bendall's MS, reads tyaktam for naktam, which is equally wrong. P. 23 F.</p>
+<p>The four kinds of knowledge, i.r., the five without the highest of them, which is the localajuana. P. 26, H. 21-23. This passage should be printed as a verse. It is a cloka in the Sanskrit text.</p>
+<p>The last Pada is the same as in the verse translated on P. 28 *. p. 5, ll. 16-18. P. 29. It seems that the author has here made free use of somerecollections from the story of Udáyana blacobi. "AnsgewahlteFishlungen," p. 29). This story of Udáyana is also among the Avagyaka tales (on 'Avagy.niry.,' vili, 52). Jacobi has borrowed it?from Devendra's commentary on 'Uttaradhy.' vili, 48. P. 2017. The word na before methal-pramona dhakkdh is certainly</p>
+<p>Bendall's MS, has it. It is there fore a had reading, which a mistake. already belonged to the common source of our MSS., like the one mentioned in p. 16*. P. 30, I. 10. "An eight days' course of self-mortification." This ronders Ashtuhnika tapah, which should be translated by 'the Ashtuhnthe penance.' Ashfahutke is a religious festival of the Jains, described in the Berlin MS. or. fol. 1693. See also Régendra Mitra's 'Notices,' vol. ix., p. 8, f. P. 30, 1, 80.</p>
+<p>"The eight-day ceremony." This again renders Ashtáhniká tapah P. 81*.</p>
+<p>The story is taken' from Devendra's commentary on<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">5</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">6</a></sup> chi llamhara pratimá, 'solitary stay8 i.e., spart from fellow-monks, is often mentioned; it belongs. however, not to the regular twelve monks' standards, as may be seen from the list of them in Samavayánga xir. P. 36 1. Read 'of the eighth meal.' If the day were meant, we should have ashtami, not ashtama (sc., bhakta). P. 36, ll. 6-8. The enumeration of diseases is a cloke in the Sanskrit t: xt. P 36 §.</p>
+<p>Annaruchi (or bhaktacchanda) is 'morbid appetite.' P. 38 +.</p>
+<p>Bendall's MS. has the right reading humára-bhuktuk madattá. P 42 ‡.</p>
+<p>The sign ought to stand before the phrase, not after it, for the explanatory note stands unmediately after the two gáthás. P. 45 *.</p>
+<p>Read ' diagrams ' instead of ' amulets.'</p>
+<p>See also the story in the comments on 'Viceshávaçyaka P. 50 *. bháshya,' 1. 862, P. 59 * †. Also elsewhere the masculine gender is used with female hevalins, or Tirthakaras (like Malli, see p. 214, ll. 4 and 6). P. 64 and p. 69 Bendall's MS. has Svetänviká both times.</p>
+<p>If this is contirmed by the other MSS., it should be restored as a wrong variatuon for the older Svetaviká, or Svetabiká, often occurring in Jamlegends (Scyaviyá is Prákrit). [C has Svetámbiká.—C. H. T.] P. 64 *. The passage is an Áryá, which may be restored from the different MSS.:</p>
+<p>Cangam angam suddhá buddhí aralakkhayái akkháim</p>
+<p>Savvuttamam paduttam jininda-divaya-payána-phalam. 'l'his seems to be about the wording which may be derived from Bendall's MS., but it is liable to correction. At any rate, several words in the t: inslation seem to be superfluous. C has:</p>
+<p>Cange ampan suddhi buddhi avalakkhadim akkhdim</p>
+<p>Surruttamum pahuttam jinanda dirayi payana phalam. It is clear that a gloss is inserted in A, but I cannot compare it, as it is in Calcutta. - C. H. T.]P. 70, ll. 22, f. The first query is wanting in Bendall's MS. (perhaps also in others). The whole address of the king should be given. It will become clear, I think, that on p. 78* nothing is wanting. Bendalls MS. has: Kena karmaná vasúphala-pramukhúni panca 2 vastuni pratidirasam dhopanikayam sampadyante ! tani prushtani bhambva atmaná upabhunjámi, anyasya kasyápı na dadámı etat sarvam mamagre samdiça scamin. (Professor Leumann marks as wrong the second syllable in vasuphalans and the first syllable in prashtani l proceed to copy out C: Rajá prastávam prápya prishto Jinah. svámin kena punyena maya cvamvidham rajyam praptam anyachcha kena karmänd vasuphala pramukhani panca 2 vastuni pratidivasam dhoyanıkayam sampadyamte? tanı bhamtva atmana na upabhunjami anyasya kasyapı na dadami etat sarvam mamagre samdaga</p>
+<p>I find the omitted prashtani in my text, I therefore conclude atamin. that it is in A.-C. H. T.] P. 71, l. 18. Read 'also' instead of 'but.' The Sanskrit hasDroyaka'pi. Only Dhanapati and Dhanecvara were cheats. P. 74, l. 17. Also Bendall's MS. has here 'Kamala' (instead of<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">7</a></sup> 1.70 t. Direct ag., also __Le_Lill &amp; M5. Agains c in non n_stakeof all the four MSS. The line ought to have been printed as a versi P. 76, J. 32. After 'who,' insert 'lived in Cankhapura and.' The Sunskrit text has Gunkhopurarosone." The maiden is here through out called 'Mairá,' while her name was 'Maillá' in the former story (p. 71, l. 30). P. 77. Omit the last phrase in the bottom line, and read at the top of p. 78 as follows ; 'Also these two (friends) had come (with then wives to listen to the lord on his arrival10 on the garden of Gajapina). The Jina showed them to King Kuracandra, (saying) that all five. P. 78 *. By the preceding correction everything is in order. That curious dependence of the king on his four fellow-creatures is explained by their collective offering made to a hermit in a former life, I.p. 78, f. The introduction to the story of Dhanya is found in an Ayacyaka tale. P. 85, Il. 17-20. This is a cloka in the Sanskrit text. It ought to be printed accordingly. P. 116, H. 18 and 21. Read Chandrayaga. This form is clearly indicated at the second passage, Chandrayned samtpe. It is certainly not good Sanskert, but common in works drawn from Frakrit sources See also the Praluitie form ' Sujasa' (p. 169, l. 32). P. 118, H. 15, 17, 19, 26, 34. Read Gaugadatta and Gaugasena throughout.</p>
+<p>"You ' is quite right, as Gangasená, is simply the former P. 116 †. existence of Rishidatta, and therefore the same person. P. 117 *. Read for the lord of the leana" (Kalpa). The leana (Kalpa) is the second Kalpa. Other Kalpas are named in other parts of the 'Kathakoga' P. 117, L. 14. Rond Bhadrayaca for Scas. Pp. 117-128. The story of Metarya is borrowed from the Avacyaka tales; it is found in the comments on Avagyaka niry., vili, 182, 2. Sanskrik version will also be found in Morntunga's "Mahápurusha charita,' iv. (Waber's Catalogue, ii., p. 1020, l. 82), and elsewhere. P. 122 1. Correct this according to the note on p. 36 *. P. 123 *.</p>
+<p>Bendall's MS, has pricara, like the MS, R. P. 128 †.</p>
+<p>Add : It should be printed as a verse, for it is an Arya m the original. P. 182 †.</p>
+<p>Bondall's MS. has: Manjúshá-dváráni maiyasáriláni. P. 185 |.</p>
+<p>Bendall's MS. has: Ekakinyau avam bibhyatah atas trayd tvaritam iti kathayilva gate rikshasah. The other MSS. will probably help to restore the correct reading. [C has againtaryam after tvaritam, so has my text. Both have bilingatah.-C. H. T.]P. 140, ll 4, f. Read: 'A man ought to go to whichever place, or to carry out whatever design; excelling then by merits, he will obtain 10ys like . . . Compare the similar Gatha on p. 189, Il. 83-86. This is the exact rendering. At any rate, the first line seems to have</p>
+<p>Varcatu jattha vi tattha vi jam va tam vi karetu varaniyam. [O has: Faccau jattha vi tattha vi jam wi tam wi karevin varastyam</p>
+<p>Punnahio ya parai suhaim Puranga rao rea.]</p>
+<p>where the set of the set of the set of the set<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">8</a></sup> I. 140 *. Road ' tried' (Kasiyjamána=Sanskrit kashyamána). P. 142, 1. 9.</p>
+<p>Read 'have become happy' (saphalt-juta) instead of ' gave her her desire.' P. 142 *. Read 'Sagara.' This is also the reading of Bendall's MS., and it ought to have been adopted in the text. P. 142, l. 18. Read 'Raviteja.' This is the form appropriate to a text of this kind. See also 'Bhadrayaça' above (on p. 117, l. 14).
+P. 143*. The taning of the elephant is intentionally omitted, because i<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">9</a></sup> See also Jacobi's remarks in the 'Zeitsehr, der D. Morg. Ges, vol. xxxiv., pp. 183-188.P. 179*. This incident (with Saudharma and Camara) particularly rests on the above Bhagavati passage.P. 191, I. 22. Here Bendall's MS. closes (supertru-dona-vishaye Kanakarathu kathanakam, iti griKathakogah samparyah gubham blengh). What follows is certainly an Appendix, made to supply the shortened passage on p. 7 ]. All MSS, have the necessary reference, andthe story pts in well there, as it illustratives the second hashaya (see<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">10</a></sup> Also Sthulabhadra's story is printed both ways by Jacobi in his edition of the Paricishtaparvan. And so is Cánakya's. A Prákritversion of the tale about Kálikácárya (in prose and verse) is printedand translated by Jacobi in the 'Zeitschrift der Deutschen Morg. Ges.' vol xxxiv., pp. 247-318. Two metrical versions in Prákrit are published with a glossary in the same journal (vol. xxxvii., pp. 498-520) by Leamann.<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">11</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">12</a></sup> P. 205 |. The reading of the edition is entirely different, and at the same time unmetrical. P. 207, I. 84 ('At'), up to p. 208, I. 9 ('caravan'), viz., the whole passage treating of the bandits, is left out in the edition. P. 208*. The edition has abritarthasya maityur bhayaya nalam, for the unlucky, death is not enough to cause fear. [C has akritarthanya mrityunayam.]</p>
+<p>Bead, 'by a wrong conception.' This is the sense of P. 209*. ubhanga-juana. The Rakshasa is indeed mistaken. Mamani has changed the word, as he did not understand it; he prints vibhulia balena jnutra. P. 209, I. 24 ('In the'), up to I. B3 ('that'). This fanciful incident is discarded by Nilamani. P. 210, I. 12 (' One '), up to p. 212, I. 22 (' Tápasapura '), and p. 212, I 28 ('saying'), up to p. 213, I. 11 ('caravan'). Both passages are omitted by Mlamani on account of their Jam tendencies. To connect the following phrase he inserts atrantare kenarit before mirthavahena P. 213, Il. 14, f. The little phrase 'and . . . relations' is of course omitted by Nilamani in accordance with the proceeding omissions.P. 213, I. 20, to p. 214, I. 11. All omitted by Nilaman as not being of interest for anyone but a Jain. P. 214, I. 14 ("Then"), up to I. 22 ("time"). This incident is again omitted by Nilamani. P. 214, II, 24, 26, 29, and pp. 216-218. Read Chandraysca throughout for Chandrayacas; cf. Nilamani's note on p. 72 of his edition, and the note above on p. 116, fl. 18, 21. P. 214, I. 34 ("One day"), up to p. 215, I. 37. Omitted in the edition. The whole incident is most interesting, not for its contents, but for its origin; for it is clearly made up of the two little stories related in the commentaries on 'Avaçyaka Niryukti,' iz., 130, 4 and 5. Most of the later Jaina tales, which seem to be original, are cartainly of the same making, though generally this cannot be so strictly proved as m same moving, choose generation in the second state of discorring the present case.P. 216, H. 37, f. Instead of 'did you show this want of discorringent?'the edition has clat to kalocitam ' [The translation should be, ' is very silly, one is inclined to think that Nilamani had access to some better MSS., not so overloaded with ridiculous episodes. Of course it may as well be that his taste has led him to discard the present passage. P. 217, l. 27, to p. 218, l. 5 (up to 'faith '). Wanting in the editionP. 218, H. 14-16. This most silly exaggeration is also in the print So, probably, also the other passage on which we passed our verdict (viz., p. 217, ll. 2-7; ll. 11-20) belonged to the original version. All this, however, shows that the story of Nala and Davadanti differs m style a great deal from the rest of the work ; and this is such or proof for its being a separate production, which has come in from some undependent source not generally explored by Jain collectors. Also the simile (p. 218, ll. 17, f.), 'as Yunnuna embraces (langa,' and similarpassages, betray an entirely different origin Also the dodkaha on p. 222 points to the same fact, as the other tales have all Gáthás instead. P. 219, I. 26. Read Nishadha for Nishada. P. 222. The dodhaka is turned into Sanskrit by Nilamani, and accordingly he calls the words (though they are entirely unmetrical) a gita Apparently he disliked the Prakrit, and even more the vernaculars; that is certainly the reason why he has selected just two tales, of Lalitanga and of Nala, which do not contain any gathas.P 223, ll 4, f. ‘That destroys the families of fish.’ This seems to render some word like matsyakulántaka. Nilamani has a curious<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">13</a></sup></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p259-1">
+<p>[Skt.] BY PROFESSOR [Skt.] The following notes have been sent me by Professor Leumann, whose familiarity with Jain literature is well known. They form a most useful addition to my translation, and will, I think, greatly increase its</p>
+<p>Professor Leumann wishes me to express his thanks to Provalue. fessor Bondall for the loan of his MS. of the "Kathákoca." He adds 'I have used it before for making extracts, which now form [Skt.] 94 ('f. 'Zeitschuft der Deutschen Morgenlandischen Gesellschaft, vol. xlvii., p. 310).' [My additions to Professor Leumann's notes. which consist principally of extracts from the MS. which I call C, are enclosed in square brackets.] P. 1*. This is the traditional introduction to Jain tales, both Crothinhara and Digambara.</p>
+<p>Bendall's MS. seems to have nijaramanahkaya-uva-</p>
+<p>P. 2. R. S. f. nani-krilla-pushpa-cata(h)sarihad, which seems to mean: he took' a pushpa-catuhsarika, i.e., a fourfold flower-garland, which had been plucked by the woman attending his own garden2 as an offering for obtaining a particular boon from the deity. Catuhsarika is a word like trinaraha-- threefold necklace, or string; in Praknt, tisara (see 'Ampuputika Glossary,' p. 123c). Updyana, if the reading be right, isan offering to deities for obtaining a son, or some other wish. The reference given in the note is, at any rate, out of place, because the gardener's wife can have only flowers. [C reads here : Nojárámamillikayá-upáyani-kritah pushpacatusarikah.-O. H. P.]</p>
+<p>P. 2, II. 12, f. This passage is to be changed, according to the preceding one. Here the reading pushpa-cutuksara-pujá leaves no doubt, and confirms the above translation. The Yaksha means, apparentily, to say : 'Give me a pushpacatuhsara, that I may be able to present it to the Jina for obtaining the merit from such offering." Accordingly, Dhanada answers: 'I cannot give such flowers' to anyone except the Jina.' This is certainly the meaning, and thereforethe passage in print (p. 2, 1. 15, f.) should be changed; at least,Bendall's MS. has not here the word punya, 'the benefit of.' And so, also, the Yaksha's words would read in English: 'Dhanada, give me the benefit obtainable by worshipping the Jina with a pushpa-catulatura.' Dhanada can certainly not transfer his merit (punya);&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-2">
+<p>This is not expressed in the above reading, but must be supplied, apparently. [Prolessor Leumann's footnoles are numbered consecutively.]* Nijdreimaniskayd is apparently meant. But, as the MS. C has the same reading, it is better to translate : out of a garland of his own garden he made a pushpa-catulaarika (for presenting it) as an updyana (to the daity).</p>
+<p>Kusumasya . . . dánam ; there is no ‘punya ’ here. reward it. P. J. H. 4-7. These lines should be put in small type, as the original is a verse in the Aryá metre. P. S. I. 17. 'drops of rain.' Bendali's MS. has lavai vijula gapapost The second word is the same as rijulaya (ridyal-lata), and the first must be the third singular of a verb, which, however, is not known elsewhere. Or should Sanskrit lapeti or provati be meant?P. 3, ll. 25-28. Also here the original is in metre: in Bendall's MS, it is a defective cloke, which possibly can be restored with the help of the other [Skt.] Abo bhayyam ! (abo) . . . ! abo me punya saygamak Also me karma-samogri-kajare karma lagharaye. In the last line of the cloka there must be a misrcading, but the sense is clear: 'Oh, how light are my actions in the midst of the huge totality of actions l'viz.: 'I am no longer suffering from the weight of actions causing numerous re-births.' The first seems to point to katake for katare. [C reports who bhiggam, which completes the first line; it also 10ads kalure .- C. H. T. P. S 1. On the other hand, Buddhist texts use frequently the expression devo varshati (cf., e.g., the 'Sumagadhavadana,' [Skt.] 43, 44) P. 64. Nothing is wanting event "she apprecial," which must be supplied before yat. The translation of p. 6, I. I. f. would find be"Queen, what is that ?" (She answered tj. Because I saw this kdyalike, [therefore] I remembered my former life." P. B. H. 13, ff. The following story is taken from the Avagyaka tales. It is found in the different commentances on "Avaquakamyukti," x. 35, 4. The opening verse is (according to the comments) spoken by the two hermits maned Barada and Ukkarada in the following way Karada said : Varisa derab Kunada Dasa dirasayi panca ya Ukkarada said Karala said : Mutthi-mettahim dhurahim Ukkarada said Jaka rattin taha diran. The same distribution is made in the 'Kathákoca.' Accordingly, the opening line of the verse should read as follows: "Rain, cloud, on Kunala" 'for full fifteen days." According to the 'Avacyaka' commentaries, the tale is based on some historical event which took place thirteen years before Mahavin reached the kevalajuana. P. 7 +. It would be as well to insert the omitted passage,4 and to&#160;<a class="footnote-backref" href="#fnref:p259-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>For gagage in the sky. [Here C has:</p>
+<p>Oajjonti ghana nachchanti sihiyana taraine rijjula gayane</p>
+<p>Kulu gikant ya kalusam rahanti narasanti niridhard. -('. H. T.)&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>So against what was said on p. 8 ;.6 First comes a Cárdúlavikrúlita stanzs, which deservos notice. Then Bendall's MS, has tatha hi : dhammo maranu krinto, which is a wrong pratika same, The two intercalated stories both describe how somebody tried to kill his younger brother for a treasure common to both. A similar incident is found at the beginning of a Daçavaikálika tale ('Zeitschrift der D. Morg. Gesellschaft, 'xlvi., 608).
+P. 11 *. Literelly, 'I am a cheat,' or some sumilar expressionBindall's MS. has alway variansital. [So my [Skt.] - C. H. T.]P. 13 *. This often-quoted cloke is = 'U p 24). Pp. 13-18. The story of Prince Yacobhadra is drawn from the commentaries on 'Avaçyaka-niry.,' xvii. 15-17. The last of the three verses (vvii. 17) is quoted in the sequel (p. 17, ll. 5-10). In p. 16* raditan (in Prakrit rangam) is, indeed, the correct reading (though amditam is given by Bondall's MS.) P. 14, 11. 12-16. This passage, which is very faulty in Bendalle MS., seems to be a verse-at any rate, it is coined after some very olda wings found both in Jain and Buddhist literature, and terminating with the refinin : Jayam sarayato bhayam. See Weber's 'Samyak-tvakammidi '('Sitzungsberichte der Berliner Akad.,' 1889, p. 756, note), and Oldenburg s' Jútakas' (Journal Royal As. Soc. 1898, p. 349, f)The 'Kathakoga' passage should be given for the sake of comparison[11 runs thus in (': Bajni radali: he råjan, ampite vishum utpannam surgad andhakaram chands amasah angaravreshih yato rakshas tuto khayaw Jahud nanih utthitah yadi sunctro narah unmargum yati tatdrishtivihalasya ko doshuh 1-0. II. T.] P. 15*. tiltartha lucrally denotes one who has sung (i.e., learnt),not only the salra (i.e., the text), but also the artha (i.e., the commentary) ; it is, therefore, a term for a monk fully versed in the necessary texts. of some Arya drawn apparently from some Niryukti or Bhashya. Then a new tale is referred to Vinitayám nagaryám cri Rishabhadeva-priya 2 Sumangali-Sunanda. Now follows a gathat (' Avaçyaka-niry.,' u., 124), numbered 3 ; finally a prose phrase. [The twenty-sixth story is that of 'Bahubali,' beginning on] p. 192. proceed to copy out the omitted passage as it stands in C Mánam Báhubalir Maríchir achayat eri Sthúlabhadrah prabhuh Sadhuh Simhaquhasthituu (sic) matimadah ori SiddhasenapkarihChapakyah kala Konikah kehitipati Duryodhano Ravanah Surily Soyarachandra dyabhimatar chakri chaturtho'pi cha 1. Vintuyam nagaryam (ri Rishabha Tatha hi dhammo maena kunto ° 1. dern-priya 2 Sumanyati Sumandi. desi Sumanyalde Bharaho Bambhi yu mikunayam jelyam. Dert ya Sunandae Bahubali Sumdari cheva 3. ert Rishabhudere watam upanne eri Bharateçvarasya rayye datte ashtanavats Vanchana putranam nihhajya ritiye datte sramt kevalajadaam arapa. reshays Acokadatto-kuthinakan kathyate.-- C. H. T.]&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>Uttarádhyayana,' xviii. 87.</p>
+<p>Bendall's MS. has: Tasyah seasany ea Sandhyayam P. 34 †. parininge. If the form scassing is found in the other [Skt.] it is worthnoting. [It is found in C and in my text. - C. H. T.]P. 86, I. 1. 'A perfectly-instructed monk.' This well represents gildrtha (p. 15*). P. 86*. The passage in Hoernle's book treats of the eleven standards of a layman, for which the best reference would be Sama-váyánga Xi. Here, however, a monk's standard is mentioned. The&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>I point out this reference, as by its help the reader-may find an easy Sanskrit version of the same tale in the Indian edition of the 'Uttara dhyayana.'&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>'Roaming' is incorrect. Read also 'Cankhapura' for 'Cankapura' on p. 71, 1. 29.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>Samarasarane. as it happened, Chundraprabhá . .... P 143, l. 15. For 'Éven so; say no more. My, 'read : 'Indeed.Al.' Naparam means 'but.' The conversation between the Vidyábut.' dhari and the groom is intended to point out that Ratnacikha, the hero, cannot be simply fetched by a groom Therefore the meaning of the first query of the Vidyádhari is: 'Has he stolen the elephant " There&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>rrony and anger at the same time in this query.P. 143, ll. 22, 29, 32, and p. 144, l. 6. Read 'Vasuteja' for'Vasutejas,' and compare the note on p. 142, l. 18. See also the name'Sujasa' (p. 145, l. 24), which is enti Pp. 146, f. The introduction to the story about Amritadatta and Pp. 146, f. The introduction of the second second second second second second second second second second second second second second second second second second second second second second second second second se namile noktam : mitra tato 'yam deçalı . . . [So, too, C.]P. 158*. See note on p. 28 †.</p>
+<p>Kashiya is more exactly 'passion' There are four P. 160 *. kashiyas : Krodha, anger; mana, conceit; maya, decout, lobha, desire. Pp. 160-168. The story of Lalitanga is found among the Avaçyaka tains. See also Hemacandra's ' Paricishtaparvan,' iii. 214-275. P. 161, il. 8-11. This is no verse.P. 161 1. Bandall's MS. has nekshate, which is also wrong. P. 171 *. It is quite natural that with the herdsman's wife alsoSágarapota's wife became fond of the boy. In Bendall's MS. thesyllable ra is wanting. (It has: Striyor ati vallable babhiva.)Pp. 175, fl. The story of K tradition ; it is found in the 'Comments on Uttaradhy.,' i. 2. Jacobi published Devendra's version in the 'Zeitschrift der Deutschen MorgenI. Gesellsch.,' vol. xxxiv., p. 291, in the note. The story occurs like-wise in the 'Commentaries on Avacyaka-niry.,' chap. ix., 65. 6. The 'Kathákoça' has taken in much matter besides, which occurs also in canonical books. The introduction (pp. 175, f.) is found in an Avaçyaka tale : what follows (pp. 176-180) is found in the Bhagavati, as well as elsewhere (for instance, in the 'Comments on Ávaoyaka-niryukti,'xvn. 11). The whole is most interesting, as it is based entirely oninstorical facts. The Bhagavatí passage comprises, after a short introduction of an entirely different topic, the whole of vii. 9. It is no regular narrative, but a doginatic disquisition on the base of those historical premises. P. 177 +. The same episode is told in the 'Nirayávalıyá-sutta,'edited by Warren, in the 'Transactions of the Academy in Amsterdam, 1879. This text (which forms the eighth upinga of the Jains) contains besides many other incidents out of the lives of Grenika and Konika. note on p 160 *). The first kashaya (kopa) is illustrated on p. 6, 1, 18, to p. 7, 1. 9. The third kashount (maya), 'clienting' (vancana), 18 illustrated on p. 7, 1. 10. to p. 11, 1. 34. The fourth kashaya (lobha), avarice,' is illustrated on p. 12, 1–1, to p. 19, I. 31. From this itbecomes clear that, after p. 7, 1, 9, a story illustrating mana ('pride ) is absolutely wanted. It may be that the author purposely put in its place the introductory verses only, and added the tale at the end, as it was perhaps not to hand in time. P. 191 +. Karyam here means a Cardúlavikrídita stanza. This meaning is common in modern anthologies and in tale-collections which contain verses in different metres. The stanza should be restored, as has been pointed out above (on p. 7 1). Bendall's MS. leaves only one word uncertain. It has: Mitnaw Bahubalir Muricir acayat griSthülahladrah prabhuh Sadhuh simhagaba-sthita mati madah Seri ildhasenah kavih Canakunh [kula kaunaki4] kehatipatir Duryodhuno Buranah Surih Shyaraeoudra ity abhimataç cakri caturtha' pi ca. The uncertain words appear from C to be kild kowkah.] All the tales here referred to, except those of Siddhasena, Duryodhana, andRayana, are found among the Avaçyaka tales. The first forms also the long introductory tale in Cubhaellegani's ' Kathakoca,' which after it isalso called ' Bharnhesarabihubali vritti,' This work of Cubhaelagan would be well worth translating; there are good [Skt.] of it available in Berlin,11 Strasburg,12 and Poana-the Berlin copy has even got a jubit, which would certainly prove very useful. The arrangement of (ubhacila's 'Kathakoca' is very similar to that of the present one There are in the whole thirteen Prakrit Aryas, which chiefly commerate heroes and heroines of the faith, and which are successively commented on by the respective tales. This is the reason why the whole is also called a vritti ('commentary'). In the tales many verses are inter-spersed, as in the story of Lalithuga (pp. 160-168). The language is good Sanskrit, and therefore rather different from the idiom of the present 'Kathákoça.' Átmárám Muni's note regarding Sudhuh simha-quhásthitah requires emendation. Sudhu is not a proper name, and the man is not a brother of Sthulabhadra. The respective tale is printed by Jacobi in Prákrit from Devendra's Utiarádhyayana commentary (Hemacandra's 'l'arigishta parvan.' Appendicus, p. 9, 1. 4, to p. 12. 1. 5), and in Sanskrit (Hemacandra's ' Paricishtaparvan,' vin 109-169). As has by n said before, the tale is also among the Avreyaka tales,&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>It is one of the recently acquired manuscripts not yet mentioned in Weber's Catalogue ; its signature is MN. or. folio 1840 (dated Marpvat, 1838, philguna su di 5 ('ukraware).19 The Strasburg copy is mentioned (along with MS. 1.94, in the 'Zeitschriftder Deutschen Morg. Ges.,' vol. xlvii., p. 310. Its date is. Sauvat, 1737, narche castra ba di ducami ravintzare. P. 191, ll. 29, f. These two lines are apparently not in the Sanskrit text. At any rate, only what precedes ought to be in smaller type. P. 192*. The passage is an Áryá=Ávaqyakaniryukti iii. 1281. Read Magaha-Varadáma-Pabhása-Sındhu-Khandappaváya-Timisaguhá Satthim vása-sahasse oyavum ágao Bharaho. Jacobi's passage has been corrected by Leumann in the 'Wiener Zeitschrift für die Kunde des Morgenlandes,' vi., p. 44, note. There it has been pointed out that the whole story has been treated as well in the comments on Ávaçyaka-niryukti iii. 1281, as in the seventh Upánga of the canon. Smaller type should have been used to indicate verses P. 193*†‡ in the original. Pp. 195-231. It is not surprising that the tale of Nala and Davadanti is added only as a second and last Appendix (wanting altogether withthe first Appendix in Bendall's MS.) The story has been noticed by Jain novelists only in quite modern times. It was probably an innovation that the author of our Kathákoça, or the writer that supplemented it (if the author has not done so hunself), added the story to the general stock of Jain tales. It is printed from the 'Kathákoca' in the 'Sáhitya-paricaya,' part ii., pp. 52 93, Calcutta, 1881. published by Nilamani Mukh extreme kindness of Dr. Romhold Rost, who gave me the two little books (mart 1. and part ii ) during my last stay in London (in 1892). The same little volume prints also (on pp. 87-51) from the 'Kathakoça' the story of Lalitanga. As the editor has added some valuable notes13 at the bottom of the pages, the translator of the 'Kathakoça' might have spared some trouble by referring to it. [I am glad to acknowledge here that I havederived much advantage from this book, though perhaps I have notmade as good use of it as I ought to have done.—C. H. T.] Sometimes,however, difficul for atth kutrupi neshyate (see above on page 161+) he prints natih kutrapi cobhate, and for vate Vararueir yatha he puts (see translation,p. 164*) vat. Pp. 196, 197. These two pages are much shortened in the edition. P. 198. The second verse on this page is omitted in the edition. [P. 201. Add to second footnote: 'It was, no doubt, Pachisi.' See&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>Daça Kumára Charita,' ed. Buhler, p. 47, l. 21.-C. H. T.]&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>He goes, however, astray sometimes when he trues to explain particular Jain terms ; so his note on anathinana (at the bottom of p. 78) is wrong, and displays, as a Jain would say, some ribhanga-jadna (see note on p. 209") Also the rendering of the word avuillighting by 'limited knowledge,' which has been adhered to throughout the present translation, cannot be accounted for. It ought to be 'limit-knowledge' at least, but this would not do, aslimit is not exactly the same as available. As the case stands, it is better to say Avadhi knowledge, and to refer the reader to the different passages where the word occurs, so that he may see in which application it is used.&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>intercading, mateya-kutumbaka, which he in vain tries to explain in a note on p. 95. [The words are in C. kutra dalita matsya-kutumbako vakak 1-C. H. T.]P. 223, II. 11, f.</p>
+<p>The verse is omitted in the edition. P. 223, Il. 24-27 ('Such . . . Nala'). This passage is apparently an Aryá stanza in the Sanskrit; at any rate, Nilamani has one here, though its first line is irregular. It reads as follows</p>
+<p>Kariçikshá-kuçalatvam súryapákasya ca karana-sámarthyam</p>
+<p>Atyadbhutam ca dánam Nalam viná 'nyasya násty eva. [Professor Leumann's conjecture is supported by C.] P. 226, 11. 20-32. This insipid invention is again discarded by Nilamani. He ought, however, also to have omitted the preceding words ('one test of Nala is the delicious dish'). These give no sense now with him; it does not help a bit if he adds a note to explain eka('one') by mukhya ('chief'). Before aha ('she said') he inserts tatah Davadanti kubjasamipam gatva. P. 227, I. 14. Read Candrayaca as before. P. 227, Il. 14-16. Also Nilamani has this passage, tathá ca Tápasa-purasnimi Vasantah Oriçekhara akúritah. With him the last two names have no sense, as he has discarded before the respective passage (on p. 215) which would make clear what they mean. P. 227, 1 17 ('Oue'), up to 1. 24 ('place'). Rightly omitted by Milamani, because he left out before (pp. 210-212) the corresponding J. 228, 1. 6, to p. 231, l. 28. The whole of this final fancy is droppedby Nilumani as being purely Jainic. It is, however, interesting as anovelistic fabrication. For, the mention of Mammana and of Dhanya's passage. (t.c., Mammana's) bullock shows that the writer possessed an entirelyvague notion of the story about Mammana and his golden bullock related in the commentaries on 'Avaçyaka-niry.,' iz., verse 49b.</p>
+<p>The story itself is absolutely different, but the slight connection becomes certain in this case from the fact that the name Mammana occursnowhere else. I have derived it elsewhere from the Christian notion of the mu n mu omega nu tilde{alpha} r, his golden bullock being the same as the golden calf of the Jews. See Weber, 'Die Griechen in Indien,' 'Sitzungsberichte der Berliner Akad.' 1890, p. 919, note 2.</p>
+<p>P. 228, 1. 7, and p. 231, l. 21. Read Nishadha as before.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="story-of-kanakaratha.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. STORY OF KANAKARATHA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. STORY OF KANAKARATHA.
+</div>
+</div>
+</a>
+<a href="index-of-names.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX OF NAMES.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX OF NAMES.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

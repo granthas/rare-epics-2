@@ -1,0 +1,624 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2666199-text/lecture-v-the-lessons-of-the-veda.html">
+<link rel="prev" href="lecture-iv-objections.html">
+<link rel="next" href="lecture-vi-vedic-deities.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. LECTURE V. THE LESSONS OF THE VEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-lecture-v-the-lessons-of-the-veda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-what-can-it-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIA - WHAT CAN IT TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-to-new-impression.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE TO NEW IMPRESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-can-india-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WHAT CAN INDIA TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-truthful-character-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. TRUTHFUL CHARACTER OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-human-interest-of-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. HUMAN INTEREST OF SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-objections.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. OBJECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. LECTURE V. THE LESSONS OF THE VEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-v-the-lessons-of-the-veda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v-the-lessons-of-the-veda" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-vedic-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI. VEDIC DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii-veda-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v-the-lessons-of-the-veda" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-lecture-v-the-lessons-of-the-veda">Chapter 5: LECTURE V. THE LESSONS OF THE VEDA<a class="headerlink" href="#chapter-5-lecture-v-the-lessons-of-the-veda" title="Permanent link">&para;</a></h1>
+<h2 id="51-lecture-v-the-lessons-of-the-veda">5.1 LECTURE V. THE LESSONS OF THE VEDA<a class="headerlink" href="#51-lecture-v-the-lessons-of-the-veda" title="Permanent link">&para;</a></h2>
+<p>Atrnovon there is hardly any department of learning which has not received new light and new life from the ancient literature of India, yet nowhere is the light that comes to us from India so important, so novel, and so rich as in the study of religion and mythology. It is to this subject therefore that I mean to devote the remaining lectures of this course. I do so, partly because I feel myself most at home in that ancient world of Vedic literature in which the germs of Aryan religion have to be studied, partly because I believe that for a proper understanding of the deepest convictions, or, if you like, the strongest prejudices of the modern Hindus, nothing is so useful as a knowledge of the Veda. It is perfectly true that nothing would give a falser impression of the present Brahmanical religion than the ancient Vedic literature, supposing we were to imagine that three thousand years could have passed over India without producing any change. Such a mistake would be nearly a8 absurd as to deny any difference between the Vedic Sanskrit and the spoken Bengali. But no one will gain a scholarlike knowledge or @ true insight into the secret springs of Bengali who is ignorant of the Sanskrit; and no one will ever the present religious, philosophical, legal, and social opinions of the Hindus, who is unable to trace them back to their true sources in the Veda. I still remember how, many years ago, when I began to publish for the first time the text and the commentary of the Rig-veda, it was argued by a certain, perhaps not quite disinterested party, that the Veda was perfectly useless, that no man in India, however learned, could read it, and that it was of no use either for missionaries or for any one else who wished to study and to influence the native mind. It was said that we ought to study the later Sanskrit, the Laws of Manu, the epic poems, and, more particularly, the Puriinas. The Veda might do very well for German students, but not for Englishmen. There was no excuse for such ignorant assertions even thirty years ago, for in these very books, in the Laws of Manu, in the Mahabhirata, and in the Purinas, the Veda is everywhere proclaimed as the highest authority in all matters of religion’. ‘A Brahman,’ says Manu, ‘unlearned in holy writ, is extinguished in an instant like dry grass on fire.’ «A twice-born man (that is a Brihmana, a Kshatriya, and a Vaisya) not having studied the Veda, soon falls, even when living, to the condition of a Sidra, and his descendants him.’ How far this license of ignorant assertion may be carried is shown by the same authorities who denied the importance of the Veda for a historical study of Indian thought, boldly charging those wily priests, the Brahmans, with having withheld their sacred literature from any but their own caste. Now so far from withholding it, the Brahmans have always been<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">1</a></sup> striving, and often striving in vain, to make the study of their sacred literature obligatory on all castes, except the Sfidras, and the passages just quoted from Manu show what penalties wore threatened, if children of the second and third castes, the Kshatriyas and Vaisyas, were not instructed in the sacred literature of the Brahmans. At present the Brahmans themselves have spoken, and the reception they have accorded to my edition of the Rig-veda? and its native commentary, the zeal with which they have themselves taken up the study of Vedic literature, and the earnestness with which different sects are still discussing the proper use that should be made of their ancient religious writings, show abundantly that a Sanskrit scholar ignorant of, or, I should rather say, determined to ignore the Veda, would be not much better than a Hebrew scholar ignorant of the Old Testament.</p>
+<p>I shall now proceed to give you some characteristic specimens of the religion and poetry of the Rigveda. They can only be few, and as there is nothing like system or unity of plan in that collec-<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">2</a></sup> tion of 1017 hymns, which we call the Samhiti of the Rig-veda, I cannot promise that they will give you a complete panoramic view of that intellectual world in which our Vedic ancestors passed their life on earth. Leould not even answer the question, if you were to ask it, whether the religion of the Veda was polytheistic, or monotheistic. Monotheistic, in the usual sense of that word, it is decidedly not, though there are hymns that assort the unity of the Divine as fearlessly as any passage of the Old Testament, or the New Testament, or the Koran. Thus one poet says (Rig-veda L. 164, 46): ‘That which is one, sages name it in various ways—they call it Agni, Yama, MAtarisvan.’ Another poet says: ‘The wise poets represent by their words Him who is one with beautiful wings, in many ways’. And again we hear of a being called Hiranyagarbha, the golden germ (whatever the original of that name may have been), of whom the poet says?: ‘In the beginning there arose Hiranyagarbha; he was the one born lord of all this. He established the earth and this sky. Who is the god to whom we shall offer our sacrifice?’ That Hiranyagarbha, the poet says, ‘is alone God above all gods’ (yah deveshu adhi devah ckah dstt)—an assertion of the unity of the Divine which could hardly be exceeded in strength by any passage from the Old Testament. But by the side of such passages, which are few in number, there are thousands in which ever so many divine beings are praised and prayed to. Their number is sometimes given as ‘thrice eleven*’<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">3</a></sup> or thirty-three, and one poet assigns cloven gods to the sky, eleven to the earth, and eleven to the waters }, the waters here intended being those of the atmosphere and the clouds. These thirty-three gods have even wives apportioned to them’, though fow of these only have as yet attained to the honour of a name *,</p>
+<p>These thirty-three gods, however, by no means include all the Vedic gods, for such important deities 8 joan the fire, Soma, the rain, the Maruts or Storm-gods, the Asvins, the gods of Morning and Evening, the Waters, the Dawn, the Sun, are mentioned separately; and there are not wanting passages in which the poet is carried away into exaggerations, till ho proclaims the number of his gods to be, not only thirty-three, but three thousand three hundred and irty-nine If therefore there must be a name for the religion of the Rig-veda, polytheism would seem at first sight the most appropriate. Polythcism, however, has assumed with us a moaning which renders it totally inapplicable to the Vedic religion. Our ideas of polytheism being chiefly derived from Greece and Rome, we understand by it a certain more or less organised system of gods, different in er and rank, and all subordinate to « supreme God, a Zous or Jupiter. The Vedic polytheism differs from the Greek and Roman polytheism, and, I may add, likewise from the polytheism of the Ural-Altaic, the Polynesian, the American, and most of the African traces of an earlier stage of village-community lifo to be discovered in the later republican and monarchical constitutions, and in the same manner nothing can be clearer, particularly in Greece, than that the monarchy of Zeus ‘was preceded by what may be called the soptarchy of several of the great gods of Greeee. The same remark applies to the mythology of the Teutonic nations also*. In the Veda, however, the gods worshipped as supreme by each sept stand still side by side. No one is first always, no one is last always. Even gods of a decidedly inferior and limited character assume occasionally in the eyes of a devoted poet a supreme place above all other</p>
+<p>* It was necessary, therefore, for the purpose of accurate reasoning to have a name, different from polytheism, to signify this worship of single gods, each occupying for a time # supreme position, and I pro- Tntion, or even of gradual decay, as in the case of Dyaus and Tyr, but simply as inh t in the character of a it pol: posed for it the name of Kathenotheism, that is a worship of one god after another, or of Henotheism, the worship of single gods. This shorter name of Henotheiem has found more general acceptance, as conveying more definitely the opposition between Monotheism, the worshi of one only God, and Henotheism, the worship of single gods; and, if but properly defined, it will answer its purpose very well, However, in researches of this kind we cannot be too much on our guard against technical terms. They are inevitable, I know; but they are almost always misleading. There is, for instance, a hymn addressed to the Indus and the rivers that fall into it, of which I hope to read you a tranalation, because it determines very accurately the geographical scone on which the of the Veda passed their life. Native scholars these rivers devatis or deities, and European translators too speak of them as gods and goddesses. But in the language used by the poet with regard to the Indus and the other rivers, there is nothing to justify us in saying that he considered these rivers as gods and goddesses, unless we mean by gods and goddesses something very different from what the Greeks called River-gods and River-goddesses, Nymphs, Najades, or even Muses. And what applies to these rivers, applies more or less to all the objects of Vedic worship. They all are still oscillating between what is seen by the senses, what is created by fancy, and what is postulated by the i es es eee cording to the varying disposition of the poets: and if we call them gods or goddesses, we must remember the remark of an ancient native theologian, who rominds us that by devata or deity he means no moro than the object celebrated in a hymn, while Rishi or seer means no more than the subject or the author of a hymn. It is diffienlt to treat of the so-called gods celebrated in the Veda according to any system, for the simple reason that the concepts of these gods and the hymns addressed to them sprang up spontaneously and without any pre-established plan. It is best perhaps for our purpose to follow an ancient Brahmanical writer, who is supposed to have lived about 400 2.0. He tells us of students of the Veda, before his time, who admitted three deities only, vis. Agni or fire, whose place is on the earth; Vayu or Indra, the wind and the god of the thunderstorm, whose place is in the air; and Sirya, the sun, whose place is in the sky. Theso deities, they maintained, received severally many appellations, in consequence of their greatness, or of the iversity of their functions; just as a priest, according to the functions which he performs at various sacrifices, receives Various names.</p>
+<p>This is one view of the Vedic gods, and, though too narrow, it cannot be denied that there is some truth in it A very useful division of the Vedic gods might be made, and has been made by Yiska, into terrestrial, aerial, and celestial, and if the old Hindu theologian meant no more than that all the manifestations of divine power in nature might be traced back to three centres of force, one in the sky, one in the air, and one on the earth, ho deserves great credit for his sagacity.</p>
+<p>But he himself perceived evidently that this genoralisation was not quite applicable to all the gods, and he goes on to say, ‘Or, it may be, these gods are all distinct beings, for the praises addressed to them are distinct, and their eppellations also. This is quite right. It is the very object of most of these divine names to impart distinct individuality to the manifestations of the powers of nature; and though the philosopher or the inspired poet might perceive that these numerous names were but names, while that which was named was one and one only, this was certainly not the idea of most of the Vedic Rishis themselves, still less of the people who listened to their songs at fairs and festivals. It is the peculiar character of that phase of religious thought which we have to study in the Veda, that in it the Divine is conceived and represented as manifold, and that many functions are shared in common by various gods, no attempt having yet been made at organising the whole body of the gods, sharply separating one from the other, and subordinating all of them to several or, in the end, to one supreme head.</p>
+<p>Availing ourselves of the division of the Vedic gods into terrestrial, aerial, and a a ee by some of the earliest Indian theologians, we should have to begin with the gods connected with the earth.</p>
+<p>Before we examine them, however, we have first to consider one of the earliest objects of worship and adoration, namely Harth and Heaven, or Heaven and Earth, conceived as a divine couple. Not only in India, but among many other nations, both savage, half-savage, or civilized, we meet with Heaven and Earth as one of the earliest objects, pondered on,</p>
+<p>, and animated by the early poets, and more or less clearly conceived by early philosophers. It is surprising that it should be so, for the conception of the Earth as an independent being, and of Heaven ag an independent being, and then of both together res as a divine couple embracing the whole univorse, ee 3 ee requires a considerable effort of abstraction, far more than the concepts of other divine powers, such as the Fire, the Rain, the Lightning, or the Sun. Still so it is, and as it may help us to understand the ideas about Heaven and Earth, as we find them in the Veda, and show us at the same time the contrast between the mythology of the Aryans and that of real savages (® contrast of great imwhl ranean te F though I admit very difficult to explain), shall read you first some extracts from a book, published by a friend of mine, the Rev, William Wyatt Gill, for many years an active and most sucosssful missionary in Mangaia, one of those Polynesian islands that form a girdle round one quarter of our globe?, and all share in the same language, the same religion, the same mythology, and the same customs. The book is called ‘Myths and Songs from the South Pacific’, and it is full of interest to the student of mythology and religion.</p>
+<p>The story, as told him by the natives of Mangaia, runs a8 follows*:</p>
+<p>‘The aky is built of solid blue stone. At one time it almost touched the earth; resting upon the stout broad leaves of the teve (which attains the height of 1 * Es handelt sich hier nicht um iknnischo oder afrikanisel Zereplittorung, sondern eine Gb honde Gleichartigkeit dehnt sich durch dio Weite und Breite des Stillen Oceans, und wenn wir Oceanion in dor vollon Auffaasung nohmen mit Einschluss Mikround Mola-nesions (bis Malaya), solbst weiter, Es lasst sich sagen, dass ein cinheitlichor Godankenbau, in etwa 120 LAngen und 70 Broltegraden, ein Viertel unsers Erdglobus fberwolbt.’ Bastian, 1. — dor Polynesicr, p. 67, Tylor, Primitive Culture, * Henry 5. King &amp; Co., London, 1870, + Pp, 58. about six feet) and the delicate indigenous arrow-root (whose slender stem rarely exceeds three fect)... .. In this narrow space between earth and sky the inhabitants of this world were pent up. Ru, whose usual residence was in Avaiki, or the shades, had come up for a time to this world of ours. Pitying the wretched confined residence of the inhabitants, he employed himself in endeavouring to raiso the sky a little. For this purpose he cut a number of strong stakes of different kinds of trees, and firmly planted them in the ground at Rangimotia, the centre of the island, and with him the centre of the world. This was a considerable improvement, as mortals were thereby enabled to stand erect and to walk about without inconvenience. Hence Ru was named “The skysupporter.” Wherefore Teka sings (1794):</p>
+<p>“Fores up the sky, O Ru,</p>
+<p>And let the space be clear!”</p>
+<p>‘One day when the old man was surveying his work, his graceless son Miui contemptuously asked him what he was doing there. Ru replied, “ Who told youngsters to talk? Take care of yourself, or I will hurl you out of existence.”</p>
+<p>** Do it, then,” shouted Maui.</p>
+<p>‘Ra was as good as his word, and forthwith scized Maui, who was small of stature, and threw him to a height. In falling Maui assumed the form of a bird, and lightly touched the ground, perfectly unharmed. Maui, now thirsting for revenge, in a moment resumed his natural form, but exaggerated to gigantic proportions, and ran to his father, saying:</p>
+<p>“Ru, who supportest the many heavens,</p>
+<p>Tho third, even to the highest, ascend!” Inserting his head between the old man’s legs, he exerted all bis prodigious strength, and hurled poor Ru, sky and all, to a tremendous height,—so high, indeed, that the blue eky could never got back again. Unluckily, however, for the sky-supporting Ru, his head and shoulders got entangled among the stars, He struggled hard, but fruitlessly, to extricate himself. Maui walked off well pleased with having raised the sky to its present height, but loft half his father’s body and both his legs ingloriously suspended betwoon heaven and earth. Thus perished Ru. His body rotted away, and his bones came ‘tumbling down from time to time, and were shivered on the earth into countless fragments. These shivered bones of Ru are scattered over every hill and valley of Mangaia, to the very edge of the sea.’</p>
+<p>What the natives call ‘the bones of Ru’ (te ivi o Ru) are pieces of pumice-stone.</p>
+<p>Now let us consider, first of all, whether this story, which with slight variations is told all over the Polynesian islands*, is pure non-sense, or whether there was originally some sense in it. My conviction is that non-sense is everywhere the child of sense, only that unfortunately many children, like that youngster Maui, consider themselves much wiser than their fathers, and occasionally succeed in hurling them out of existence.</p>
+<p>It is a peculiarity of many of the ancient myths that they represent events, which happen every day, or every year, as having happened once upon a time*. The daily battle between day and night, the yearly battle between winter and spring, are represented<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">4</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">5</a></sup> almost like historical events, and some of the episodes and touches belonging originally to these constant battles of nature, have certainly been transferred into and mixed up with battles that took place at a certain time, such as, for instance, the siege of Troy. When historical recollections failed, legendary accounts of the ancient battles between Night and Morning, Winter and Spring, were always at hand; and, as in modern times we constantly hear ‘good stories,’ which we have known from our childhood, told again and again of any man whom they seem to fit, in the same manner, in ancient times, any act of prowess, or daring, or mischief, originally told of the sun, ‘the orient Conqueror of gloomy Night,’ was readily transferred to and believed of any local hero who might seem to be a second Jupiter, or Mars, or Hercules. T have little doubt therefore that as the accounts of a deluge, for instance, which we find almost everywhere, are originally recollections of the annual torrents of rain or snow that covered the little worlds within the ken of the ancient village-bards, this tearing asunder of heaven and earth too was originally no more than a description of what might be seen every morning. During e dark night the sky seemed to cover the earth; the two seemed to be one, and could not be distinguished one from the other’, Then came the Dawn, which with its bright rays lifted the covering of the dark night to o certain point, till at last Maui appeared, small in stature, a mere child, that is, the sun of the morning—thrown up suddenly, as it were, when his first rays shot through the sky from beneath the horizon, then</p>
+<p>* See Note G. falling back to the earth, like a bird, and rising in tic form on the morning sky. The dawn now was hurled away, and the sky was seen lifted high above the earth ; and Mani, the sun, marched on well pleased with having raised the sky to its present height.</p>
+<p>7 er</p>
+<p>Why pumice-stone should be called the bones of Ra, we cannot tell, without knowing a great deal more of the language of Mangaia than we do at present. It is most likely an independent saying, and was afterwards united with the story of Ru and Maui.</p>
+<p>Now I must quote at least o few extracts from a Maori legend as written down by Judge Manning?:</p>
+<p>‘This is the Genesis of the New Zealanders:</p>
+<p>‘The Heavens which are above us, and the Earth which lies beneath us, are the progenitors of men, and the origin of all things.</p>
+<p>‘Formerly the Heaven lay upon the Earth, and</p>
+<p>‘And the children of Heaven and Earth sought to discover the difference between light and darkness, between day and night. ...</p>
+<p>‘So the sons of Rangi (Heaven) and of Papa (Earth) consulted together, and said: “Let us seek means whereby to destroy Heaven and Earth, or to separate them from each other.”</p>
+<p>‘Then said Tumatauenga (the God of War), “Let us destroy them both.”</p>
+<p>‘Then said Tane-Mahuta (the Forest God), “ Not so; let them be separated. Let one of them go upwards and become a stranger to us; let the other remain below and be a parent for us.”</p>
+<p>‘Then four of the gods tried to separate Heaven<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">6</a></sup> and Earth, but did not succeed, while the fifth, Tane, succeeded. sons, Tawhiri-Mates, the god of the winds, tried to revenge the outrage committed on his parents by his brothers. Then follow dismal dus and the gods fight, till at last Tu only remains, the god of war, who had devoured all his brothers, the Storm. More fights follow, in which the greater of the earth was overwhelmed by the waters, and but # small portion remained dry. light continued to increase, and as the light increased, so also the people who had been hidden between Heaven and Earth increased... . And so generation was added to generation down to the time of Miuiare the mists which fly upwards from the mountaintops; and the tears of: Heaven fall downwards on his wife; behold the dew-drops!’</p>
+<p>So far the Maori Genesis.</p>
+<p>Let us now return to the Veda, and compare these crude and somewhat grotesque legends with the of the ancient Aryan poeta. In the hymns of the Rig-veda the separating and keeping apart of Heaven and Earth is several times alluded to, and here too it is represented as the work of the most valiant gods. In I. 67, 3 it is i, fire, who holds the earth and supports the heaven; in X, 89, 4 it is Indra who keeps them apart; in IX. 101, 15 celebrated for the same deed, and in IIT. 81, 12 other too share the same honour’. In the Aitareya Bribmana wo read?: ‘These two worlds (Heaven and Earth) were once joined together. They went asunder. Then it did not rain, nor did the sun shine. And the five tribes did not agree with one another, The gods then brought the two (Heaven and Earth) together, and when they came together, they performed a wedding of the gods.’ Here we have in « shorter form the same fundamental ideas; first, that formerly Heaven and Earth were together; that afterwards they were separated; that when they were thus separated there was war throughout nature, and neither rain nor sunshine; that, lastly, Heaven and Earth were eonciliated, and that then a great wedding took place.</p>
+<p>Now I need hardly remind those who are acquainted with Greek and Roman literature, how familiar these and similar conceptions about a marriage between Heaven and Earth were in Greece and Italy. They seem to possess there a moro special reference to the annual reconciliation between Heaven and Earth, which takes place in spring, and to their former estrangement during winter. But the first cosmological separation of the two always points to the want of light and the impossibility of distinction during the night, and the gradual lifting up of the blue aky through the rising of the sun *. In the Homeric hymns* the Earth is addressed as</p>
+<p>‘Mothor of gods, the wife of the starry Heaven*;’<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">7</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">8</a></sup><sup id="fnref:p183-3"><a class="footnote-ref" href="#fn:p183-3">9</a></sup><sup id="fnref:p183-4"><a class="footnote-ref" href="#fn:p183-4">10</a></sup> and the Heaven or Ather is often called the father. Their marriage too is described, as, for instance, by Euripides, when he says:</p>
+<p>*There is the mighty Earth, Jove's Zther:</p>
+<p>He (the Asthor) is the creator of men and gods;</p>
+<p>The earth receiving the moist drops of rain, And what is more curious still is that we have his teacher, the philosopher Anaxagoras. For Dionysius of Hoalicarnassus? tells us that Euripides ted the lectures of Anaxagoras. Now, it was the theory of that philosopher that originally all things were in all things, but that afterwards they became separated. Euripides later in life associated with Sokrates, and became doubtful regarding that theory. He accordingly propounds the ancient doctrine by the mouth of another, namely Melanippe, who says:</p>
+<p>‘This saying (myth) is not mine, but came from my mother, that formerly Heaven and Earth were one shape; but when they were separated from each other, they gave birth and brought all things into the light, trees, birds, beasts, and the fishes whom the sea feeds, and the race of mortals.’ ele et<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">11</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">12</a></sup> Thus we have met with the same idea of the original union, of a separation, and of a subsequent ' re-union of Heaven and Earth in Greece, in India, and in the Polynesian islands. Let us now see how the poets of the Veda address these two beings, Heaven and Earth. They are mostly addressed in the dual, as two beings forming but one concept. We meet, however, with verses which are addressed to the Earth by herself, and which speak of her as ‘kind, without thorns, and pleasant to dwell on,’ while there are clear traces in some of the hymns that at one time Dyaus, the sky, was the supreme deity’, When invoked er they are called Dyiviprithivyau, from dyu, the sky, and prithivi, the broad earth. If we examine their epithets, we find that many of them reflect simply the physical aspects of Heaven and Earth. Thus they are called uru, wide, uruvyakas, widely expanded, dfitre-ante, with limits far apart, gabbtra, deep, ghritavat, giving fat, madhudugha, yielding honey or dew, payasvat, full of milk, bhitri-retas, rich in seed. Another class of epithets represents them already as endowed with certain human and superhuman qualities, such as asaskat, never tiring, agara, not decaying, which brings us very near to immortal; adruh, not injuring, or not deceiving, praketas, provident, and then pit&amp;-mita, father and mother, at jaar having the gods for their sons, ritavridh and ritavat, protectors of the Rita, of what is right, guardians of eternal laws. Here you see what is so interesting in the Veda,<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">13</a></sup> the gradual advance from the material to the spiritual, from the sensuous to the supersensuous, from the human to the superhuman and the divine. Heaven and Earth were seen, and, according to our notions, they might simply be classed as visible and finite beings. But the ancient were more honest to themselves. They could see Heaven and Earth, but they never saw them in their entirety. They felt that there was something beyond the purely finite aspect of these beings, and therefore they thought of them, not as they would think of a stone, or @ tree, or ® dog, but as something not-finite, not altogether visible or knowable, yet as something important to themselves, powerful, strong to bless, but strong to hurt. Whatever was between Heaven and Earth seemed to be theirs, their property, their realm, their dominion. They held and embraced all; they seemed to have produced all. The Devas or bright beings, the sun, the dawn, the fire, the wind, the rain, were all theirs, and were called therefore the offspring of Heavon and Earth, Thus Heaven and Earth became the Universal Father and Mother. ’ ‘Phen we ask at once, ‘Were then these Heaven and Earth gods? But gods in what sense? In our sense of God? Why, in our sense, God is altogether incapable of a plural. Then in the Greek sense of the word? No, certainly not, for what the Greeks called gods was the result of an intellectual growth totally independent of the Veda or of Indis. Woe must never forget that what we call gods in ancient mythologies are not substantial, living, individual beings, of whom we can predicate this or that. Deva, which we translate by god, was origi nothing but an adjective, expressive of a quality shared by heaven and earth, by the sun and the stars and the dawn and the sea, namely brightness; and the idea of god, at that early time, contains neither more nor less than what is shared in common by all these bright beings. That is to say, the idea of god is not an idea ready-made, which could be applied in its abstract purity to heaven and earth and other suchlike beings ; but it is an idea, growing out of the concepts of heaven and earth and of the other bright beings, slowly separating itself from them, but never ining more than what was contained, though confusedly, in the objects to which it was successively applied.</p>
+<p>Nor must it be supposed that heaven and earth, naving once been raised to the rank of undecaying or immortal beings, of divine parents, of guardians of the laws, were thus permanently settled in the religious consciousness of the people. Far from it. When the ideas of other gods, and of more actiye and more distinctly personal gods had been elaborated, the Vedic Rishis asked without hesitation, Who then has made heaven and earth? not exactly Heaven and Earth, as conceived before, but heaven and earth as seen every day, as a part of what began to be called Nature or the Universe.</p>
+<p>Thus one poet says?:</p>
+<p>‘Hoe was indeed among the gods the cleverest workman who produced the two brilliant ones (heaven and earth), that gladden all things; he who measured out the two bright ones (heaven and earth) by his i and established them on everlasting supports.’<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">14</a></sup> And again*; ‘He was a good workman who produced heaven and earth; the wise, who by his might brought together these two (heaven and earth), the wide, the deep, the well-fashioned in the bottomless space.’</p>
+<p>Very soon this great work of making heaven and earth was ascribed, like other mighty works, to the &amp; hide*; that he held them in his hand, that he upholds heaven and earth‘, and that ho grants heaven and earth to his worshippers *, But very soon Indra is praised for having made Heaven and Enarth*; and then, when the poet remembers that Heaven and been praised elsewhere as the parents and more especially as the parents of Indra, he docs not hesitate for a moment, but says?: ‘What poets living before us have reached the end of all thy greatness ? for thou hast indeed begotten thy father and thy mother together® from thy own is a strong measure, and a god who once do that, was no doubt capable of anything ards, The same idea, namely that Indra is greater than heaven and earth, is expreased in a less poet, who says® that Indra is greater than heaven and earth, and that</p>
+<p>56, 8, * Le. VIL 6,5.</p>
+<p>, 5 *‘LelL 92,8, both together are only a half of Indra. Or again?: ‘The divine Dyaus bowed before Indra, before Indra the great Earth bowed with her wide spaces.’ At the birth of thy splendour Dyaus trembled, the Earth trembled for fear of thy anger*.’</p>
+<p>Thus, from one point of view, Heaven and Earth were the greatest gods, they were the parents of everything, and therefore of the gods also, such as Indra and others.</p>
+<p>But, from another point of view, every god that was considered a8 supreme at one time or other, must necessarily have made heaven and earth, must at all events be greater than heaven and earth, and thus the child became greater than the father, aye, by no means: very prominent characters ; in another * to Hiranyagarbha (the golden germ); in another again, to a god who is simply called Dbitri, the Creator’, or Visvakarman‘, the maker of all things. Other gods, such as Mitra and Savitri, names of the sun, are praised for upholding Heaven and Earth, and the same task is sometimes performed by</p>
+<p>Bee &amp; old god Varuna’ also.</p>
+<p>What I wish you to observe in all this is perfect freedom with which these so-called Devas are handled, and particularly the ease naturalness with which now the one, now the other emerges as supreme out of this chaotic theogony.<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">15</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">16</a></sup><sup id="fnref:p189-3"><a class="footnote-ref" href="#fn:p189-3">17</a></sup> This is the peculiar character of the ancient Vedic religion, totally different both from the Polytheism and from the Monotheism as we seo it in the Greek and the Jewish religions; and if the Veda had taught us nothing else but this henotheistic phase, which must everywhere have preceded the more highly organised phase of Polytheism which we see in Grecce, in Rome, and elsewhere, the study of the Veda would not have been in vain. It may be quite true that the poetry of the Veda is neither beautiful, in our sense of the word, nor very profound; but it is instructive. When we see those two giant spectres of Heaven and Earth on the background of the Vedie religion, exerting their influence for a time, and then vanishing before the light of younger and more active gods, we learn a lesson which it is well to learn, and which we can hardly learn anywhere else—the lesson how gods were made and wnmade—how the Beyond or the Infinite was named by different names in order to bring it near to the mind of man, to make it for a time comprehensible, until, when name after name had proved of no avail, a nameless God was felt to answer best the restless cravings of the haman heart. I shall next translate to you the hymn to which I referred before as addressed to the Rivers. If the Rivers are to be called deities at all, they belong to the class of terrestrial deities. But the reason why I single out this hymn is not so much because it throws new light on the theogonic process, but because it may help to impart some reality to the vague conceptions which we form to ourselves of the ancient Vedic poets and their surroundings. Tho rivers invoked are, as we shall see, the real rivera of the Punjab, and the poem shows a much wider geographical horizon than we should expect from a mere village bard, 1, ‘Let the poet declare, O Waters, your exceeding here in the scat of Vivasvat*, By seven and seven they have come forth in three courses, but the Sindhu (the Indus) exceeds all the other wandering rivers by her strength.</p>
+<p>%. ‘Varuna dug out paths for thee to walk on, when thou rannest to the race*, Thou proceedest<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">18</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">19</a></sup><sup id="fnref:p191-3"><a class="footnote-ref" href="#fn:p191-3">20</a></sup> on @ precipitous ridge of the earth, when thou art lord in the van of all the moving streams.</p>
+<p>8. ‘The sound rises up to heaven above the earth; she stirs up with splendour her endless power?. As from a cloud, the showers thunder forth, when the re comes, roaring like a bull. 4, *To thee, O Sindhu, they (the other rivers) come as lowing mother-cows (run) to their young with their milk* Like a king in battle thou leadest the two wings, when thou reachest the front of these downrushing rivers. 5. ‘Accept, O Gatgi (Ganges), Yamuni (Jumna), Sarasvatt (Sursiti), Sutudri (Sutlej), Parushni (Irivati, Ravi), my praise?! With the Asiknt (Akesines) listen, O Marudvridhi*, and with the Vitasté (Hydhdnam, ‘May wo with thy help, O Indra, win the glorious fights, the offered prize’ (cf. }. Rig-veda VIE. 19, 18, té it vilyobhis gigyat mahdt dhénam, ‘They won great wealth by battles.” What wo want for a proper understanding of our verso, are passages where wo have, as here, a movoment towards vigas in the Plural. Such passages are fow; for instance: X. 53, 8, dtra gahima yé dean dsovih aiviln vaydm dt tarema abhi viagin, ‘Lot us Joavo here these who were unlucky (the doad), and let us get up to lucky toila’ No more is probably meant hero when the Sindhu is said to ran towards hor vAgas, that is, her struggles, her fights, her race across the mountains with the other rivers,<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">21</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">22</a></sup><sup id="fnref:p192-3"><a class="footnote-ref" href="#fn:p192-3">23</a></sup><sup id="fnref:p192-4"><a class="footnote-ref" href="#fn:p192-4">24</a></sup><sup id="fnref:p192-5"><a class="footnote-ref" href="#fn:p192-5">25</a></sup> daspes, Behat); O Argikty&amp;4, listen with the Sushomi * 6. ‘First thou goest united with the Trishtimf on thy journey, with the Susartu, the Rasi (Ramhi, Araxes* 1), and the Sveti,—O Sindhu, with the Kubbi (Kophen, Cabul river) to the Gomati (Gomal), with the Mchatnu to the Kramu (Kurrum)—with whom thou proceedest together.</p>
+<p>7. ‘Sparkling, bright, with mighty splendour she carries the waters across the plains—the unconquered Sindhu, the quickest of the quick, like a beautiful mare—e sight to sco,</p>
+<p>8. ‘Rich in horses, in chariots, in garments, in gold, in booty‘, in wool’, and in straw®, the Sindhu,<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">26</a></sup><sup id="fnref:p193-2"><a class="footnote-ref" href="#fn:p193-2">27</a></sup><sup id="fnref:p193-3"><a class="footnote-ref" href="#fn:p193-3">28</a></sup><sup id="fnref:p193-4"><a class="footnote-ref" href="#fn:p193-4">29</a></sup> handsome and young, clothes herself in sweet flowers’. 9. ‘The Sindhu has yoked her easy chariot with horses; may she conquer prizes for us in the race. The greatness of her chariot is praised as truly “harnoss the horses, thou who art rich in mares.’ In most of the<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">30</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">31</a></sup> great—that chariot which is irresistible, which has its own glory, and abundant strength?’ This hymn does not sound perhaps very poetical, in our sense of the word; yet if you will try to realise the thoughts of the poet who composed it, you will perceive that it is not without some bold and powerful ons,</p>
+<p>Take the modern peasants, living in their villages by the side of the Thames, and you must admit that he would be a remarkable man who could bring himself to look on the Thames as a kind of general, riding at the head of many English rivers, and leading them on to a race or a battle, Yet it is easier to travel in England, and to gain a commanding view of the river-system of the country, than it was three thousand years ago to travel over India, even over that part of India which the poet of our hymn commands. He takes in at one swoop three great riversystems, or, a8 he calls them, three great armies of rivers—those flowing from the North-West into the Indus, those joining it from the North-East, and, in the distance, the Ganges and the Jumnah with their tributaries. Look on the map and you will sco how well these three armies are determined; but our poet had no map—he had nothing but high mountains and sharp eyes to carry out his trigonometrical survey. Now I call a man, who for the first time could see those three marching armies of rivers, a poet. The next thing that strikes one in that hymnif hymn we must call it—is the fact that all these rivers, large and small, have their own proper names.<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">32</a></sup> That shows a considerable advance in civilized life, and it proves no small d of coherence, or what the French call elidarity, between the tribes who had taken possession of Northern India. Most settlers call the river on whose banks they settle ° the river.” Of course there are many names for river. It may be called the runner’, the fertiliser, the roarer—or, with a little poetical metaphor, the arrow, the horse, the cow, the father, the mother, the watchman, the child of the mountains. Many rivers had many names in different parts of their course, and it was only when communication between different settlements became more frequent, and a fixed terminology was felt to be a matter of necessity, that the rivers of a country were properly baptised and registered. All this had been gone through in India before our hymn became possible. And now we have to consider another, to my mind the most startling fact. We here have a number of names of the rivers of India, as they were known to one single poet, aay about 1000 5.c. We then hear nothing of India till we come to the days of Alexander, and when we look at the names of the Indian rivers, represented as well as they could be by Alexander’s companions, mere —. in India, and by means of a strange language and alphabet, we recognise, without much dificalty, nearly all of the old Vedic names. In this respect the names of rivers have a great advantage over the names of towns in India. What<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">33</a></sup> we now call Dilli or Delhi was in ancient times called Indraprastha, in Inter times Shahjahdndbdd. Oude is Ayodhya, but the old name of Siketa is forgotten. The town of Pafaliputra, known to the Greeks as Palimbothra, is now called Patna’.</p>
+<p>Now I can assure you this persistency of the Vedic river names was to my mind something so startling that I often said to myself, This cannot be—there must be something wrong here. I do not wonder so much at the names of the Indus and the Ganges being the same, The Indus was known to carly traders, whether by sea or by land. Skylax sailed from the country of the Paktyes, ie. the Pushtus, as the Afghans still call themselves, down to the mouth of the Indus. That was under Darius H (521-486). Even before that time India and the Indians were known by their name, which was derived from Sindhu, the name of their frontier river. The neighbouring tribes who spoke Iranic languages all pronounced, like the Persian, the s as an h*. Thus Sindhu became Hindhu (Hidhu), and, as h’s were dropped even at that early time, Hindhu became Indu. Thus the river was called Indos, the people Indoi by the Greeks, who first heard of India through the Persians.</p>
+<p>Sindhw probably meant originally the divider, keeper, and defender, from sidh, to keep off. It was &amp; masculine, before it became a feminine. No more telling name could have been given to a broad river, which peaceful settlers both against the inroads of hostile tribes and the attacks of wild<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">34</a></sup><sup id="fnref:p197-2"><a class="footnote-ref" href="#fn:p197-2">35</a></sup> animals. A common name for the ancient sottlemonts of the Aryans in India was ‘the Seven Rivers,’ ‘Sapta Sindbavah.’ But though sindhu was used as an appellative noun for river in general (of. Rig-veda VI 19, 5, samudré n&amp; sindhavak yddamani, ‘like rivers longing for the sea’), it remained throughout the whole history of India the name of its powerful guardian river, the Indus. In some passages of the Rig-veda it has been pointed out that sindhu might better be translated by ‘sea,’ a change of meaning, if so it can be called, fully explained by the geographical conditions of the country. There are places whore people could swim across the Indus, there are others where no cye could tell whether the boundless expanse of water should be called river or sea. Tho two run into each other, as every sailor knows, and naturally the meaning of sindhu, river, runs into the meaning of sindhu, sea. But besides the two great rivers, the Indus and the Ganges—in Sanskrit the Ganga, literally the Go-go,—we have the smaller rivers, and many of their names also agree with the names preserved to us by the companions of Alexander}. The Yamun4, the Jumna, was known to Ptolemy as Acduovya®, to Pliny as Jomanes, to Arrian, somewhat corrupted, as Jébares *. The Sutadri, or, as it was afterwards called, Satadra, meaning ‘running in a hundred streams,’ was<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">36</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">37</a></sup><sup id="fnref:p198-3"><a class="footnote-ref" href="#fn:p198-3">38</a></sup> known to Ptolemy as Zabdpiys or Zdpadpos; Pliny called it Sydrus ; and Megasthenes, too, was probably acquainted with it as Zaidpiys. In the Veda’ it formed with the Vip&amp;s the frontier of the Punjab, and we hear of fierce battles fought at that time, it may be on the same spot where in 1846 the battle of the Sutledge was fought by Sir Hugh Gough and Sir Henry Hardinge. It was probably on the Vipis (later VipSsi), a north-western tributary of the Sutledge, that Alexander's army turned back. The river was then called Hyphasis; Pliny calls it Hypasis*, a very fair approximation to the Vedic Vipas, which means ‘unfettered.’ Its modern name is Bias or Bejah.</p>
+<p>The next river on the west is the Vedic Parushni, better known as Irivatt*, which Strabo calls Hyarotis, while Arrian gives it a more Greek appearance by calling it Hydraotes. It is the modern Rawi. It was this river which the Ten Kings when attacking the Tritsus under Sudis tried to cross from the west by cutting off its water. But their s failed, . they perished in the river (Rig-veda VIL 18, 8-9).</p>
+<p>We then come to the Asiknf, which means ‘black.’<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">39</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">40</a></sup><sup id="fnref:p199-3"><a class="footnote-ref" href="#fn:p199-3">41</a></sup> That river had another name also, Kandrabhiga, which means ‘streak of the moon.’ The Greeks, however, pronounced that name Savapopdyos, and this had the unlucky meaning of ‘the devourer of Alexander.’ Hesychius tells us that in order to avert the bad omen Alexander changed the name of that river into ’Areolyys, which would mean‘ the Healer;’ but he does not tell, what the Veda tells us, that this name *Axeolyns was a Greek adaptation of another name of the same river, namely Asiknt, which had evidently supplied to Alexander the idea of calling the Asikni ’Axeclvys. It is the modern ChinAb. Next to the Akesines wo have the Vedic Vitasth, the last of the rivers of the Punjib, changed in Greck into Hydaspes. It was to this river that Alexander retired, before sending his fleet down the Indus and leading his army back to Babylon. It is the modern Behat or Jilam. I could identify still more of these Vedic rivers, such as, for instance, that Kubhil, the Greek Cophen, the modern KAbul river*; but the names which I have traced from the Veda to Alexander, and in many cases from Alexander again to our own time, seem to me sufficient to impress upon us the real and historical character of the Veda. Suppose the Veda were a forgery—suppose at least that it had been put together after the time of Alexander—how could we explain these names? They are names that have mostly a meaning in Sanskrit, they are names corresponding very closely to their Greek corruptions, as pronounced and written down by people who did not know Sanskrit. How is a forgery possible here? I selected this hymn for two reasons. First, because it shows us the widest geographical horizon of the Vedic poets, confined by the snowy mountains in the North, the Indus and the range of the Suleiman mountains in the West, the Indus or the sca in the South, and the valley of the Jumna and Ganges in the East. Beyond that, the world, though open, was unknown to the Vedic poets. Secondly, because the same hymn gives us also a kind of historical background to the Vedic age. These rivers, as we may see them to-day, as they were seen by Aloxandor and his Macedonians, were seen also by the Vedie poets. Horo we have an historical continuity—almost living witnesses, to tell us that the people whose songs have been so strangely, aye, you may almost say, 60 miraculously preserved to us, were real people, lairds with their clans, priests, or rather, servants of their gods, shepherds with their flocks, dotted about on the hills and valleys, with enclosures or palisades here and there, with a fow strongholds, too, in case of need—living their short life on earth, as at that time life might be lived by men, without much pushing and crowding and trampling on each otherspring, summer, and winter leading them on from ar to year, and the sun in his rising and setti up their thoughts from their meadows groves which they loved, to a world in the Fast, from which they had come, or to a world in the West, to which they were gladly hastening on. They had what I call religion, though it was very chap, and hardly reduced as yet to the form of a creed. ‘There is a Beyond,’ that was all they felt and knew, though they tried, as well as they could, to give names to that Beyond, and thus to change religion into a religion. They had not as yet a name for God—certainly not in our sense of the word—or even a general name for the gods; but they invented name after name to enable them to grasp and comprehend by some outward and visible tokens powers whose presence they felt in nature, though their true and full essence was to tana, un ih Sa fo wn, inviaible ond inemmprshanslbo</p>
+<p><em>Scan pages 168–202 of the <a href="https://www.indianculture.gov.in/rare-books/title=India:_What_Can_it_Teach_Us?/nid=2666199">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p169-1">
+<p>Wilson, Lectures, p. 9.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>As it has been doubted, and even denied, that the publication of the Rig-veda and its native commentary has had some important bearing on the resuscitation of the religious lifo of India, I feel bound to give at least one from the many testimonials which I have received from Indin. It comes from the Adi Brahma Samfj, founded by Ram Mohun Roy, and now represented by its three branches, the Adi Brahma SamAj, the Brahma Samaj of India, and the Sadhdrano Brahma Samaj, The Committee of the Adi Brahma Samaj beg to offer you their hearty congratulations on the [Skt.] pletion of the gigantic task which has cccupied you for the last quarter of a century. By publishing the Rig-vedn at « time when ‘Vedic learning has by some sad fatality become almost extinct in the land of its birth, you have conferred a boon upon us Hindus, for which wo cannot but be eternally grateful,’&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>Rig-veda X. 114, 5. * Rig-veda X. 121. * Muir, iv. 9.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>‘There is a second version of the story even in the small ialand of Mangnin; seo Myths and Songs, p. 71.&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>Seo before, p. 135,&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>Bastian, Toilige Sage der Polynesier, p. 36.&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>Bargaigne, La Religion Védique, p. 240,&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>Ait. Br, IV, 27; Muir, iv. p. 23.&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-3">
+<p>Seo Muir, iv. p. 24. * Homer, Hymn xxx, 17.&#160;<a class="footnote-backref" href="#fnref:p183-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-4">
+<p>Xaipe Ged phrap, ddoy’ Olpaved dovesderres.&#160;<a class="footnote-backref" href="#fnref:p183-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Maxiplden, Chrysippan, tiegm. [Skt.] (oll Dios, p &#36;86) [Skt.]</p>
+<p>parop vévray rodmoras.&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>Dionysius Halle, vol, [Skt.] p. 856; Muir, v. p. 27.&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Rigveda I. 29, 15. * See Sclenco of Language, vol. il. p. 587,&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>Rigeveda TL. 160, 4&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>Rigevoda L. 131, 1. Le lv.17,2&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>L. @ IT. 40, 1. ‘he X. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-3">
+<p>Eo, X. 190, 8 *Lhe X 81,2</p>
+<p>to, VI. 70, 1.&#160;<a class="footnote-backref" href="#fnref:p189-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>Rigveda X. 76, Seo Hibbart Lectures, Lect. iv,&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>Vivasvat is a name of the #un, and the seat or home of ‘Yivasvat can hardly be anything but the earth, as the home of the sun, cr, in &amp; moro special sense, the place where a ancrifico is offered.&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-3">
+<p>J formerly translated pat vilpkn abhi ddravah tvém by ‘when thou rannest for the prima’ Grossmann had translated similarly, ‘When thou, O Sindhu, rannost to the prize of the battle,’ while Ladwig wrote, ‘When thou, O Sindhu, was flowing on to greater r ’ Vigan, tod with vegeo, rigoo, vigil, wacker (soo Curtius, Grundzfige, No, 159), is ono of the many difficult words in the Veda, the genornl meaning of which may Le guossod, but in many places cannot yet be dotorminod with cortainty. ‘Vign ocours very frequently, both in the singular and the plural, and some of its meanings are clear enough. Tho St. Petersburg Dictionary gives the following list of them—swiftness, race, prize of rnoo, gain, treasure, race-horse, &amp;e. Hero wo poreeive at once the difieulty of tracing all these meanings back to a commen source, though it might be possible to begin with the monnings of strength, strifo, contest, race, whothor friondly or warlike, then to prooved to what in won in a race or in war, viz. booty, treasure, and Instly to take Vight in the more gunoral sense of acquisitions, goods, even goods</p>
+<p>ition of ing in fact be rendered by d#rcgépor, vilgashth by dévcedvy. ‘The transition from fight to prize is seen in passages such as: Rig-veda VI. 45, 12, vigin tndra sravilyyain tvdy&amp; geshma hitéim&#160;<a class="footnote-backref" href="#fnref:p191-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>On sushima, strength, seo Rig-veda, translation, vol. J. p, 106. We find subhrim sishmam IL 11, 4; and iyarti with sishinam&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>IV. 17, 13,&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-3">
+<p>Seo Muir, Sanskrit Texts, [Skt.] p. . Bh.&#160;<a class="footnote-backref" href="#fnref:p192-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-4">
+<p>* Marulyridba with Astko Vitsata ; 0 Arytktya listen with id is een, Meera chan! mee the Sushoma,’ Lardwiy ‘Asikni and Vitextd and Maradvridba,&#160;<a class="footnote-backref" href="#fnref:p192-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-5">
+<p>Marudvridha, a gonoral name for river, According to Roth the combined course of the Akesines and Hydaspea, botre the junction with the Hydraoctes: aveording to Ludwig, the river a/ter the junction with Hydractes. Zimmer (Altindiachos Levon, p. 12) adopts Roth's, Kiopert in his maps follows Ludwig's opinion.&#160;<a class="footnote-backref" href="#fnref:p192-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>According to Yiaks the Argtklyf isthe Vipds. Vivien doSaint- Martin takes it for the country watered by the Suwan, the Soanos of Mogasthanes.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-2">
+<p>According to Yiska the Sushom&amp; fs the Indus. Vivien do Saint-Martin identifies it with the Suwan. Zimmer (L [Skt.] p. 14) points out that in Arrian, Indica, iv. 12, there is a various roading Soamos for Soanos,&#160;<a class="footnote-backref" href="#fnref:p193-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-3">
+<p>Chips from a German Workshop, vol. 1 p. 157.&#160;<a class="footnote-backref" href="#fnref:p193-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-4">
+<p>Viginivatt is by no moans an easy word, Honeo all tranalators vary, and none settles the ‘ Muir translates, ‘ylelding natriment;’ Zimmer, ‘having plenty of quick horses ;" Ladwig, ‘Vike a strong mare,” Vigin, no doubt, means @ strong horse, a racer, but vigint never cocurs in the Rig-veda in the eense of a mare, and the text is not viginivat, but vaginivall. If vagint monnt mare, yo might tronalate rich is mares, but that would bo a mere repotition altor svasvi, possorsod of good horsea. ‘Vagintvatt is chiefly applied to Ushas, Sarasvatt, and here to the river Sindhu. It is joined with vagebhia, Rigeveda I. 8, 10, which, if vigint meant mare, would moan ‘rich in mares through horses.” Wo ulso read, Rig-veda I, 48, 16, mim (nak mimikshvi) vignii vagintvati, which we can hardly translate by ‘give ns horses, thon who art possessod of mares ;" nor, Rig-veda L 92, 15, yakshva hf vaginivall dsviin,&#160;<a class="footnote-backref" href="#fnref:p193-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Crnhvali, rich in wool, probably refers to the flecks of sheop for which the North-West of Indis was famous. Soo Rig-reda I. 126, 7.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>Stlamfvatt does not ceour again in the Rig-veda. Muir trans lates, ‘rich in planta ;* Zimmor, ‘rich in water ;* Ludwig takes it aa a proper name, Siyans states that allamd is a plant which is made into ropes. That the meaning of sllamAvat! was forgotten ot an early time we seo by the Atharva-veda, [Skt.] 12, 2, substituting sdnrithvati for silamavati, ag preserved in the sitras, 3, 8. I think stlama moans straw, from whatever plantit may be taken, and this would be equally applicable to a sl, a house, but it is doubtful what plant fs meant, Gunda is the name of @ grass, madhuvridh therefore may have been a plant such as sugar cane, that yiolded « sweet juice, the U; Indus being famous for sugarcane ; seo THiousn-theang, i, p, 1 I take adhivaste with Roth in the sense ‘she dresses herself,’ as we might say ‘the river is dressed in heather.” Muir translates, ‘sho traverses a land yiolling sweetness ;’ Zimmor, ‘sho clothes herself in Madhuvridh ;’ Ladwig, ‘the Silam&amp;vat! throws herself into the incroaser of the honoyswoot dew.’ All this shows how little progress can bo made fn Vedio scholarship by moroly translating olther words or verses, without giving at the sme time # full justifieation of the meaning assigned to every single word.&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>See St. Petersburg Dictionary, s. y. virapsin.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>*Among the Hottentots, the Kunono, Okavango, and Orange rivers, all have the name of Garib, i.e. the Runner.’ Dr, Theoph. Hahn, Cape Times, July 11, 1882.&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>Cunningham, Archaological Survuy of India, vol. xii. p. 113.&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-2">
+<p>Pliny, Hist, Nat, vi 90,71: ‘Indus incolis Sindus appellatus.’&#160;<a class="footnote-backref" href="#fnref:p197-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>‘Tho history of these names has been treated by Professor Lassen, in his ‘Indisehe Allerthumskunde,’ and moro laloly by Professor Kaogi, in his very careful cmsay, ‘ Dor Rig-veda,” pp. 146, 147.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Pol. vii. 1, 20,&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-3">
+<p>Arrian, Indica, viii 5.&#160;<a class="footnote-backref" href="#fnref:p198-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Rig-veda [Skt.] 83, 1: ‘From the lap of the mountains Vipis and Sutodrt rush forth with their water ike two lusty mares nolghing, freed from their tethers, like two bright mother-cows licking (hor ealf), ‘Ordored by Indra and waiting his bidding you ran toward the son like two charloteers ; running together, as your waters rise, the one goes into the other, you bright onea,’&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>Othor classical names are Hypanis, Dipasis, and Bibasis. ‘YViska identifies it with the Argikiya.&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-3">
+<p>Of Nirukta IX, 26." } (The first tributaries which join the Indus before its meeting with the Kubba or the Kabul river cannot bo determined. All travellers in these northern countries complain of the continual changes in the names of the rivers, and we can hardly hope to find traces of the Vedic names in cxistenco there after the lapeo of three or four thousand years. The rivers intended may bo the Ladak, Abba Seen, and Burrindu, and ono of the four rivers, the Rasf, has assumed an almost fabulous character in the Veda. Aftor the Indus has joined the Kubha or the Kabul river, two names occur, the Gomat! and Krumu, which I believe I was the first to identify with the modern rivers the Gomal and Kurrum., (Roth, Nirukta, Erliutorungen, p. 48, Anm.) The Gomal falls into the Indus, between Dera Ismncl Khan and Paharpore, and although Elphinstone calls it a river only during the rainy season, Klaproth (Foo-kowe-ki, p, 23) describes its upper course as far more considerable, and adds: “Un peu hl’est do Sirmagha, lo Gomal traverse la chaine do montagnes de Sollmén, passe devant Raghzi, ot fortitiss le pays habits par les tribus de Dauletkhail et do Gandehpour. Il so dessiche au défild do Pezou, et son lit no se remplit plus d'eau que dans la saison des pluics; alors seulement il rejoint la droite de l"Indus, au sud-est du bourg de Paharpour,” The Kurram falls into the Indus North of the Gomal, while, aocording to the post, wo should expect it South, It might be urged that poets are not bound by the same rules as geographers, as wo see, for instance, in the vorse immediately precoding. But if it should bo taken as a sorlous objection, it will be better to give up the Gornat! than the Krumu, the latter being the largur of the two, and wo might then take Gomatt, “rich in cattle,” as an adjective belonging to Krumu.’—From a review of General Cunningham's *Anciont Geography of India,’ in Nature, 1871, Sept. 14.&#160;<a class="footnote-backref" href="#fnref:p199-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iv-objections.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. LECTURE IV. OBJECTIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV. OBJECTIONS
+</div>
+</div>
+</a>
+<a href="lecture-vi-vedic-deities.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. LECTURE VI. VEDIC DEITIES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. LECTURE VI. VEDIC DEITIES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

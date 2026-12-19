@@ -1,0 +1,629 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-3071934-text/appendix-d.html">
+<link rel="prev" href="appendix-c.html">
+<link rel="next" href="glossary.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX (D). - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-d_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX (D).
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Key to the Chronology of the Hindus (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-key-chronology-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+A KEY / CHRONOLOGY OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata-vol-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA. VoL. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LETTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LETTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LETTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-like.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS-LIKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (B).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (C.)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX (D).
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-d.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX (D).
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-d_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (D).
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-d_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (D).
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-d">APPENDIX (D).<a class="headerlink" href="#appendix-d" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-d_1">APPENDIX (D).<a class="headerlink" href="#appendix-d_1" title="Permanent link">&para;</a></h2>
+<p>Vi C ARIUS FILII DEI,<sup id="fnref:p380-1"><a class="footnote-ref" href="#fn:p380-1">1</a></sup></p>
+<p>314.</p>
+<p>Aarewos.</p>
+<p>rA.. so ba] ~. 2019 ., 200 a 1</p>
+<p>1. 6; - 40/7 .... 300</p>
+<p>Q 40 |y . 70/¢€ 5<sup id="fnref:p381-1"><a class="footnote-ref" href="#fn:p381-1">2</a></sup><sup id="fnref:p381-2"><a class="footnote-ref" href="#fn:p381-2">3</a></sup><sup id="fnref:p381-3"><a class="footnote-ref" href="#fn:p381-3">4</a></sup><sup id="fnref:p381-4"><a class="footnote-ref" href="#fn:p381-4">5</a></sup><sup id="fnref:p381-5"><a class="footnote-ref" href="#fn:p381-5">6</a></sup><sup id="fnref:p381-6"><a class="footnote-ref" href="#fn:p381-6">7</a></sup><sup id="fnref:p381-7"><a class="footnote-ref" href="#fn:p381-7">8</a></sup><sup id="fnref:p381-8"><a class="footnote-ref" href="#fn:p381-8">9</a></sup><sup id="fnref:p381-9"><a class="footnote-ref" href="#fn:p381-9">10</a></sup></p>
+<p>375 MONTHS. PAROUVARN. 6 Pha’lguna. 11 Pha’iguna.</p>
+<p>12 Pha’lguna Chaitra.<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">11</a></sup><sup id="fnref:p382-2"><a class="footnote-ref" href="#fn:p382-2">12</a></sup><sup id="fnref:p382-3"><a class="footnote-ref" href="#fn:p382-3">13</a></sup><sup id="fnref:p382-4"><a class="footnote-ref" href="#fn:p382-4">14</a></sup><sup id="fnref:p382-5"><a class="footnote-ref" href="#fn:p382-5">15</a></sup><sup id="fnref:p382-6"><a class="footnote-ref" href="#fn:p382-6">16</a></sup><sup id="fnref:p382-7"><a class="footnote-ref" href="#fn:p382-7">17</a></sup><sup id="fnref:p382-8"><a class="footnote-ref" href="#fn:p382-8">18</a></sup><sup id="fnref:p382-9"><a class="footnote-ref" href="#fn:p382-9">19</a></sup><sup id="fnref:p382-10"><a class="footnote-ref" href="#fn:p382-10">20</a></sup><sup id="fnref:p382-11"><a class="footnote-ref" href="#fn:p382-11">21</a></sup></p>
+<p>376 Ma’gha. The Hindus profess that this year commences with the full, not the new Moon, and we have seen that the Hindus, as well as the Hebrews, suppose the world to have commenced ten days after the new Moon. On this year the Maha Menwantara was formed, and is still divided ; each Parouvan being considered as a Maha divine age.,</p>
+<p>The days of the week are dedicated to the planets. The sixth day to the sixth Avatar Buddha, or Mercury, and the seventh to Jupiter. But the latter does not denote the Eternal, nor: the former Mercury, whom the Goths called Woden. The Hindus, who consecrated the antediluvian patriarchs as Avatars, assigned to the care of each, who was exclusively attached to the old world, the charge of one-eighth part (one corner) of the world. They were named Devatas under the control of Deve-endren, the supreme ruler of gods and men; that is, of mortals who were deified. He is, likewise, named Percassuidi, Barescandeva, Sui, Jupiter, the first-created, or star of the year, &amp;c. &amp;c.; to whom the seventh day is dedicated. The Hindus likewise admit 33 crores of inferior Devatas. A crore is an hundred lacks, and a lack an hundred thousand. These 330 millions of inferior spirits are the supposed offspring of the Devatas, or issue of the Solar race, who are equally under the control of Deve-endren (Indra or Endra).</p>
+<p>The ‘days are dedicated as follows The 1" day .... Chourien,,..... to Venus.</p>
+<p>B seeeee Chounen ....,. to the Sun.</p>
+<p>4 04... Chandra (1... to the Moon.</p>
+<p>377</p>
+<p>5 day ... Auguaraguen ... . to Mars.</p>
+<p>Om ee. Buddha... ... to Mercury.</p>
+<p>Percassuida Sui, }</p>
+<p>Thee } or Dive-endrea § to Jupiter.</p>
+<p>Mythologists frequently mistake this dedication of the planets, annexing a particular day of the week to each; without regarding the day on which the week commenced. Whereas the planet depends on the number of days from the first. For example: the Sittaanders commencing tye week from Sunday, that day is sacred to Venus; Friday to Mercury; and Saturday to Jupiter; because they are the first, sixth, and seventh days, of the week, For the same reason, the Fakcers, who commence the week from Friday, dedicate that day, Wednesday and ‘Thursday, to Venus, Mercury, and Jupiter; as will more cléarly appear from the following Table SITTAANDERS. — FAK FERS. I" Sunday... 1° Friday... . 1"! Venus.<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">22</a></sup><sup id="fnref:p384-2"><a class="footnote-ref" href="#fn:p384-2">23</a></sup><sup id="fnref:p384-3"><a class="footnote-ref" href="#fn:p384-3">24</a></sup><sup id="fnref:p384-4"><a class="footnote-ref" href="#fn:p384-4">25</a></sup></p>
+<p>378 the planet of the Sabbath, or day of rest, that it was symbolical of Noah." Whereas those Indians who make Saturday the seventh day, invariably dedicate it to Jupiter, the star of the year. Now the Hindu Jupiter, or Indra, the god of the firmament, to whom the seventh day is dedicated, is considered supreme, or the father of gods and men, with the exception of the immortal Triad, or three forms of the Trimuti or Eternal One. In like manner the fourth day is erroneously supposed by Europeans t@ be sacred to Buddha ; and this is introduced as a proof that Buddha was the Woden of the Goths; because, the Indian name of the planet Mercury being Buddha, “ There could be little doubt of its being derived by a transposition, or change of the initials, and terminating letters from Thoth or Theuth. That chronology marked him for the undoubted Foe of China, the Wad or original Oden of the Scandinavians, That he was known to be the elder Thoth,<sup id="fnref:p385-1"><a class="footnote-ref" href="#fn:p385-1">26</a></sup> or Hermes of Egypt;* also the Taut or Meicury of the Phoenicians, as well by the species of rude worship and symbols, as by the very curious circumstance, that the fourth day of the week (our Wednesday), a corruption of Woden’s day, which is assigned to Buddha in India: Bhoodwar being the Dies Mercurii of the west.” Now it is certain that no oriental nation ever dedicated the fourth day to Buddha, or to the planet Mercury: To Buddha or the sixth Avatar, the prophet, in whom the Indians believe the living God, to have become incarnate, during the second age. Every Hindu, of whatever sect, consecrates the sizth day as sacred to Mercury. The Fakeers name the day Friday, because their week commences on Sunday; the Sittaanders Wednesday, because their week commences on Friday. It was forbidden by the Brahmans that any<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">27</a></sup></p>
+<p>380 work should be’ commenced on a day sacred to so holy'a personage. From which the multitude, in after times, regarded the day as inauspicious. Insomuch, that, although both sects consider Mercury as a benign planet, the common people, in the north, consider Friday as an unlucky day; and the same description of persons, in the south, consider Wednesday as such, accordingly as the sect predominates, which commences the week from Sunday, or Friday. This error has become very general. A very ingenious French author, treating on this subject says, “ Enfin, on y nomme des jours de la se maine comme ceux du calendier Romain, jeudi, vendredi, et a Végard de ce dernier, on le fait regarder comme malencontreux par Latthénie, qui ignorait apparamment que c était le jour de Vénus,” Whereas it was not Friday, but the first day of the week, however named, that was held sacred to Venus. Neither was it Friday, but the sixth day, that was considered Malencontreux by the Greek courtesans, who considered the first day of the week auspicious, as being dedicated to Venus. But the Hindus suppose the regent of the planet Venus (like all the rest), a male deity. That neither the Goths nor Germans copied from the Sittaanders is certain. But each commencing’ the week from Sunday, has led to an opinion that the orientals consecrated - the first day of the week to the Sun. From which Sir William Jones, and others? draw a comparison between our Gothic days, and those of the Hindus, as follows: Days. Indian Names. Gothic Names. Pianeu. First'......Ravi...... Sun... Sunday... Sun. Second ...Somo.... Moon.. Monday .. Moon. Third .... Mangala. . Tuisco . Tuesday . . Mars.</p>
+<p>‘381 Days. Indian Names. Gothic Names, Planets. Fourth, ... Budha . .. Woden . Wednesday Mercury. Fifth. ....Vrihespeti. Thor . . Thursday . Jupiter. Sixth. ....Sucra.... Freyn.. Friday... Venus, Seventh ... Sani. .... Sater .. Saturday. . Saturn.</p>
+<p>Now it is certain, that, from the most early periods of the world, the third and fourth day of each week were dedicated to the Sun and Moon. The Fakeers in India, and the ancient astronomers in Egypt, who commence the week from Friday, held the third day, that which we from the Goths call Sunday, sacred to the Sun, and the fourth day our Monday, sacred to the Moon. While the Sittaanders, who, like the Europeans, commence the week from that which we call Sunday, dedicated to the planet Venus, and our Tuesday, as the third day, to the Sun, This was an ordinance of the oldest times, totally free from idolatry, and was evidently ordained in consequence of the great orb of day having been placed in the firmament on that which we term the evening of the third day. And this is confirmed by the Mosaic account: “ God made two great lights; the greater light to rule the day, and the legser light to rule thé night; he made the stars also. And God set them in the firmament of the heaven, to give light upon the earth, And the evening and the morning were the fourth day.” Whence we learn, that the fourth day commenced with that which is now termed the evening of the third day. Consequently, although the Sun was placed in the firmament after the supposititious sun-set, of the third day, or what we call the evening of the third day, it did not appear ‘for the first time until about the twelfth hour of the ancient fourth day;</p>
+<p>362 which having commenced on that, which the Egyptians, Hindus,. and Europeans term the third day, that day was, ever afterwards held sacred to the Sun. The Jews still continue to reckon gacred time from sun-set. So do the Indians. For if the calends of a month fall after sun-set, the civil, and religious time, is reckoned from the succeeding day. Accordingly, in sacred writ, the evening and the morning are said to be the fourth day; and it appears from the Moon’s places that she came to the place of hér full, on the fourth day of the creation. So that she had arisen before the setting of the Sum on the fourth day. That day was, therefore, dedicated to the ruler of the night. And, which is a still more striking feature in the parallel, the seventh day was held sacred to the living God, and so continued until a system of mythology was adopted, according to which the first-created, as the regent of the planet Jupiter, was consecrated in the seventh day. This system cannot perhaps be supported on philosophical principles. But if the hypothesis itself be erroneous, and if the Mosaic account, like that of the orieutals, be an allegorical representation, will religion in general, and Christianity in particular, be forwarded in Asia, by endeavouring to overthrow a system believed to be coeval with the creation, and confirmed by our own most sacred writings? Let us rather point out the source of that error, which has induced even pious Christians to assert; that “the first day of the week was named Sunday, because our idolatrous ancestors worshipped the Sun on that day.” It is certain, that, in the very earliest ages.of the postdiluvian<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">28</a></sup></p>
+<p>383 ‘world, the remaining days of the week were dedicated to the remaining planets by the Hindus; and that the several patriarchs of the antedifuvian world, who had been celebrated as Avataras, were considered as the regents thereof. The Egyptians followed the same system. And the Celtic and Teutonic nations, who copied from the Egyptians, without knowing that their week commenced from Friday, placed the Sun and Moon at the head of the planets. Thence arose the belief, that the first day was dedicated to the Sun, and named Sunday by the Goths. By this transposition, Thursday, or God's day, became the fifth instead of the seventh day, in their calendar, and the preceding, or sixth day, which was, and astilf is held sacred to Buddha, or an incarnation of the Deity, which every eastern nation believes to have taken place in the sixth century of the world, was, by the northern nations, termed the fourth day, and held sacred to Oden or Woden, the great Deity of the.Scandinavians. For in after times, when idolatry introduced mythology, the seventh day, which, in the earliest ages of the world, had been held sacred to the living God, was consecrated to the first-created, who was termed the father of the Gods and men. the Eternal Triod excepted; that is, of the antediluvians, who had been consecrated as Gods, and were usually spoken of as such. He was considered as the regent of the planet Jupiter, to whom the seventh day was dedicated, and which the Fakeers, who commence the week from Friday, celebrate on Thursday; and which the Sittaanders, who commence the week from Sunday, celebrate on Saturday. It is clear that, at a subsequent period, the Egyptians assigned those days to the descendants of Noah, in the line of Ham, which Athothes had held</p>
+<p>384 sacred to his ancestors of the antediluvian world, .So that the first-created was superseded by their first founder Ham, as Jupiter Hammon, and Buddha the son of Maya, the divine prophet, by Budha, the grandson of Ham, the great Egyptian sage. To these the sixth and seventh days were conscrated. The epithet Budha was very applicable to a prince, who regulated the year, according to astronomical time: and it appears highly probable. that the five days, added by Thoth to the Egyptians’ year, on or about A.M. 1941, were those which were consecrated to the five planets by him, and which the Goths and Scandinavians placed in succession after the Sun and Moon. For Thor is totally unconnected with Thoth or Oden. These northern nations seem to have copied from the Egyptians of comparatively recent date, from whom Plutarch gives us the following fable: “ Mercury being once -at dice with the Moon, he got from her a 72d part of the year, and added it to the 360 days of the formed year. These five days were named superadded, and in these they celebrated the festivals of their Gods,’’ Thence the names of the several superadded days were taken from their Gods, and dedicated to them. These Gods, like those of the Hindus, were certainly the patriarchs of the antediluvian world. But when Athothes (by his descendants) was exalted to a God, or Mercury, they professed that those superadded days, which were dedicated to Osiris, Aroncris, Typho, Isis, and Nephta, the wife of T'ypho, and sister of Isis, were postdiluvian; four of which are rendered by a very learned author of the last century, the father, mother, uncle, and aunt of Athothes, who altered the Egyptian year from 360 to 365 days. But, at a loss to find the second person in the list, named Aroncris, among</p>
+<p>385 ‘that generation, he substitutes Agronerus in his place: -thie, although an ingenious, is an inadmissible solution ; 3 since the Agroneris of Sauchoniatho, as an antediluvian prince of the ninth generation, in the race of Cain, could not on any supposition, have been placed in the genealogical table of Thoth : neither could his immediate relations. His father, mother, uncle, and aunt, have been considered as deities. For when the Egyptiam year was altered, they had been too recently known as mortals, to be worshipped as Gods. It was after this period, that divine honours were paid to Ham, the first postdiluvian that was deified, and to whom all the titles, whjgh had formerly been assigned to the antediluvian patriarch were given; such as the Almighty’ Father, the Thunderer, the King and Father of the gods and men, &amp;c. It appears, therefore, impossible, that, in celebrating the festivals of the Gods, Athothes could have intended his contemporaries. The error, of supposing them such, apparently arose from the tou commonly received opinion that Osiris, or Meon, was intended for Mizraim, instead of Enoch. If we restore this prince to his proper place in chronology, all the rest follow of course. [or admitting Osiris to be Enoch, Typho or Typhos, (the apostate brother of Jared) one of the fallen giants was his uncle. But by Typho I, should rather suppose the oriental Neptune to be meant the Jupiter Marinus of the Romans, and Thor of the Goths. Nephta, the sister of Isis, being the wife of Typho, he might be termed the uncle of Thoth. For there can be no doubt, that when the Egyptian fabulists deified Thoth as Mercury, and described him as the Budha, they wished him to be mistaken for his great ancestor, Buddha, the incarnate God of the antediluvian world,</p>
+<p>Vou. II. Bea</p>
+<p>386 who was consecrated in the planet Mercury. Isis, who is universally admitted as the wife of Osiris, whether really or figuratively, must of course go back in chronolagy to her lord. It may be urged, that she was the daughter of Japheth. But those who so represent her, contend that her father Japetus was Japheth the son of Noah. But if it is proved, which [ trust it has been, that Japetus was Jared, the son of Mahalaleel, then his daughters must have been of the seventh generation. We have yet to find, in the race of Seth, a contemporary prince, who was intended by Aroncris. And this, I am persuaded, was Jared, named by the Hgyptians Sesostris. He is misplaced in the list, as following his son. But that son, as Buddha, the son of M4yé, is placed at the head of every list. The Egyptians place Sesostris next in order to Osiris. ‘The Hindus place Rama Chandra next in order to Parasa Rama.* But this denotes the sanctity of the character, not the genealogical precedency; and, as regent of a planet, he is restored to his proper place; Mars following the Moon, and preceding Mercury. There are various callateral reasons, for supposing this great warrior, the oriental Mars, to.be intended by Aroncris. The. word is said to imply a God of husbandry, like Pan, Pales, and - Sylvanus; but Plutarch mentions both Pan and Aroncris, names particularly applicable to the two Ramas; the one being the Hindu Apollo, who instructed the people in every kind of husbandry, who shewed them how to distinguish the seeds of the earth, to cultivate fruit, &amp;c. and the other the great warrior, who fought against the idolaters, and conquered the giant Raven, with the assistance of troops supplied by a pastor king. They were termed<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">29</a></sup></p>
+<p>387 Sylvan Gods, or Satyrs. ‘The Scandinavians and Goths, without adverting to the day which was considered the first day of the week by the Egyptians, consecrated the first day to the Sun, supposing the rest to follow in succession : whereas neither the Hindus nor Egyptians, ever , altered the consecration of the third and seventh day; but filled up those vacancies, which from local circumstances had occurred. For, although in after-times the Egyptians consecrated Ham and Athothes, in the planets Jupiter and Mercury, which their ancestors had held sacred to the Eternal, as God in heaven, and God on earth, known afterwards in mythology as Adam and Enoch, yet they never altered the rotation, in which they were originally placed. But the Goths, supposing the Sun and Moon to preside over the two first days of the week, placed Mars as the third. The regent of this planet Jarcd, they named Tuesco or Tuesto. ‘This name was given by the antient Germans to a person of sch antiquity, that they did not even pretend to trace his origin. He was the same with Tyr, the warrior deity of the Danes, Swedes, Dutch, Germans, &amp;c. who worshipped him under different names. He was the Dies Martis of the Latins, and the God of War of the oriental nations ; and by all consecrated in the planet Mars. Next in order comes Mercury, Enoch, the Buddha of the east; Thoth, or Budha, of the idolatrous Egyptians, and the Oden, or Woden, of the Scandinavians: Jupiter presided over the seventh, or last day, of the week. This day the northern nations transposed to the fifth, and consecrated to their God Thor, or Jupiter the thunderer. Him Lucan names Taranis, (which, in the Welch language, signifies thunder). He is said to have sprung from the Supreme Being, and the earth, (which plainly de-</p>
+<p>. 388 notes the first of men,) and he is further described 4s presiding over the winds and tempests. In him, therefore, we trace the Typho of the Egyptians, the God of whirlwinds, or Jupiter the destroyer, the Jupiter Marinus of the Romans. And in his wife ‘Nephta, who is here made . to preside over the planet Venus, we cannot mistake the, consort of the Indian Neptune, whose attributes are admitted to correspond with those of the Venus Marina. In this goddess we trace the Gothic Freya, or Frea, the wife of Thor, or the thunderer, Jupiter the destroyer. It is more difficult to define the Gothic Satar, called also Oroda, to whom the people prayed for protection, concord, and freedom. Yet a trifling alteration in the orthography makes the former name correspond with the Hindu regent of the planet Saturn, named Satyr, or Satya. And the latter Oroda, whose origin is very doubtful, was probably intended for the same person; since Satya was looked up to for protection, and deliverance, from any impending evil.</p>
+<p>If we restore these transposed days to their pristine order, the gothic days agree with those of the Hindus, with the exception of the first in order, that of the planet Venus; who, being worshipped in the feminine, was metamorphosed into the Venus Marina of the Romans, or Nephta the wife of Jupiter Marinus. A comparative table may be drawn, as follows:</p>
+<p>389 eipueyo eurey © pares Sepsingy, Sepsony, oosany,</p>
+<p>-eanyquiekemg wepy Aépanjeg Aepsinyy, 4004, euley eseieg qoougq Sepug Xepsaupayy, vapor, _ Apurgy sage eM jo sapig am jo sapig aon pasoddns pasoddns Surpsos&#36;e sXep yaa MemMjossep -saurey</p>
+<p>“sjuaZay *syusday -URBIZIG 247 03 2q) 07 Surps099e aeyeansqes autres: kepuow Aepinyeg raqVg noemysoy sougq Aepung Aepug vhary</p>
+<p>. fepson 7, . Atpung uns</p>
+<p>Aepsaupa Ay fepuoyy ucofW</p>
+<p>*siap “S1394e] -Au npury jo sauen skeq apevirs 4</p>
+<p>Jerdsadiag) soudne 2 exrZojom ‘syauetq aya jo</p>
+<p>“SaUIBN POW enzue; sweTg ae eypng) Canouayy 9</p>
+<p>BINS snuaa asl owog uooW wt ey ung of weg) uINnjEg po</p>
+<p>390</p>
+<p>The regents of the planets were celebrated as Avatars; and as such, I consider them to have been five patriarchs of the antediluvian world, and for the following reasons. -</p>
+<p>First, Venus. The regent of this planet is considered by the Hindus, as a male deity; that is, one of the demi-gods of patriarchs of the first age, a sage of unbounded learning, placed at the head of agreat people. He is sometimes named Uranus; and, in mythology, Uranus, is supposed to be the father of Saturn; and Enos was the father of Cainan, the regent of the planet Satum. In history, he is named Icshwacu, ‘and is placed at the head of the Solar dynasty. In genealogy, he answers to Enos of Scripture. Like him, he was a great philosopher and astronomer; and to him, as the reigning prince of the third generation, both the Hindus and Chinese attribute the cycle of sixty years. °</p>
+<p>Secondly, Saturn. Sani is one of the many names, by which Satyavatar, or Saty the first Avatar is described. The reasons for supposing this Hindu prince to be Cainan the son of Enos, are given in the first Letter ;* in addition to which it is observable, that Alexander Polyhistor says of Saturn, “that he predicted an extraordinary fall of ram, and ordered the construction of a vessel, in which it was necessary to secure men, beasts, birds and reptiles from a general deluge.” And we have seen, in the first Avatar, that the Deity appeared to Satyavatar, the regent of this planet, for the purpose of apprising him of the approaching deluge; which clearly denotes that, through this prince, the flood was made known to his descendants,<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">30</a></sup></p>
+<p>391 and that by him those orders were issued, which the Deity had commanded relative to building the ark, &amp;c. Saturn is depicted as devouring his children. The Satyavatara foretells that all the children of the world should be devoured. There is one other leading feature in the comparison. In the Vedas, and in the Smirti, the first age is termed the Crita; which is indubitably the proper word but after this prince, it is nearly always termed the first or Satya age; and after the regent of this planet (Saturn) the first age is by the Latins named the Saturnian age, denoting the first or golden age, the age of virtue.* It will perhaps be thought wildly extravagant to venture au opinion, that the army of Hanuman, absurdly called the army of monkies, with the assistance of which Rama Chandra (the Bacchus of mythology) is said to have overcome the giant Raven and to have restored his beloved Siti,t was the army of Satyavatar or Cainan. Yet 1 offer the opivion on the fullest conviction of its truth. No one can seriously believe that a prince, who was fighting the battles of the living God, or which is the same thing, who was making war on the idolaters for the purpose of enforcing that religion, which was believed to have been revealed by the Deity in an incarnate form (for Sita, Rita, and Radha are symbolical of the true church) effected that great object by the assistance of a band of Satyry, But if we find an Indian prince of the antediluvian world, eminent for his piety and beneficence, whose name denotes those animals, we may fairly conclude, that his troops<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">31</a></sup></p>
+<p>392 have been erroneously construed into mimicks of the human race, monkies. This prince was Satyavatar, or Saty, whose history forms the subject of the first Avatar: a shepherd king, who ruled at Dravira, a maritime province south of Carnata, and who assisted his grandson Rama Chandra with troops, when he went against the giant Raven, the idolatrous king of Ceylon.* These troops were probably termed Satyr’s army: first, as being the troops of the first, or Satya age; and secondly, as belonging to Satyavatar. And, by an easy transposition, Satyr’s army, was represented as an army of Satyrs, defined monkies: for an author of the present day tells us, “that the Satyrs of the antients, were a species of monkies.” But the Satyrs of mythology were described as ° Syloan Gods; a very appropriate term for the troops, or perhaps, more properly speaking, the subjects of a pastor king, who was deified as Saturn, the God of husbandry. Rama Chandra, who is said to have conquered the idolaters, with the assistance of those Sylvan Gods, was the Bacchus of mythology. And Bacchus is always drawn surrounded by Satyrs, under the controul of Pan,t the Hindu Apollo, one of the mythological characters of Buddha, the son of Méy&amp;. The word Pan, as signifying All, was very appropriate to an incarnation of the Deity. Pan is said to be the son of Mercury, owing to the regent of this planet having been placed as the sixth Avatara,<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">32</a></sup><sup id="fnref:p399-2"><a class="footnote-ref" href="#fn:p399-2">33</a></sup></p>
+<p>393 and his father of the seventh." It may be objected that Pan and the Satyrs are represented as the most libidinous of the Gods. But such is the case with every represeftation of the divine Buddha; the mystic love of the Deity, for his church, being construed into carnal desires. This is shewn in the fable of Nared, or the wives of Vishnu;+ and is exemplified in innumerable mystic poems, both by the Persians and ‘Hindus: who adopt a figurative mode of expressing the fervour of devotion, or the ardent love of created spirits towards the Deity. They therefore represent Crishnu, or Vishnu, as married to Budha; a word<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">34</a></sup><sup id="fnref:p400-2"><a class="footnote-ref" href="#fn:p400-2">35</a></sup><sup id="fnref:p400-3"><a class="footnote-ref" href="#fn:p400-3">36</a></sup></p>
+<p>394 sovereign rule over the race of Seth. This is a material circumstance. For after that period, his troops being those of the monarch of that portion of the world, which was under the command of the race of Seth, would have been termed warriors, not Sylvan Gods. Under all these circumstances, it appears clear, that, whether as ruler of the maritime province of Dravira, or as the regent of the planet Saturn, this great antediluvian prince gave his name to the first or golden age, which ended a. M. 400. For the Saturnalia, feasts celebrated among the Romans in honour of the god Saturn, were intended to keep up the remembrance of the golden age; which induced Vossius “ to suppose Saturn intended for Adam.</p>
+<p>Thirdly, and fourthly, Sun and Moon. The third and fourth days were held sacred, that is dedicated, to these two great orbs, long before any of the antediluvian patriarchs had been consecrated in the planets. Nevertheless, the former, as the greater light, is designated the father of that race of people, who sprang from the first-created, and continued in the observance of the true faith, and belief in the living God. And the latter, as the lesser light, is considered as the father of those, who sprang from that son of the first-created, who, seceding from the commands of God, fell into idolatry. The two lines are accordingly designated the children of the Sun, and the children of the Moon.</p>
+<p>Fifthly, Mars. The regent of this planet was a great antediluvian warrior, sometimes named Angua Raguen, sometimes Mangala; each of which are circumstantial names, as is Dasaratha the historic name of the antediluvian prince of the Solar race of the fifth generation. The latter, which denotes that the war-chariots of this prince</p>
+<p>395 bore him to all quarters of the world, seems to denote a character, that might, in Mythology, be termed the God of War. He is likewise the next patriarch to Sttyavatar. There are, however, strong reasons to suppose that Rama Chandra was the Hindu God of War. Sir William Jones supposes Carticeya, son of Bhavani, to be the Orus of Egypt, and Mars of Italy. This prince is termed Scanda, in the Puranas; and Scanda, without doubt, was the same with Parasa Rama. But the three Ramas, like Oris, Osiris, and Sesostris, are so blended, that it is frequently impossible to distinguish one from the other. According to the Persian system, as described by the poet Hatifi, “the Hindu Saturn is placed on a ‘restive elephant, with the raiabow in his hand: and the bow of the 4ky became that of Mars, when he was honoured with the command of the celestial hosts. Here are two distinct bows. ‘The latter is undoubtedly the Dhan of the Deity, which is always considered as an appendage of the Ramas; and confirms the conjecture that Rama Chandra, king of Ayodhya, in his mythological character of Carticeya, was the Hindu God of War, the Jared of Scripture.’</p>
+<p>Sixthly, Mercury. The regent of this planet is so generally allowed to-be Buddha, the son of Méy&amp;, and the reasons for supposing that great Indian prophet to be the same with Enoch the son of Jared, have been so fully given in the preceding pages, that to enlarge on the subject, would be useless; unless we entered fully into the mythological character of that prince, and prophet of the old world, who, when deified as Mercury, was, in Mythology, described as the messenger of the Gods, to commemorate the belief, that when the Deity descended</p>
+<p>396 on earth to fulfil the will of the Holy Triod, he became encased in the body of Buddha. It is therefore said of Mefcury, that a general power was delegated to him by Jupiter, of conducting the souls of men to their proper place; that is, of leading them in the path to beatitude. In Astronomy, Mercury is the smallest of the superior planets, and the nearest to the Sun. Parasa Rama, like the Enoch of Scripture, as an earthly potentate, was the least of the antediluvian patriarchs. ‘This sojourn on earth did not equal one half of .the time occupied by the others; and he never arrived at regal sway. But, as a prophet of the Lord, or incarnation of the Deity, he is consecrated in that planet, which is nearest to the Sun, described as a vase of golden light, that veils the face of the true Sun, the Deity who pervadeth fire: as such Buddha is named the resplendent opposed light, the enlightened side of Mercury being always towards the Sun.</p>
+<p>Seventh, Jupiter. To this planet the seventh day is invariably dedicated, by the Indians. But, like the third and fourth, it was in the more early periods of the world held sacred to the living God. The reason for consecrating the third and fourth day to the Sun and Moon, is sufficiently obvious. But that for dedicating the seventh to the Eternal is not so clear, For it does not appear that, before the time of Moses, the seventh day was considered as a day of rest;* but rather as a day of rejoicing,<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">37</a></sup></p>
+<p>397 and thanksgiving. And, possibly, it owed its consecration to the first-created, having been placed in Paradise on the seventh day, This day we tracé very accurately for more than 3000 years, as dedicated to the first-created, instead of the Creator. Accordingly the attributes of the Deity are sometimes blended with those of man: such as Jupiter the thunderer or destroyer, and Jupiter the preserver. But the Hindus furnish us with abundant proof, that our gene~ ral Father is, and for the last 3000 years has been considered as the regent of the planet Jupiter; such as his having been begotten on an aérial nymph, by the firmament, and considered as the father of the gods* and men, the Holy Triod excepted. He is named Peresuieda, Vrihaspati, and Divesweter, names which denote Lord of the Sky, and Son of the Firmament. And, among the many Jupiters of the Romans, one was the firmament personified. He is, likewise, termed Devi-endra, or Indra, which denotes the firmament, and Sui which denotes the planet Jupiter. P. Depremier describes the mo-<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">38</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">39</a></sup></p>
+<p>398 chief of ‘the eight great antediluvian Menus; deities mounted on elephants, and described as benign Spirits, the guardians of mankind: In history, he is named Swayambhuva, ér sprung from the Self-existing. Jupiter, in the Heathen Mythology, is sometimes called the son of Saturn ; an error that probably owes its origin to astrology. For the astrologers distributed the govérsiment and direction of all the hours in the week among the Sun, the Moon, and the five planets, in the following order :*Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon. So that the first hour of the first day fell to Saturn; the second, to Jupiter, &amp;c. And we learn from Cornulus that the old European heathens considered Jupiter, not as the son of Saturn, but of Ether, or pure Spirit; having sprang to life without carnal parents.</p>
+<p>Such are the truths we are enabled to glean from Indian Puranas ; from which it is clear, that before truth was obscured by Mythology, the seventh day was held sacred to the Eternal, and that, at no period of their history, was either immortality, or supremacy, attributed to their mythological gods. That they dedicated the third day to the Sun, not because they worshipped that luminous orb, but because, on that day, the great God of Sabaoth placed that great symbol of divine light in the firmament of the heavens. That the origin of those traditions are of an antiquity that baffles all inquiry is certain. have been assigned to Saturn as Noah, But, as that prophet was the last of the antediluvian patriarchs, he could not have been described as their father, Neither could Cala have appeared to Noah to apprise him of the deluge. And Cala of the Hindus is the same as Cronus of the Chaldeans,</p>
+<p>399 Moses, who was learned in all the wisdom of the Egyptians,* promulgated them to the Hebrews, in the same. year that they departed from Egypt, a.m. 2513. The Hindus trace them very many centuries antecedent to that<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">40</a></sup><sup id="fnref:p406-2"><a class="footnote-ref" href="#fn:p406-2">41</a></sup><sup id="fnref:p406-3"><a class="footnote-ref" href="#fn:p406-3">42</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0407.jpg" alt="Page 407 of the scan: a picture, a plate or a page with little text." loading="lazy" width="491" height="801">
+<figcaption><strong>Scan page 407.</strong> Page 407 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 380–407 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Key_to_the_Chronology_of_the_Hindus:_In_a_Ser.../nid=3071934">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p380-1">
+<p>100 15 15011 500 1</p>
+<p>Added together thus:</p>
+<p>Vier 5</p>
+<p>Cc. «+ 100</p>
+<p>R...eee 0</p>
+<p>S.see. 0</p>
+<p>Liuue. 50</p>
+<p>Lo... 1</p>
+<p>Ew. (6) The number &amp; the Beast .... 666&#160;<a class="footnote-backref" href="#fnref:p380-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-1">
+<p>». lod 50}; ° 10&#160;<a class="footnote-backref" href="#fnref:p381-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-2">
+<p>. old. [Skt.] 50 n....40018 ....300/° 70</p>
+<p>s 200</p>
+<p>666 666 666</p>
+<p>APPENDIX (E).</p>
+<p>Tue prophetic year of 360 days, on which the three first Tables are founded, is divided into 12 months, each of which contains two Parouvans ; the first 15 days of the first month, forming the first Parouvan; and the last 15 days the second. ‘The Sanscrit names they are at present described by, are as follows:</p>
+<p>MONTHS. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p381-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-3">
+<p>Aswina. 1 Aswina.</p>
+<p>; 2 Aswina Cartica. @ Cartica. 3 Cartica.; ans 4 Cartica Margasirsha.&#160;<a class="footnote-backref" href="#fnref:p381-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-4">
+<p>Margasirsha. 5 Margasirsha.&#160;<a class="footnote-backref" href="#fnref:p381-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-5">
+<p>Margasirsha Pausha.&#160;<a class="footnote-backref" href="#fnref:p381-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-6">
+<p>Pausha. 7 Rausha.&#160;<a class="footnote-backref" href="#fnref:p381-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-7">
+<p>Pausha Ma’gha.&#160;<a class="footnote-backref" href="#fnref:p381-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-8">
+<p>Ma’gha. 9 Ma’gha.&#160;<a class="footnote-backref" href="#fnref:p381-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-9">
+<p>Ma’gha Pha’lguna.&#160;<a class="footnote-backref" href="#fnref:p381-9" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>Chaitra 18 Chaitra.&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-2">
+<p>Chaitra Vaisac' ha,&#160;<a class="footnote-backref" href="#fnref:p382-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-3">
+<p>Vaisac’ha. 15 Vaisac’ha.&#160;<a class="footnote-backref" href="#fnref:p382-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-4">
+<p>Vaisac’ha Tyaisht’ha.&#160;<a class="footnote-backref" href="#fnref:p382-4" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-5">
+<p>Tyaisht’ba. 17 Tyaisht’ha.</p>
+<p>‘18 Tyaisht’ha A’sha’dha.&#160;<a class="footnote-backref" href="#fnref:p382-5" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-6">
+<p>A’sha’dha. 19 A'’sha’dha.&#160;<a class="footnote-backref" href="#fnref:p382-6" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-7">
+<p>A’sha’dha Sravana.&#160;<a class="footnote-backref" href="#fnref:p382-7" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-8">
+<p>Sravana. 21 Sravana.&#160;<a class="footnote-backref" href="#fnref:p382-8" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-9">
+<p>Sravana Bhadra.&#160;<a class="footnote-backref" href="#fnref:p382-9" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-10">
+<p>Bhadra. 23 Bhadra.&#160;<a class="footnote-backref" href="#fnref:p382-10" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-11">
+<p>Bhadra Aswina.</p>
+<p>The foregoing is sometimes stiled the Lunar year, probably owing to the names annexed to the months. The commencement of the year having been ascertained, 80days were allotted to each succeeding month, and intercalary days were added to the last. The names, by which they are now denominated, are very different from those originally affixed to the menths, when the year was consis. dered as Solar. Of its antiquity we may form some idea from the year commencing with the autumnal equinox; which, there is abundant proof, has not been the case for the last 3000 years. The seventh month, Chaitra, of this Table corresponding with the first Melabar month Chittira; when the Sun enters Aries (vide note A). The month Pausha is said to correspond with the beginning of the Egyptian year; being that nearest to the winter solstice. But the Egyptian year did not commence until the month&#160;<a class="footnote-backref" href="#fnref:p382-11" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>Monday... 2* Saturday... 2 Saturn. Satyavatar.&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-2">
+<p>Tuesday... 3* Sunday... 3* Sun. 4'&gt; Wednesday. 4'" Monday. . . 4!" Moon. 5'* Thursday . . 5'* Tuesday . . [Skt.] Mars.</p>
+<p>Buddha, an&#160;<a class="footnote-backref" href="#fnref:p384-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-3">
+<p>Friday... . 6!" Wednesday 6°" [Skt.] incarnation</p>
+<p>of Vishnu.&#160;<a class="footnote-backref" href="#fnref:p384-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-4">
+<p>Saturday .. 7'" Thursday. . 7" Jupiter.</p>
+<p>It is by no means uncommon with authors of very great respectability, when treating on oriental Mythology and Astronomy, to confound the days dedicated to the planets. Some represent Saturday as the seventh day, and sacied to Saturn; arguing therefrom, ay Saturn was&#160;<a class="footnote-backref" href="#fnref:p384-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p385-1">
+<p>The planets are dedicated by the Hindus and Egyptians to the principal Devatas. In Sani or Saturn, the Indian Pluto, or god, who inflicts punishments, we trace Satyavatar the Cainan of Scripture. He is said to have been appointed a Mena, before the deluge, by the title of Sroddhadeva or God of Obsequies. He 1s sometimes named Yama, the judge of departed souls: that is, during their migration, or from the period when the soul leaves its earthly tabernacle, until the coming of Narayana, at the end of the days, us Culci, to judge the world. This Saturnian sage is admitted by every Indian, of whatever sect, to have lived during the first age, which ended in the year B. c. 3602: consequently, he must have beep one of the earliest patriarchs, as his name denotes: Satya-jug, the first age; Saty-avatar, an Avatara born during the first age. Nevertheless, we have seen the first named the Safurnian age, and the planet Saturn held sacred to Noah.&#160;<a class="footnote-backref" href="#fnref:p385-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>That the Indian Buddha, and the elder Hermes, of the Egyptians were the same as been very generally admitted, and this author, vol. I. page 437, clearly demonstrates that the elder Hermes of the Egyptians was Enoch, the seventh from Adam, under the name or epithet of Osins. ‘That the postdiluvian Hermes, Thoth, or Oden, was not the celestial Buddha or prophet of the Hindus, is proved by the species of rude worship, and the symbols, sacred to Boodh or Boo’dwar, M. Gentils mentions one statue, formed of granite, of immense weight, as yet extant on the plain near Verapatnam; which he describes as resembling the Idol-God of the Sia these; and adds, that the Tamatians informed him, that it was the God Boodh, whose religion had been Tong exploded, and whose followers had been driven into the most distant regions, Whereas, the religion of the celestial Buddha forms the basis of the Vedas, the most sacred books of the Hindus; and the drawings of bim, like those of Rama, (which is the same) are always simple, and partake not of the allegorical images of the Gods of Hindu mythology.&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>Vide Appendix (B).&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>Vide vol. Lp. 210, 212.&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>See vol. f. p. 30, 51,&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>Satya, likewise denotes truth and probity; which were found, if ever, -in the first age, before the return of the race of Cain, in the year of the world 426,</p>
+<p>t Religion.&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Dionusus, who was the Osiris of Egypt, and Rama of India, is said to have had many followers; among others, the Tityre, Satyri, Thyades, and Amazons; all of which were the subjects of contemporary princes, who were not sovereigns,&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-2">
+<p>Lilius Geraldas says, that Pan resided in Iberia; “ when he returned, says this learned mythologist from the Indian war, in which fe accompanied Bacchus.”&#160;<a class="footnote-backref" href="#fnref:p399-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>signifying atonement, pacification or satisfaction, but applied originally to the soul of man; between whom and the Deity they suppose that reciprocal love to exist, which, from the glowing ‘colours in which it is described, has been misconstrued by the unenlightened into carnal love. On this subject the essay of Sir William Jones, on the mystic poetry of the Pe.sians and Hindus, and the Gitaygovinda translated by the same author.</p>
+<p>Whether the foregoing construction of the Hindu Mythology is admissible or not; whether the hypothesis, on which it is formed, is true or false, it militates neither against religion, mor against chronology or history. For Cainan lived 775 years after the birth of Jared. The chronology therefore agrees., And, according to Elmachinus, some great event, or religious contest, took place about forty years after the death of Seth, or a. Mm. 1083; which was fifty-eight years before Cainan succeeded to the&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-2">
+<p>Memnon describes the Satyrs from Bacchus; Nonnus from Mercury.&#160;<a class="footnote-backref" href="#fnref:p400-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-3">
+<p>Vide vol, HI. p. 329.&#160;<a class="footnote-backref" href="#fnref:p400-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>When the patriarchs were equally the fathers of their children, of their servants, of the cattle, and the stranger that came within their gates, no day of-rest was necessary. For neither mat nor beast was worked -beyond his strength. But when the laws were promulgated from Mount Sinai, slavery had been</p>
+<p>introduced ther of the first-created as an aerial nymph, conceiving by the firmament while encircled by the rainbow; from which union was produced Jupiter, the star of the year. He is farther described as Petripeti, or lord of the patriarchs, and as Cala or Time.t He is said to be the introduced, and the Israelites, equally with the beasts of the field, were sinking under their burthens. The Ilebrews were, therefore, not only ordered to restore the dedication of the seventh day to their Eternal Father, but to abstain from all manner of work, on that day. A most humane ordinance.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>Gods, in this sense, always denote the antediluvians,&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>Patripeti and Cala are designations of the first Menu; who, having by Europeans been mistaken for the seventh, the epithets</p>
+<p>pave&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>epoch ;+ and Athothes, the second king of Egypt, cer- - tainly changed the dedication of the seventh day, from the first-created to Ham, the first ruler in Egypt; at the same time that he consecrated his ancestors to the remaining four planets, at least so far back as a. M. 1941.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-2">
+<p>Luke vii. 20..&#160;<a class="footnote-backref" href="#fnref:p406-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-3">
+<p>At Python, where they celebrated the feast of the Serpent, or the victory of Apollo over Pytho. The feast was originally observed upon the seventh day; and the Schohast upon Pindar attributes the whole to Dionusus, who first gave out oracles, at that place, and appointed the seventh day as a festival to be kept holy. Dionusus the Indian Apollo flourished more than 3000 years before the Christian era.&#160;<a class="footnote-backref" href="#fnref:p406-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-c.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX (C.)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX (C.)
+</div>
+</div>
+</a>
+<a href="glossary.html" class="md-footer__link md-footer__link--next" aria-label="Next: GLOSSARY.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+GLOSSARY.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

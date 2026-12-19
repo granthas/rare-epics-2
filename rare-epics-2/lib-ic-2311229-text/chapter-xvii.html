@@ -1,0 +1,592 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2311229-text/chapter-xvii.html">
+<link rel="prev" href="chapter-xvi.html">
+<link rel="next" href="chapter-xviii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. CHAPTER XVII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-chapter-xvii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Through Town and Jungle (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="through-town-and-jungle-an-and-jungle-fourteen-thousand.html" class="md-nav__link">
+<span class="md-ellipsis">
+THROUGH TOWN AND JUNGLE: AN AND JUNGLE Fourteen Thousand Miles Awheel Among the Temples and People of the Indian Plain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+Dedication
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Illustrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xvii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-chapter-xvii" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 CHAPTER XVII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-chapter-xvii" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 CHAPTER XVII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-chapter-xvii">Chapter 17: CHAPTER XVII<a class="headerlink" href="#chapter-17-chapter-xvii" title="Permanent link">&para;</a></h1>
+<h2 id="171-chapter-xvii">17.1 CHAPTER XVII<a class="headerlink" href="#171-chapter-xvii" title="Permanent link">&para;</a></h2>
+<p>Deoli—Dawn on the Road to Bundi—A Picturesque City, Attractive Streets, Monuments and Temples—A Palace of Tangled Walls and Winding Passages—Chitor a Dead City, once the Important Capital of the Children of the Sun—Its Romantic</p>
+<p>History—How Women as well as Men died for the Glory of Chitor—The Final</p>
+<p>Fall of the City.</p>
+<p>NE morning in February found us, as Kipling says, “bound if</p>
+<p>God pleases to little Bundi somewhere beyond the faint hills across the plain.” We left Nassirabad and the Arivellis with well-loaded cycles, since, as was so often the case, the region was without railways, and we could not wait for our servant and luggage to follow by the slow means of transport available. The terrors of the road were not to begin until Deoli was passed, for as far as that place it was fairly good. Thoroughly covered with dust we arrived at Deoli. As the writer of “Out of India” truthfully puts it, “The dust on the Deoli road not only powders but masks the face.”</p>
+<p>At Deoli, which is the residence of the Political Agent as well as a station for several regiments, we ran upon an officer, who perceiving we were looking for something accosted us. The object of our search being the dak bungalow, he very kindly directed us to it saying he would send in tea soon. This he did and dinner as well, for which we were thankful, as the bungalow was a wretched place and food scanty. The Political Agent called later and invited us to stay with him and his wife on our return from Bundi. Altogether we found this small station full of kindly hospitality.</p>
+<p>We left Deoli at dawn, the glorious dawn of India, which, heralded by the incessant song of birds, begins in solemn grey tones, and ends in a burst of blood-red colour at the horizon shooting in diminishing intensity to the zenith. The air was cool and crisp, as it usually is at six am. in Rajputana at this season, inspiring to exercise. So absorbed were we in the enjoyment of “ Nature’s great morning song” and in CITY, PALACE, AND FORTIFICATIONS, BUNDI, accepting her “ invitation to the road,” that for a time we quite forgot</p>
+<p>However, as the sun rose higher and waxed hotter, and the bullock-carts and camels came out in lines filling the air with dust, and the ruts grew deeper and sandy nullahs more frequent, we fully realised that the thirty-mile distance to Bundi was a hard stint to cover on cycles.</p>
+<p>For miles this tiresome route runs over a monotonous plain, until</p>
+<p>PRIME MINISTER, STATE OF BUNDI, at length it skirts a low range of rock hills on the left. Here carts, camels, and natives armed with swords and old muskets, increased in number heralding the approach to a town. Turning a flank of the hill we came suddenly upon Bundi, the pearl of Rajputana, spreading in a wild profusion of beige and white buildings and temples, and crowned as no other city of India is crowned by its weird and beautiful palace: STATUE OF WAR ELEPHANT AT BUNDI.</p>
+<p>This last rises from foundations of solid masonry in airy tiers of exquisite towers and hanging balconies, climbing far up the hillside to a long, broken, crenellated wall, which connects it with the old fort at the summit. We went to the guest-house outside the city walls, where, as the Prime Minister had wired us, we were guests of the State.</p>
+<p>Shortly after our arrival, he paid us a visit. He was a tall, fine-looking, high-caste, Hindu Rajput, who while earnest in the practise of his religion was said to be an astute statesman, sufficiently interested in outside politics but knowing well what he considered the paramount needs of the State of Bundi. He was said to hold the reins of Government firmly in his own hands. In the absence of the Maharaja he saw that we were well cared for, and kept a carriage and interpreter at our disposal to show us what was to be seen.</p>
+<p>The following day we returned his visit. After examining the rooms of his palace we went up on the roof, where soda and sweet drinks were served. Here his son treated us to an amateur cycle performance on the housetop, in which he displayed much skill. The Prime Minister seemed to have a taste for the latest models in guns, and showed us several just received from England.</p>
+<p>The streets of Bundi have a varied charm seldom found in Indian towns of to-day. All are narrow with devious windings. Some are singularly Italian in character, bordered with white buildings graced by Projecting Hindu balconies and rows of Mohammedan arches, while others are purely Hindu. Here and there a palace or a temple is seen, built of a cream-coloured stone, that has the fineness of marble and usually richly ornamented,</p>
+<p>On perhaps one of the most picturesque old corners in the world rises a palace with massive walls, elaborate domes with wide cornices, and a facade of delicate rich workmanship. In front of it mounted on a high platform is a historic statue, of which the citizens are proud, a colossal elephant with his rider representing one of the old wat elephants, that died fighting four hundred years ago in one of Bundi’s many bloody wars. History relates, that he fought with reckless bravery through a long battle, killing the adversaries with a sword held in his trunk, His effigy recalls the old days, when warlike Rajputs, often of the same kin, fought fiercely from the backs of elephants with the same swords their descendants carry so peacefully to-day.</p>
+<p>Opposite the elephant on the other side of the street stands the stone statue of a horse, also commemorative of a steed, which carried his rider successfully through a battle and fell at the close with eleven wounds. Where but ina Rajput town could one meet with such quaint suggestive GATEWAY, BUNDI. relics ? Beyond these the street ends in a splendid bastioned gateway carved from bottom to top.</p>
+<p>From the buildings the eye wanders to the people, who from dawn till evening fill the streets with a motley throng. Some of the most pleasing types are the tall finely formed women clad in bright colours and decked with bracelets, anklets, and rings in their noses and on their toes, carrying with ease and grace shining brass water chattis on their heads or suspended by nettings from a pole across the shoulder.</p>
+<p>The best view of this city of multiform people and buildings, of the old palace, great fort above, and the fine walls, that zigzag up the hill in different directions from one to the other of the two last, is to be had from a small hill rising above the large tank, on one side of which is built the modern palace of the Maharaja.</p>
+<p>After the bustle and colour of the town comes the ancient palace on the hill above the town, that royal pile whose different parts were built at different times by Rajas of bluest blood. The court interpreter and several Bundi nobles accompanied us on our visit to it. From the foot of the hill we were carried in jampans up the steep paved walk enclosed by high walls to the “Gate of the Fish,” and passing this to the Quarter Guard Barracks, where we were greeted by the solemn sound of a large state drum.</p>
+<p>Leaving the jampans we wandered through courtyards, apartments, and winding corridors, climbed narrow stairways to more apartments, more passages, always going upward, for there was apparently no end to the heavenward trend of the palace. From every suite of rooms from every court there were passages leading somewhere, “Who knows where ?” said the interpreter. Subterranean passages are said to communicate with the fortress above.</p>
+<p>Todd tells how Narayn-das revenged the deposition of his father Rao Bando by his two uncles several years before. Having obtained permission to visit them he mounted to the room in this palace, where the usurpers sat almost unattended, and slew them both, cutting off their heads and drenching the marble floors with their blood. The mark of his sword on a slab of the staircase, where he struck down one of his uncles, “ bears testimony to the vigour of his arm.” Thus he delivered the state from the rule of the Mohammedan, his uncles having apostasised to that faith.</p>
+<p>Tradition credits other dark deeds as having taken place within the tangled walls of this mysterious palace, and it is easy to imagine prisoners of note being driven at the point of the sword through underground passages to dungeons in the fort, whence they were never to emerge, ending their days in dreary seclusion or dying by the hand of the secret assassin.</p>
+<p>We walked through the Chutter Mahal with its beautiful pillared rooms and effective coloured ceilings, and stood long in the tiny eerie balconies, which looked frail enough to fall under our weight and precipitate us hundreds of feet downward into Bundi lying in a half mist.</p>
+<p>Again through more apartments and up a wide stairway we reached</p>
+<p>SUGGESTION OF ITALIAN ARCHITECTURE, BUNDI. the upper or zenana rooms, from which the view over the palm-bordered lake to the distant sun-bathed jungle is one of pure poetry.</p>
+<p>Both the exterior and the interior of the palace have some fine carving, but this is not a prominent feature, and its attraction lies rather in its immensity combined with general grace of outline. Could afew rooms be comfortably furnished,a month or two might be passed here in delightful seclusion from the world above the noise and dust of the city below.</p>
+<p>At night, perchance, a lively imagination under the influence of the old traditions of the place might transform the hooting of the owl on the ramparts or the scurrying of the rats in the passages into the cry of a dead Rani, the victim of some tragedy, or the muffled tread of a long-departed chief, or the clanking of the armour of armed men bent on an errand of mischief. But when the sun flooded the lower world with golden light again, these spectral echoes of the night would vanish and the memory of them only add subtleness to the charm of this abode.</p>
+<p>When Akbar began his war of conquest with the Rajputana states, the Raja of Bundi escaped the fate which overtook the rulers of Chitor and others states, by wisely making a treaty with the conqueror, whereby Bundi was granted certain honourable privileges and exemptions from taxes and observances demanded of other vassals. This Raja and his successors fought bravely in the service of Akbar and his successors, rendering services of the greatest importance to the Delhi Empire. In 1804 when the British army was defeated in the campaign against Holkar, a safe passage across Bundi territory was granted and in 1817 Bundi was the first state to join the English alliance against the foe.</p>
+<p>Bundi like other towns has its Chattri Bagh or crematory, where, the remains of its rulers with their wives were burned. The cenotaphs are built of the fine marble-like stone obtained from quarries near the city and universally used there for building purposes. The decoration on them has no great merit.</p>
+<p>After visiting Kotah, which has handsome walls and an exclusively native atmosphere, we returned to Nassirabad, whence we proceeded by a desolate road bordered here and there by babul-trees a hundred miles across the plain to Chitor. This is a precipitous rock hill five hundred feet high and three and a half miles long, which rises like a dark cloud from the shining plain. Its top was in former days the site of the famous Rajput capital of Mewar. Now it is an elevated wilderness of ruined palaces, towers, temples, and houses.</p>
+<p>The modern Chitor is a small walled village on the plain at the base of the dead Chitor, to which a road about a mile in length leads up the jungle-covered hillside, passing through seven massive Hindu gateways. Beyond the “Gate of the Sun” and the fortifications the ruins of the ancient city spread out over the plateau.</p>
+<p>Here the stirring romantic history of “The Children of the Sun” had its birth, Here the greatest Rajputs, who claimed a celestial or BUNDI WATER CARRIERS. semi-celestial origin, were born. Here they lived, reared splendid monuments, and for centuries conquered and were conquered, dying fearlessly by thousands for the glory of their rock-girt city. Here women, not the humble lifeless slaves they have since become in India, fought recklessly side by side with the men, and when the Rajput cause was lost before the storming hosts of the Scythian Tartars and of the conquerors of Delhi and Gujarat, the women to save their own honour and that of Chitor became willing sacrifices to the fiery immolation of johur.</p>
+<p>About 145 A.D. Keneksen founded the first dynasty that ruled over Mewar. History is silent as to his qualities or those of his immediate successors. Even Bappa, who figures much in legend, fails to awaken interest except as the founder of a dynasty of fifty-nine Ranas, who in eleven hundred years were enthroned at Chitor. Samar Singh became Rana in the twelfth century, and during his reign the first conquest of Hindustan was made by the Tartars. About 1275, during the reign of Laksman Singh, the Patan Allandin animated by the desire to possess the fair Pudmani, wife of a relative of Laksman, appeared with a powerful army before the gates of Chitor, and besieged the city.</p>
+<p>The romantic story of his two sieges is told by poet and historian. The second siege was long. After many fierce battles Laksman Singh spent weary vigils, thinking how he could save his twelve sons in the carnage that was sure to follow, if Allandin should effect an entrance into the city. As he lay on his pallet between some tall pillars in a half dream, the guardian goddess of Chitor appeared to him and said, “I must have regal victims, and if twelve who wear the diadem bleed not for Chitor, the land will pass from this line.”</p>
+<p>Day by day his forces were diminishing, the brave defenders falling before the persistent attacks of the Tartar. The demand of the goddess had sunk deep into the heart of the Rana, and this together with the fact of his waning strength decided him to follow the kismet, that ever holds sway over the Hindu mind. After consultation with his nobles he resolved to sacrifice eleven of his sons, who were killed in his presence, and he prepared to devote himself to death as the twelfth victim.</p>
+<p>The saddest offering of all was next made in the performance of the horrible rite of johur, which occupies a prominent place in the history of Chitor. Decked in their best garments and jewels, and headed by the queenly Pudmani, the women, several thousand in number, passed in procession before the chiefs and remaining warriors to the “ great subterranean retreat,” where in vaults unlighted by a gleam of daylight they were immolated upon funeral pyres.</p>
+<p>Terrible as sati was when women under a mistaken sense of duty sacrificed themselves in daylight upon the funeral pyres of their husbands, a hundred times more terrible was the johur, where thousands of women in the prime of life welcomed the torture of the flames in dark dank caverns as the only means of saving their honour.</p>
+<p>The next act of Laksman was to effect the escape of his remaining son, who in disguise was carried safely through the lines of the foe. This accomplished he and his remaining followers put on the yellow robe, which was only worn when the Rajputs resolved to fight to the death, opened the gates, and descended to the plain, where they met a speedy death at the hands of Allandin and his hosts. So fell Chitor for the first time into the hands of the Pathans.</p>
+<p>After pillaging and destroying all buildings except one the energetic Allandin made Chitor over to his vassal Maldeo, a chief of Jhalore. In vigor and manner of action Tod compared Allandin to Auranzib, and says, that “the title of the second Alexander which he claimed and put on his coins was no idle vaunt.” The one monument left standing by Allandin was the beautiful ninth-century tower of Sri Allat, which still stands, a glorious tribute to the skill of the Jain builder. Although the Patan Emperor was an admirer of art, it is supposed he left this structure intact, because its decoration was Jain and not Hindu.</p>
+<p>The standard of the sun was next raised over Chitor in 1301, when Hamuir a descendant of Pudmani became ruler. He was the one Hindu prince of power in India at that time, the chiefs of Gwalior, Bundi, Abu, and other places, regarding him as their leader. For two centuries the guardians of Chitor succeeded in all their undertakings, prosperity reigned and art flourished. Attacks were made during this time by the Mohammedan rulers of Delhi, Malwa, and Gujarat, for the Tartars ever kept an envious eye on the rock of Mewar, but these attacks were successfully repulsed.</p>
+<p>The Rajputs who ruled Mewar then were wise, energetic, and fairly merciful towards their enemies. Kumbo Rana, Prince of Marwar, who was Rana of Chitor in 1419 was one of the best. He had the energy of Hamir, and the beautiful temples built in his reign testify to his appreciation of good architecture and sculpture. He built the Tower of Victory upon which the artisans laboured for ten years. Also the handsome Jain temple at Sadri. The cost of the latter was £100,000, of which he contributed £80,000 himself. He and his wife were both good poets, and she was also noted for her beauty.</p>
+<p>His building energy was not confined to artistic monuments, for he constructed thirty-two strong fortresses in different places for the defence of Mewar. With a hundred thousand horse and foot and fourteen hundred elephants he met the large invading force of the chiefs of Gujarat and Malwa in the plain near his frontier, and after defeating them carried the Malwa leader captive to Chitor, where six months later he released him.</p>
+<p>During a fifty years reign he increased the strength of Chitor and of Mewar, was invincible in battle and a patron of art, and his reward when approaching the end of his great career was assassination at the hands of his own son in 1469. This son and his immediate successors warred among themselves. The next Rana of importance was Singram or Sanga, who began to reign in 1509. Under him Mewar reached the height of its prosperity and the Rajputs called him the “ Kullus,” or pinnacle of its glory. In eighteen pitched battles which he won over the kings of Delhi and Malwa, the Raos of Ajmere, Bundi, and Gwalior, were his allies.</p>
+<p>Baber leaving his dominions on the Jaxartes crossed the Hindu Kush and in 1519 the Indus, and fifteen years later having conquered Delhi and Agra he rallied the dejected Moslems around him and advanced on Chitor. The chances seemed at first greatly against him, as Sanga with a large army advanced to meet him. When the ensuing battle was at its hottest a chief of a Tuan tribe deserted, and went over to Baber thus turning the scale against Sanga. Baber ordered triumphal pyramids made of the skulls of the slain, and on an elevation overlooking the battlefield a tower of skulls was built.</p>
+<p>The sons of Sanga appear to have held Chitor until conquered by Bahadur the Sultan of Gujarat, who owed his success to the use of artillery. A brave resistance was made, and among the foremost in battle was the queen mother Jawahir Bac, who headed a sally armour clad. But the enemy gained steadily, and it became evident that Chitor must again fall. The infant heir Oody-Singh was intrusted to the care of a Bundi chief, who took him to a place of safety. The johur was made ready, and thirteen thousand women went to their fate in the underground caverns. The survivors of the garrison put on their saffron robes, opened the gates, and went out to meet death by the swords of the enemy. During the siege and second sack of Chitor thirty-two thousand Rajputs perished.</p>
+<p>Bahadur remained only two weeks at Chitor, as Humayan son of Baber having received the bracelet or “ Rakki” asking protection for Oody-Singh advanced with an army against him. The boy’s life was preserved by more than one romantic device, other princes directing affairs during his minority. Oody-Singh became Rana in 1541, the same TOWER OF VICTORY, CHITOR. year that the great Akbar was born. He was destitute of martial spirit and was said by his race to possess no other virtues.</p>
+<p>Eighteen years later, soon after his accession to the Mogul throne Akbar invested Chitor. The siege was a failure, owing, it is said, to the brave defence of the city by the wife of the imbecile king, who headed the troops in person. Seven years later Akbar besieged it again. His</p>
+<p>TEMPLE REMNANT, CHITOR. camp extending ten miles along the main road was marked by a marble column called “ Akbar’s Lamp.” Oody-Singh fled at the beginning of the siege, and has ever since been considered a coward and a disgrace to his race.</p>
+<p>All the rest remained true to the “Gate of the Sun,” and fell inmuts defence. When the fortune of war turned heavily against Chitor,amdit RUINED CHITOR. became evident that further resistance was hopeless, eight thousand Rajputs donned the yellow robe, ate the last beera or pan together, and, after the women had sacrificed themselves by the fatal rite of johur, opened the gates and made their last sally. The place of one fallen</p>
+<p>TOWER OF SRI ALLAT, CHITOR. noble was filled by his son sixteen years old. His mother ordered him to put on the yellow robe and die as became a Rajput. She and her daughter-in-law armed themselves with lances, and took their places in the ranks,</p>
+<p>The divinity of their race appeared have deserted the Rajputs, for it</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0305.jpg" alt="Page 305 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 305.</strong> Page 305 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0307.jpg" alt="Page 307 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 307.</strong> Page 307 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0309.jpg" alt="Page 309 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 309.</strong> Page 309 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0313.jpg" alt="Page 313 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 313.</strong> Page 313 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0317.jpg" alt="Page 317 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 317.</strong> Page 317 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0319.jpg" alt="Page 319 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 319.</strong> Page 319 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 304–320 of the <a href="https://www.indianculture.gov.in/rare-books/title=Through_Town_and_Jungle:_Fourteen_Thousand_Mile.../nid=2311229">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xvi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. CHAPTER XVI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. CHAPTER XVI
+</div>
+</div>
+</a>
+<a href="chapter-xviii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. CHAPTER XVIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. CHAPTER XVIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

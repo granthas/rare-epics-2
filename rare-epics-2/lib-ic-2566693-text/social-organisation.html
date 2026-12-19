@@ -1,0 +1,852 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2566693-text/social-organisation.html">
+<link rel="prev" href="the-aryan-race.html">
+<link rel="next" href="../lib-ic-2566704-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. SOCIAL ORGANISATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-social-organisation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. SOCIAL ORGANISATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Study in Hindu Social Polity (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="study-in-hindu-social-polity.html" class="md-nav__link">
+<span class="md-ellipsis">
+STUDY IN HINDU SOCIAL POLITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethnic-elements-in-hindi-nationality.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ETHNIC ELEMENTS IN HINDI NATIONALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="myths.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MYTHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindi-languages.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE HINDI LANGUAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aryan-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ARYAN ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aryan-race.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ARYAN RACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. SOCIAL ORGANISATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="social-organisation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. SOCIAL ORGANISATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-social-organisation" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SOCIAL ORGANISATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-social-organisation" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SOCIAL ORGANISATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-social-organisation">Chapter 6: SOCIAL ORGANISATION<a class="headerlink" href="#chapter-6-social-organisation" title="Permanent link">&para;</a></h1>
+<h2 id="61-social-organisation">6.1 SOCIAL ORGANISATION<a class="headerlink" href="#61-social-organisation" title="Permanent link">&para;</a></h2>
+<p>Aryas loved Law and Order. Well-disciplined in war, they regulated their conduct accordingly in alt departments of life. With time they lost their elasticity and became merely crystallized conventions. It is very hard always to trace them to their primeval origin. They are often obscured from recognition by the: rampant growth of later traditions round them. However the common origin of the Iranian and the Indo- Aryan ‘System of customary Regulations’ (Law and administration) can be readily seen. They had one code of ethics for themselves and quite another for the non-Aryans (aniryas). Among themselyes they observed a very high sense of honour, nobility and chivalry, which is even unsurpassed to-day and the least deviatron from which meant for an Arya social disgrace and ostracism, which was regarded worse than death. Religion and ethics were too intricately interwoven for them to be separated. The soul was the reality of realities and the pivotal point of their religious, philosophical and social structure. ‘Karma’ appertains to the soul and shapes its future existence like the hiophores or determinants of the germ-plasm. There is no escape from it, Life is but temporary. But the soul is immortal. Karma determines the course of the soul. Good deeds lift it up, evil deeds degrade it through their cumulative action. Worldly pleasures and benefits therefore should never be purchased at the cost of — ‘virtue,’ thus to mortgage the future. And the racial pride strengthened the moral resolution that the Arya name should never be sullied by a dishonourable act. When the Aryan chieftains and princes fought among themselves, after the subjugation of the aboriginal tribes and races and the pacification of the country, it was more as a display of physical prowess, matrial talents and genius, than the covetious longing for a neighbor’s wealth, women and possessions. For war in Aryavarta was regulated by strict rules and regulations which could hardly be violated. By this code, no unarmed, appealing, wounded or fleeing warrior could be hart or killed ; nor the non-combatants could be molested ; nor the conquered dispossessed of their property. “One should not fight with poisoned or false arrow. And to kill a Kshatrya, who is weak, issueless, unarmed, terrified, oc who has lost his armament or fallen from his charge, is very improper. If the enemy is wounded in the war seriously, endangering his life, he should be sent to his own abode or brought home, and his health should be fostered by medical treatment. Manu has ordained fair war and the good men should always abide by it. Who by unfair means or by cunning wins a war, he becomes the cause of his own destruction. Honest men always win war by honest means over dishonest people. And it is better to lose life in an honest fight, than to win a war by unfair means. It is true that in many cases, one does not pay his penalty immediately for evil acts, but his evil acts sooner or later, gradually bring about his destruction-+- Therefore one should not wish victory by unfair means. Thereby he can never wia honour and it is very blameworthy and is temporal only, It destroys the king with his kingdom. One who is armourless, appealing, unarmed or solicits his protection, should never be fought.” ‘Santi Parva, Ch. 95-96. Only the king if he survives the war, either accepts the suzerainty of the victor, or he is replaced on the throne by his son or brother who acknowledges him as his ‘Adipati’ or ‘Samrat’ (emperor). But an Arya under no circumstances could be subjected to slavery. ‘Never shall an Arya be subjected to slavery. But if in order to tide over family troubles to find money for fines or court decrees or to receive the (confiscated) household implements, if the life of an Arya is mortgaged, they (his kinsmen) shall as soon as possible redeem him (from bondage}; and more so if he is a youth or an adult capable of giving help.”</p>
+<p>“Any person who has voluntarily enslaved himself</p>
+<p>Pe: ae shall, if guilty of an offence, be a slave for life. Similarly any person whose life has been twice mortgaged by others shall, if guilty ofan offence, be a slave for life. Both of these two sorts of men, if they are once found desirous to run away to foreign countries, be slaves for life.”</p>
+<p>“Deceiving a slave for his money or depriving him of the privileges he can exercise as an Arya (aryabhava) shall be punished with half the fine (levied for enslaving an Arya). A man who happens to have taken in mortgage the life of a convict or of a dead or an afflicted man shall be entitled to receive back (from the mortgager) the value he paid for the slave.”</p>
+<p>“Employing a slave to carry the dead or to sweep ordure, urine or the leaving of the food; keeping a slave naked; or hurting or abusing him ; or violating (the chastity) of nurses, female cooks of the class of joint cultivators (ardhasitika) or of any other description shall at once earn their liberty for them. Violence towards an attendant of high birth shall entitle him to ran away. When a master has connection with a nurse or pledged female slave against her will, he shall be punished with the first amercement; a stranger doing the same shall be punished with the middlemost amercement. When a man commits or helps another to commit rape with a girl or a female slave pledged to him, he shall not only forfeit the purchase-value, but also pay a certain amount of money (sulka) to her and twice the amount (of the sulka to the Government).” ‘</p>
+<p>“The offspring of a man who has sold himself as a slave shall be an Arya. A slave shall be entitled to enjoy not only whatever he has earned without prejudice to his master’s work but also the inheritance he chas received from his father. On paying the value (for which one is enslaved) a slave shall regain his Aryahood. The same rule shall apply to born or pledged slaves. The ransom necessary fora slave to regain his freedom is equal to what he has been sold for, Any person who has been enslaved for fines or court decrees shall earn the amount by work. An Arya made captive in war shall for his freedom pay a certain amount proportional to the dangerous work done at the time of his capture, or half the amount.”</p>
+<p>“If a slave who is less than eight years old and has no relatives, no matter whether he is born a slave in his master’s house or fell to his master’s share of intheritance, or has been purchased or obtained by his master in any other way, is employed in any mean: avocations against his will or is sold or mortgaged in a foreign land ; or if a pregnant female slave is sold: or pledged without any provision for her confinement,. his or her master shall be punished with the first amercement. The purchasers and the abettors shall be likewise punished.”</p>
+<p>“Failure to set a slave at liberty on the receipt of a required amount of ransom shall be punished with a fine of twelve panas ; patting a slave under confinement for no reason shall be likewise punished. Theproperty of a slave shall pass into the hands of his kinsmen ; in the absence of any kinsmen, his master shall take it. When a child is begotten on a female slave, both the child and the mother shall be at once recognised as free. If for the sake of substance, the mother has to remain in bondage, her brother and her: sister shall be liberated. Selling or mortgaging a male ora female slave once liberated shall be punished with a fine of twelve panas with the exception of thosewho enslave themselves, Thus the rules regarding the slaves.” Kautilya’s Arthasastra, III. £3.</p>
+<p>“Of several remarkable customs existing among the Indians there is one prescribed by their ancient philosophers which one may regard as truly admirable: for the law ordains that no one among them shall under any circumstances, be a slave, but that, enjoying freedom, they shall respect the equal right to it which all</p>
+<p>\: for those they thought who have learned! neither to domineer over nor to cringe to others, will: attain the life best adapted for all vicissitudes of lot.’ Megasthenes, Fragment I. 40.</p>
+<p>“The same writer (Megasthenes) tells us farther this sremarkable fact about India that all the Indians are ‘free and not one of them is slave. The Lakedaimownians and the Indians so far agree. The Lakedaimonians however hold the Helots as slaves and these es, Ce Helots do servile labour ; but the Indians do not even use aliens as slaves, and much less a countryman of their own.” Arrian, X.</p>
+<p>“On the other hand, a sense of justice, they say, pre- \~vented any Indian king from attempting conquest beyond the limits of India.” Arrian, 1X.</p>
+<p>Of course in the beginning ef the Aryan advance, especially when there was stubborn resistance against the encroachment by the autochthonous population, there was not that sense of justice which made the Aryan rule so popular ata later time and became the main support of Aryan extension of power and influence all over India, Without this unimpeachable faith Jin the Arya sense of honour and justice there could not have been established as carly as the sixth century ‘B.C. in the heart of the Dravidian popylation in the Andhra country an influencial Apastamba school of “Yayurveda. But it must have takén centuries to develop ‘this moral sense of humanity and equity of justice. For in the Rig-veda and the Zend-Avesta we find that the Aryas prayed only for the success and the glory ofthe Aryan arms and for the destruction of their - enemies and for the possession of their land and cattle.*</p>
+<p>* Grant me this boon, O good, most beneficent Devaspa ! (personified deity of the Gos=cow ; Gosurun=Soul of the Bull) cthat I may bind the Turanian murderer Franghrasyan, that L</p>
+<p>However when the fury and the passions of war subsided the laws were impartially enforced. Contrary: to beliefs held in some quarters, the Arya kings were mever autocratic or arbitrary. They were regulated by fixed rules as any other mortal, and they could no more break one of them with immunity than one of their most degraded subjects. As far as the record of Hindu tradition and history goes, the Aryx kings have been virtually constitutional kings. In the Aitraya Brahmana (VIII. 4. 1. 15) we find this coronation oath: “May J be deprived of heaven, of life and of offspring if I oppress you." may drag bim bound, that I may bring him bound unto king Husravah, that king Husravah may kill him behind Chechasta lake.” Gos Vast IV. 18.</p>
+<p>“We worship the good, strong, beneficent Fravashis (Pitris)- of the faithful, who form many battalions, girded with weapons, lifting up spears and full of sheen ; who in fearful battles come rushing along where the gallant heroes go and assail the Danus (Danavas). There you destroy the victorious strength of the Turanian Danus.” Farvardin Yast IX. 37-33.</p>
+<p>“Unto the glory of the Aryans, made by Mazda, be propitious with sacrifice, prayer, propitiation. and glorification. Ahura Mazda spoke unto Spitama Zarathustra, saying: ‘I made the: Aryan Glory, rich in food, rich in flocks, rich in wealth, rich in glory; provided with full store of intelligence, with full storeof money, with stand need and to withstand enemies......it destroys the non-Aryan nations,</p>
+<p>Hail to the bright and glorious star Tistrya! Hail to thestrong wind, made by Mazda} Hail tothe Glory of the Aryas } We worship Asha-Vahista, the fairest Amesha-Spenta. Weworship the Ahuna Vairya. We worship the right-spoken Words: (arshukhdha vakd), fiend-smiting and healing We worship: the Glory of the Aryas.” Astad Yast, 1-8.)</p>
+<p>“As the pregnant woman giving Up her sweet desires looks to the welfare of the embryo, so &amp; dutiful king giving up his personal comforts and pleasure, should look to the welfare of his subjects.” Santi-parva, Ch. 58.</p>
+<p>“In the happiness of his subjects lies his happiness; in their welfare his welfare; whatever pleases himself he shall not consider as good, but whatever pleases his subjects he shall consider as good.” Kautilya’s Arthasastra, I. 19.</p>
+<p>“No king should give room to such causes as would bring about impoverishment, greed or disaffection among his people. If however they appear, he should at once take remedial measures against them. Which (of the three) is the worst—an impoverished people, greedy people or disaffected people? An impoverished people are ever apprehensive of oppression and destruction (by over-taxation) and are therefore desirous of getting rid of their impoverishment, or of waging war, or of migrating elsewhere. A greedy people are ever discontended and yield to the intrigues of the enemy. A disaffected people rise against their master along with his enemy.” Kautalya's Arthasastra VIL. 5.</p>
+<p>“When the king punishes an innocent man, he shall throw into water dedicating to the God Varuna a fine equal to thirty times the unjust imposition ; and this amount shall be afterwards distributed among the</p>
+<p>Brahmans.” Kautilya’s Arthasastra IVs 13.</p>
+<p>“A king worthy of praise should learn bis own faults from his subject's point of view and get rid of them—but never punish the people.” Sukra-niti-sara</p>
+<p>1, 265.</p>
+<p>Nor did the kings lead indolent and voluptuous lives like their degenerate descendants and prototypes of to-day. The princes were specially trained for the arduous royal task.</p>
+<p>“Sciences shall be studied (by the prince) and their Precepts strictly observed under the authority of specialist teachers. Having undergone the ceremony of tonsure, the student (prince) shall learn the alphabet (lipi) and arithmetic, After investiture with sacred thread, he shall study the triple Vedas, the science of Anvikshaki (philosophy of Sankhya, Yoga and Lokayata —positism or atheism) under teachers of acknowledged ‘authority, the science of Vatra (agriculture, cattlebreeding and trade), under government superintendents and the science of Dandaniti (governmental administration) under theoretical and practical politicians.”</p>
+<p>“He shall observe celebacy till he becomes sixteen years old. Then he shall observe the ceremony of tonsure and marry. In view of maintaining efficient discipline, he shall ever and invariably keep company with the aged professors of sciences in whom alone discipline has its firm root. He shall spend the fore-noon in receiving lessons in military arts concerning elephants, horses, chariots and weapons and the after. ‘noon hearing the Itihasa. Purana (ancient history), itivritta (narrations), akhydika (tales), ud&amp;harana (illustrative examples), dharmasastras (Sacred Laws) and arthasastra (economics) are (comprised in) Itibdsa. During the rest of the day, he shall not only receive new lessons and revise old lessons but also hear over and again what has not been clearly understood. For from hearing (sutra) ensues knowledge ; from knowledge ‘steady application is possible ; and from application self-possession (atmavatta) is possible. This is what is meant by efficiency of learning.”</p>
+<p>“The king who is well educated and disciplined in ‘sciences, devoted to good government of his subjects and bent on doing good to all people, will enjoy ‘the earth (kingdom) unopposed.” Kautilya's Artha- “sastra I, 5.</p>
+<p>“If the king is energetic, his subjects will be equally energetic. If he is reckless, they will not only be reckless likewise, but also eat into his works. Besides a reckless king will easily fall into the hands of his enemies. Hence the king shall be ever wakeful.”</p>
+<p>“He shall divide both the day and the night into -eight nalikas (one and half hours), or according to the Jength of the shadow (cast by a gnomon standing in the sun): the shadow of three purushas (36 angulas or doches*, of one purusha (t2 inches), of four angulas (4 inches) and absence of shadow denoting mid-day are ‘the four one-eighth divisions (in the reverse order) in ‘the afternoon.”</p>
+<p>“Of these divisions during the first one-eighth part of ‘the day, he shall post watchmen and attend to the -accounts of receipts and expenditure ; during the second part, he shall look to the affairs of both citizens and -country people ; during the third, he shall not only bathe and dine, but also study; during the fourth, he ‘shall not only receive revenue in gold, but also attend to the appointments of superintendents ; during the ‘fifth, he shall correspond in writs with the assembly -of his ministers and receive the secret information. gathered by his spies ; during the sixth he may engage himself in his favourite amusements or in self-deliberation ; daring the seventh he shall superintend elephants, horses, chariots and infantry and during the eighth part, he shall consider various plans of military operations with his commander-in-chief. At the close of the day, he shall observe the evening prayer (sandhya). During the first one-eighth part of the night, he shalh receive secret emmissaries ; during the second he shall attend to bathing, supper and stuily ; during the third, he shall enter into the bed-chamber amid the sound of trumpets and enjoy sleep during the fourth and the fifth parts; having been awakened by the sound of trumpets during the sixth part, he shall recall to his mind the injunctions of sciences as well as the day’s duties ; during the seventh, he shall sit considering administrative measures and send out spies ; and during the eighth division of the night, he shall receive benedictions from the sacrificial priests, teachers and the high priest, and having seen his physician, chief cook and astrologer and having saluted a cow with ts calf and a bull by circumbulating round them, he shall get into his court.” Kautilya’s Arthasastra I. 19.</p>
+<p>Nor could the king carry out the policy of the state according to his own whims and caprices. He had to follow the counsel of his ministers. Even such @ popular king as Ramchandra had to banish his own beloved wife, for the public opinion was against her. And moreover there were numerous Republics where the administration was conducted by the representative Shava and by their selected spokesmen.* But the<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">1</a></sup> public sentiment was for a hereditary king conducting the affairs of the State according to the principles of the Dharmasastra with a representative popular advisory Council so that the ambition and rivalry for power among chieftains and leaders could not bring about dissention and confusion and thus weaken the state. Nor was the king allowed to do whatever pleased him. He was constitutionally bound to obey the Laws. And “if he disobeyed or violated them ruthlessly, he forfeited thereby all his royal prerogatives, if not his life, He had simply to carry out the decision of the Mantripatisad (assembly of ministers) only acting as its president</p>
+<p>“All kinds of administrative measures are preceded by deliberations in a well-formed council.,.... The king may ask his ministers for their opinion either individually or collectively and ascertain their ability by judging over the reasons they assign for their opinions = The school of Manu says that the assembly of ministers shall be made to consist of twelve members. The school of Brihaspathi says that it shall consist of sixteen members. The school of Usanas says that it shall consist of twenty members. But Kautilya holds that it shall consist of as many members as the needsof his dominion require.” Kautilya’s Arthasastra I. 15.</p>
+<p>“Of the great officers of state, some have charge of the market, others of the city, others of the soldiers. Some superintend the rivers, measure the land as is done in Egypt and inspect the sluices by which water on) ee a is let out from the main canals into their branches so that every one may have an equal supply of it. The same persons have charge also of the huntsmen and’ -are entrusted with the power of rewarding or punishing them according to their deserts. They collect the “taxes and superintend the occupations connected with ‘the land, as those of the wood-cutters, the carpenters, the blacksmiths and the miners. They construct roads and at every stadia set up a pillar to show the bi-roads and distances. Those who have charge of the city are divided into six bodies of five each. The members of “the first look after everything relating to the industrial. arts. Those of the second attend to the entertainment of foreigners. To these they assign lodgings, and they keep watch over their modes of life by means of those persons whom they give to them for assistants. They -escort them on the way when they leave the country or in the event of their dying, forward their property to their relatives. They take care of them when they are sick and if they die bury them. The third body consists of those who inquire when and how births and deaths occur with the view not only of levying a tax, “but also in order that births and deaths among both high and low may not escape the cognizance of Government, The fourth class superintends trade and commerce. Its members have charge of weights and measures and see that the products of the season are sold by public notice. No one is allowed to deal in more than -one kind of commodity unless he pays a double tax. The fifth class supervises manufactured articles, which they sell by public notice. What is new is sold separately from what is old and there is a fine for mixing the two together. The sixth and the last class consists -of those who collect the tenths of the articles sold. Fraud din the payment of this tax is punished with death. Such are the functions which these bodies separately discharge. In their collective capacity they have charge of their special departments and also of matters affecting the general interest, as the keeping of the public buildings in proper repair, the regulation of prices, the care of markets, harbours and temples. Next to the city magistrates there is a third governing body which directs military affairs.’ Megasthenes, Fragm. 34; Strabo XV. |. 50-52.</p>
+<p>Moreover there were departmental heads supervising over accounts (II. 7), treasury (11. 11°, mines (11, 12), metals (Lohadhyakshah), mint (Lakshnadhyshah) - mines (conch-shells, pearls, corals) and salt (tt. 12), bullion and goldsmiths (t1. 13), storehouse (koshthagara of agricultural produce, 11. 1§), commerce (11. 16), forest produce (11. 17), armoury (11. 18), weights and measures (ft. 19), time and space (division of day and lineal measure, 11. 20), custom-duties and tolls (11. 21- 22), weaving (11. 23), agriculture (11. 24), liquor (TI. 25), slaughter-houses (11. 26), prostitutes (11. 27), ships and navigation (t1. 28}, cows (11. 29), horses (11. 30), elephants (11. 3t!, chariots (1). 32), infantry (11. 33}, passports (ri. 34), pasture-lands (11.35), of the Capitalcity administration (Nagaraka, 11. 36) and Kautilya devotes a chapter to each of them as to their respective duties with minute details,</p>
+<p>“Among the Indians, officers are appointed even for foreigners, whose duty is to see that no foreigner is wronged. Should any of them lose his health, they send physicians to attend to him and take care of him, otherwise and if he dies they bury him and deliver over such property as he leaves to his relatives. The judges also decide cases in which foreigners are concerned, with the greatest care and come down sharply on those who take unfair advantage of them.” Megasthenes, Frag. I.B ; Dioderus III. 63.</p>
+<p>The king was simply a symbol of sovereignty as Kantilya says ‘this is merely a flag; and yourselves (ministers) are the lords.’ (V. 6). He was, as it were, a living organ of national will, through with the pulse of national life throbbed and thrilled.</p>
+<p>“Let the king protect (his) subjects receiving as his pay a sixth part (of their incomes or spiritual merit). Let him act according to his instructions. Let him not turn back in battle. Let him not strike with barbed or poisoned (weapons). Let him not fight with those who are in fear, intoxicated, insane or out of their minds, (nor with those) who have lost their armour, (nor with) women, infants, aged men and Brahmanas, -excepting assassins.” Baudhayana I. 10, 1-12.</p>
+<p>"To protect all created beings is the additional (occupation) of a king and to inflict lawful punishment. He shall support (those) Srotriyas (who are) Brahmanas and people unable to work (even if they are) not ‘Brahmanas and those who are free from taxes and (needy) ‘temporary students. And (to take) measures for ensuring victory (is another duty of a king) especially when danger (from foes threatens the kingdom) ; and (to Jearn) the management of the chariots and the use of ‘the bow (is a further duty of the king) as well to stand -firtn in battle and not to turn back, No sin (is committed) by injuring or slaying (foes) in battle excepting -those who have lost their horses, charioteers, or arms, those who join their hands (in supplication), those who flee with flying hair, those who sit down with averted faces, those who have climbed (in flight) on eminences or trees, messengers and those who declare themselves -to be cows or Brahmanas. If another Kshatriya is supported by (the king), he shall follow the same occupations as his (master). The victor shall receive the booty gained in battle. But chariots and animals used for riding (belong) to the king, and a preferential share, -except when the booty has been gained in single combat. But the king shall equitably divide (all) other (spoils).”</p>
+<p>“Cultivators (shall) pay to the king a tax (amounting to) one-tenth, one-eighth, one-sixth (of the produce). Some declare that (the tax) on cattle and gold (amounts to) one-fiftieth (of the stock). In the case of merchan- ‘dise one-twentieth (shall be paid by the seller) as duty (and) of roots, fruits, flowers, medicinal herbs, honey, meat, grass and fire-wood one-sixtieth. For it is the -duty (of the king) to protect the (tax-payers). But to (the collection of) these (taxes) he shall always pay particular attention. He shall live on the surplus. Each -artizan shall monthly do one (day’s) work (for the king). Hereby (the taxes payable by! those who support themselves by personal labour have been explained, and (those payable by) owners of ships and carts. He must feed these (persons while they work for him), The merchants shall (each) give (every month one) article of merchandise for less than the market value.” -Gautama X. 7-35. And ‘as the sun draws vapour from different surfaces of water to distribute it in thousand showers of rain, so the king collects revenue from different sources to distribute it in thousand good deeds to the people.’ Kalidasa,”</p>
+<p>There were initiation ceremonies (Upanayana) to learn the ancient and holy lores and the Aryas put on. the sacred girdle as a testimony to their second-bircth {dvija) of enlightenment. It was not confined to Aryavarta alone. The Iranians did just the same. “What is it that makes the unseen power of Death. increase » Ahura Mazda answered: ‘It is the man that teaches a wrong law , it is the man that continues. for three years without wearing the ‘sacred .girgle” {kosti), without chanting the ‘Gathas’ without worshipping the good waters. Then the Drug demon, the guileful one answered: ‘O holy, tall-formed Sraosha ! This one is my fourth male who either, manor woman, being more than fifteen years of age, walks. without wearing the sacred girdle and the sacred shirt’ (Sadarah).” Fargrad XVIII. 9. 54.*</p>
+<p>“There are four castes (Varna), Brahmanas, Kshatriyas, Vaisyas and Sudras, Three castes, Brahmans,. Kshatriyas and Vaisyas (are called} twice-born. Their first birth is from their mother; the second from the investure with the sacred girdle. In that (second birth) the Savitri is the mother, but teacher is said to be thefather. They call the teacher father, because he gives instruction in the Veda.” Vasistha Il. 1-4; Mant II. 169.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">2</a></sup></p>
+<p>“] have created four castes according to their mental and moral characteristics and their occupation (Guna and Karma).” The Gita.</p>
+<p>“Let him intitate a Brahmana in the eighth (year) after conception, a Kshatriya in the eleventh year after conception, a Vaisya in the twelfth year after conception.” Vasistha XI. 49-51.</p>
+<p>“They do not put any (religions) restrictions on the acts of a (child) before the investiture with the girdle (is performed). For he is on a level with a Sudra before (his second} birth through the Veda." Baudhayana I. 23.</p>
+<p>“He who has been initiated shall dwell as a religious Student in the house of his teacher for forty-eight years (or) a quarter less (or) less by half, (or) three-quarters less, twelve years (shall be) the shortest time (for finishing his stadies.)"’ Apastamba I. 1. 11-16.</p>
+<p>“He (the student) shall not eat food offered (at a funeral oblation or sacrifice), nor pungent condiments, salt, honey or meat. He shall not sleep in the day. time. He shall not use perfumes. He shall preserve chastity.” Apastamba I. I, 2. 22-26.</p>
+<p>“A student who has broken the vow of chastity shall offer an ass to Nirition a cross-road. Putting on the skin of that (ass) with the hair turned out side and holding a red (earthen) vessel in his hands he shall beg in seven houses, proclaiming his deed. He will be purified after a year.” Gautama XXIIL. 17-19.</p>
+<p>“A Brahman (shall) always (abstain from) spirituous liquor.” . Gautama tf. 20, However meat was not strictly forbidden, but beef became unpopular in later time. “Let him not eat (the flesh) of either the cow or the ox: for the cow and the ox doubtless support everything on earth. The gods spake, ‘Verily, the cow and the ox support everything here ; come let us bestow on the cow and the ox whatever vigour belongs to other species !" Accordingly they bestowed on the cow and the ox whatever vigour belonged to other species (of animals); and therefore the cow and the ox eat most. Hence, were one to eat (the flesh) of an ox or a cow, there would be as it were, an eating of everything or as it were, a going onto the end. Such a one indeed would be likely to be born (again) as a strange being, {as one of whom there is) evil report such as ‘he has expelled an embryo from a woman’, ‘he has committed asin’; let him therefore not eat (the flesh) of the cow and the ox. Nevertheless Yagfiavalkya said, ‘I for one, eat it, provided that it is tender’.” Satapatha-Brahmana Il]. 1. 2. 2t</p>
+<p>After finishing the study the student was enjoined to marry. Marriage was a very sacred institution to the Arya. For on the birth of a son depended the ancestor-worship and consequently their salvation. So it was regarded higher than any other religious performance. (Adiparva XIII). [t perhaps originated from the necessity of circumstances. Engulfed in the non- Aryan mass of population where the few Aryas could be easily submerged, the urge of the increase of Arya-birth rate, was the safest and the best measure adopted to maintain the Aryan supremacy, tradition and culture.</p>
+<p>“A student after he has studied the Veda and has offered a present to his teacher, should, with permission (of his parents) take a wife.” Khadira Grihya Sutra I. 3. 1.</p>
+<p>“Let him first examine the family (of the intended ‘bride or the bridegroom) as it has been said above, ‘Those who on the mother’s and on the father's side.’ Let him give the girl to a (young man) endowed with intelligence. Let him marry a girl that shows the -characteristics of intelligence, beauty and moral conduct and who is free from disease,” Asvalayana Griha Sutra 1. 5. 1-3. However ‘one shall not mention the blemishes of a girl Apastamba I. tr. 31. 8,</p>
+<p>“A householder shall take a wife (of} equal (caste) who has not belonged to another man and is younger (than himself), A marriage (may be contracted) between persons who have not the same Pravaras (and) who are not related within six degress on the father’s side or on the side of the begetter, (nor) within four tlegrees on the mother’s side.” Gautama IV. 1-5; Manu III, 4. 12; Apastamba IL. 5. 11, 16,</p>
+<p>“(The father) may give away the girl, having decked ‘her with ornaments, pouring out a libation of water this is the wedding (called) Brahma. A son borne by ‘her brings purification to twelve descendants and to twelve ancestors on both (the husband’s and the wife's sides).”</p>
+<p>“He may give her, having decked her with ornaments, to an officiating priest, whilst a sacrifice with the three (Srauta) fire is going on: this (is the wedding called) Daiva. (A son) brings purification to ten descendants and ten ancestors on both sides.”</p>
+<p>“They fulfil the law together; this (is the wedding called) Prajapatya. (A son) brings purification to eight descendants and to eight ancestors on both sides.”</p>
+<p>“He may marry her, after a mutual agreement has. been made (between the lover and the damsel) : this {is the wedding called) Gandharva.”</p>
+<p>“He may marry her after satisfying (her father) with money : this (is the wedding called) Asura.”</p>
+<p>“He may carry her off while (her relatives) sleep or pay no attention : this tis the wedding called) Paisacha.’”</p>
+<p>“He may carry her off, killing (her relatives) and cleaving (their) heads while she weeps and they weep: this (is the wedding called) Rakshasa.” Asvalayana Griha Sutra I. 6. 1-8.</p>
+<p>“Among these (eight rites) the four first (named) are (lawful) for a Brahamana. Among these also each earlier named is preferable. Among the (four) later (named rites) each succeeding one is more sinful (thaw the preceding ones).”</p>
+<p>“Among these the sixth and the seventh agree with the law of the Kshatriyas. For power is their attribute. ‘The filth and the eighth (are lawful) for Vaisyas and Sudras. For Vaisyas and Sudras are not particular about their wives. Because they are allowed (to subsist by) husbandry and service.”</p>
+<p>“Some recommend the Gandharva rite for all (castes), because it is based on mutual affection.” Baudhayana 1. IE. 20. 10-16.</p>
+<p>‘The Veda declares, ‘The quality of the offspring depends on the quality of the marriage rite.” Now they quote also (the following verses): ‘It is declared that afemale who has been purchased for money is nota wife, She can not (assist) at sacrifices offered to the gods....... Kasyapa has stated that she is a slave. Those wicked men who, seduced by greed, give away a daughter for a fee, who (thus) sell themselves and commit a great crime, fall (after death) into a dreadful place of punishment and destroy their family down to the seventh (generation). Moreover they will repeatedly die and be born again. All (this) is declared (to happen) if a fee (is taken)” Baudhayana LIT. 21. 1-3.</p>
+<p>“A father who knows the law should not receive any gift in giving his daughter in marriage ; for a man who through cupidity receives such a gratuity is considered to have sold his daughter. When through mental aberration the parents take possession of the goods of a woman, her carriages or her garments, those wicked ones descend into hell. Some learned persons say that the present of a cow or a bull made by the bridegroom in the marriage ceremony according to the custom of the saints, is a gratuity made to the father; but this is a mistake; any gift whether small or large, received by the father in giving his daughter in martiage, constitutes sale. When the parents do not take for themselves the presents meant for the young girl, this is hot sale ; this is simply gallantry shown to the young wife and evidence of affection. The married women should be loaded with considerations and presents by their fathers, brothers, husbands, brothers of their husbands, if they desire a great posterity. Where the women are honoured, there the gods are satisfied; ‘but where they are not honoured, all the pious acts are in vain. It is not long before the whole family is extinguished where the women live in affliction ; but when they are not unhappy, the family increases anc prospers under all circumstances.” Manu III. 53-57.</p>
+<p>Though the Aryas knew the baneful effect of inbreeding, yet in the urge of the racial increase and expansion for the preservation of the Arya ascendency in the midst of overwhelming non-Aryan population, they soon lost sight of the dynamic impulsion of progress in the natural sexual selection, and the marriage instead of being based on mutual desire, became simply alliances of the families concerned, and it degenerated into the early betrothal system when neither the bride nor the bridegroom is yet fitted physically or mentally for parenthood, Naturally race has degenerated, OF course the causes have been complex. Romantic love: is more or less of recent growth, is ephemeral, and may ia ee ee ee prove dangerous if it is not confined within the necessary eugenic precautionary restrictions which the conservative instinct of the society is yet performing unconsciously. Conjugal love aided by filial attachment is yet the main-stay of the social preservation and has been the bulwark of hoary and monumental Egypt, brilliant Greece, mighty Rome, ever-youthful Cathay and immortal Aryabharta. But precocious sexual congress not only saps the vitality of the race, but deteriorates it fundamentally, physically and mentally. And it has been added by intermingling of the bloods of divergent ethnic stocks and cultural levels without bringing complete fusion of them as yet.</p>
+<p>However of all ancient countries India had the most pronounced development of the ‘romantic love’ as is amply testified by the system of ‘Syambara’ and the ‘Gandbarva’ marriage, and the beautiful tales of Devajani and Yayati, Sakuntala and Dusanta, Nala and Damayanti and others. And the right of the Arya woman to select her own husband was for a long time honoured. We know when Visma wanted Amba the eldest daughter of the king of Kasi to marry the Kourava king Vichitravirya of Hastinapur, she said to assembled guests: “If have already in my heart selected king Salya as my husband and he has also appealed to me; my father az well heartily desires it. What shall l say more? Personally in the great assemblage I offered my hand in my heart to the great king Salya. Taking all this into consideration do what is just and what pleases you.” Adi-Parva toz. And Amba was allowed to marry the choice of her heart.</p>
+<p>“Be queen with thy father-in-law. (Rig-veda X. 85. PL) een I seize thy hand for the sake of happiness, for the sake of happiness. (Rig-veda X. 85. 36)++--+- ‘This am I, that art thou; that art thou, this am I; the heaven I, the earth thou; the Rik art thou, the Saman I. So he thou devoted to me. Well! let us here marry. Let us beget offspring. Let us acquire many sons who may reach old age.” Sankhayana Grihya Sutra I. 13. 1-4.</p>
+<p>“Throwrh a period of three nights they shall eat no saline food; they shall sleep on the ground; through one year they shall refrain from conjugal intercourse, or through a twelve nights or of six nights or atleast of three nights.” Paraskara Grihya Sutra I. 8. 2.</p>
+<p>“After he has led her to his house, he should cohabit with her after each of her monthly periods, or as he likes, because it has been said, ‘May we have intercourse as we like, antilachildis born’.” Paraskara Grihya Sutra. I. Il. 7-8.</p>
+<p>“Let him give his daughter whilst she is still young, to a man who has not broken the vow of chastity and who possesses good qualities, or even to one destitute of good qualities ; let him not keep (the maiden} in (his house) after she has reached the age of puberty. He who does not give away 2 marriageable daughter during three years doubtlessly contracts a guilt equal to (that of) destroying an embryo, Such will be the case if anybody asks her in marriage and also if nobody demands her. Manu has declared that each appeiance of the menses (the father incurs the guilt of) a mortal sin. Three years let a marriageable damsel wait for the order of her father. But after «that) time let her choose for herself in the fourth year a husband (of) equal (rank.) If no man (of) equal (rank) be found, she may take even one destitute of good qualities.”</p>
+<p>“If a damsel bas been abducted by force and has not been wedded with sacred texts, she may lawfully be given to another man ; she is even like a maiden. If after (a damsel) has been given away or even after (the nuptial sacrifices) have been offered, the husband dies, she who (thus) has left (her father’s house) and has returned, may be again wedded according to the rule applicable to second weddings, provided the marriage ~ has not been consummated,”</p>
+<p>“He who does not approach during three years, a wife who is fit for motherhood, incurs without doubt, a guilt equal to that of destroying an embryo. But the ancestors of that man who does not approach his wife who bathed after her temporary uncleanness, though he dwells near her, lie during that month in the menstrual excretions. They declare that the guilt of the husband who does not approach his wife in due season, of him who approaches her during her temporary uncleanness and of him who commits an unnatural crime (with her) is equally (great).” Baudhayana IV. I. 11-19,</p>
+<p>The uncleanliness during menstruation is ascribed ‘toa Vedic legend. It is also found in the Zend Avesta. However the primitive mind tried to explain the phenomenon, the isolation of the woman of that inflorescence period is due to the natural human instinct of repugnance to the excretory product, and experience must have taught that repose and rest for that time was beneficial to the woman. In Zend-Avesta it is ascribed to the wickedness of Ahriman. (Fargard I. 18-19).</p>
+<p>“O maker of the material world, thou holy One! if there be in the house of a worshipper of Mazda a woman who has an issue of blood, either out of the ordinary course or at the usual period, what shall the worshippers of the Mazda do? Ahura Mazda answered: ‘They shall clear the way.---lest her look fall upon the fire.” O Maker of the material world, thou Holy One! How far from the fire? How far from the water ? How far from the consecrated bundles of ‘baresma’ ? How far from the faithful 7</p>
+<p>Ahura Mazda answered: ‘Fifteen paces from the fire, fifteen paces from the water, fifteen paces from the consecrated bundles of baresma, three paces from the faithful’ «If she still see the blood after three nights have passed, she shall sit in the place of infirmity until four nights have passed.” Fargard XVI, 1-8.</p>
+<p>“Vsvavarupa, son of Tvastar, was a domestic priest of the Gods, and the sister’s son of the Asuras, He had three heads, one of which drank Soma, one Sura and one which ate food. He promised openly the share to the Gods, secretly to the Asuras. Men promise openly the share to every one; if they promise any one secretly, his share is indeed promised. Therefore Indra was afraid (thinking), ‘Such an one is diverting the sovereignty (from me).’ He took his bolt and smote off his heads. (The head) which drank Soma became a hazelcock ; (the head: which drank Sura a sparrow j. (the head) which ate food a partridge. He seized with his hand the guilt of slaying him and bore it for a year. Creatures called out upon him, ‘Thou art a Brahman slayer.’ He appealed to the Earth. ‘Take a third part of my guilt.’ She sald, ‘Let me choose a boon. I deem that [shall he overcome by digging. Let me not be overcome by that,’ He replied, ‘Before a year is out it will grow up for thee.’ Therefore before the year is out the dug-out portion of the Earth grows up again, for that is what she chose as a boon. She took a third of his guilt. That became a natural fissure ; therefore one who has piled up a fire-altar and whose deity is Faith should not choose a natural fissure, for that is the colour of guilt. He appealed to the Trees, ‘Take athird part of my guilt.’ They said, ‘Let us choose a boon, We deem that we shall be overcome by pruning. Let us not be overcome by that.’ He replied, ‘From pruning shall more (shoots) spring up for you.’ Therefore from the pruning of trees more (shoots ) spring up, for that was what they chose 4s a boon. They took a third part of his guilt, it became sap; ‘therefore one should not partake of sap, for it is the ———oooOoOor colour of guilt, Or rather of the sap which is red or which comes from the pruning one should not partake, but of other sap at will. He appealed to a concourse of women, ‘Take the third of my guilt” They said, ‘Let us choose a boon; let us obtain offspring from after the menses ; let us enjoy intercourse at will up to birth.” Therefore women obtain offspring from after the menses and enjoy intercourse at will up to birth, for that is what they chose as a boon. They took a third of his guilt, it became (a woman) with stained garments ; therefore one should not converse with (a woman) with stained garments, one should not sit with her, nor eat her food, for she keeps emitting the colour of guilt.” Taittirya Sanhita IL. 5-1.</p>
+<p>“A woman is purified by her monthly discharge, a river by its current, brass by (being scoured with) ashes and an earthen pot by another burning.” Vasistha IL. 58.</p>
+<p>“A woman is not defiled by a lover-- +--Womer (possess; an unequalled means of purification; they never become entirely foul, For month by month their temporary uncleanliness removes their sins.” Vasistha XXVII. 1-4; Baudhayana I. 2. 4. 4.</p>
+<p>Intermarriage was permitted. Yayati a Kshatriya ES SSS married Devayani a Brahman girl. Santanu a Kshatrya married Satyavati, a fisherman's daughter. Bhimsena married a Rakshasa woman Hiramba. Mixed castes- (varna-sankaras) originated from mesalliances. (Gautama IV, 16-28). However there was a slight penance to have intercourse with a non-Aryan woman: “He who: cohabits with a non-Aryan woman, he who lends money at interest, he who drinks (other) spirituous liquors (than ‘Sura’, he who praises every body unworthy of a Brahmana, shall sit on grass, allowing his back to be -scorched (by the sun).” Apasatamba I. 9. 27. 10.</p>
+<p>“The inhabitants of Avanti, of Anga, of Magadha, of ‘Surastra, of the Daksin, of Upavrit, of Sindh and the Sauviras are of mixed origin, He who has visited the (countries of the) Arattas, Karaskarras, Pundras, Sauviras, Vangas, Kalingas (or) Pranunas shall offer a Punastoma or a Sarvaprishtha.” Baudhayana I. [. 2. 13-14.</p>
+<p>There is nothing strange that the Punjab which was the country of the Arattas and Sauviras (Multan District) should be called non-Aryan, for many barbarous foreign tribes poured through the northern gate as the Yavanas, Sakas, Pahalavas and Hunas and Vasistha (I. 8. &#36;.2) also defines Aryavarta excluding the Punjab</p>
+<p>“The country of the Aryas (Aryavarta) lies to the east of the region where (the river Sarasvati) disappears, to the west of the Black-forest, to the north of the Paripatra (mountains), to the south of the Himalaya. {According to others it lies to the south of the Himalaya) and to the north of the Vindaya range. Acts Productive of spiritual merit and customs which (are approved of) in that country, must be everywhere acknowledged (as authoritative); but not different ones of (of countries where) laws opposed (to those of Aryavarta prevail). Some declare the country of the Aryas to be situated between the (rivers) Ganga and the Yamuna,”</p>
+<p>int</p>
+<p>However it seems wherever the Aryas lived, they were respected and honoured as befitting an Arya. Thus we find Vagadatta king of Kalinga, Tamralipta and Pattan is announced as a welcome suitor in the Svayafigvara of Draupadi. (Adi-parva 117).</p>
+<p>“Both the husband and the wife have power over: (their) common Property.” Apastamba II. II, 29. 3. But ‘means of subsistence (vritti) or jewellery constitutes what is .called the (exclusive) Property of a woman. Means of subsistence valued at above two thousand shall be endowed (on her name). There is no limit to jewellery, In calamities, disease and famine in warding off dangers and in charitable acts, the husband too may make use of this Property, Neither there shall be any complaint against the enjoyment of this property by mutual CONSENE-+-+++-by those who are wedded in accordance with the customs of the first four kinds of marriage.”</p>
+<p>"On the death of her husband a woman, desirous to lead a pious life, shall at once receive not only her endowment and jewellery, but also the balance of Sulka due to her. If both of these things are not actually in her possession, though nominally given to her, she shall at once receive both of them together with interest. If she is desirous of a Second marriage (kutumbakama) she shall be given on the occasion of her remarriage (nivesakale) whatever either her father in-law or her bushand or both had given to her,” Kautilya’s Arthasastra III. 2,</p>
+<p>Adultery was a serious offence and was punished according to the gravity of the circumstance.</p>
+<p>“If he has actually committed adultery, the organshall cut off together with the testicles. But (if be has<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">3</a></sup> shall be confiscated and he shall be banished.” Apas- -tamba II. 10. 26. 20-21.</p>
+<p>“He who has had connection with a Guru’s wile shall cut off his organ together with the testicles, take them Into his joined hands and walk toward the south without stopping, until he falls down dead. Or he may die embracing @ heated metal image of a woman.” Apastamba I. 9. 25 5 I. 10. 28.15. “He shall embrace the red-hot iron image of a woman.” Gautama XXII. 19.</p>
+<p>“Anybody bat a Brahman shall suffer corporal punishment for adultery. The wives of all castes must be guarded more carefully than wealth. But corporal * punishment (shall) not (be inflicted) for (adultery with) the wives of the ministrels and those who appear on the stage. For (the husbands) carry them (to other men) or lying concealed permit them to hold culpable intercourse.”.</p>
+<p>“Women possess an unrivalled means of purification; they never become (entirely) foul. For month ‘by month their temporary uncleanliness removes their sins. Soma gave them cleanliness, the Gandharva their melodious voice and Agni purity of all; therefore women are free from stains.” Baudhyana II. 3. 4. 1-5-</p>
+<p>“A Kshatrya who commits adultery with an unguarded Brahman woman shall be punished with the highest amercement ; @ Vaisya doing the same shall “be deprived of the whole of his property; and a Sudra shall be burnt alive wound round in mats. Whoever commits adultery with the queen of the land shall be burnt alive in @ vessel. A man who commits adultery with a woman of low caste shall be banished with the prescribed mark branded on his forehead, or shall be degraded to the same caste. A Sudra or a Svapaka who commits adultery with a woman of low caste shall be put to death while the woman shall have her ears and nose cut off. Adultery with a non (pravrajita) shall be punishable with a fine of 24 panas while the nun who submits herself shall pay also a similar fine, A man who forces his connection with a harlot shall be fined 2 panas.-..--When aman has connection with a woman against the order of nature {a-yanau—sodomy) he shall be punished with the first amercement. A man having sexual intercourse with another man shall also pay the first amercement. When a senseless man has sexual intercourse with beasts he shall be fined r2panas.” Kautilya’s Arthasastra IV. 13.</p>
+<p>“Ifa woman either brings forth no (live) children, or has no male issue or is barren, her husband shall wait for eight years. If she bears only a dead child, he has to wait for ten years. If she brings forth only females, he has to wait for twelve years. Then if he is desirous of having sons, he may marry another, In case of violating this rule, he shall be made to pay ‘her not only sulka, her property (stridhana) and an adequate monetary compensation, but also a fine of 24 panas to the Government.” Kautilay Arthasastra Mil. 2; Manu IX. 81.</p>
+<p>“But one that is sick and of good and virtuous conduct can never be replaced by another without her consent and should never be treated with contempt.” Manu IX. 82,</p>
+<p>“A woman hating her husband, can not dissolve her marriage with him against his will, Nor can a man dissolve his marriage with his wife against her will. But from mutual enmity divorce can be obtained.” Kautilya’s Arthasastra IIL. 3.</p>
+<p>“Jf a husband either is of bad character or is long gone abrozd, or has become a traitor to his king or is likely to endanger the life of his wife or has fallen from his caste or has lost virility, he may be abandoned by his wife.” Kautilya’s Arthasastra IIT. 2.</p>
+<p>“And she is called remarried (punarbhu) who leaving an impotent, outcast or mad husband or after the deatly of her husband takes another lord.” Vasistha XVII. 29.</p>
+<p>“Wives------should wait as long as a year for their husbands who have gone abroad for a short time; but if they are such as have given birth to children, they should wait for their absent husbands for more than a year. If they are provided with maintenance they should wait for twice the period of time just mentioned. If they are not provided with, their well-to-do ‘gnatis' should maintain them either for four or eight years--If the husband is a Brahman studying abroad, his wife who has no issue should wait for him for ten years: but if she has given birth to children, she should wait for twelve years.” (Gautama XVIIL, 17)-++-+ “If the wife of the absent husband lacks maintenance and is deserted by well-to-do ‘gnatis,’ she may remarry one whom. she likes and who is in a position to maintain. her and relieve her misery.”</p>
+<p>“A virgin-wife (kumari) who is wedded in accordance with the customs of the first four kinds of marriage and. whose husband is gone abroad and is heard of shalt wait for him for the period of seven menses, provided she has not publicly announced his same; but she shall wait for him a year in case of her having announced the name of her absent husband who is heard of afeen ‘Then with the permission of the judges (dharmaasthairvisrishta), she may marry any one she likes: for neglect of intercourse with wife after her monthly ablution is, in the opinion of Kautilya, a violation of one’s duty.” Kautilya’s Arthsastra III. 4.</p>
+<p>Widow marriage was permitted, especially in the Vedic and the Brahmana and Sutra periods.</p>
+<p>“Go up, O woman to the world of the living ; thou liest by this one who is deceased: come! to him who grasps thy hand, thy second spouse, thou hast now entered into the relation of wife to husband.” Rig-veda X. 18. 8; Atharva-veda XVIII. 3-2,</p>
+<p>“A woman whose husband is dead and who desires offspring (may bear a son) to her brother-in-law. Let her obtain the permission of her Gurus (guardians) and let her have intercourse during the proper season only. (On failure of a brother-in-law she may obtain offspring) by (cohabiting with) a Sapinda, a Sagotra, a Samanapravara, or one who belongs to the same caste. Some say (that she shall cohabit) with no body but a brother-in-law. (She shall) not (bear) more than two (sons). The child belongs to him who begat it, except in the agreement (to the contrary has been made). (And the child begotten at) a living husband's (request) on his wife (belongs to the husband).” Gautama XVIIL 4-11.</p>
+<p>“(The widow) may seek to raise up offspring (to her deceased husband). (A son) begotten on a (widow) whose husband's brother lives, by another, is excluded from inheritance’. XXVIII. 22-23 ; Vasistha XVII. 79.</p>
+<p>“He who defiles a maiden of equal caste before she has reached her maturity shall have his hand cut off or pay a fine of 400 panas ; ifthe maiden dies in consequence, the offender shall be put to death. He who defiles a maiden who has attained maturity shall have his middle finger cut off or pay a fine of zoo panas, ‘besides giving an adequate compensation to her father.” “No man shall have intercourse with any woman. against her will. He who defiles a willing maiden shall pay a fine of 54 panas, while the maiden herself shall pay a fine of half the amount. He who has connection with a maiden that has passed seven menses and has not yet succeeded in marrying her, though she has been betrothed to him, shall either be guilty or pay any compensation to her father....... When a woman being desirous of intercourse yields herself to a man of the same caste and rank, she shall be fined t2 panas, while any other woman who is an abetter in the case shall be fined twice so much. Any woman who abets a man in having intercourse with a maiden against her will, shall not only pay a fine of 100 panas, but also please the maiden with an adequate nuptial fee.” Kautilya's Arthasastra IV. 12.</p>
+<p>“A Sudra who intentionally reviles twice-born men by criminal abuse, or criminally assaults them with blows, shall be deprived of the limb with which he offends. If he has criminal intercourse with an Aryan woman, his organ shall be cut off and all his property confiscated,+++++-+-(The value of) property which a Sudra unrighteously acquires by theft, must be repaid eightfold. Ifa learned man offends, the punishment shall be very much increased:+-+++---The award of the Ppunish:nent (must be regulated) by consideration (of the status) of the criminal, of his (bodily) strength, of (the nature of) the crime and whether the offence has been tepeated.” Gautama XII. 1-52.</p>
+<p>“Great criminals shall be put to death, In the case of Brahmanas no corporal punishment must be inflicted. A Brahmana must be banished from his country, his body being branded. For murdering another Brahmana let (the figure of) a headless corpse be impressed on his forehead ; for drinking spirit, the flag of the seller of the spiritous liquor ; for stealing a dog’s foot; for incest (the mark of) a female Parle orseeeee</p>
+<p>Let the king put to death those who forge royal edicts ; and those who forge private documents; likewise poisoners, incendiaries, robbers, and killers of women, children or men,------Vishnu or breakers of dikes.” Vishnu V. 1-15.</p>
+<p>Justice is the protection of the king. "The king who punishes the innocent and does not chastise those who deserve punishment, becomes. covered with ignomy and goes to hell after death.” Manu VIII. 128,</p>
+<p>“The king in whose kingdom there is no thief, adulterer, nor defamator, nor one of violent actions nor bad manners goes to the region of Sakra (Indrapurisheaven) after death’? Manu VIIL; Vishnu V. 196.</p>
+<p>“When a person causes abortion in pregnancy by striking or with medicine or by annoyance, the highest, middlemost and first amercements shall be imposed Tespectively.--..-.--When a person supplies murderers ‘or thieves with food, dress, any requisites, fire, information, any plan, or assistance in any way, he shall be punished with the highest amercement. When he does so under Ingnorance, he shall be censured. Sons or wives of murderers or thieves shall, if they are found not in concert, be acquitted:+--++++- He who castrates a man shall have his generative organ cut off. He who hurts the tongue or the nose of another shall have his finger cut off.” Kaulilya’s Arthasastra IV. 11.</p>
+<p>“Any physician who undertakes to treat in secret a patient suffering from ulcer or excess of unwholesome food or drink. as well as the master of the house (wherein such treatment is made) shall be innocent only when they (the physician and the master of the house) make a report of the same to either Gopa or Sthanika otherwise both of them shall be guilty with the sufferer.” K. A. ID 36. ’</p>
+<p>“Physicians under taking medical treatment without intimating (to the government) the dangerous nature of the disease shall, if the patient dies, be punished with the first amercement. Growth of disease due to negligence or. indifference of a physician shall be regarded as assault or violence.” Kautilya’s Arthasastra IV. t.</p>
+<p>“All physicians and surgeons who exercise their trade badly deserve a fine; it should be of the first degree in respect to ahimals and second degree to man.” Manu IX. 284.</p>
+<p>This is the general outline of the Hindu Code of Law. Nor minute legal technicalities were lacking. Even as early as the sixth century B.C. there were ‘a series of judicial officers—justices, lawyers, rehearser of the law maxims, the council of representatives of the eight clans (republics of the Sakya clans), the general, the vice-consul and the consul himself to him succes- ‘sively, in criminal causes, appeals lay for the defendant ‘but not for the accuser. The consul’s decision was based on a book of precedents, written or oral.’ (American Law Review, May-June 1908). Rhys Davids in his ‘American Lectures 1895-1896’ said of the Parajikas, especially of the Sutta Vibhanga: “These are sometimes of very historical value. The discussions for instance (in rules as to murder and theft) of what constitutes murder and what constitutes theft, anticipate in avery remarkable degree the kind of fine drawn distinctions found in modern law books. These passages, when made accessable to Western scholars, must be of the greatest interest to the student of history, as they are quite the oldest documents of that particalar kind in the world.”</p>
+<p>But the ancient Hindus were not a litigous people. ‘Criminal acts of violence were rare as it is even to-day under great stress of famine, poverty and deprivation, In days of yore, there was plenty for all. The people were of deeply religious temper and the land was vast and extensive for racial expansion.</p>
+<p>Megasthenes, the shrewd Greek observer in the court of Chandra Gupta (321-266 B. C.) remarks the same</p>
+<p>“The Indians neither put out money at usery, nor know how to borrow. It is contrary to established usage for an Indian either to do or suffer a wrong, and therefore they neither make contracts, nor require securities.” Frag. XXVII. B.</p>
+<p>“Among the Indians one who is unable to recover @ loan or deposit has no remedy at law. All that the creditor can do is to blame himself for trusting a rogue” Frag. XXVII. C.</p>
+<p>“The Indians all live frugally, especially when in camp. They dislike a great undisciplined multitude, and consequently they observe good order. Theft is of very rare occurence. Megasthenes says that those who were in the camp of Sandrakottos (Chandra-Gupta), wherein lay 400,000 men, found that the thefts reported on any one day did not exceed the value of two hundred drachmae:+----The simplicity of their laws and their contracts is proved .by the fact that they seldom go to law. They have no suits about pledges or deposits nor do they require either seals or witnesses, but make their deposit and confide in each other. Their houses. and their property they generally leave unguarded:+--+- Truth and virtue they hold alike in esteem. Hence they accord no special privileges to the old unless they possess superior wisdom------A person convicted of bearing false witness suffers mutilation of his extremities.. He who maims only any one not only suffers im return the loss of the same limb, but his hand also is cut off.” Frag. XXVII ; Strabo XV. I, 53-56.</p>
+<p>“The inhabitants, in like manner, having abundant means of subsistence, exceed in consequence the ordinary stature, and are distinguished by their proud bearing. ‘They are also found to be well-skilled in arts as might be expected of men who inhale a pure air and drink the very finest water. And while the soil bears on the surface all kinds of fruits which are known to cultivation, it has also under ground numerous veins of all sorts of metals, for it contains much gold and silver, and copper and iron in no small quantity, and even tin and other metals, which are employed in making articles of use and ornament, as well as the implements and accoutrements of war. In addition to cereals, there grows throughout India much millet, which is kept well watered by the profusion of the river-streams, and much pulse of different sorts, and rice also, and what is called ‘bosporum’, as well as many other plants useful for food, and which most grow spontaneously. The soil yields, moreover, not a few other edible products fit for the subsistence of animals, about which it would be tedious to write. It is accordingly affirmed that famine has never visited India and that there has never been a general scarcity in the supply of nourishing food.” Fag. I,</p>
+<p>The tooth-for-tooth clauses of the Hindu Law strikingly resemble the Hammurabi code which is the oldest code yet found, as the Egyptian Law Book to which Diodorus Siculus (57 B.C.) alludes seems to be lost. However they might have been independently developed as the mental frame-up of the ancient world was very similar. Or it is probable that the Aryas that came from Mesopotamia to Dharavati might have brought them with them and later they were modified and adapted to the religious principles of Aryavarta. But it seems almost certain, that the Laws of Moses, especially the oldest part of it which (Exodus XXIV. 7) called the Book of Covenant, is borrowed directly from the Babylonian Code (Hammurabi), for parallelism is too intimate, deep and basically fundamental to be explained by mere accidental resemblance. The Decalogue (Exodus XX. 1-17), the Deuteronomic Code (Deut. XII- XXVI) and the Holiness Code (Lev. XI-XXVII) are decidedly of later origin and increment and so acknowledged by all Biblical scholars.</p>
+<p>The following are the manifest similarities between the Code of Hammurabi and the Code of the Covenant, and the underlying sense of unity is apparent everywhere.</p>
+<p>Hammurabi 117: Exodus XXII. 2; H. 280: Ex. XXI. 8-11 ; H. 206-208: Ex. XXL. 12-13; H. 195: XXI.</p>
+<p>a, , rn. ee 2 ee ee, ee 15; H. 192: Ex. XXI. 17; H. 14: Ex. XXL. 16; H. 206: Ex. XXI. 18-19; H. 209-210: Ex. XXI. 225 H. 196-197, 200: Ex. XXf. 23-25; H. 263, 199: Ex. XXI. 26-27 ; H. 250: Ex. XXI. 28; H. 251: Ex. XXI. 29-31; H.252: Ex. XXI. 32; H. 21: Ex. XXIL. 2-3 5 H. 57: Ex. XXII. 5: H. 125: Ex. XXII. 7-8; H. 124, 126: Ex. XXII.9; H.9: Ex. XXII. 10-11; H. 266: Ex. XXII. 12; H. 267: Ex. XXIf. 13; H. 244, 263: Ex. XXIL 14; H. 130: Ex. XXII.16; H. 24: Ex. XXIL. 26 ; H. 3-5: Ex. 1-3, 7-8.</p>
+<p>As chronologically the Hammurabi code could not be borrowed from the Mosaic Law, the conclusion is inevitable that the Laws of Moses were borrowed from the Babylonian Code of Hammurabi, if not from an older Summerian or Accadian Code from which both have received the materials.</p>
+<p>AMB[-UI-29q}B] wasadTAq</p>
+<p>AMEU-Jay}OW Jasaaq</p>
+<p>AV-Ul-ajyFnep —« "HSTIONY a9y3nep</p>
+<p>AAR]-UI-TOs</p>
+<p>2947014 sayjow saqqey</p>
+<p>209815 apun wos arqyew aryyeaq “LTa9 ants jAtp “AVIS tanayaas ysoagy</p>
+<p>Jayew</p>
+<p>29ysnp nayelq</p>
+<p>Baysos</p>
+<p>Naxos nuts eyonus yoaap</p>
+<p>Joued *gS1o3eq "VY XIGNAddV ‘SOLOE, = “NELV']</p>
+<p>aeyynEp wee aejonw jaye aeqI00q tayey sepeg 19egJ oxyreas sna90s</p>
+<p>JBISIAS 40105</p>
+<p>Oseyey snnayed ueapeas 28908 nuns eon</p>
+<p>1098} JA]</p>
+<p>anus sninu os s9ua3</p>
+<p>“Apres saqvdhyy sayeayd “waaUD soiqued soajyed soskya seg eidya soyem soku saep sok aeqpysup =e) 40P “GNEZ “LIGASNVS sezew seyeu aequeay JUSTAS eanstay =: BaNSBAS nang nuns</p>
+<p>3d Ie aeye1q 1b7814q aejewez = sequel wasoyy = aeADP avquns = eysnus on nIsBAS efeauyid</p>
+<p>J9}430rp-pueas yyoou ‘HSIIONA) = “LTA</p>
+<p>&#36;294}01q &#36;,purq MEP-Ul-394Sts</p>
+<p>“sny jo saarm aol</p>
+<p>FOY}OIG &#36;,9)1M</p>
+<p>Aymey-uyy ave pssydays poeqsag</p>
+<p>Apey-aytm uospuead ara uryqdso aque</p>
+<p>ANOPLA 4p)</p>
+<p>MOO one aye “ tq qe} j[to ey “AWIS “NOLNAL “NILY] PAN oo ss0,3</p>
+<p>Jed ows 7 nuad ny ove</p>
+<p>29]9u ofyjiu eee</p>
+<p>EAOPIA = Ou yA enpia nyed nyyey snood syed yyy syod ne} esyne snaney</p>
+<p>{yeu qa sodau aod onyo soq a[a4 ooo shynq tos yuny snuad saopyuel</p>
+<p>“STCUIIUE ONysettog iqae snqio ‘NaaUD sopodau souoyeurs soueydio erujod uawiod sojes sisod soay}a soikey souad</p>
+<p>So] tit</p>
+<p>Nd abd “GNIZ aeysyn nded yedeu nsed ndea pred</p>
+<p>TARA ord LIYXSNYS aepurueu eqeqqie</p>
+<p>_ yedeu eACqPIA sereyed urysyn seued</p>
+<p>Beds esyBA rujed nied ned ndeu “HSTTONY quadsas yosdias esnow ours asioy yeo3-ays wom oxtus any</p>
+<p>Bop</p>
+<p>2t9q</p>
+<p>Jjom</p>
+<p>[toy</p>
+<p>49j19q daays qorurss “L139 wno pues yoy que yoo “AVIS surses wynta yanzo wipha (pewog)—s[emyue oTsemog ‘NOLAZL “NILY] “Naguy ulaAs sus sh puny sturo uody sya sndn| sox]</p>
+<p>sao “4 wap&amp; ore ]s st29qs Balazs</p>
+<p>)sfav stao a)</p>
+<p>eyny snyjnd sojod sn smu sow nya snnbo soddy oun syn3ur s}qo9 vee snsin so} 418</p>
+<p>“ Suedsas = uojadia ove ene xte eyIyoA</p>
+<p>Bwal9% eayjnd ueds udse</p>
+<p>1yde ane ‘LIVXSKYS eienyns wey vaynd bale tdies eses ysnu ueas</p>
+<p>®apii</p>
+<p>Base yrs qG9WaI}}a5</p>
+<p>Buyjomp “HSTTONY ooyono</p>
+<p>4100p asnoy aMo} waar asnoy asoo8 spaiq ypnp gies sniop ssole qoneo nia wep nwop</p>
+<p>EOPAR ANY oferys "AVIS;</p>
+<p>syque</p>
+<p>1syA qnsy ted oer ‘NOLOA, = “NILV']</p>
+<p>Bree one uel snwop yaxony snynono ueqesy SNAIO9</p>
+<p>SyrA SOA anep &#36;310)</p>
+<p>ov3)s &#36;130} suey aasut qnue sear one sav</p>
+<p>* “eUto xT</p>
+<p>“SPE</p>
+<p>ByyuaEy eIBAjojo euI0.1]s “MaauD sewop</p>
+<p>S0A0-]0 xhy 40% pny} xe10y sox syod waqy ussou nyse</p>
+<p>£y10 uewep eieap s121e3s ques</p>
+<p>SIA</p>
+<p>BSOA ‘STA ueweyp “LIWASNYS</p>
+<p>VARIEY</p>
+<p>ByIeA bbs a ewep nysta esuey eynyn</p>
+<p>Preys avap and</p>
+<p>285 saquadito *HSITING ysod-s00p ysoy aves yooo 0}</p>
+<p>788021 0} moueu</p>
+<p>Jappna qied ye0q qeaw au0q qpeas wtaq aoint ‘“LT3aD neu “AVIS nZzow oaaip oso eyont</p>
+<p>SUpyet eyod pany ned ‘NOLOa. = “NILV'T ssuoryednoo0 emloH zepue azure zur ues oyoru sjavd aepons snuas oa2y o3t9</p>
+<p>(‘p2w0p)—"sm0</p>
+<p>. ssnqta)</p>
+<p>oo &#36;0 onboo snap "up oBfayd sowoz uoa}s0 sealy w0749)</p>
+<p>ossad sowyjela</p>
+<p>Sony “"aauD seyed sfvu wrepyysod weqyst1q nIpyALy uEYyse} edzew poom hse yud ehyye qed tata naep ‘up uedseu</p>
+<p>*LIBNSNVS ueysye}</p>
+<p>33e1qq suru eqsnd senue</p>
+<p>STATIY seqyed eyneu wast</p>
+<p>Bye 286</p>
+<p>17999295 07 “HSITING urys-7eod punod 03 prauy 07</p>
+<p>SAtaM 07</p>
+<p>MIS 0} jared 07</p>
+<p>71d 07 urds 03</p>
+<p>Javan akp 07 uostod</p>
+<p>Aauoy yo 0} ssaap joomw anys ‘AVI «= 'NOLOSE, «NUL “Naa ouasyd aan 30y81d eee oyauay = efueqy apa, = ouyaq npau nyew = Auyou aulsey oe xa}109 “ee e910 Bqyey oyd = oyayd vans Byna STIIA soate</p>
+<p>1PeIs uawes &#36;075} ouzel oe ove s13re na uEqon Osta uopsya</p>
+<p>= a sanbioy &#36;0748.27</p>
+<p>“ia ueeu oou oau a sea SIYSOA says</p>
+<p>“ syre-nyg = oBurd =~ soysytod oe wee</p>
+<p>= _ "* &#36;08 ‘ozaz a edrop o3uy = our BB rqy</p>
+<p>= narey sno = OaTey (‘p7#07)—'suoryednooo smo,</p>
+<p>SmuIA so!</p>
+<p>ueprqood qyuesaed</p>
+<p>PISEA eystA qsid dea</p>
+<p>B378eA ‘sta eyses ‘Ser uedea “LIWASRYS wy ‘Py eayq-ean</p>
+<p>BUSTA</p>
+<p>Ary ys euse nyAey ysid nypew</p>
+<p>HEA qeu std yud</p>
+<p>287 yeo ‘yaeqas = pol eyez ‘HSITONY «= TAVIS ysnojd oy aeyjeae Hes0 vonpoid ‘qyva = pay dnoyd y20q ~ ase dwey = qyvaro youoy</p>
+<p>MOS 0} owes owor</p>
+<p>Aqyyaa uepas nda poe jepey - qourq ot e7z01q xey uy] nuyy plan au a jaaqan = éaa ayod net odt ay antp oaaip</p>
+<p>Japjoy-pury</p>
+<p>» uehe Quel noe qyoaay snoup &#36;0]404 ‘NOLAN. «= 'NIW “HE eyyare wnase wa apes cave cvs eyyonq sndey sodeyd</p>
+<p>S248 sade soit ryo21q : nin “SYUT[_ PUY soar], pws 01 yal wngal uo3z epra StyIA 897} yeury = siqeuuro =siqruuey wey = snuyno «= soweyey ny xUe} sfap ura] wnuy uoul</p>
+<p>‘ago y weyeb eweryex</p>
+<p>Meuey gues</p>
+<p>Hoe ESE}IA eayyey eaqego nq 7899p wei waeamm ‘tat nap huvptasp ‘np ‘ONAZ = “LINNSNYS eyyel eyyel</p>
+<p>= e3ingq eo rwnysy vhare whae yBoA ent esz2 wide ee rus pt emrened oye yaea8 ay</p>
+<p>HSE pusz uy! 9uOg BYIASULS Uy IyYsy ‘aU0g jo suod"aM—snyajIg u209 punoad = ua ‘HSITIONQ «= ‘LTD apn wes uossem ua purd 0} wiypaw</p>
+<p>Sutds awnjne ‘</p>
+<p>BESTE wad</p>
+<p>Aayareq axe yaqoo wi09 _</p>
+<p>‘avads sueaw yo02rF) ul Aiop pur puez uy nap { poom suvow yaysues Uy NIC udmuems esEsea</p>
+<p>£ uoysyqtta puezy Ul Use fou0js suToW paySUeS Ul URWSYy pues uESy nzZOA ounsz ewrz vonp ezpw “AVIS</p>
+<p>1s0 pysied ee</p>
+<p>Wiqiey &#36;9199</p>
+<p>“"s[ejo_ pue suodvo my uedem = wnynopyaa</p>
+<p>(prwep) omy nosy uryeu gow sewing ove ‘NOLOAL “NILY’]</p>
+<p>unex tunued esye sIxe ata JOA</p>
+<p>"STOSteg swatq wows y sowajs} sodiey eet ts)</p>
+<p>soyyo sy43 ays jetoz uoxe eavquea ByUESEA eqpases yeies wekz weary nsnieg nsvieg eweq ewes “GNiZ “LIMASNVS yesez voany ‘eurd vavk wavk eqsea euegea ayo euepeus</p>
+<p>‘Jomumey Suyuvsuw euep euryp os eysye</p>
+<p>“mou savow</p>
+<p>289</p>
+<p>- eqs a uo say os</p>
+<p>- moe = ne sot nyst</p>
+<p>Say2ys-moq ms = ca so1q vad aM GaAs yesue — wnjuade sosk3ie = weqeies “HSITONY Ta) YYIS. — “(NOLOAL ‘NELY'Y ‘MERU = aKAZ</p>
+<p>1e}9W ‘aio =n se ze sae quede</p>
+<p>2ury ‘sayiey ove ee Srany ose see</p>
+<p>‘aeqyou ‘aytm euoz . ournb aus3 quad uaanb poy . “= syed =. “ sisod ned</p>
+<p>[faue = ™ soe vowye upusE ca</p>
+<p>Ue]D JO prey a ess nedzsan aa ous nredeqa paoms ‘ . sua wan oon =</p>
+<p>PjO3 = (mojjo4) ‘nuajaz os =e sousojyy wduesez</p>
+<p>‘redruos ‘uoif{x yaou3 ut ‘UOzes suvauT 1sySURS UL eaNyyS (pauezi—'spezayq pus suodeay,</p>
+<p>“MOHVSUrapy</p>
+<p>(suojs, uewe “IpHisNYs ehyes efuwaty exeurd sate aut} nedsta eiedes yued ped 290 jepnogs JOO}! &#36;500 - a ary uno yoneyzs = BUN syuroyo ans quotls yuors</p>
+<p>300} ae eped ny05 sod sfod vyped eped mole a wZz0u Siew “ s+ (uyeaqgeSzem = wes Seu prey = winiqo299 avy e186 * Bays auoq uimdse ark ad so w0a}s0 nse .. Wee</p>
+<p>Apoq ec) _ yay sndioo is dayay dyzyo aonued a Bua ™ = on ry] edey wojsnd ore wee . To we wee oe vA ors _ ece nee ase soe as suede.</p>
+<p>382 oo = qqrea snyoo. as nzs12 al quoweounouue =~" ~ ™ xapnl axtPp sip = Syq8!p ‘SIP</p>
+<p>Bury By one ayes xou ae. ane fea</p>
+<p>Mey ” “+ (quawSpnf) wop *** syn yep = ueweYp ‘usriong «TAD “AVIS ‘Nona «NIL “HAD INSZ “LIBASNYS</p>
+<p>&lt;_&lt; ISS (pauog —"WOryerzsTarapy</p>
+<p>(dqy) exon auoyyoy = eqSHEN PUEATA yieaq usajds molq aka</p>
+<p>383} wel</p>
+<p>47003 way yynouw asou ‘HSYTONG yea pup sozut aouy wie jeqed q</p>
+<p>J9Al] ‘LTA suyyeut oayel</p>
+<p>9pii2 so1pHS</p>
+<p>ABjas euazels</p>
+<p>1eaq yaniq pose oxo ayquy iqeu esut 1ynsou ssap nursep yp yeep sap sue san nsou ‘avIg. “NOLMAL - wot vasad</p>
+<p>PIpeuuy wnuysoyay</p>
+<p>(p2w0g)—'S pod</p>
+<p>BAStrey oyarey ngjun ojoqes snoqqun sopeqdwo eMeaq wun]</p>
+<p>wuztey nuuly odne yedeu ney cong eseu</p>
+<p>PUsyel “NIL... "#BBND ansaf syn3un snjno0</p>
+<p>1aqx9p snseu yuad susp way]</p>
+<p>409 uo29}U9 vIpIey skyyed saydo uajds eusayd</p>
+<p>&#36;0}x9p</p>
+<p>Sayep skuod sfopo aeda xfuo kuod asso eXeypasez . “ONAZ ezaiods aivdel wequep eynoru euysed wurysep eal nist nuqz nzeq yuoe “LIWHSNYS wayqsyep ecepyy ueqd yuysaed waqel</p>
+<p>Bajue eqyed ryuep rysye noel, aayq nist ngeq nuvl seu</p>
+<p>Joyjey Ajuoaway , ***</p>
+<p>\: ay a sekjipe yo auo ‘pod = nuvpy jo 19}4ySnep snuuepy jo sayyey «+ aay jo 22033 aSpajmouy aeyayos mouy (1) Esuatipy uondaoiad Bas</p>
+<p>UMP JO Ssappory</p>
+<p>Sazowew 7" “HS'YTONY “ITaD pula. owwow po3-w03s nas</p>
+<p>Ta bee pos oo uns ns pseu “AVIS royunys napaa nepaq wazeny yyeuz</p>
+<p>Hyjoa ‘soHy[NowT [eyuoyy.</p>
+<p>_ Squire — we = Bay "py ‘NOLNA I, “KILY'] “MAND “GN3Z =“ LUINSNYS ny3oq mes ryseq eseqq snucepy oe soutyy oo huxyy uefa joa pewWo/Aoq IvA Fava ano Romy soy oe eqty uuey osous sysou® uez ural waap sBAT} snap [[A%) tasep Baop unw sua = syuatu quegew sue tudo “erage nan jude yea as wpto eiypra tApia ys jos saz artay wins</p>
+<p>_ JowamW eBs9UJact seu was</p>
+<p>_ “* &#36;naunsoyd wen aduesngg</p>
+<p>- orz seyiddaf = sayedsnaz eyidyenesp</p>
+<p>= suey sy =e ue, siysid pnq Hpprq *</p>
+<p>SOIp ‘soa, «uowsp</p>
+<p>‘uoydsajqeg jo owen &amp; ‘soyuoydnagy "yF) Ur ¢ sasec] JO J9/[ty Je}ULYESeEG ‘apposydy jo oweu stuadday yearn ur S emep QyaIq sur tunday</p>
+<p>“stsasa0 'S9s90 Ue] Ut f yynsy odra ‘sodsey *yH) Uy ¢ ySeAseq ‘YeIeS</p>
+<p>“sa[yesop] JO VfLM espourfeg “YH uy ! UoWEp jo oyr ‘peuedsecy</p>
+<p>JamOYs ‘ssBayyJ9&gt; ! Aap “9s29 “YD UT f ures ‘eysiBA suey</p>
+<p>*s0;9W9Q "ADH ul ! spoS jo s9yj;0w ‘eyew-ersg</p>
+<p>‘sosfuoig "45 ut ! pod Ajuaavay v ‘eXstaedg<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">4</a></sup></p>
+<p>By the Same Author I. Food and Health— Re. I. 8 As,</p>
+<p>Contents: I, Elementary composition of foods —Principles of nutrition—The albuminous foods— Vegetable—proteids—Carbohydrates— Fats ~ Vegetables—Fruits—Condiments and stimulants—Water —Minerals—The advantages and disadvantages of a vegetable diet, II, The liver—Spleen—Pancreas— Kidney—Thyroid—Adrenals—Sexual glands, IIL Malaria—Cholera—Sutica, IV. Principles of immuni.- ty—Immunity and serum-therapy—Organo-therapy— Fasting cure—Influence of faith and optimsm. 214 pages. I. Principles of Education— Re, 1.</p>
+<p>Contents: I. What is education—Educative process—Recapitulation and its significance in education—Intelligence and memory—Physical education— Intellectual fatigue—Sexual education—Female edu. cation. II, Elementary education—Preparatory school—University education—National University— Girl's school—Foreign Universities. 112 pages. III. Dyspepsia and Diabetes— Re. I. Contents: I. Digestion—Salivary ferments—Gastric ferments—Intestinal ferments—Bacterial ferments— Whatis a ferment—Alimentary absorption. II. Liver - —Pancreas. III, Hereditary predisposition—Dyspep. sia. IV. Diabetes—Polyglandular theory—Lesions in pancreas in diabetes— Treatment. 84 pages.</p>
+<p>Contents: Physical geography of India—Ethnic elements in Hindi Nationality—Hindi myths—Hindi languages—Hindi scripts—Caste—Social organisation.—pages 293 V. An Interpretation of Ancient Hindu Medicine—</p>
+<p>Ra. 7.8 As.</p>
+<p>Contents: Anatomy—Physislogy—Pathology— Diseases and their Diagnosis—Diseases and their clinical © studies —Therapeutics—Surgery—Dietetics— Hygiene.—pages. (about 500) VI. AComparative Hindu Materia Medica-</p>
+<p>Re. 3,12 As,</p>
+<p>It contains the botanical description of more than 800 Indian medicinal plants, their chemical analyses and their therapeutic uses —pages, 198. VIL, Infant Feeding and Hygiene— 8As</p>
+<p>Contents: Breast feeding—Breast-milk substitutes—The diet after weaning—Vitamines and natrition—Hygiene —pages. ( about 32 ) VUI, National Problems— Re. 1-8</p>
+<p>Contents: Introduction—Industry—Religious: reforms—Social reforms—Educational reforms —Hygiene —Growth of Nationalism.—pages. about 150 Vinropara Paess,—8/2, Kashi Ghosh Lane, Caleatta.</p>
+<p>1. Food and Health—ConTrnrs ; I,—Elementary Composition of Foods, Principles of Nutrition, The Albuminous Foods, Vegetable Proteigds, Carbohydrates, Fats, Vegetables, Fruits, Condiments and Stimulants, Water, Minerals, The Advantages and Disadvantages of a Vegetable Diet. 11.—The Liver, Spleen, Pancreas, Kidney, Thyroid, Adrenals, Sexual Glands. 111,—Malaria, Cholera, Sutica. [V.—Principles of Immunity, Immunity and Serum-therapy, Organo-therapy, Fasting Cure. Influence of Faith and Optimism. arg pages, Re. 1-8</p>
+<p>“The chapters on food are well-written and they contain a large amount of useful information regarding all kinds of daily food. The essay on “Sexual Glands" will repay perusal. The last five cha on Immunity, Serum-therapy, notherapy, Fasting Cure and Psyco-therapy give useful information within a short compass."-The Modern Review (Sept. 1922)</p>
+<p>“As an Indian he (the author) deals with the problems of food and dietetics not only from western but also from the estern point of view...... will be found useful to whom more expensive treatises are generally inaccessible."°—The Hindustan Review (Oct. 1923).</p>
+<p>“This is a useful guide to one who wants to understand the Principles of dietetics and the food value of the various articles of diet used in this country, ‘Ihe author displays a fund of information on the subject and the book contains very valuable materials gleaned from several sources which should serve to help the er, so farcan be of any use, in his attempts of fixing upon a proper dietary based upon scientific facts and rational principles. The first part of the book deals with the principles of nutrition, the = composition of foods, the different kinds and qualities of food, and their comparative advantages and disad Pa The subject is so handled as be easily understood by the lay reader and the book is written with particular reference to Indian needs and conditions of life.” The Hindu (March 7, 1923). ;;</p>
+<p>“The book gives a description of the different kinds of food articles showing their chemical composition and their nutritive value. The book will prove of interest to the medical ractitioners and the general public."—The Indian Medical journal (Sep. 1924).</p>
+<p>2. Principles of Education—ConTenrs: I, What is Education, Educative Process, Recapitulation and its significance in Education, Intelligence and Memory, Physical Education, Intellectual Fatigue, Sexual Education, Female Education, I],—Elementary Education, Preparatory School, University Education, National University, Girls’ School, Foreign Universities. iia pages. : Re. 1</p>
+<p>“In this booklet the author has sounded a note on the lems of Education that confront the modern intellectuals. 6 cannot but admire the deep insight herein displayed in touching over a wide range of principles underlying the oriental and occidental knowledge and instruction. The author—Mr. Chakraberty—it seems has dived deep into the ocean of learning and viewed with circumspection and care the various phases of the so-called Western education, His chapters on “Intellectual Fatigue,” “Sexual Education,” and “Female Education” are both delightful and instructive, On “Foreign Uuniversities” he supplies information of very great interest to Indians who may be thinking of prosecuting their studies in Europe and America, The book is intensely national in its character and tone and is cminently fitted to ive a pleasurable sensation and stimulus to both male and Roaale readers. The whole crux of the ideals advocated in the book lies in the adaptation, and a happy combination of what is good and virtuous in the East and the West. For instance, the author recommends dancing as calculated to develop cadence of body and soul but depreciates the society where youth, beauty and natural gifts are bartered in the name of seifdetermination. An object lesson is afforded by the allusions made here and there to heroes and heroines of the world whose lives have left ineffacable impressions on the sand of time. ‘The book is worthy of being in the hands of every educationist in this country."—The United India and indian States (Jan. 17, 1923).</p>
+<p>“The theoretical and practical aspects of education are ably and analitically treated in the book by the author. The chapters on Girls’ Education, Sexual Education, National University are toy Beer ar, and deserve the attention of the readers.” The ratta (Dec, 27, 1923).</p>
+<p>“In this little book of fourteen chapters the author deals with the question of education in both its theoretical and Practical aspects. He takes a comprehensive view of the subject and observes—“To make the best of life, not simply in ,the crude sense of the enjoyment of material pleasures, but in its broadest application, should be the aim and object of education.”—The buddha Bharata (P. 31s, 1923).</p>
+<p>“This little book is well-written, Our author's suggestions about ‘Sexual Education’ are worth considering. ‘the 9 should not be ignored."—The Modern Review (Dec. 1922). 7 “This is a useful contribution to the educational literature,” —The Indian Review.</p>
+<p>“The author does not follow the beaten track and in many places chailanges the orthodox methods. But he does that with the sole object of pee his fellow beings, culturally and physically. ‘I'he book deserve well at the hands of the Education Department."—The Indian Daily News (Sep. s, - 1923).</p>
+<p>3. Dyspepsia and Diabetes—ConTenrs —I, Digestion, Salivary Ferments, Alimentary Absorption. 11,—Liver, Pancreas, Ill.—Hereditary Predisposition, Dyspepsia. 1V.— Diabetes, Polyglandular Theory, Lesion in Pancreas in Diabetes, Treatment, Sy pages. Re. 1</p>
+<p>“Dyspepsia and diabetes are both very common in India and the greatest pity is that educated men, brain-workers, the backbone of the nation and the noblest of the race, suffer mostly from these in the best period in their intellectual activities and resourceful It is therefore highly necessary and opportune to let these gentlemen know the true causes and best preventive measure for those lethal diseases, The booklet before us gives all the general principles, the fundamental facts of dietetics and the personal and social hygiene ina clear and intelligent manner and a study of it will help in preparing a man for his self-defence against their invasion. All educated men will read the book with treat profit and interest.”—The Practical Medicine (Oct. :923).</p>
+<p>“The book is written by the author for the educated middle-class brain-workers who generally suffer from dyspepsia; it deals with the prevention and treatment of preee and Diabetes and will prove useful to the public.”"—The Indian Medical Journal (Sept. 1924). Physica] Geography of India, Ethnic Elements in Hindi Nationality, Hindu Myths, Hindi Languages, Hindi Scripts, Caste, Social Organisation. 203 pages. Rs. 3.6.</p>
+<p>“The sketches of ancient cultural history of India are interesting and valuable, The book is divided into seven chapters and the subjects treated in them are as follows: Physical Geography of India, Ethnic Elements in Hindi Nationality, Hindu Myths, Hindi Languages, Hindi Scripts, Caste, Social Organisation. ‘This is a book which may interest Ethnologists, Philologists, Sociologists, and students of Comparative Religion. It is a storehouse of historical materials". —The Modern Review (July, 1924).</p>
+<p>5. An Interpretation of Ancient Hindu Medicine— ConTENTS :~ Anatomy, Physiology, Pathology, Diseases and: their Diagnosis, Diseases and their clinical studies, Therapeutics, Surgery, Dietetics, Hygiene. Gas pages. Rs. 7-8..</p>
+<p>“The author is well known as a writer on diverse subjects, such as Medicine, Education, Social Polity, Politics, Health, Food, etc., and in the present volume of 625 pages, he has made an attempt to place before the medical profession and the general reader carefully selected materials for a comparative study of the ancient Hindu and Greek systems of medicine in the light of modern knowledge. His contention that the ancient Greek Schools of Medicine were indebted to the Hindu system deserves careful consideration and the proofs aduced in its favour are not without foundation. The subject matter of the book deals with different departments of Medicine, such as Anatomy, Physiology, Pathology, Diagnosis and clinical ‘studies of diseases, Therapeutics, Surgery, Dieteties and Hygiene. They have been dealt with from the point of view of comparative study and the author has liberally quoted original Sanskrit texts in support of bis views. He has successfully shown that not an inconsiderable part of our esentday knowledge of the structure and functions of the uman body and of the nature and methods of treatment of surgical diseases were known to the ancient physicians of India. Such knowledge, to our regret, has, toa large extent, passed away from among the present-day practitioners of the Aurvedic Medicine for want of study and practice, and this, more than anything else, has brought discredit on the Hindu System of “Medicine which is looked down upon and often made the Subject of ridicule wi bg votaries of Modern Medicine,</p>
+<p>“The study of a book like the one under review is bound to “create a feeling of reverence and admiration in the mind of the Indian reader for the great Teachers of Medicine of anci- ‘ent India who could arrive at so much truth by the simple process of study, observation and intuition without the aid of modern scientific resources at their command,</p>
+<p>“The author has done a service to his country by writing this useful book.”—The Modern Review (August, 1924).</p>
+<p>“This book deals exhaustively with the Principles and practice of Ancient Hindu Medicine and affords facilities for a comparative study of its system with the modern medical school of thought with a view to bring them into closer Telationship with each other. ‘This much abused and woefully reduced Hindu Medical Sei had on of the stepmotherly attitude of Government on the one hand, and for want of scientific researches and experiment of the system onthe other, been left all along in the back ground, but thanks to the recent renaissance, we are having quiet a crop of literature on the subject of Ancient Hindu Medicine, for which no little credit is due to the author of this book.</p>
+<p>“We heartily recommend its use to those who are interes- ‘ted in the revival of the indigeneous system of medicine in India and to research scholars who may find in it good food for reflection."—The Anticeptic (March, 1924).</p>
+<p>“The book has been published at an opportune moment when efforts are being made for the revival of the indigenous Hindu system of Medicine, ‘The author has collected a mass of information in the literature on Aurveda. We recommend the book to those who are in’ din the subject."-—Indian Medical Record (April, 1924).</p>
+<p>“The author's original intention was to make the book a ‘comparative study of the ancient Hindu and Greek systems of medicine in the light of modern knowledge, but he later modified his purpose and has endeavoured simply to interpret -and explain the Ancient Hindy Medicine, principally based upon Charaka and Susruta, in modern medical terminology. He has compiled a fascinating and informative volume of 600 ‘pages, which cannot fail to appeal to Hindu students and others who are interested in Indian medical lore."—The Medical Times, London, (May, 1924).</p>
+<p>“We had the pleasure of reviewing some works of the Jearned author and are glad to say now that he is one of the great medical writers of the day. In the present book, a has been made to interpret and explain the Ancient Hindu Medicine, [eg based upon Charaka and Susruta, in the light of modern knowledge ; and though the task of transla. tion is an ungrateful one, specially of technical subjects of centuries back, the author has been successful in his endeayour to an appreciable extent. We are pleased to read his book and have no hesitation in recommending it to all practitioners in general and pale? to those versed in western systems of medicine but desirous of learning of what — men of their own country have already done."—The ractical Medicine (Deg 1923).</p>
+<p>“Tn his “Foreward” as well as in the text the author makes an excellent scholarly review of contemporary and correlated historical facts and events, which is very interesting reading. In the text he has, we see, gone very largely beyond his premised idea, for more often than not he was described modern advancement taking a considerable space of the book... We congratulate the author sincerely for his great painstaking labours. ‘I'he book is specially worth perusal by all students of history of medicine."—The Calcutta Medicai Journal (Sept. 1924).</p>
+<p>6. A Comparative Hindu Materia Medica—It contains the botanical description of about more than 800 Indian medicinal plants, their Indian and European names, their chemical analyses and their therapeutic uses, 198 pages, Rs. 3-12</p>
+<p>“A most erudite treatise and contains a vast amount of information regarding Indian drugs, some of which are of real value, though inosily unknown in this country. We recommend this book to all those interested in Indian drugs.” —The Medical Times, London (April, 1924). * “The book describes more than 190 genera and 800 species of Indian medicinal plants in relation to their geographical distribution, morphology and therapeutic application, It is a valuable, and is a singular book on the subject. (Zranséation), Mitteilungen zur Geschichte der — und der Naturwissenscaften, Band XXIII, eft 2..</p>
+<p>“It isa valuable production—a handy volume for ready reference for students of Botany. Those interested in the comparative study of the subject will find it especially useful for ut gives Bengali and Hindi names of the Botanical species. Indian botanists, herbists, and medical practitioners will find it to be a trustworthy and useful attempt on the part of the author."—The Vedic Magazine (Sept. 1924).</p>
+<p>“This book contains botanical description and therapeutic uses of the indigenous Indian medical ts. The drugs have been arranged alphabetically for ready reference. The book will be useful to the Indian botanists and medical om interested in the indigenous herbs."—Indjan edical Record (April, 1924).</p>
+<p>“In these days when strenuous efforts are being made to revive the indigenous systems of medicine, throughout India, this book will prove an opportune and welcome publication. The charge is generally Med against the Hindu medical system that it has no Pharmacopcsia to boast of and that the therapeutic value of most of the drugs available in India is in the range of doubt and uncertainty. This publication will help, toa great extent; to remove that mist. The author has taken immense pains in compiling this work, for which there will be neither sufficient material nor facilities for research. We congratulate him on his successful enterprise."—The Antiseptic (P. rr, 1924).</p>
+<p>“The book contains description of over 8c0 plants, alphabetically arranged under their native names, with their European names, properties. The book will be useful.”— Luzac’s Oriental tgand Book Review (April, 1924).</p>
+<p>7. Infant Feeding and Hygiene—ConTents — Breast feeding, Breast-milk substitutes, The diet after weaning, Vitamines and nutrition, Hygiene. 32 pages. As.</p>
+<p>“It is an excellent account."—Medical Times, London (April, 1924). . . a</p>
+<p>“The object of this pamphlet is the diffusion of knowl on the feeding of infants and on the hygienic methods of their upbringing. In a country where thousands of babies die from Jack of Trowledgs of the simple rules of hygiene, any book of this nature is a welcome publication, and we recommend it to the English knowing Indian parents for whom it is intended."—Indian Medical Record (April, 1924)..</p>
+<p>“Lack of knowledge on the part of parents, coupled with rowing poverty of the masses, is mainly responsible for the rightfully heavy mortality among infants in India. A diffusion of the right kind of knowledge, therefore, on the feeding of infants and on the hygienic methods of their upbringing will meet the solution of the problem of infantile mortality in our country half way at least This booklet which treats about infantile feeding and Hygiene fills a sad want in this direction and written, as it is, in a clear, readable and non-technical style will be very much appreciated by the parental public, especially, womenfolk. We congratulate the author on his successful yo gg which he bas aimed at, in the matter of Child Welfare, through the medium of this nicely got-up booklet."—-The Antiseptic (March, 1924).</p>
+<p>“Infant mortality in India is the highest of all other countries of the world and there can be no denying the fact that this is mostly due to the lack of right knowledge of the rents and their inability to take proper care of their children. he present pamphlet aims to provide them with healthy information on some essential points to be always kept in mind in rearing children, such as breast-feeding, substitutes of breast milk, diet after weaning, vitamines and nutrition and the hygienic life of the child. We hope it will prove helpful to many parents in taking better care of their beloved ones."— The Practical Medicine (Dec. 1933).</p>
+<p>8. National Problems—CoOnTENTS :—Introduction, cng 8 Religious Reforms, Social Reforms, Educational Reforms, Hygiene, Growth of Nationalism. 11g pages. Re.</p>
+<p>“Mr. Chakraberty deals with tit following important subjects in this litle book: (1) Industry, (2) Religious Reforms, (3) Social Reforms, (4) Educational Reforms, (5) Hygiene, and (6) Growth of Nationalism,</p>
+<p>He (Mr. Chakraberty) possesses, the wide experience that travelling brings and that wide culture which personal contact with advanced western nations is bound to produce and is, therefore, entitled to a respectable hearing. His patriotism is neither blind nor narrow; he is quite conscious of the drawbacks of his country and is prepared to set them right. “One ought not to think”, he says, “my countrymen first whether he is a fit man in the Proper lace or not. But if my country is right I shall make tter, but if not right, I shall make her right. Indian nationalism should not be a selfcontained goal by itself, buta transitional phase, that of bringing co-operation and love of all mankind. Indian Nationalism must not be like Western States, an agressive or self-sufficient entity, but a stepping stone to Humanity."—Calcutta Review (Jan. 1924). _ “His introductory survey of the nt political situation in India is by no means just to British side, and the political reforms that he suggests are obviously impractical. On the other hand, he is not sparing in his criticism of the moral -and social weakness by which India is afflicted. In commen upon conditions of morals, hygiene, and education, he has'a good deal to say that will be very unpalatable to his ‘countrymen, and on several points he indicates the right lines along which reform should proceed ; but he does not show how India is to be induced to follow those lines. Evu- ‘cation, as he says, is urgently needed by India; but anyone who knows will smile when he reads Mr. Chakraberty’s statement that “for internal order, the ordinary police force is sufficient, The enormous military expenditure ought to be utilised for education and hygiene”. In short, the book Points out some weaknesses of India, but it docs not consider them from the standpoint of practical administrator.”—Luzac’s ‘Oriental List and Book Review (March, 1924).</p>
+<p>“The author—Mr. Chandm Chakraverty has discussed the problems necessary for National Progress and is of opinion that the growth and progress of nationalism does not depend merely on political activities but upon the bed-rock of Industry, Religious, Social and Educational Reforms, combined with hygienic principles, and that due to lack of these qualities, a good deal of cnthusiasm and sacrifice for the country has roved fruitless. He also recommends abolition of caste rrier and isin favour of intercaste marriage. ‘Ihe book is ably written and carefully arranged and is sure to make an interesting reading for all well-wishers of the country, who must devote special attention to the useful sdggestions made.” —The Muslim Outlook (August 10, 1924).</p>
+<p>“Mr. Chakraverty points out that the National Tess depends not merely on political activities but also on education, industry, hygiene etc. The author has liberal views as regards social questions. He favours inter-caste marriage on eugenic principles and gradual abolition of caste and creed barrier."—The Indian Review (May, 1924).</p>
+<p>"In this book the author deals with the —_ social, economic, industrial and educational problems of vital import ance to India. He has discussed them from the standpoint of national unity and his views are those of an advanced radical thinker. Though it may not be possible to agree with some of his views, yet they deserve careful and serious consi eration by all who have the good of their country at heart. The unthor ie oos Wo too pote. and the ‘ublin ‘we hope to give out hi ws to the pa the pu we will accord him a warm reception.”"—Amrita Bazar Patrika (Dec. 23, 1923).</p>
+<p>9. Endocrine Glands—(In Health and in Disease) Contents :-—The Suprarenals, Thyroids, Parathyroids, Hypophysis cerebri, Thymus Gland, Pineal Body, The Pancreas, the Generative Glands (The Testes, The Ovaries). ro pages. Rs. 2-4</p>
+<p>10. Malaria—ConTENTs :—Etiology of Malaria, Malarial Plasmodia, Mosquitoes, Infection and Incubation, The Quartan Fevers, The Tertain Fevers, The Aestivo-autumnal Fevers, Pathology, The Complications and Sequels of Malaria, Diagnosis and Prognosis, The Treatment of Malaria, Prophylaxis. 776 pages. Re. 2</p>
+<p>“The writer has written comprehensively on the subject. The book will prove useful to medical students and general public."—The Indian Medical Journal (Sept. 1924).</p>
+<p>11. The United States of America—Contents :— Physiography of the U.S. A., Historical Background, Government, People, Industries, Education, Social Organization. 209 pages. Re. 1-8</p>
+<p>“We are not aware of any other Indian publication giving in a concise form, such comprehensive information about the United States. Beginning with the physiography of the country, the writer introduces us to nature’s gigantic marvels, which im the visitor. He then summarises the history of the nation and has informative chapters on its Government, people, industries, education and social organisation. These are packed with facts and figures. The book can be strongly recommended as a very useful handhook about the United Seam, United India And Indian States. (11th October, 1924. ° “The volume is informative and hence useful."—Current Thought (October, 1924).</p>
+<p>12. Race Culture—Contents : — Racial Elements in India, Principles of Heredity, Selection of Mate, Birth Control, Contraceptives, Sexual Hygiene. zoo pages. Re. 1-4</p>
+<p>“It is a well-executed piece of work and would amply repay perusal."—The Modern Review (Sept. 1924).</p>
+<p>“Te is an excellent book and will be very useful in the hands of all. Books of Eugenics are new in India though old works on the same are as old asthe hills. Pruriency must be sacrificed at the alter of the welfare of the country and safety values must be supplied. The author has lighted the lamps of knowledge he was in possession of and though some of his views are too advanced, yet one cannot but delighted to read the book from cover to cover.”. (Sept. 1924).</p>
+<p>Works By Swami Satyananda</p>
+<p>13. The Origin of Christianity—Contents —I. Historical relation between Buddhism and Christianity. Il.—The life of Jesus, 111.—The Canonical Parallels. 272 pages, Rs. 3</p>
+<p>“There have been many books issued purporting to describe the origin of Christianity, All have more or less interesting and useful in their way; but there is stilla place for such a radical work as is here presented to readers of<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">5</a></sup></p>
+<p>“He first speaks of Jesus’ “Racial Heredity", in which he considers (a) Morals of the Jews, (4) Gonorrhcea and Syphilis among the Jews, (c) Insanity Among the Jewsand (@) Jesus and His Lile, The reader will find in this part of the some things that may benew to him, and seemingly improbable ; but if he will read on carefully, he will find each ‘statement made by the-writer verified in the Scripture textual criticism which f{ Constitution of Jesus, se tention, econ, anger and</p>
+<p>“The author then on to 5) of the Physical hatred, hallucinations, incoh of ideas, anxieties and fears of persecution, vaso-motor derangement of Jesus, insanities, trial and crucifixion, and Jesus according to the Manuscript found by Nicholas Notovitch. He supports — ition be takes by quotations from the Bible ; and the result that we have here presented one of the most critical and well-reasoned portraits of Jesus published in modern tim:</p>
+<p>“The third part of this attractive dissertation concerns itself with some textual parallels between certain sayings or circumstances reported in connection with Jesus, and like things related concerning Gautama the Buddha. There are in all fifty-one parallels, which virtually cover the most important elements in the life of Jesus, Each one of these carries an interest all its own, and gives the reader a very instructive insight into the essential nature of the personality of the man whom millions of human beings look upon as the Eternal Son of God ; and let us into the secret of their true origin.</p>
+<p>“This work consists of 272 pages of text, apart from twenty ieee of introductory matter, including a valuable bibliography. he bibliography is divided into five portions as follows {3) shrist treated as a human being, but an idealist, 4) Jesus Christ treated critically, (¢) Jesus Christ treated as insane, (@) Jesus Christ treated as myth, (¢) Relationship of Christianity to Buddhism, ‘There are three illustrations, one being a photograph of a Byzantine mosaic of Jesus made in the eleventh century. It offers a nearer approach to the likeness of = than any we have —oee seen. . i</p>
+<p>“We cannot speak too highly of this thought-provoking book. It is rich in facts and so very entertaining that one quickly becomes absorbed in its narrative, just as if it were a Tomance with a purpose, a it undoubtedly is when made into a reality by believers. The reader fortunate enough to obtain &amp; copy of this edifying book, has in prospect a real intellectual weer treat, and at a very. moderate cost."—The Truth Seeker; New York, (March 1, 1924).,</p>
+<p>“The author reveals an extensive scholarship in the study he has proposed to give us in the pages of this book. The: treatment is fairly exhaustive and in the chapter on Relation: ship of Christianity with Buddhism he is thoroughly convincing. The social picture of the Jews as drawn by the author is. yloomy indeed, but facts are facts and historical references support them. The book will throw a flood of light on the early history of Christianity and the immense debt of gratitude that this religion owes to other systems of thought."—The Vedic Magazine (Sept. 1924).</p>
+<p>“There are three parts in the book. In the first part the author describes the historical relation between Buddhism and Christianity. His conclusion is “that John the Baptist was a Buddhist and if Jesus took baptism from him, he also became initiated thereby and converted into Buddhistic doctrines.” P.</p>
+<p>“The second book is on the “Life of Jesus." In this book the author tries to prove that the Jews were “a coarse, vulgar and licentidus race,” and Jesus was born and broughtup asa Jew. He has quoted many passages from the Bible to prove the ignorance, anger and hatred, hallucinations, anxieties and fears, and insanities of Jesus. from the Buddktet scriptures to prove “that shiuey owed</p>
+<p>“In the third part the author quotes many parallel es its origin to Buddhism.”</p>
+<p>‘ re was a time when Christian missionaries used to hunt after the weak points of popular religion and their ing meant nothing but the vilification of Hinduism.</p>
+<p>Christian missionaries always acted on the offensive and the Hindus were on the defensive. But now the tables have been turned."—The Modern Review (Dec. 1923).</p>
+<p>“That there is an intimate relation between Buddhism and Christianity is evident from the researches made into the ancient documents. A striking similarity in tenets, rites and rituals lends probability to the theory that Christianity has borrowed extensively from Buddhism. ‘he book “Christianity” has traced the history of the early faiths and the probable reaction of Buddhistic influence on Chris tianity. ‘The author enters upon the task ina spirit of delicious detachment that s the whole work and it amply justifies the author's claim that it is not the outcome of any religious passion. In detailing the growth of Christianily, it gives a vivid account of the battle of conflicting faiths, the falls, fumblings and rebuffs which Christianity had to bear in its combat against Mithraism, Translations from the books of Apostles and utterances of Gautama are given side by side to suggest the remarkable agreement of sentiments. It is a profoundly interesting bookilluminating, elevating and thought-provoking.”’"—The Servant (Oct. 24, 1924.)</p>
+<p>14. The Origin of the Cross</p>
+<p>Contents : Sex-Worship in Egypt, Assyria, Phoenicia, Syria, Armenia, Persia, Greece, Italy, India, among the Jews, Druids, Cabbalists and Gnostics, Serpent, Bull, Goats, Tortoise, Dove, Tree, River, Stone and the Breast-Worship as sex-symbols: The Origin of the Cross from the sex-symbols, 206 pages. Rs 3.</p>
+<p>“There have been many books published of late years on the subject of Phallic Worship. ‘The result of these has been that men have developed a growing sense of the fact that the worship of the generative organs, as simbolizing the creative power in Nature, was a rudimentary feature in all the ancient religions, and still lingers in some of the symbols and practices of Christianity as it is seen to-day.</p>
+<p>“The writer of the present works deals fully with the subject of Sex-Worship, taking asa title of his book, “The Origin of the Cross.” He divides his undertaking into seventeen chapters, every one of which bears an attractive designation. In nine chapters he gives this history of the primitive worship in the best known countries of the world, and also aniong such e as the Druids, Kabbalists and Gnostics.</p>
+<p>“In the remaining chapters he considers fully the various objects and creatures which were looked upon as sex-symbols among the ancients, and which still allow of the same interpretation even at the present time. Among these living creatures were the serpent, the tortoise, goat, bull and dove ; and among inanimate objects, the tree, river, stones and other objects which became cons in the symbolizing of the sex idea. This<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">6</a></sup> long time. Coming from India, and by a writer who shows every evidence of being petectly familiar with his subjectfamiliar as one who saw y the worship mentioned med before his very eyes—the work can be thoroughly on as being &amp; true exposition in every respect. *</p>
+<p>“Among the countries and the nations he treats, we would name Egypt Phoenicia, Persia, Greece, Italy, India, and the people led the Jews, His chapter on the “Sex-Worship among the Jews” is one of the most int ing and instructive to be found in this very useful volame. ‘Too little is known of the history of the Jews by persons who esteemed themselves as educated, And when it comes toa question of the Jewish “yo the general ignorance is so striking, that it amounts to little more than the popular knowledge of the Shinto religion, with the secret ceremonies of which, the Crown Prince of Japan was recently married.</p>
+<p>“Jehovah was a tribal divinity, “‘a jealous deity who wanted the snonopoly of all the sacrifices made by the Jews. But the Jews, finding the worship of other deities, as Astarte, Baal, Moloch, more interesting and enjoyable, often preferred them to Jehovah ; and Jehovah would swear and curse, and brag of his own prowess. The history of Judaism is nothing but a continual s le for supremacy Jehovah, Baal, Astarte and Moloch. There was no question of monothestic principles or doctrines involved—but one Phallic god was trying to oust other Phallic gods, who were encroaching upon his own fovorite territory.”</p>
+<p>“Speaking of the Bible our author says : “There is neither idealism in that vast literature, nor try, execept in Solomon’s song, which is entirely crotic, But let us to the point, so as to find out the Phallic symbolism of Jehovah and thes nature of Sex-Worship in which the Jews indulged.” He then goes on :o quote at considerable length some of the numerous texts in the Old ‘Testament which unquestionably exhibit Jehovah as a Phallic divinity, and original Judaism as a sexual type of worship.</p>
+<p>“Want of ofpice forbids a more extended review of this excellent manual on the philosophy of sex as apple’ to the so-called religious instinct. As a work dealing with religion, it is so intensely interesting that one will desire to read it through without a single break. It is illuminating on ~— page. Itis plain of speech without morbidity of thought. the facts are given in a clear and attractive way ; and it seems to us that the author has left nothing unsaid that would illustrate the trath that in Phallicism, or Sex-Worship, as it was later called, are to be found the seeds of the spirit of adoration which in recent years developed into the religion of the Synagogue, the Church and the Mosque</p>
+<p>“This is a book of nt value, and should be read by every Freethinker."— Truth Seeker, New York (March. . aH). students of Mythology and believers in the common.</p>
+<p>in of the various myths will find ample food ” for thought in the present volume. The author has taken pains to collect the material before him. He has succeeded in tracing Sex-Worship in Egypt, Assyria, Syria, Persia, Greece, Ltaly and India with a view to show parallels of thought in various. countries. He has also attempted to trace the origin of the \~ gex-symbols and find the origin of the Cross to be present in these symbols."—The Vedic Magazine (Sept. 1924 so) ety Ce cater: wwli—ttcws FT SteA, atcaa itatfasl, conba, fox, 9s, reetRcwe, ste, te afer, Fe, 4M, WEF TG, AH (minerals), Heat were (vitamines) a, fet 6 faathan, atercaa eraew, fate, Stata, TMF, FS, COP a HTT AB) 99d TELL AT</p>
+<p>&gt;e 1 Gre (Bengal Fevers). ast —astceifaat, Fer we, atfaers wea, Qrifer wa, Sex (Tuberculisis). t Cue ( fom) 1 yer Bt</p>
+<p>-q| ates (General and Personal Hygiene). afta, 7% city cifras, frre aw, fare ates by ob) WA ATA</p>
+<p>&lt;b Bezeraes cat (Infectious Diseases), El BTAT CHM, TE, Bees, ACHR, gb) pe abit. par PAR (Diseases of Childhood), 4%1 Ls Pompsits oF Sciaxtiric axp Meprcat Books, i veh, Raja Dinendra Street, Calcutta.</p>
+<p>\~ Surja Press, 33 Gouribari Lane Calcutta. CENTRAL ARCHA EOLOGICAL LIBRARY</p>
+<p>NEW DELHI</p>
+<p>3 42499 Catalogue No. esas [cha<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">7</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0295.jpg" alt="Page 295 of the scan: a picture, a plate or a page with little text." loading="lazy" width="368" height="581">
+<figcaption><strong>Scan page 295.</strong> Page 295 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0297.jpg" alt="Page 297 of the scan: a picture, a plate or a page with little text." loading="lazy" width="368" height="581">
+<figcaption><strong>Scan page 297.</strong> Page 297 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0298.jpg" alt="Page 298 of the scan: a picture, a plate or a page with little text." loading="lazy" width="390" height="581">
+<figcaption><strong>Scan page 298.</strong> Page 298 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0304.jpg" alt="Page 304 of the scan: a picture, a plate or a page with little text." loading="lazy" width="386" height="590">
+<figcaption><strong>Scan page 304.</strong> Page 304 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0326.jpg" alt="Page 326 of the scan: a picture, a plate or a page with little text." loading="lazy" width="384" height="578">
+<figcaption><strong>Scan page 326.</strong> Page 326 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0327.jpg" alt="Page 327 of the scan: a picture, a plate or a page with little text." loading="lazy" width="398" height="578">
+<figcaption><strong>Scan page 327.</strong> Page 327 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 253–328 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Study_in_Hindu_Social_Polity/nid=2566693">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p263-1">
+<p>Rhys Davids : Buddhist India.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Kosti must be worn by all Zoroastrians like ‘Upabit’ by the Brahmans from the age of fifteen. He who does not wear it, must be refused water and bread by the community, that is he is virtually excommunicated, It is the badge of the faithful by which he is united both with Ormazd and his fellow-believers. The Kosti consists of seventy two interwoven filaments which should three times circumvent the waist, and twelve threads.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>had intercourse) with a (marriageable) girl, his Property&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>From form 1 to 11, Printed by A. T. Majumdar,</p>
+<p>at the B, P. M's Press,</p>
+<p>22/5 B, Jhamapooker Lane, Calcutta.</p>
+<p>And Ftom form i2 to 19, Printed by K. C. Chakravertty,</p>
+<p>at the Girish Printing Works,</p>
+<p>51/2/6, Sukea Street, Calcutta,&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>rationalistic turn of mind.</p>
+<p>“Our author divides his fascinating essay into three parts which he names : I, Historical Relation Between Buddhi and Christianity ;I1, ‘The Life of Jesus, and, III, The Textual Parallels.</p>
+<p>“Tn the nn pet he discusses such questions as follows The Age of the. Buddhist Canons, Who were the Essenes? Was John the Baptist a Buddhist ? Objections to the ‘Theory of Christianity Borrowed from Buddhism answered, The</p>
+<p>tian Influence on the Jews, The Persian Influence on the Jews. .This learned discussion which covers some ninety pages of this engaging book, seems to us very convincing in its Conclusions. is not the slightest doubt of the fact that Christianity is essentially an eclectic religion. There is absolutely nothing co about it ; and that it borrowed very commalvey from Buddhism, is as plain as the associated fact that it owes much to Judaism for both its theology and its moral pts. 7</p>
+<p>“The second part, dealing with the Life of Jesus, constitutes the unique feature of this very uncommon treatise. The argument covers here more than a hundred pages and is engrossingly interesting. It is, in fact, the fullest and most discriminating analysis of the mental and moral characteristics of the Prophet of Nazareth that we have ever met with ina single volume.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>treatment of the subject by the author leads him up to his important conclusion that the Cross of Christianity took its rise in the Phallic conception of what was most worshipful in the economy of Nature, and how best to express it in a convenient form, as a symbol of a great truth.</p>
+<p>“This book of 2c6 pages is, in some respects, the most satisfactory work on the subject that we have met with ina&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>Anthor— Chakraberty, c, Titl— Study in Hindu</p>
+<p>Social Polity Rorrowor So. Date of Tasue Date of Return “(A book that is shut is but a block”</p>
+<p>GOVT. OF INDIA [Skt.]</p>
+<p>Department of Archaeology A &amp; NEW DELHI.</p>
+<p>Please help us to keep the book clean. and moving. 5,0. 140. H. DELHI&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-aryan-race.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. THE ARYAN RACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. THE ARYAN RACE
+</div>
+</div>
+</a>
+<a href="../lib-ic-2566704-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

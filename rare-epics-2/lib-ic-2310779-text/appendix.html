@@ -1,0 +1,1023 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2310779-text/appendix.html">
+<link rel="prev" href="chapter-xiii.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Further India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="further-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+FURTHER INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>LIST OF THE PRINCIPAL PUBLICATIONS RELATIVE</p>
+<p>TO FURTHER INDIA PurcHas HIS PirertmEs. 4 vols. (Parts.) Map and illustrations. Folio. London, 1625. Pinto, Fernanp MeEnpez. The Voyages and Adventures of</p>
+<p>Fernand Mendez Pinto, a Portugal, during his Travels for the spaces of one and twenty years in the Kingdoms of</p>
+<p>Ethiopia, China, Tartaria, Cauchin-China, Calaminham, Siam,</p>
+<p>Pegu, Japan, and a great part of the East-Indaes. 4to. London, 1653. VoyAGE pve Siam, des Péres Jesuites; avec leurs observations</p>
+<p>Astronomiques, et leurs remarques de Physique, de Géogtaphie, d’Hydrographie, et d'Histoire. Plates. Sm. 4to.</p>
+<p>Paris, 1686. Damprer, Carr. Wriuiam. A New Voyage round the World, describing particularly the Isthmus of America. Maps. 8vo.</p>
+<p>London, 1697. Harris, Joun. Navigantium atque Itinerantium Bibliotheca; or, a Complete Collection of Voyages and Travels. 2 vols.</p>
+<p>Maps, portraits and plates. Folio. London, 1705. RENNEVILLE, R. A. CoNSTANTIN DE. Recueil des Voyages qui ont servi a |’Establissement et aux Progrez de la Compagnie des</p>
+<p>Indes Orientales, formée dans les Provinces-Unies des Pais-</p>
+<p>Bas. Nouvelle édition. 10 vols. Plates. 12mo. Rouen,</p>
+<ol>
+<li>Hamitton, Capt. ALEXANDER. A new Account of the East Indies. 2 vols. Maps and plates. 8vo. Edinburgh, 1727. Astitey, THomas. New General Collection of Voyages and</li>
+</ol>
+<p>Travels. 4 vols. Maps and plates. 4to. London, 1745-47. A GENERAL COLLECTION OF VOYAGES AND DISCOVERIES MADE BY</p>
+<p>THE PoRTUGUESE AND THE SPANIARDS DURING THE FIFTEENTH</p>
+<p>AND SIXTEENTH CENTURIES. Map and plates. 4to. London,</p>
+<ol>
+<li>Symes, Mayor M. Account of an Embassy to the Kingdom of</li>
+</ol>
+<p>Ava in 1795. Maps and plates. 4to. London, 1800. Pinkerton, JoHN. A General Collection of the best and most interesting Voyages and Travels in all Parts of the World.<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">1</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">2</a></sup> Inn Batuta, THE TRAVELS oF, IN ASIA AND AFRICA, 1324-25.</p>
+<p>Translated from the abridged Arabic MS. copies preserved in the Public Library of Cambridge; with Notes illustrative of the History, Geography, Botany, Antiquities, etc., occurring throughout the work. By the Rey. S. Lee. 4to.</p>
+<p>London, 1829. Rémusat, J. P. Azer. Nouveaux Mélanges Asiatiques, ou Recueil de Morceaux de Critiques et de Mémoires relatifs aux</p>
+<p>Réligions, aux Sciences, aux Coutumes, a I’Histoire et a la</p>
+<p>Géographie des Nations Orientales. 2 vols. Map. 8vo.</p>
+<p>Paris, 1829. Lives AND VoyAGES oF DRAKE, CAVENDISH, AND DAMPIER; including an Introductory View of earlier Discoveries in the South</p>
+<p>Sea, and the History of the Buccaneers. Portraits. 16mo.</p>
+<p>Edinburgh, 1831. Witcox, Lieut. R. Memoir of a Survey of Assam and the</p>
+<p>Neighbouring Countries, executed in 1825-6-7-8. Map. 4to.</p>
+<p>Calcutta, 1832. RicHarpson, Dr. D. Journal of a March from Ava to Kendat, on the Khyen dwen River, performed in 1831 under the orders of Major H. Burney, the Resident at Ava. (Journal of the Asiatic Society of Bengal, Vol. 2, p. 59.) 8vo. Calcutta, 1833. SANGERMANO, Rev. FatHer. Description of the Burmese Empire, compiled chiefly from Native Documents; translated from the MS. by W. Tandy. (Oriental Translation Fund.)</p>
+<p>4to. 1833. Grant, Capt. F. T. Extract from a Journal kept by Captain F.</p>
+<p>T. Grant, of the Manipur Levy, during a Tour of Inspection of the Manipur Frontier, along the course of the Ningthee</p>
+<p>River, etc., in January, 1832. (Journal of the Asiatic Society of Bengal, Vol. 3, p. 124.) 8vo. Calcutta, 1834. Burney, Lt.-Cor. H. Notice of Pugan, the Ancient Capital of the Burmese Empire. (Journal of the Asiatic Society of</p>
+<p>Bengal, Vol. 4, p. 400.) 8vo. Calcutta, 1835. PEMBERTON, Capt. R. Bomeavu. Report on the Eastern Frontier of British India; with an Appendix; and a Supplement by</p>
+<p>Dr. Bayfield on the British Political Relations with Ava.</p>
+<p>Maps. 8vo. Calcutta, 1835. Ricwarpson, Dr. D. An account of some of the Petty States lying north of the Tenasserim Provinces; drawn up from the</p>
+<p>Journals and Reports of D. Richardson. By E. A. Blundell.</p>
+<p>(Journal of the Asiatic Society of Bengal, Vol. 5, 1836, pp.</p>
+<p>601-625, 688-707.) Map and plate. 8vo. Calcutta. Burney, Lr.-Cot. H. Some Account of the Wars between Burmah and China, together with the Journals and Routes of three different Embassies sent to Pekin by the King of Ava;</p>
+<p>taken from Burmese documents. (Journal of the Asiatic</p>
+<p>Society of Bengal, Vol. 6, pp: 121, 405, 542.) 8vo. Calcutta,</p>
+<ol>
+<li>McLeop, Carr. T. E. Abstract Journal of an Expedition to</li>
+</ol>
+<p>Kiang Hung on the Chinese ‘Frontier, starting from Moulmein on the 13th December, 1836. (Journal of the Asiatic</p>
+<p>Society of Bengal, Vol. 6, p. 989.) S8vo. Calcutta, 1837. Hannay, Capt. S. F. Abstract of the Journal of a Route travelled by Capt. S. F. Hannay, of the goth Regiment</p>
+<p>Native Infantry, from the Capital of Ava to the Amber</p>
+<p>Mines of the Htkong Valley on the south-east frontier of</p>
+<p>Assam. By Capt. R. Boileau Pemberton. (Journal of the</p>
+<p>Asiatic Society of Bengal, Vol. 6, p. 245.) 8vo. Calcutta,</p>
+<ol>
+<li>Ricuarpson, Dr. D. Abstract Journal of an expedition from</li>
+</ol>
+<p>Moulmein to Ava through the Kareen country, between December, 1836, and June, 1837. (Journal of the Asiatic Society of Bengal, Vol. 6, 1837, pp. 1005-1022.) S8vo. Calcutta, Matcotm, Rev. H. Travels in South-Eastern Asia, embracing</p>
+<p>Hindustan, Malaya, Siam, and China; with Notices of numerous Missionary Stations, and a full account of the</p>
+<p>Burman Empire. 2 vols. Map. 8vo. London, 1839. NEwszoLp, Capt. T. J. Political and Statistical Account of the</p>
+<p>British Settlements in the Straits of Malacca, viz.: Pinang,</p>
+<p>Malacca, and Singapore; with a History of the Malayan</p>
+<p>States of the Peninsula of Malacca. 2 vols. Maps. 8vo.</p>
+<p>London, 18309. Ricuarpson, Dr. D. Journal of a Mission from the Supreme</p>
+<p>Government of India to the Court of Siam. (Journal of the</p>
+<p>Asiatic Society of Bengal, Vol. 8, Pp. 1016; 9, pp. i, 219.) 8vo.</p>
+<p>Calcutta, 1839-1840. Laronp pe Lurcy, Capr. G. Voyages autour du Monde, et Naufrages célébres. 8 vols. Portrait and plates. RI. 8vo.</p>
+<p>Paris, 1844. Woop, B. Extracts from a Report of a Journey into the Naga</p>
+<p>Hills in 1844. (Journal ofthe Asiatic Society of Bengal,</p>
+<p>Vol. 13, p. 771.) 8vo. Calcutta, 1844. Reinaup, J. T. Relation des Voyages faits par les Arabes et les Persans dans l’Inde et a la Chine dans le ge Siécle.</p>
+<p>2 vols. 16mo. Paris, 1845. ABOULFEDA, GOGRAPHIE DE. TRADUITE DE L’ARABE . . . par</p>
+<p>M. Retnaup, Vol. 1, and Vol. 2, Part 1. 2 vols. Maps.</p>
+<p>4to. Paris, 1848.</p>
+<p>Ditto. Tome 2. Seconde partie. 4to. Paris, 1883. Locan, J. R. Sketch of the Physical Geography and Geology of the Malay Peninsula. (Journal Indian Archipelago, Vol.</p>
+<p>2, pp. 83-138.) 8vo. Singapore, 1848. Locan, J. R. Journal of a Voyage to the Eastern Coast and</p>
+<p>Islands of Johore. (Journal Indian Archipelago, Vol. 2, pp.</p>
+<p>616-624.) 8vo. Singapore, 1848. Favre, Rev. P. A Journey in Johore. (Journal Indian Archipelago, Vol. 3, pp. 50-64.) S8vo. Singapore, 1849. Favre, Rev. P. A Journey in the Menangkabau States of the</p>
+<p>Malay Peninsula. (Journal Indian Archipelago, Vol. 3, pp.</p>
+<p>153-161.) 8vo. Singapore, 1849. O’Rizy, E. Rough Notes on the Geological and Geographical</p>
+<p>Characteristics of the Tenasserim Provinces. (Journal Indian Archipelago, Vol. 3, pp. 385-401.) 8vo. Singapore,</p>
+<ol>
+<li>O’Riry, E. Notes on the Tract of Country lying between the head of the Zimmi River and the Source of the Kaundran, adjacent to the Siamese border Province of Ryout Raung.</li>
+</ol>
+<p>(Journal Indian Archipelago, Vol. 4, Pp. 164-168.) 8vo.</p>
+<p>Singapore, 1850. Neatz, F. A. Narrative of a Residence at the Capital of the</p>
+<p>Kingdom of Siam, with a Description of the Manners, Customs, and Laws of the Modern Siamese. Map and illustrations. London, 1852. Eary, G. W. Contributions to°the Physical Geography of Southeastern Asia and Australia....(Journal Indian Archipelago,</p>
+<p>Vol. 6, pp. 243-277; N. S., Vol. 2, pp. 278-286.) Maps. 8vo.</p>
+<p>Singapore, 1852, 1858. ! Drake, Sir Francis. The World Encompassed ; being his next</p>
+<p>Voyage to that to Nombre de Dios. Collated with an unpublished Manuscript of Francis Fletcher, with Appendices illustrative of the same Voyage, and Introduction, by W. S.</p>
+<p>W. Vaux. (Hakluyt Society’s publications, Vol. 16.) 8vo.</p>
+<p>London, 1854. PaLiecorx, Mer. Description du Royaume Thai ou Siam, comprenant la Topographie, Histoire Naturelle, Mceurs et Coutumes, Législation, Langue, etc. 2 vols. Map and plates.</p>
+<p>I2mo. Ligny, 1854. Crawrurp, J. A. Descriptive Dictionary of the Indian Islands and adjacent Countries. Map. 8vo. London, 1856. Parkes, H. Geographical Notes on Siam, with a New Map of the Lower Part of the Menam River. (Journal of the Royal</p>
+<p>Geographical Society, Vol. 26, 1856, pp. 71-78, map.) 8vo.</p>
+<p>London. Situ, Dr. Witt1AM. Dictionary of Greek and Roman Geography. 2 vols. Wood cuts. 8vo. London, 1856-7. Youre, Cot. Sm Henry. Narrative of Major Phayre’s Mission to the Court of Ava; with Notices of the Country, Government, and People; and Notes on the Geological Features of the Banks of the River Irawadee, and of the Country north of the City of Amarapoora, by Thomas Oldham. Maps and plates. 4to. Calcutta, 1856. Bowrinc, Sir J. The Kingdom and People of Siam, with a</p>
+<p>Narrative of the Mission to that country in 1855. Map, facsimiles, and plates. 2 vols...8vo. London, 1857. INDIA IN THE FIFTEENTH CENTURY; being a Collection of Narratives of Voyages to India.in the Century preceding the</p>
+<p>Portuguese Discovery of the Cape of Good Hope, from</p>
+<p>Latin, Persian, Russian, and Italian sources, translated into</p>
+<p>English. Edited, with an Introduction, by R. H. Major.</p>
+<p>(Hakluyt Society’s publications, Vol. 22.) 8vo. London,</p>
+<p>1857. Contains, among other matters, Nicold Conti’s</p>
+<p>“Travels in the East, in the early part of the Fifteenth</p>
+<p>Century.” Yute, Carr. H. On the Geography of Burma and Its Tributary</p>
+<p>States, in illustration of a New Map of those Regions. (Journal of the Royal Geographical Society, Vol. 27, pp. 54-108.)</p>
+<p>Map. 8vo. London, 1857. Yute, Cor. Sir H. Narrative of the Mission sent by the Governor-General of India to the Court of Ava in 1855; with</p>
+<p>Notices of the Country, Government, and People. Maps and plates. 4to. London, 1858. O’Ritey, E. Journal of a Tour to Karen Nee for the purpose of opening a trading-road to the Shan Traders from Mobyay and the adjacent Shan Territory direct to Toungoo. (Journal of the Indian Archipelago, N. S., Vol. 2, pp. 391-457.)</p>
+<p>8vo. Singapore, 1858. (Also Journal of the Royal Geographical Society, Vol. 32, pp. 164-216.) Notes. Map.</p>
+<p>8vo. London, 1862. Ticket, Lieut.-Cor. S. R. Itinerary, with Memoranda, chiefly</p>
+<p>Topographical and Zoological, through the southerly portions of the district of Amherst, province of Tenasserim.</p>
+<p>(Journal of the Asiatic Society of Bengal, Vol. 28, p. 421.)</p>
+<p>8vo. Calcutta, 1859. CAMPBELL, JAMES. Notes on the Antiquities, Natural History, etc., etc., of Cambodia, compiled from Manuscripts of the late</p>
+<p>E. F. J. Forrest, and from information derived from the</p>
+<p>Rey. Dr. House, etc., etc. (Journal of the Royal Geographical</p>
+<p>Society, Vol. 30, 1860, pp. 182-198.) 8vo. London. Kinc, D. O. Travels in Siam and Cambodia. (Journal of the</p>
+<p>Royal Geographical Society, Vol. 30, 1860, pp. 177-182, map.)</p>
+<p>8vo. London. Des Mazures, Very Rev. THomine. Memorandum on the</p>
+<p>Countries between Thibet, Yunan, and Burmah. With Notes and a Comment by Lieut.-Col. H. Yule. (Journal of the</p>
+<p>Asiatic Society of Bengal, Vol. 30, p. 367.) 8vo. Calcutta,</p>
+<ol>
+<li>ScHomeurck, Sir R. H. Boat Excursion from Bangkok, in Siam, to the Pechaburri, on the Western Shore of the Gulf of Siam.</li>
+</ol>
+<p>(Journal of the Royal Geographical Society, Vol. 31, pp. 302-</p>
+<p>321.) 8vo. London, 1861. Spryr, Cart. R., and R. H. F. Sprve. Communication with the</p>
+<p>South-West Provinces of China from Rangoon in British</p>
+<p>Pegu. (Proceedings of the Royal Geographical Society, Vol.</p>
+<p>5, pp. 45-47.) Map. 8vo. London, 1861. Scuompurck, Str R. H. Travels in Siam. (Proceedings of the</p>
+<p>Royal Geographical Society, Vol. 5, pp. 118-119.) 8vo. London, 1861. Movunot, H. Notes on Cambodia, the Lao Country, etc. (Journal of the Royal Geographical Society, Vol. 32, pp. 142-163.)</p>
+<p>Map. 8vo. London, 1862. Tue Travets or LupovicA DI VARTHEMA IN Ecypt, Syria,</p>
+<p>ARABIA DESERTA AND ARABIA FELIX, IN Persia, INDIA, AND</p>
+<p>EruHiopia, 1503 to 1508. Translated from the Italian edition of 1510, with a Preface by J. Winter Jones, and edited, with</p>
+<p>Notes and an Introduction, by G. Percy Badger. (Hakluyt</p>
+<p>Society’s publications, Vol. 32.) Map. 8vo. London, 1863. ScHomsurcH, Sir R. H. A visit to Xiengmai, the principal city of the Laos or Shan States. (Journal of the Asiatic Society of Bengal, Vol. 32, p. 387.) 8vo. Calcutta, 1863. Srevenson, Capt. J. F. Account of a visit to the Hot Springs of Pai in the Tavoy District. (Journal of the Asiatic Society of Bengal, Vol. 32, p. 383.) S8vo. Calcutta, 1863. Movnor, H. Travels in the Central Parts of Indo-China</p>
+<p>(Siam), Cambodia, and Laos during 1858-60. 2 vols. Map and plates. 8vo. London, 1864. Wiurams, Dr. C. Extract from Journal of a Trip to Bhamo.</p>
+<p>(Journal of the Asiatic Society of Bengal, Vol. 33, p. 189. )</p>
+<p>8vo. Calcutta, 1864. Wiuutams, Dr. C. Memorandum on the Question of British</p>
+<p>Trade with Western China vid Burmah. (Journal of the</p>
+<p>Asiatic Society of Bengal, Vol. 33, p. 407.) 8vo. Calcutta,</p>
+<ol>
+<li>Bastian, Dr. A. A visit to the Ruined Cities and Buildings of</li>
+</ol>
+<p>Cambodia. (Journal of the Royal Geographical Society, Vol.</p>
+<p>35, pp. 74-87.) Map. 8vo. London, 1865. Partsu, Rev. C. Notes of a Trip up the Salween. (Journal of the Asiatic Society of Bengal, Vol. 34, pt. Il, 135.) 8vo.</p>
+<p>Calcutta, 1865. Wuutams, J. M. Memorandum on Railway Communication with Western China and the intermediate Shan States from the Port of Rangoon in British Burma. Map. Folio. London, 1865. A Description OF THE Coasts oF East AFRICA AND MALABAR IN</p>
+<p>THE BEGINNING OF THE SIXTEENTH CENTURY, by Duarte</p>
+<p>Barbosa, a Portuguese. Translated from an early Spanish</p>
+<p>Manuscript in the Barcelona Library, with Notes and a</p>
+<p>Preface, by the Hon. Henry E. J. Stanley. (Hakluyt Society’s publications, Vol. 35.) 8vo. London, 1866. CATHAY AND THE Way THITHER; being a Collection of Medieval</p>
+<p>Notices of China. Translated and edited by Col. H. Yule with Essay on the Intercourse between China and the West previous to the Discovery of the Cape Route.</p>
+<p>(Hakluyt Society’s publications, Vols. 36 and 37.) 2 vols.</p>
+<p>8vo. London, 1866. Kennepy, H. G. Report of an Expedition made into Southern</p>
+<p>Laos and Cambodia in the early part of the year 1866.</p>
+<p>(Journal of the Royal Geographical Society, Vol. 37, pp. 298-</p>
+<p>327.) Map. 8vo. London, 1867.; Tuomson, JoHN. The Antiquities’ of Cambodia: a series of</p>
+<p>Photographs taken on the spot, with Letterpress description. Oblong 4to. Edinburgh, 1867. Wiuiams, J. M., and C. H. Luarp. Copies of the Survey Report, dated the 15th June, 1867, and of the Journals, Maps,</p>
+<p>Sections, etc., attached thereto, respecting Rangoon and</p>
+<p>Western China, etc, Folio. London, 1867. Tue Puiiprine Istanps, Motuccas, Siam, Camspopia, JAPAN,</p>
+<p>AND CHINA, AT THE CLOSE OF THE SIXTEENTH CENTURY, by</p>
+<p>Antonio de Morga. Translated from the Spanish, with</p>
+<p>Notes and a Preface, and a Letter from Luis Vaez de Torres describing his Voyage through the Torres Straits, by the</p>
+<p>Hon. Henry E. J. Stanley. (Hakluyt Society’s publications,</p>
+<p>Vol. 39.) Maps and plate. 8vo. London, 1868. Punpit ——. Report of a Route-Survey made by Pundit —, from Nepal to Lhasa, and thence through the Upper Valley of the Brahmaputra to its Source. By Capt. T. G. Montgomerie. (Journal of the Royal Geographical Society, Vol.</p>
+<p>38, pp. 129-219.) Map. 8vo. London, 1868. Wuuiams, Clement. Through Burmah to Western China; being Notes of a Journey in 1863 to establish the practicability of a Trade-Route between the Irawaddi and the Yang-tse-Kiang. Map and plates. 8vo. London, 1868. Coorrr, T. T. Letter from, on the Course of the Tsan-po and</p>
+<p>Irrawaddy and on Tibet. (Proceedings of the Royal Geographical Society, Vol. 13, pp. 392-393-) Map. 8vo. London,</p>
+<ol>
+<li>Jenxins, H. L. Notes on the Burmese Route from Assam to the Hookoong Valley. (Proceedings of the Royal Geographical Society, Vol. 13, pp. 244-248.) 8vo. London, 1869. Macteop, W. C., and Ricwarpson, Dr, D. Copy of Papers relating to the Route of Capt. W. C. Macleod from Moulmein to the Frontiers of China, and to the Route of Dr. Richardson on his Fourth Mission tothe Shan Provinces of Burmah, or Extracts from the same. Map. Folio. London, 1869. Direct COMMERCE WITH THE SHAN STATES AND WEST oF CHINA, py RariLway FROM RANGoon TO Kran-HUuNG, ON THE UPPER</li>
+</ol>
+<p>Kampoya RIVER, ON THE SoutH-West FRONTIER OF CHINA.</p>
+<p>Memorial from the Wakefield Chamber of Commerce to the</p>
+<p>Lords of Her Majesty’s Treasury. 8vo. London, 1869. Tur Turee Voyaces oF Vasco DA GAMA AND HIS VIcE-</p>
+<p>ROYALTY, from the Lendas da India of Gaspar Correa.</p>
+<p>Translated from the Portuguese, with Notes and an Introduction, by the Hon. Henry E. J. Stanley. (Hakluyt Society’s publications, Vol. 42.) Portrait, plate, etc. 8vo.</p>
+<p>London, 18609. Anperson, Dr. J. The Irawady and its Sources. (Journal of the Royal Geographical Society, Vol. 40, pp. 286-303.) 8vo.</p>
+<p>London, 1870. Anperson, Joun. A Report on the Expedition to Western</p>
+<p>Yunan vid Bhamé. Royal 8vo. Calcutta, 1871. Cooprr, T. T. Travels of a Pioneer of Commerce in Pigtail and</p>
+<p>Petticoats; or An Overland Journey from China towards</p>
+<p>India. Map and plate. 8vo. London, 1871. Garnier, F. Voyage lointain aux Royaumes de Cambodge et</p>
+<p>Laouwen par les Néerlandais et ce qui s’y est passé jusqu’en</p>
+<p>1644. (Bulletin de la Société de Géographie, Paris, 1871(2),</p>
+<p>PP. 249-289.) 8vo. Map. Marco Potro. The Book of Ser Marco Polo, the Venetian, concerning the Kingdoms and Marvels of the East. Newly translated and edited, with Notes, etc., by Colonel Henry</p>
+<p>Yule. 2 vols. Maps and plates. 8vo. London, 1871.</p>
+<p>Ditto. Third edition, revised throughout in the light of recent discoveries, by Henri-Cordier (of Paris). With a</p>
+<p>Memoir of Henry Yule by his daughter, Amy Frances Yule.<sup id="fnref:p414-1"><a class="footnote-ref" href="#fn:p414-1">3</a></sup></p>
+<p>Tracts between Assam and Burmah, and on the Upper</p>
+<p>Brahmaputra, Vol. 5.) Large 8vo. Calcutta, 1873. Cooper, T. T. The Mishmee Hills: An Account of a Journey made in an Attempt to Penetrate Thibet from Assam to open new routes for Commerce, Map and plates. 12mo.</p>
+<p>London, 1873. Garnier, F. Voyage d’Exploration en Indo-Chine, effectué pendant les années 1866, 1867, et 1868, etc. 2 vols. Maps and plates, and Atlas folio. 4to. Paris, 1873. GrirFitH, W. Journey from Upper Assam towards Hookhoom,</p>
+<p>Ava, and Rangoon. (Selections of Papers regarding the</p>
+<p>Hill Tracts between Assam and Burmah, and on the Upper</p>
+<p>Brahmaputra, Vol. 4.) Large 8vo. Calcutta, 1873. Jenkins, H. L. Notes on a Trip across the Patkoi Range from</p>
+<p>Assam to the Hookoong Valley, in 1869-70. (Selections of</p>
+<p>Papers regarding the Hill Tracts between Assam and Burmah, etc., Vol. 6.) Large 8vo) Calcutta, 1873. Jenxins, H. L. Notes on. the Burmese Route from Assam to</p>
+<p>Hookoong Valley. (Selections of Papers regarding the Hill</p>
+<p>Tracts between Assam and Burmah, etc., Vol. 7.) Large</p>
+<p>8vo. Map. Calcutta, 1873. SELECTIONS OF PAPERS REGARDING THE Hitt TRACTS BETWEEN As-</p>
+<p>SAM AND BURMAH, AND ON THE UPPER BRAHMAPUTRA.</p>
+<p>Large 8vo. Calcutta, 1873. Tue First VovAce RouND THE Wortp, by Magellan. Translated from the Accounts of Pigafetta and other contemporary writers, accompanied by Original Documents, with Notes and an Introduction, by Lord Stanley of Alderley. (Hakluyt Society’s publications, Vol. 52.) Portrait, map, etc.</p>
+<p>8vo. London, 1874. McManon, Lieut.-Cot. A. P. On Our Prospects of Opening a Route to South-Western China, and Explorations of the</p>
+<p>French in Tonquin and Cambodia. (Proceedings of the</p>
+<p>London, 1874. Tue COMMENTARIES OF THE GREAT AFONSO DALBOQUERQUE, SEConp Viceroy or InprA. Translated from the Portuguese edition of 1774, with Notes and an Introduction, by Walter de Gray Birch. 4 vols. (Hakluyt Society’s publications,</p>
+<p>Vols. 53, 55, 62, 69.) Maps and plates. 8vo. London, 1875,</p>
+<p>1877, 1880, 1884. Coryton, J. Trade Routes between British Burmah and Western,</p>
+<p>China. (Journal of the Royal Geographical Society, Vol. 45, pp. 229-249.) Map. 8vo. London, 1875. Marcary, A. R. Extracts of Letters from Mr. Margary. (Proceedings of the Royal Geographical Society, Vol. 19, pp. 288-</p>
+<p>291.) 8vo. London, 1875. Tuomson, JonN. The Straits of Malacca, Indo-China, and</p>
+<p>China; or, Ten Years’ Travels, Adventures, and Residence abroad. Plates. 8vo. London,.1875. ANDERSON, JoHN. Mandalay to Momein: A Narrative of the</p>
+<p>Two Expeditions to Westerm China of 1868 and 1875, under</p>
+<p>Colonel Edward B. Sladen and Colonel Horace Browne.</p>
+<p>Maps and plans. 8vo. London, 1876. Descopins, t’Aspé. Le cours supérieur des fleuves de l’Indo-</p>
+<p>Chine. (Bulletin Société de Géographie (6 S.), T. 12, pp.</p>
+<p>202-205.) 8vo. Paris, 1876. Descopins, L’Apsé, Pays frontiéres du Thibet, de la Birmanie et du Yun-nan. (Bulletin Société de Géographie (6 S.), T-</p>
+<p>12, pp. 401-412.) 8vo. Paris, 1876. Descopins, u’Appt. Notes géologiques sur la route de Yerkato a Pa-tang. (Bulletin Société de Géographie (6 S.), T. 12, pp. 492-508.) 8vo. Paris, 1876. Harmanp, Dr, —— Voyage au Cambodge. (Bulletin Société de Géographie (6 S.), T. 12, pp. 337-367.) Map. 8vo.</p>
+<p>Paris, 1876. Marcary, A. R. The Journey of, from Shanghai to Bhamo, and back to Manwyne . . . with Concluding Chapter by Sir</p>
+<p>Rutherford Alcock. Map and portrait. 8vo. London, 1876. Mareary, A. R. Extracts from the Diary of the late Mr. Margary, from Hankow to Tali-fu [and Extracts from his subsequent Letters]. (Proceedings of the Royal Geographical</p>
+<p>Society, Vol. 20, pp. 184-215.) 8vo. London, 1876. PAPERS CONNECTED WITH THE DEVELOPMENT OF TRADE BETWEEN</p>
+<p>BritisH BURMAH AND WESTERN CHINA, AND WITH THE Mis-</p>
+<p>SION TO YUNNAN OF 1874-75. Folio. London, 1876. Descopins, t’Apsé. Territoire de Bathang. Notes. (Bulletin</p>
+<p>Société de Géographie (6 S.), T. 12, pp. 614-625.) 8vo,</p>
+<p>Paris, 1876. Cotram, H. Overland Route to China, vid Assam, Tenga Pani</p>
+<p>River, Khamti, and Singphoo Country, across the Irrawaddi</p>
+<p>River into Yunan. (Proceedings of the Royal Geographical</p>
+<p>Society, Vol. 21, pp. 590-595.)= 8vo. London, 1877. Dupuis, J. Voyage au Yuan-nan, (Bulletin Société de Géographie (6 S.), T. 14, pp. 5-57, 151-185, map.) 8vo. Paris,</p>
+<ol>
+<li>HarmManp, Dr. J. Les iles re Poulo-Condor, le haut Don-nai et ses habitants. Rapport adressé au président de la So-ciété. (Bulletin Société de Géographie (6 S.), T. 13, pp.</li>
+</ol>
+<p>523-534.) 8vo. Paris, 1877. Harmanp, Dr. J. Notes sur les provinces du bassin méridional du Se Moun (Laos et Cambodge Siamois). (Bulletin So-ciété de Géographie (6 S.), T. 14, pp. 225-238. Map.) 8vo.</p>
+<p>Paris, 1877. Harmanp, Dr. J. Excursion de Bassac 4 Attopen. (Bulletin</p>
+<p>Société de Géographie (6 S.), T. 14, pp. 230-247.) 8vo,</p>
+<p>Paris, 1877. MIKLOUKHO-MaKLal, ——. Voyage de, dans la Presqu’ile de</p>
+<p>Malaisie. Lettre au Secrétaire de la Société russe de géographie. (Bulletin Société de Géographie (6 S.), T. 13, pp.</p>
+<p>424-427, map.) 8vo. Paris, 1877. THE VoyaceEs oF Sir JAMES LANCASTER, KT., TO THE East INDIES, with Abstracts of Journals of Voyages to the East Indies during the Seventeenth Century, preserved in the India</p>
+<p>Office; and the voyage of Capt. John Knight (1606) to seek the North-West Passage. Edited by Clements R. Markham.</p>
+<p>(Hakluyt Society’s publications, Vol. 56.) 8vo. London,</p>
+<ol>
+<li>Fytcue, Coronet A. Burma, Past and Present, with Personal</li>
+</ol>
+<p>Reminiscences of the Country. 2 vols. Map and plates. 8vo.</p>
+<p>London, 1878. Macray, N. Von Mrixtuno. Ethnological Excursions in the Malay Peninsula. (Journal of the Straits British Royal Asiatic</p>
+<p>Society, No. 2, pp. 205-221.) 8vo. Singapore, 1878. Skinner, A. M. Geography of the Malay Peninsula. Part I.</p>
+<p>(Journal of the Straits British Royal Asiatic Society, No. 1, pp. 52-62.) 8vo. Singapore; 1878: Bunsury, Sir E. H. A History of Ancient Geography Among the Greeks and Romans, from the Earliest Ages till the Fall of the Roman Empire. 2 vols. Maps. 8vo. London, 1879. Dupuis, J. L’Ouverture du Fleuve Rouge au Commerce et les</p>
+<p>Evénements du Tong-Kin, 1872-73: Journal de Voyage et d’Expédition. Map and portrait. 4to. Paris, 1879. Gorpon, Ropert. Report on the Irrawaddy River. Maps. Folio.</p>
+<p>Rangoon, 1879-80. Harmanp, Dr. J. Rapport sur une mission en Indo-Chine, de</p>
+<p>Bassac 4 Hué (16 Avril—r4 Aoiit, 1877). (Archives des</p>
+<p>Missions Scientifiques et Littéraires (3 S.), 5, 247-281.)</p>
+<p>8vo. Paris, 1879. Hornapay, A. J. Account of a Naturalist’s Visit to Selangor.</p>
+<p>(Journal of the Straits British Royal Asiatic Society, No. 3,</p>
+<p>Pp. 124-131.) 8vo. Singapore, 1879. Peat, S. E. Note on the old Burmese Route over Patkai vid</p>
+<p>Nongyang (viewed as the most feasible and direct route from India to China). (Journal of the Asiatic Society of</p>
+<p>Bengal, Vol. 48, pt. II, 69.) 8vo. Calcutta, 1879. QuaTREFAGES, A. DE. Rapport sur le voyage d’exploration fait<sup id="fnref:p419-1"><a class="footnote-ref" href="#fn:p419-1">4</a></sup><sup id="fnref:p419-2"><a class="footnote-ref" href="#fn:p419-2">5</a></sup> Cameron, W. On the Patani. (Journal of the Straits British</p>
+<p>Royal Asiatic Society, No. 11, pp. 123-142.) 8vo. Singapore, 1883. CotguHoun, A. R. Across Chrysé: being the Narrative of a</p>
+<p>Journey of Exploration through the South China Border</p>
+<p>Lands from Canton to Mandalay. 2 vols. Maps and illustrations. 8vo. London, 1883. Moura, J. Le Royaume du Cambodge. 2 vols. Maps, plans, and illustrations. Large 8vo. Paris, 1883. PEAL, S. E. Notes of a Trip up the Dihing basin to Dapha Pani, etce., January and February, 1882. (Journal of the Asiatic</p>
+<p>Society of Bengal, Vol. 52, pt. II, 7.) 8vo. Calcutta, 1883. CoLtgunHoun, A. R., and Hott S. Hatterr. Report on the Railway Connexion of Burmah and China; with Account of Exploration-Survey, by Holt S..Hullett, accompanied by Surveys, Vocabularies, and Appendices. Maps and illustrations.</p>
+<p>Folio. London, 1884. THe VoyacE or Joun HuyGHEN VAN LINSCHOTEN TO THE EAST</p>
+<p>Inpies. From the Old English Translation of 1598. The</p>
+<p>First Book, containing his Description of the East. Edited, the first volume by the late A. C. Burnell, Ph.D.; the second volume by Mr. P. A. Tiele. 2 vols. (Hakluyt Society’s publications, Vols. 70 and 71.) Frontispiece. 8vo. London,</p>
+<ol>
+<li>
+<p>Bournais, A., and A. Pautus. L’Indo-Chine Francaise Contemporaine. Cochinchine. 2e édition. Cambodge, Tonkin, Annam. 2 vols. Maps and illustrations. Large 8vo. Paris,</p>
+</li>
+<li>
+<p>A Muisstonary’s JourNEY THROUGH Laos From BANGKOK TO</p>
+</li>
+</ol>
+<p>Uson. Contributed by the Rev. N. J. Couvreur. (Journal of the Straits British Royal Asiatic Society, No. 15, pp. 103-</p>
+<p>117.) 8vo. Singapore, 1885. Cotguuoun, A. R. Amongst the Shans; with upwards of fifty whole-page Illustrations, and a Historical Sketch of the</p>
+<p>Shans, by Holt S. Hallett: preceded by an Introduction on the</p>
+<p>Cradle of the Shan Race, by Terrien de Lacouperie. Map.</p>
+<p>8vo. London, 188s. Petit, E. Francis Garnier, sa Vie, ses Voyages, ses CEuvres.</p>
+<p>Paris, 1885. Scorr, J. G. (Shway Yoe). France and Tonking: a Narrative of the Campaign of 1884 and the Occupation of Further</p>
+<p>India. Map and plans. 8vo. London, 188s. SWETTENHAM, F. A. Journal kept during a journey across the</p>
+<p>Malay Peninsula. (Journal of the Straits British Royal</p>
+<p>Asiatic Society, No. 15, pp. 1-37.) Map. 8vo. Singapore,</p>
+<ol>
+<li>Bryce, J. A. Burma: the Country and People. (Proceedings of the Royal Geographical Society (N. S.), Vol. 8, pp. 481-</li>
+</ol>
+<p>501.) Map. Large 8vo.- London, 1886. Hattett, Hort S. Exploration Survey for a Railway Connection between India, Siam,and China. (Proceedings of the</p>
+<p>Royal Geographical Society, Vol. 8 (N. S.), pp. 1-20.) Map.</p>
+<p>Large 8vo. London, 1886. Scort, J. G. (Shway Yoe). Burma as it was, as it is, and as it will be. Sm. 8vo. London, 1886. Tue VoyacE oF FRANcoIS Pyrarp oF LAVAL TO THE EAST INDIES,</p>
+<p>THE MALpIves, THE Motuccas, AND BraziL. Translated into</p>
+<p>English from the Third French Edition of 1619, and edited, with Notes, by Albert Gray, assisted by H. C. P. Bell.</p>
+<p>(Hakluyt Society’s publications, Vols. 76, 77, 80.) Vol. 1.</p>
+<p>Map and illustrations. 8vo. London, 1887. Vol. 2, Part 1.</p>
+<p>Illustrations. 8vo. London, 1888. Vol. 2, Part 2. Charts and plates. 8vo. London, 1890. Dew, A. T. Exploring Expedition from Selama Pérak, to Pong,</p>
+<p>Patani. (Journal of the Straits British Royal Asiatic Society, No. 19, pp. 105-123.) 8vo. Singapore, 1887. Browne, —1EuT.-Cot. E. C. The Coming of the Great Queen:</p>
+<p>a Narrative of the Acquisition of Burma. Maps and illustrations. 8vo. London, 1888. McCartuy, J. Siam. (Proceedings of the Royal Geographical</p>
+<p>Society (N. S.), Vol. 10, pp. 117-134.) Map. Large 8vo.</p>
+<p>London, 1888. Strincer, C. E. W. Report of a Journey to the Laos State of</p>
+<p>Nan, Siam. Map. Folio. London, 1888. CotguHoun, A. R. Exploration in Southern and South-Western</p>
+<p>China. (R. G. S. Supplementary Papers, Vol. 2.) Maps.</p>
+<p>Large 8vo. London, 1889. Paris, C. Voyage d’Exploration de Hué en Cochinchine par la</p>
+<p>Route Mandarine. Maps and illustrations. 8vo. Paris, 1880. Wooprnorre, Cot. R. G. Explorations on the Chindwin River,</p>
+<p>Upper Burma. (Proceedings of the Royal Geographical Society (N. S.), Vol. 11, pp.t97-216.) Map. Large 8vo. London, 1889. Hattetrt, Hott S. A Thousand Miles on an Elephant in the</p>
+<p>Shan States. Maps and illustrations. 8vo. London, 1890. Keiru, A. An Account of a Journey across the Malay Peninsula from Koh Lak to Mergui. (Journal of the Straits British</p>
+<p>Royal Asiatic Society, No. 24, pp. 31-41.) 8vo. Singapore,</p>
+<ol>
+<li>Keiru, A. Notes on the Siamese Provinces of Koowi, Bangtaphan, Pateeo and Champoon. (Journal of the Straits British Royal Asiatic Society, No. 24, pp. 63-78.) Map. 8vo.</li>
+</ol>
+<p>Singapore, 1891. Euiorr, Lr. Expeditions among the Kachin Tribes on the</p>
+<p>North-east Frontier of Upper Burma. -Compiled from the</p>
+<p>Reports of Lieutenant Eliott by Gen. J. T. Walker. (Proceedings of the Royal Geographical Society (N. S.), Vol.</p>
+<p>14, pp. 161-173.) Map. Large 8vo. London, 1892. Ortéans, Prince H. pv’. Autour du Tonkin. Maps and illustrations. 8vo. Paris, 1894. Around Tonkin and Siam.</p>
+<p>Translation by C. B. Pitman. Map and illustrations. 8vo.</p>
+<p>London, 1894. Fournereau, L. Le Siam Ancien, Archéologie, Epigraphie,</p>
+<p>Géographie. Premiére Partie. (Annales de Musée Guirnet.</p>
+<p>T. 27.) Plates and fac-simile maps. Sm. 4to. Paris, 1895.<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">6</a></sup><sup id="fnref:p423-2"><a class="footnote-ref" href="#fn:p423-2">7</a></sup> OROGRAPHICAL MAP i 0 eal he A gins a Coae:!) URAY a mere Pam POLITICAL MAP</p>
+<p>CE xs j eon iF ae i og we FAR’ INDIA</p>
+<p>Hokey, &gt; jee Pee On bi ; gine tang {ni ' BY J. G. BARTHOLOMEW, } BY J. G, BARTHOLOMEW, FR.G.S. Seale = 1: 10,000.000 ALLS _ Vee Mao ses wy gf Ny inf? Sf eal goes 4 ewe Mess Ss ivepnos wy i lung/¢ féng . 7 f Seale = 1: 10,000.000 English Miles } j ¥ : i Tay he English Miles 50 &amp; 3 er @ a Lasse as —0 abo. wo 150 200 : ¢ vc 8 Kilometres &gt; us . Ra, 2 4 / Kilometres 50 oO 160 200 260. &lt;=&gt; C™, - x : 2 - x n re SB5 Tako 300 eho</p>
+<p>(ing yu</p>
+<p>Bs Lin-chiay ng Rin oP fee Kent onsen Ceuta Seaton<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">8</a></sup></p>
+<p>Ava, the domination of the King of, ABEL-REMUSAT, 152 over Burma, 86 Abufeda, the work of, 21 Abu Zaid Hassan, the work of, 19 the revolution at, 272 to Mimbu, Pemberton’s jour- Acheh, English factory established ney from, 258 at, 108, 110 to the Hukong Valley, 259 Aeng Pass, 258</p>
+<p>Ayuthia, 300, 320 Akiu, 258 first European visitor to, 69 Alévy, 232 Alexandria, enormous impetus to</p>
+<p>Baser, Mr. CoLBorNne, 293 trade between, and the East, 5 the importance of his work, 293 Amarapura, 117 receives the Patron’s medal of Amber mines in the Hukong Valthe R. G. Society, 294 ley, 264</p>
+<p>Bailey, Mr. W. W., 327 Amboyna, 110</p>
+<p>Baker, Captain, 115 American Missions and Dr. S. R.</p>
+<p>Bakhéng, Pagoda of Mount, 148 House, the, 299</p>
+<p>Bangkok, 301 André Furtado, 110 telegraph line and Maulmain, Angkor, 302 between, 308 the splendid buildings of, 12, overland trade with, 183</p>
+<p>145</p>
+<p>Bang Pa Kong, 301 Angkor Thom, 150 ef seq.</p>
+<p>Ban Le, 312 Angkor Wat, the temple of, 147</p>
+<p>Ban Naphao, the grave of Mouhot et seq.</p>
+<p>Mekong Commisat, 211 Anglo-French</p>
+<p>Bantam, the importance of, to sion, 322</p>
+<p>England and Holland, 109 Anglo-Siamese Boundary Commis-</p>
+<p>Bassak, 174, 180 et seq. sion, the, 322</p>
+<p>Bassein, 255 Angochin hills, 258</p>
+<p>Batambang, 163, 301 Antonio de Faria, 87, 91</p>
+<p>Bayfield, Dr. G. T., 266 Arakan, 258</p>
+<p>Becher, Mr. H. M., 326, 329 Arakan Pass, Jenkins’s and Pem-</p>
+<p>Bengal, the Gulf of, 304 berton’s report on the, 259</p>
+<p>Berman River, the, 325 Argyre, the Isle of Silver, 4</p>
+<p>Bhamo, 259, 277, 278, 289, 293, 294 Athonison, 113</p>
+<p>Hannay visits, 259 Ava, 255 the passes from, into Yun-nan, and Burma, British attitude to-</p>
+<p>262 wards, 255</p>
+<p>Birch, Mr. J. W., 323 missions to, 115</p>
+<p>Black Flags, the, 306 the Court of, 255 Bomfernes, 84</p>
+<p>Chieng Khong, 222 Bowers, Captain, 277</p>
+<p>Chieng Kwang, 310 Bowring, Sir John, 119, 301</p>
+<p>Chieng Mai, 215, 267, 301, 304, 313, Bozzolo, Mr., 324</p>
+<p>320 Brahmaputra, the, 290, 342</p>
+<p>Chieng Menam, 267 the, up to Rima, 298</p>
+<p>Chieng Nua, 234 Briffaud, M., 318</p>
+<p>Chieng Tong, 227 British and Burmese Governments, trade with, 216 the relations between, 2096</p>
+<p>Chindwin, the, or Ningthi</p>
+<p>River, British attitude towards Ava and</p>
+<p>257 Burma, 255</p>
+<p>Chinese civilisation, the, 17 British East India Company, the</p>
+<p>Chin Kiang, 240 first, 105, 108</p>
+<p>Chip Song Panna, 232 Browne, Colonel, 292</p>
+<p>Chittagong, 116, 258 Buchanan, Dr., 116, 255</p>
+<p>Choki of Tsampaynago, 260 Buddhist nuns, 283</p>
+<p>Christoval de Jaques, 97, 153 Burma annexed, 296</p>
+<p>Chryse the Golden, 3, 331 a systematic survey of, 320</p>
+<p>Chu Chai, 234</p>
+<p>China Boundary Commission,</p>
+<p>Cochin-China ceded to France, 126</p>
+<p>Collins, Mr. D. J., 312</p>
+<p>321</p>
+<p>European intercourse with, 82</p>
+<p>Colquhoun, Mr. Archibald, 295 et seq.</p>
+<p>Constantine Phaulkon, or Falcon, lack of knowledge of the</p>
+<p>120 topography of, 255</p>
+<p>Cooper, Mr. T. T., 290</p>
+<p>Marco Polo’s references to, 82</p>
+<p>Cornelius Houtman, the first Dutch Burmese War, lack of knowledge commander, 106 et seq.</p>
+<p>of Burma up to, 255</p>
+<p>Cosmas Indicopleustes, 14 the last stages of the, 296</p>
+<p>Crawfurd, John, 118, 122, 323 Burney, Major, 118, 122, 256</p>
+<p>Cupet, Captain, 315 Bush, Mr., 310 the death of, 311</p>
+<p>Dasrev, ANTONIO, 72 the importance of the voyage Cameron, Mr., 295, 325 of, 73 Campbell, Dr. James, 302</p>
+<p>Dalboquerque, 54 et seq. Campbell, Sir Archibald, 117, 256 the death of, 76 Caulfield, Mr. St. George, 325</p>
+<p>Dalmeida, first Portuguese vice- Ceylon, first hand information of,</p>
+<p>Toy, 52 obtained by Pliny, 5</p>
+<p>Daly and O’Brien, Messrs., 325 trade carried on by the na-</p>
+<p>D’Anville, 341 tives of Taprobane (Ceylon)</p>
+<p>Davis, Captain, 300 with the Seres of Northern de Carné, M. Louis, 144</p>
+<p>China, 6 de Chaumont, Chevalier, 121 Chantabun, 301, 302</p>
+<p>Delaforte, M. Louis, 144 Charnier, Admiral, 140 de Lagrée, Captain Doudart, 127, Che-pin, 238, 239</p>
+<p>157 Chersonesus Aurea, first mention attacked with fever at Konof, 10; mentioned in Josephus’s chang, 245 Antiquities of the Jews, 11 entrance into Se-Mao, 235 Chevruel, Pére, 154 the death of, 251 Chieng Hong, 216, 335 visit to Ma Ta Jen, 9</p>
+<p>143, 167, 211, 335 et seq.</p>
+<p>seq.</p>
+<p>the achievements of the, 251</p>
+<p>Friquegnon, Captain, 315 de Malglaive, Captain, 315 de Mazure, Mgr., Vicar Apostolic</p>
+<p>Gatas, the, 327 of Tibet, 262</p>
+<p>Ganges, earliest mention of, by de Miranda, Antonio, exploration</p>
+<p>Megasthenes, 3 into lower Siam, 69 earliest mention of land east of<sup id="fnref:p427-1"><a class="footnote-ref" href="#fn:p427-1">9</a></sup></p>
+<p>citadel seized by Garnier, 306</p>
+<p>289 the lower, 289 Harmand, M., 313, 316 the problem of the source of Harmand’s journeys, 316 the, 297 Haw, the suppression of the, 313 the valley of the, above Ava, et seq. Heathcote, Lieutenant, 274</p>
+<p>259 Hecateus of Miletus, first mention the western branch of the, 297</p>
+<p>Lister, the Hon. Martin, 325 Kink-dwen, 260</p>
+<p>Li-tang Ho, 246 Kin-sha-Kiang, the, 246, 295 the valley of the, 245 Kiu-Kiang, the, 319</p>
+<p>Locac, Polo’s description of, 27 Kodau, or “beg-pardon day,” 256</p>
+<p>Colonel Yule’s identification of, Koki villages, the, 258 Kompang Soai, 316 Kon-Chang, de Lagrée attacked</p>
+<p>Logan, 323<sup id="fnref:p429-1"><a class="footnote-ref" href="#fn:p429-1">10</a></sup></p>
+<p>Mong-ku, 251 Maulmain, 303</p>
+<p>Mouhot, Henri, 149, 302, 345 to Mandalay, the first European to journey from, 273 death of, 211 expedition of, 202, 208 et seq. Mauphoo, 283 Maxwell, Sir William, 325</p>
+<p>Mountain system between Tenasserim and Siam, 303 Mazeran, Ensign, 335 McCarthy, Mr., 294, 305, 308, 312</p>
+<p>Muhammadan power, the rise of, Nicolo de Conti, his travels, 82 et</p>
+<p>Pére Tachard and Pére Choisi, 121</p>
+<p>Periplus of the Erythrean Sea, the, seq. Nicolon, Lieutenant, 315</p>
+<p>4, 6 Ningthi, the, or Chindwin River, 257</p>
+<p>Perre, M. Joseph, 132 Nong Kai, 198</p>
+<p>Persian sea-power, the growth of, Nung Belai, 276</p>
+<p>Pe-se, 295</p>
+<p>Seres of Northern China, trade Rarries, Str STAFFORD, 112 with Ceylon, 6 Raheng, 304, 308</p>
+<p>Serpentine mines, the, 265 Raman, 309</p>
+<p>Shanghai into Burma, 291 Rangoon, 275, 283</p>
+<p>Shan States, the, 220 et seq. Red Karins, 86 Red River, the, 333 a systematic survey of the, Rennell, Major, 341</p>
+<p>321</p>
+<p>Treaty of Vienna, 112 Sangei Ujong, 323</p>
+<p>Tremenheere, Captain G. B., 275, Supanburi, 300</p>
+<p>309 Swettenham, Sir Frank, 325</p>
+<p>Trengganu, 324 Symes, Captain Michael, 116,</p>
+<p>Valley, the map of the, 327</p>
+<p>225 Széchenyi, Count Bela, 295</p>
+<p>Tsampaynago, 260 Sze-mao, or Esmok, 295</p>
+<p>Tsangpo, the, 262</p>
+<p>Tsarony, 319</p>
+<p><em>Scan pages 403–433 of the <a href="https://www.indianculture.gov.in/rare-books/title=Further_India:_Being_the_Story_of_Exploration_f.../nid=2310779">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p404-1">
+<p>vols. Maps and plates. 4to. London, 1808-14. Fitcu, Ratpu, the long, dangerous, and memorable Voyage of,</p>
+<p>by the way of Tripolis in Syria, to Ormuz, Goa in the East</p>
+<p>Indies, Cambaia, the River Ganges, Bengala, Bacola, Chon-</p>
+<p>deri, Pegu, Siam, etc., bégiiine in 1583 and ended in 15091.</p>
+<p>(Hakluyt, R., “The Principal Navigations,” etc., Vol. 2.)</p>
+<p>London, 1809. FRreperick, Cesar. Voyage of. Master Cesar Frederick into the</p>
+<p>East India and beyond the Indies, 1563. (Hakluyt, R,</p>
+<p>“The Principal Navigations, etc, Vol. 2.) London, 1809. Lanarrg, J. F. Abrégé de I’Histoire Générale des Voyages.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>vols. 8vo. Paris, 1816. Cox, Carr. H. Journal of a Residence in the Burmhan Empire,</p>
+<p>and more particularly at the Court of Amarapoorah. Plates.</p>
+<p>8vo. London, 1821. Fintayson, G. The Mission to Siam, and Hué, the Capital of</p>
+<p>Cochin-China, in 1821-22. From the Journal of the late G.</p>
+<p>Finlayson; with a Memoir of the Author by Sir T. Stam-</p>
+<p>ford Raffles. Plate. 8vo. London, 1826. [Skt.] JoHN. Journal of an Embassy from the Governor-</p>
+<p>General of India to the Court of Ava in 1827; with an Ap-</p>
+<p>pendix containing a Description of Fossil Remains, by Pro-</p>
+<p>fessor Buckland and Mr. Clift. Map and plates, 4to. Lon-</p>
+<p>don, 1829.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p414-1">
+<p>vols. London, 1903. SLapen, Sir E. B. Copy of Major Sladen’s Report on the</p>
+<p>Bhamo Route: Official: Narrative: of the Expedition to ex-</p>
+<p>plore the Trade Routes to China vid Bhamo, under the</p>
+<p>guidance of Major E. B. Sladen, Political Agent, Mandalay;</p>
+<p>with connected papers. Map. (Parliamentary Report.)</p>
+<p>Folio. London, 1871. Stapen, Major E. B. Expedition from Burma, vi@ the Irra-</p>
+<p>waddy and Bhamo, to South-Western China. (Journal</p>
+<p>of the Royal Geographical Society, Vol. 41, pp. 257-281.)</p>
+<p>Map. 8vo. London, 1871. Peau, S. E. Notes on a Visit to the Tribes inhabiting the Hills</p>
+<p>South of Sibsagar, Assam. (Journal of the Asiatic Society</p>
+<p>of Bengal, Vol. 41, pt. I, 9.) 8vo. Calcutta, 1872. Bayrietp, G. T. Narrative of a Journey from Ava to the Fron-</p>
+<p>tiers of Assam, and back, performed between December, 1836,</p>
+<p>and May, 1837. (Selections of Papers regarding the Hill&#160;<a class="footnote-backref" href="#fnref:p414-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p419-1">
+<p>par le docteur Harmand dans les provinces de Mulu-Prey,</p>
+<p>Toulé-Repan et Compong-Soai; sur la rive droite du Mé-</p>
+<p>Kong. (Archives des Missions Scientifiques et Littéraires</p>
+<p>(3 S.), 5, pp. 9-17.) 8vo. Paris, 1879. CocHINCHINE [Skt.] Excursions et Reconnaissances. Tome&#160;<a class="footnote-backref" href="#fnref:p419-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p419-2">
+<p>(Nos. 5, 6), 3-14 and 15 (No. 33). Maps, etc. Roy. 8vo.</p>
+<p>Saigon, 1880-80. Deaporte, L. Voyage au Cambodge: L’Architecture Khmer.</p>
+<p>Maps and plates. 8vo. Paris, 1880. LeecH, H. W. C. About Kinta. —— About Slim and Ber-</p>
+<p>nam. (Journal of the Straits’ British Royal Asiatic Society,</p>
+<p>No. 4, pp. 21-45.) [Skt.] 1880. SwetTtenHAM, F. A. From Pérak to.Slim and down the Slim</p>
+<p>and Bernam Rivers. (Journal of the Straits British Royal</p>
+<p>Asiatic Society, No. 5, pp. 51-68a.) 8vo. Singapore, 1880. De La Crorx, J. Errtncton. Some Account of the Mining Dis-</p>
+<p>tricts of Lower Pérak. (Journal of the Straits British Royal</p>
+<p>Asiatic Society, No. 7, pp. I-10.) Map and Section. 8vo.</p>
+<p>Singapore, 1881. Peat, S. E. Report on a Visit to the Nongyang Lake, on the</p>
+<p>Burmese Frontier, February, 1879. (Journal of the Asiatic</p>
+<p>Society of Bengal, Vol. 50, pt. II, 1.) 8vo. Calcutta, 1881. Swertennam, F. A. Some Account of the Independent Native</p>
+<p>States of the Malay Peninsula, Part I. (Journal of the</p>
+<p>Straits British Royal Asiatic Society, No. 6, pp. 161-202.)</p>
+<p>Map. 8vo. Singapore, 1881. Maxwett, W. E. Journey on Foot to the Patani Frontier in</p>
+<p>1876. (Journal of the Straits British Royal Asiatic Society,</p>
+<p>No. 9, pp. 1-67.) 8vo. Singapore, 1882.&#160;<a class="footnote-backref" href="#fnref:p419-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>Smytu, H. W. Notes of a Journey on the Upper Mekong, Siam.</p>
+<p>Map and illustrations. 8vo. London [Royal Geographical So-</p>
+<p>ciety], 1895. OrLéans, Prince H. p’. Du Tonkin aux Indes, Janvier, 1895—</p>
+<p>Janvier, 1896. Maps and illustrations. Large 8vo. Paris,</p>
+<p>1898. From Tonkin to India by the Sources of the Irawadi,</p>
+<p>January, ’95, January, ’96. Translation by Hawley Bent.</p>
+<p>Map and illustrations. Large 8vo. London, 1808. Paviz, A. Mission Pavie Indo-Chine, 1879-1895. 5 vols. Maps</p>
+<p>and illustrations. 4to. Paris;-1898—r1902. Smytu, H. Warincton. Five Years in Siam, from 1891 to 1806.&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-2">
+<p>vols. Maps and illustrations. 8vo. London, 1808. Aymontgr, E. Le Cambodge’' 2 vols. Maps and illustrations.</p>
+<p>Sm. folio. Paris, 1900-1901. Dusois, Rozert. Le Tonkin en 1900. Map and illustrations.</p>
+<p>4to. Paris, 1900. LaGRILLIERE-BEAUCLERC, E. A Travers 1’Indo-Chine, Cochin-</p>
+<p>chine, Cambodge, Annam, Tonkin, Laos. Map and illustra-</p>
+<p>tions. 8vo. Paris, 1900. McCartuy, J. Surveying and Exploring in Siam. Map, chart</p>
+<p>and illustrations. 8vo. London [Royal Geographical Society],</p>
+<ol>
+<li>GervVAIS-CoURTELLEMONT, ——, and others. Empire Colonial</li>
+</ol>
+<p>de la France, L’Indo-Chine, Cochinchine, Cambodge, Laos,</p>
+<p>Annam, Tonkin. Map and illustrations. 4to. Paris [n. d.]. Retnacu, L. pe. Le Laos. 2 vols. Maps and illustrations. 4to.</p>
+<p>Paris [n. d.]. GENERAL [Skt.] OF THE [Skt.] OF THE SURVEY OF INDIA</p>
+<p>DeparTMENT. Annual. Folio. Calcutta. i 4 = ‘d 6. i - 6, TO [Skt.] KING pw Taw Islands Sambreiro Channel Cae i ABOVE 12000 FEET 10006 TO 12000 FEET 77928 é \: ‘ba ‘5 Purses Ma Lake NOTE TO COLOURING or Babr g : @ CHINA [ Jormisn [Skt.] FRENCH [Skt.]&#160;<a class="footnote-backref" href="#fnref:p423-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>100 Longitude East of Greerovich 105 fog se : — : oe \: Sei aaa -</p>
+<p>Se &amp;Co.. STabuegh Geographical Institute&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-1">
+<p>Desgodins, 341</p>
+<p>the, 3 Diaz, Bishop, 126</p>
+<p>Garnier, Francis, 129, 247, 287, 305, Dibong, the, 319</p>
+<p>334, 343 Diogo Lopez de Siqueira set out to</p>
+<p>description of Mouhot’s grave, conquer Malacca, 51 et seg.</p>
+<p>211 Doi Intanou, 320</p>
+<p>Royal Geographical medal given Don-Deng, 174</p>
+<p>to, 250 Duff, Mr. R. W., 327</p>
+<p>seized Hanoi citadel, 306 Dupha Gam, 259</p>
+<p>the death of, 306 Dupleix, 136, 143</p>
+<p>tribute to the French mission- Dupuis, 127, 239, 305</p>
+<p>aries, Protteau and Fenouil, Dutch East India Company, the,</p>
+<p>244 106 et seq.</p>
+<p>tribute to the Khmers, 166 Dutch settlements in Cochin-China,</p>
+<p>work done by, 2 123</p>
+<p>Garnier-de Lagrée expedition.</p>
+<p>Vide Duyshart, 201, 213</p>
+<p>under de Lagrée Dwom Tulve, 270</p>
+<p>Gaspar de Cruz, 84, 97</p>
+<p>Gasparo Balbi, 84 Eastern Frontier oF Inpta, Grant’s</p>
+<p>Gia Long, King of Cochin-China,</p>
+<p>Annam, and Tongking, 125 report on the, 258 Eastern world, Greek ignorance of, 2</p>
+<p>Giles, Captain R. A., 325</p>
+<p>Gill, Captain W. J., 2095</p>
+<p>knowledge of, 1 et seq. East India Company, 113</p>
+<p>Gordon, Mr. Robert, 289 Edrisi, the work of, 21 ef seq.</p>
+<p>Grant Allen, Major, 274</p>
+<p>Grant, Captain, 258</p>
+<p>the chart of, 22 Ellerton, Mr. H. B., 328</p>
+<p>Greek ignorance of the Eastern English, the first commercial expe-</p>
+<p>world, 2 dition to the East, 102</p>
+<p>Griffiths, 266 Errol Gray, Mr., 298</p>
+<p>Grosvenor, the Hon. T., 293 Esmok or Sze-mao, 295</p>
+<p>Grotius’s Mare Liberwm, 81 European attempts to locate South-</p>
+<p>Ginong Tahan, 326 eastern Asia, the earliest, 4</p>
+<p>the ascent of, 329 European intercourse with Burma,</p>
+<p>Gyne River, Richardson and Mc- Siam, and with Indo-China, 82 et</p>
+<p>Leod’s journey up the, 270 seq. European invasion of Asia, 34</p>
+<p>HatrHonG, 307</p>
+<p>Hamilton’s account of the</p>
+<p>East Fenouit, P&amp;re, called Ko-su-to, 244</p>
+<p>Indies, 121 Fernandez Pinto, 87</p>
+<p>Hang Tiah, 161 Fitch, Robert, the first Englishman</p>
+<p>Han-Kau, 253, 291 to visit Burma, 84</p>
+<p>Hannay, Captain S. F., 259, 262 Fleetwood, Edward, 114</p>
+<p>achievement, 265 of India by, 3 Hia-Kuan, 248 Java, Odoric’s description of, 36 Hiang-kuan, 250 Hieronymo da Santa Stephano, 83 Ibn Batuta’s description of, 39 Jélai, the, 327 Higginson, Nathaniel, 114 Hindu influence, 164 Jenkins, Captain, and Pemberton’s Hippalus, the voyages of, 5 report on the Arakan Pass, 259 Joubert, M. Eugéne, 144 showed the Arabs and Greeks the way across the Indian Ocean, 15 the southwest monsoon called Ka-bu-Gyt, 271 after, 5 Kakhyen tribesmen, the, 277 Hong-pu-so, 246 Kakhyens, 261 Ho-Nhi, the, 237 Kala Naga, 258 Hotha route to Burma, the, 289 Kalproth, 341 Ho-ti-Kiang, 238 Kambodia, 162 House, Dr. S. R., and the American M. Harmand’s explorations in, Missions, 299 314 Hui-lu-Chu, 246 Kampangpet, 308 Hukong Valley, the, 264 Kampti Shan country, the, 297 the position of, determined, Kanburi, 304 265 Kan-chu-tse, 251 Karin population of the Pegu Yoma range, 276 Inn Baruta, 34 Karins, 267 the travels of, 38 et seq. McLeod’s account of, 270 India, the direct sea-route to, 5 the country of the Red, 271 first mention of, by Hecateus of Katha, 261, 263 Miletus and Megasthenes, 3 Kélantan, 324, 328 opening of the direct sea-route, 5 River, the, 327 India-Ocean route discovered by Kendat, 258 Hippalus, 15 Khas Denong, 194 Indo-China, Dutch and English set- Khas Khos, 226 tlements in, 123 Khas Kuis, 226 European intercourse with, 82 Khmer ruins at Angkor, 97 et seq. Khmers of Kambodia, the archi- Pinto’s verdict upon, 97 tecture of, 18 the French map of, 317 Khmers, Garnier’s tribute to the, Indo-Chinese mountain system, the, 166 342 et seq. the origin of, 162 et seq. Irawadi, 258, 263, 266, 319, 341 Khon Falls, the, 172 above Mandalay, 277 Kiang-Chuan, the lake of, 240 Flotilla Company, 296 King, Mr. D. O., 301 Lohit, the, 319 with fever at, 245 Lopburi, 300 Korat, 320 overland trade with, 183 Louvet, 97 Low, Sir Hugh, 309, 323 the great plateau near, 345 Luang Prabang, 203, 211, 253, 301 Kéta Lama, 324 Lu, Pére, 246 Kra canal scheme, the, 276 Kra, the isthmus of, 275, 344 Kuala Témbéling, 325 Maccrecor, Major C. R., 297 Kuang-tia-pin, 250 Ma-chang, 251 Kudu, 272 Madres de Dios, the importance of Kui-nhon, 307 insurgent Muhamthe capture of the, 105 Kuitze, the Magellan, 79, 82 madans, 236 Maha Sai, 232 Kungtun, 261 Kywundo, the island of, 261 Malacca, Dalboquerque’s expedition to conquer, 54 et seq. Conquest of, by the Dutch, 111 direct trade of, with Portugal, Lazonc, or Lampun, 268 Lakon, 269; first. battle and conquest of, 65 Lampun, or Labun, 304 first government by Portugal, Lamung, 266 Lancaster and Raymond, command Malay Peninsula, the, 323 first English expedition to Asia, the survey of the, 328 /102 ef seq. Manipur, routes from, into Burma Lan-tsang, the valley of the, 290 territory, 258 Lao Papa, de Lagrée’s visit to, 244 Manipur to Kendat, 258 a Muhammadan Haji, 242 Manoel Falcao, 87 Laos States, 310 Laotine inhabitants of the reaches Manwyne, 278 Marco Polo, 294 of the Mekong, 222 the Book of Messer, 274 Laotines, the, 175 the journey of, in the East, 24 Leang Ta Jen, 239, 243 et seq. Lebir River, the, 327 Mare Liberum by Grotius, 81 Lefévre, Dr., 317 Margary, Mr. A. R., 291 Lefévre-Pontalis, M., 317 the murder of, 292 Leguilcher, Pére, 247 Marinus of Tyre, 331 Lepper, 342 the geographical knowledge of, Leria, Giovanni Maria, 207&#160;<a class="footnote-backref" href="#fnref:p427-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-1">
+<p>et seq. Lesley, Captain James, 114</p>
+<p>Martin Affonso de Castro, 110 Le Vay, Ensign, 334</p>
+<p>Masudi, the work of, 21 ef seq. Lignite found at Kendat, 258</p>
+<p>the chart of, 22 Lin-ngan, 239</p>
+<p>Matelief, 110 et seq. Lis-hi-ta-hi, 280, 284</p>
+<p>Ma Tien, or Ma Ta Jen, 242 Lister, Ensign, 115 McCarthy’s, Mr. J., map of Siam, 16, 18 rebellion, the end of the, 290 214 McCarthy’s surveys, 320 Muong Amnat, the cultivation of McLeod, Major General, 214, 233, silk-worms at, 192 Muong Haut or Muong Hal, 267 253, 269, 270 Megasthenes, earliest mention of Muong Kabin, 301 the Ganges by, 3 Muong Kao, 312 Me Gnau, the valley of the, 267 Muong Lim, 224 Meingkhwon, 264 Muong Ngan, 311 Mein-lung-hi, 267 Muong Pang, 234 Meklong, the, 299, 304 Muong Pre, 320 Mekong, 333 ef seq. Muong Son, 312 Laotine inhabitants of the Muong Teng, 313 teaches of the, 222 Muong Yong, 227 Louvet visited the delta of the, Mu tsen, 225 Mynela, 282 McLeod’s estimate of the, 217 Mynetee, 285 Prince Henri of Orleans, “ex- Mytho, the taking of, 140 plorations on the, 317 the explorers of the, 334’ ef ‘seq. Naxou Sawan, 308 the mouth of the, 192 Nam Chan, 311 the tributaries of the, 339 Nam Ha, 232 the valleys of the Salwin and Nam Hu, 312 “the, 294 Nam-Kin, the, 298 Mekong Commission, Sir J. G. Nam Tang, 310 Scott’s, 317 Nam Yang, 233 Menam, the, 299, 340 Nam Yom, the, 320 Me-nam-noi, 304 Nam Yong, 263 Mendez Pinto, 83, 88 et seq. Nam Yot, 234 Me-ping River, the, 267, 301 Nam Yun, 263 Mikioucho-Maclay, Baron, 326 Nan, 312 Min-kin, the, 250 Nantin, 285 Mink Meng, King of Annam, 125 Neale, Frederick Arthur, 300 Mogaung, the terminus of the rail- Neaung Shewai, 273 way from Katha, 263 Needham, Mr. J. F., 298 Mogaung River, the, 263 Négri Sémbilan, 327 Moluccas, the, or Spice Islands, 78, Neiss, M., 311 Newbolt, 323 Dutch and English trade with, Ngatgyi, the, or spirits of the 109 Three Brother Tsanhuas, 264 Portuguese direct trade with, 79 Ngwai Tung, 276 Mo-mein, 286 Nicolo de Conti, first white man to Momein, 293 land in Pegu, 82 Pétani, 309, 328 Oporic oF PorDONE, 34 ef seq. Peu Nom, 196 Onco, the temple of, 154 Phayre, Major Arthur, 274, 283 Ophir, ancient Kambodia held to be, Philastre, M., 307 by Pavie, 12, 13 Philip de Brito, 85 O’Riley, Mr. Edward, 276 Phu Tai, the, 194 Orleans, Prince Henri of, 298, 317 Phwongs, 262 et seq. Pickled tea, 260 Pigneau de Béhaine, 125 PacHuM, 311 Pin-Chuan, 247 Pahang, 323 Pinto’s verdict upon Indo-China, 97 Pahom Pok, a trigonometrical sta- Pliny’s first hand information of tion on, 320 Ceylon, 5 Pa-i, the, 238 Pnom-Brashe, the pagoda of, 167 Pak-Lai, 311 Pnom Penh, 188, 302 Pak-nam Po, 311 Portuguese trading-post at, 99 Pakprian, 300 Pomponius Mela, first hint of land Pallegoix, Bishop, 299, 300 east of the Ganges, 3 Panglong, 276 statements as to the Asiatic Panthai authorities, the, 279 continent, 4 Panthays, the, 283 Ponlyne, the chief of, 278 Pa-pien, 237 Ponsee, 284 Parkes, Sir Harry, 299 Pon-si, 281 Ponsot, Mgr., the Bishop of Yun- Pavie, M. Auguste, 313, 334 contends that ancient Kambodia nan, 252 is Ophir, 12 Pope Alexander VI, the Bull of, Pedro de Acufia, 110 Portugal and the wealth of Asia, Pedro de Faria, 90 Pegu, European visitors to, 83 et Portuguese colonisation of Asia, 48 seq. the destruction of, 85 et seq. end of exploration in Southern Pegu Yoma, 276 Pe-ma Ho, 247 Asia, 99 their explorations, 74 et seq. Pemberton, 258 Penang, the East India Company’s their lawlessness, 56 settlement at, 112 viceroy, first, 52 Penti, the, 250 Protteau, Pére, 241, 244 Pérak, the State of, 309 Prun, 290 the Sultan of, 323 Ptolemy, 331 Pére Fenouil, called Ko-su-to, 244 Pu Fai Yai, 312 Pére, George La Mothe, 98 Pu-ku Kiang, 237 Pére Leguilcher, 248 Palau Kondor, 92, 123 Pére Lu, 246 Pu-pio, 238 Pére Protteau, 241, 244 Pu-ul-fu, 237 Shans of the Chinese frontier, the, Rennie, Captain, 274 Réveillére, Captain, 334 282 Shuedung Gyi range, the, 264 Ribadeneyra, 154 Richardson, Dr., 214, 258, 267, 303, Shuen Tung, 260 Shun-ning, 294 309 Shwebo, 257 Rima, 298 Siam and Burma, the boundary bethe Tibetan post, 290 “River of Golden Sand,” the Kintween, 320 Siam, Dutch intercourse with, 118 sha-kiang, 295 Riviére, Captain, 316 earliest exploration of, by Robaglia, Lieutenant, 334 white men, 69 Ross, Captain David, 258 European intercourse with, 82 Rossmussen, Lieutenant, 312 et seq. Roux, M., 318 preparations for making a map of, 308 the Portuguese relations with, Sapa, as described by Friar John, identified as Sabah in North the scientific mapping and ex- Borneo, 41 ploration of, 305 Sadiya, 290 topographical and statistical in- Saigon, 139, 306 formation of, 300 St. Martin, M. Vivien, 338 Siamreap, 163, 314 Salwin River, the, 267, 260, 318 Silk-worms, the cultivation of, at and its tributaries, 340 Muong Amnat, 192 the valleys of the Mekong and Simon, Lieutenant, 334 the, 294 Singapore ceded to England, 112 Sampeng, 308 Singfos, 259, 264 Samuel, Thomas, 113 Sirian, 114 Samuel, the unhappy trader, 268 Skeat expedition, the, 328 Sanda, 280, 281 Sladen, Captain, 276 et seq. Saraburi, 309 Smiles, Mr., 321 Sanpo River of Tibet, the, 208 Sombor, the rapids of the, 168 Schomburg, Sir Robert, F.R.S., 303, Song-Bo, 237 Song-ka, 334 304 Scott, Sir James, 298, 321 Song-koi, the, 305 Sea-route to China, the first de- Song-Ma, the, 333 tailed account of the, 18 Spice Islands, the, or the Moluc- Se-Kong, the, 170, 178 et seq. cas, 78 Selangor, 323 Sprye, 341 Se-Mao, 235 Stung-Treng, 172 Se-Mun, the, 182, 184, 316 Sue, the, 194 Sena of Chieng Hong, the, 231 Sumatra, or “Java the Less,” Sen-o-kai, 251 Polo’s description of, 28 et Serai, 292 seq. Tacuin, the, 300 Tshenbo, 263 Tagaung, the old fort of, 260 Tsin-chui-ho, 251 Myu, 260 Tsin-ning, 240 Ta-haw, 284 Tuan-kuan, 308 Tai-lang, 237, 238 Tuli-Repu, 173 Tai-phu, 245 Tung-Chieng-Kam, 312 Tak-Khoa, 315 Tung-Kao, 239 Ta-li, 248 Tu-tui-tze, 250 Ta-li-fu, 242, 243, 249, 277 Tu-uan-si, 242, 243 to Teng-yue, the route from, Tzan-hi-pa, 246 293 Tang-Ho, the, 335 Uszon, 185 Tanun, 312 Udong, 302 Ta-ping, the, 262 Uei-yuan, 237 Sladen’s reception at, 280 Utarit, 320 Tapoh, 263 Tavoi, 304 Van ver HacEN, 110 Télom, the, 325 Van Dieman, 123 Tenasserim, 344 Van Linschoten, Jan Huygen, 98, Teng-yue, the route from Ta-li-fu'’ 165 to, 293 Van Nek, 110 Ternate, 110 Van Wusthof, Gerard, 123, 204 et Thai Binh, the, 307 seq. Thama Tsai Pidok, 223 Vasco de Gama, European invasion Thang dynasty, the, 163 of Asia begun by, 34 Thaphan Beng, 262 doubling the Cape, 45 et seg. The-Tong, 250 Vien Chan, 198, 206, 232 Thibaw, 296 Thomassin, Lieutenant, 317 Wauas, Mr. CHarteEs, 295 Thong-wet-shein, 286 Waterstradt, Mr., 329 Thorel, M., 144 Wat Phu, 180 Tibet, the lakes of, 343 West River of Canton, the, 295 Tisang, the valley of the, 298 White, Captain, 258 Tong Bao, the temple of, 196 Wilcox’s explorations, 266, 342 Tong-Chuan, 245 Williams, Captain, 280 Tong-hai, 239 Wise, Mr. D. H., 327 Tongking, 127 Woods, Lieutenant, 116, 255 the gulf of, 294 Woodthorpe, Colonel R. G., 297 Tong Kuan, 237 World, the, according to Masudi Tonle-Repu, 316 and Edrisi, 22 Tonle Sap, the lake of, 97, 302, 344 Townley, Mr. E., 328 Yam Byrne, 267 Yandabu, the peace of, 117, 256 Treaty of Peking, 139&#160;<a class="footnote-backref" href="#fnref:p429-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xiii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. CHAPTER XIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. CHAPTER XIII
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2666199-text/lecture-vii-veda-and-vedanta.html">
+<link rel="prev" href="lecture-vi-vedic-deities.html">
+<link rel="next" href="notes-and-illustrations.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. LECTURE VII. VEDA AND VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-lecture-vii-veda-and-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-what-can-it-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIA - WHAT CAN IT TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-to-new-impression.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE TO NEW IMPRESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-can-india-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WHAT CAN INDIA TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-truthful-character-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. TRUTHFUL CHARACTER OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-human-interest-of-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. HUMAN INTEREST OF SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-objections.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. OBJECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-the-lessons-of-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-vedic-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI. VEDIC DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-vii-veda-and-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-lecture-vii-veda-and-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 LECTURE VII. VEDA AND VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-lecture-vii-veda-and-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 LECTURE VII. VEDA AND VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-lecture-vii-veda-and-vedanta">Chapter 7: LECTURE VII. VEDA AND VEDANTA<a class="headerlink" href="#chapter-7-lecture-vii-veda-and-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="71-lecture-vii-veda-and-vedanta">7.1 LECTURE VII. VEDA AND VEDANTA<a class="headerlink" href="#71-lecture-vii-veda-and-vedanta" title="Permanent link">&para;</a></h2>
+<p>I po not wonder that I should have been asked by some of my hearers to devote part of my last lecture to answering the question, how the Vedic literature could have been composed and preserved, if writing was unknown in India before 500 38.c., while the hymns of the Rig-veda are said to date from 1500 3.0. Classical scholars naturally ask what is the date of our oldest MSS. of the Rig-veda, and what is the evidence on which so high an antiquity is assigned to its contents? I shall try to answer this question as well as I can, and I shall begin with a humble confession that the oldest MSS. of the Rig-veda, known to us at present, date not from 1500 8.0. but from about 1500 a.p. We have therefore a gap of three thousand years, which it will require a strong arch of argument to bridge over. But that is not all. You may know how, in the beginning of this century, when the age of the Homeric poems was discussed, a German scholar, Frederick August Wolf, asked two momentous questions :— 1. At what time did the Grecks first become acquainted with the alphabet and use it for inscriptions on public monuments, coins, shields, and for contracts, both public and private? ? 2. At what time did the Greeks first think of using writing for literary purposes, and what materials did they employ for that purpose?</p>
+<p>These two questions and the answors they elicited threw quite a now light on the nebulous periods of Greok literature. A fact moro firmly established than any other in the ancient history of Greece is that the Ionians learnt the alphabet from the Phonicians. The Ionians always called their letters Phonician lettera*, and the very name of Alphabet was a Phenician word. We can well understand that the Phenicians should have taught the Ionians in Asia Minor a knowledge of the alphabet, partly for commercial purposes, i.e. for making contracts, partly for enabling them to use those useful little sheets, called Periplus, or Circwmnavigations, which at that time were as precious to sailors as maps were to the adventurous seamen of the middle ages. But from that to a written literature, in our sense of the word, there is still a wide step. It is well known that the Germans, particularly in the North, had their Runes for inscriptions on tombs, goblets, public monuments, but not for literary 2, Even if s few Ionians at Miletus and other centres of political and commercial life acquired the art of<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">1</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">2</a></sup><sup id="fnref:p230-3"><a class="footnote-ref" href="#fn:p230-3">3</a></sup> writing, where could they find writing materials? and, still more important, where could they find readers ? The Ionians, when they began to write, had to be satisfied with a hide or pieces of leather, which they called diphthera, and until that was brought to the perfection of vellum or parchment, the ooompation of an author cannot have been very agreeable *.</p>
+<p>So far as we know at present the Ionians began to write about the middle of the sixth century B.0.; and, whatever may have been said to the contrary, Wolfs dictwm still holds good that with them the beginning of a written literature was the same as the beginning of prose writing.</p>
+<p>Writing at that time was an effort, and such an effort was made for some great purpose only. Hence the first written skins were what we should call Murray’s Handbooks, called Periegesis or Periodos, or, if treating of sea-voyages, Periplua, that is, guidebooks, books to lead travellers round a country or round a town. Connected with these itineraries were the accounts of the foundations of cities, the Ktisis. Such books existed in Asia Minor during the sixth and fifth centuries, and their writers were called by # general term, Logographi, or Ado or</p>
+<p>(*, as opposed to dottol, the poets. They were the forerunners of the Greek historians, and Herodotus (443 2.¢.), the so-called father of history, made frequent use of their works,<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">4</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">5</a></sup> The whole of this incipient literary activity belonged to Asia Minor. From ‘Guides through towns and countries,’ literature seems to have spread at an early time to Guides through life, or philosophical dicta, such as are ascribed to Anaximander the Ionian (610-547 n.c."), and Pherekydes the Syrian (540 B.¢.). These names carry us into the broad daylight of history, for Anaximander was the teacher of Anaximenes, Anaximencs of Anaxagoras, and Anaxagoras of Perikles. At that time writing was 4 recognised art, and its cultivation had been rendered possible chiefly through trade with Egypt and the importation of papyros. In the time of Aschylos (500 n. 0.) the idea of writing had become so familiar that he could use it again and again in poetical metaphors*, and there seems little reason why we should doubt that both Peisistratos (528 B. 0.) and Polykrates of Samos (523 3.0.) were among the first collectors of Greek manuscripts. In this manner the simple questions asked by Wolf helped to reduce the history of ancient Greek literature to some kind of order, particularly with reference to its first beginnings. It would therefore seem but reasonable that the two first questions to be asked by the students of Sanskrit literature should have been :—</p>
+<p>1. At what time did the people of India become acquainted with an alphabet? 2. At what time did they first use such alphabet for literary purposes 7</p>
+<p>Curiously enough, however, these questions remained in abeyance for a long time, and, as<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">6</a></sup><sup id="fnref:p232-2"><a class="footnote-ref" href="#fn:p232-2">7</a></sup> consequence, it was impossible to introduce even the first elements of order into the chaos of ancient Sanskrit literature 1. I can here state a few facts only. There are no inscriptions to be found anywhere in India before the middle of the third century B.0. These inscriptions are Buddhist, put up during the reign of Asoka, the of Kandragupta, who was the contemporary of Seleucus, and at whose court in Patalibothra Megasthenes lived as ambassador of Seleucus, Hero, as you ses, we are on historical ground. In fact, there is little doubt that Asoka, the king who put up these inscriptions in several parts of his vast kingdom, i from 259-222 B.0.</p>
+<p>inscriptions are written in two al one written from t to left, and clearly derived from an Aramsan, is, a Semitic alphabet; the other written from left to right, and likewise an adaptation, and an artificial or systematic adaptation, of a Semitic alphabet to the requirements of an Indian language. That second alphabet became the source of all Indian alphabets, and of many alphabets carried chiefly by Buddhist teachers far beyond the limits of India, though it is ible that the carliest Tamil alphabet may have directly derived from the same Semitic source which supplied both the dextrorswm and the sinistrorswm alphabets of India. Here then we have the first fact, viz. that writing, even for monumental purposes, was unknown in India before the pails B.O. But writing for ial purposes was known in India before that time. Megasthenes was no<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">8</a></sup> doubt quite right when he said that the Indians did not know letters, that their laws were not written, and that they administered justice from memory. But Nearchus, the admiral of Alexander the Great, who sailed down the Indus (325 8.c.), and was therefore brought in contact with the merchants frequenting the maritime stations of India, was probably equally right in declaring that ‘the Indians wrote letters on cotton that had been well beaten together.’ These were no doubt commercial documenta, contracts, it may be, with Phoenician or Egyptian captains, and they would prove nothing as to the existence in India at that time of what we mean by a written literature. In fact, Nearchus himself affirms what Megasthenee said after him, namely that ‘the laws of the sophists in India were not written.’ If, at the same time, the Greck travellers in India speak of mile-stones, and of cattle marked by the Indians with various signs and also with numbers, all this would perfectly agree with what we know from other sources, that though the art of writing may have reached India before the time of Alexander's conquest, its employment for literary purposes cannot date from much earlier time. Here then we are brought face to face with a most startling fact. Writing was unknown in India before the fourth century before Christ, and yet we are asked to believe that the Vedic literature in its three well-defined periods, the Mantra, Brihmana, and Shtra periods, goes back to at least a thousand years before our era.</p>
+<p>Now the Rig-veda alone, which contains a collec-</p>
+<p>‘MM, History of Ancient Sanskrit Literature, p. 515. tion of ten books of hymns addressed to various deities, consists of 1017 (1028) poems, 10,580 verses, and about 153,826 words'. How were these poems composed—for they are composed in very perfect metro—and how, after having being composed, were they handed down from 1500 before Christ to 1500 after Christ, the time to which most of our best Sanskrit MSS. belong? Entirely ly memory. This may sound startling, but—what will sound still more startling, and yet is a fact that can easily be ascertained by anybody who doubts it—at the present moment, if every MS. of the Rig-veda were lost, we should be able to recover the whole of it—from the memory of the Srotriyas in India. These native students learn the Veda by heart, and they learn it from the mouth of their Guru, never from a MS., still less from my printed edition,—and after a time they teach it again to their pupils.;</p>
+<p>I have had such students in my room at Oxford, who not only could repeat these hymns, but who repeated them with the proper accents (for the Vedic Sanskrit has accents like Greek), nay who, when looking through my printed edition of the Rig-veda, could point out a misprint without the slightest</p>
+<p>I can tell you more. There are hardly any various readings in our MSS. of the Rig-veda, but various own Rig-veda in their memory, and to let me have the various readings from these living authorities.</p>
+<p>Here then we are not dealing with theories, but with facts, which anybody may verify. Tho whole of the Rig-veda, and a great deal more, still exists at the present moment in the oral tradition of a number of scholars who, if they liked, could write down every letter, and every accent, exactly as we find them in our old MSS. - Of course, this learning by heart is carried on under « strict discipline; it is, in fact, considered as a encred duty. A native friend of mine, himself a very distinguished Vedic scholar, tells me that a boy, who is to be brought up as a student of the Rigveda, has to spend about eight years in the house of his teacher. He has to learn ten books: first, the hymns of the Rig-veda; then a prose treatise on sacrifices, called the Brihmana; then the so-called Forest-book or Aranyaka; then the rules on domestic ceremonies ; and lastly, six treatises on pronunciation, grammar, etymology, metre, astronomy, and ceremonial These ten books it has been calculated contain nearly 80,000 lines, each line reckoned as thirty-two syllables. A pupil studies every day, during the eight years of his theological apprenticeship, except on the holidays, which are called ‘non-reading days.’ There being 860 days in » lunar year, the eight years would give him 2880 days. Deduct from this 384 holidays, and you get 2496 working days during the eight years. If you divide the number of lines, 30,000, by the number of working days, you get about twelve lines to be learnt each day, though much time is taken up, in addition, for practising and rehearsing what has been learnt before. Now this is the state of things at present, though I doubt whether it will last much longer, and I always impress on my friends in India, and therefore ries. Much ancient Sanskrit lore will be lost for ever when that race of Srotriyas becomes extinct. But now let us look back. About « thousand years ago Chinese, of the name of I-taing, a Buddhist, went to India to learn Sanskrit, in order to be able to translate some of the sacred books of his own religion, which wore originally written in Sanskrit, into Chinese. He left China in 671, twenty-five years after Hiouen-thsang’s return, arrived at Tamralipti in India in 678, and went to the great College and Monastery of Nilanda, where he studied Sanskrit. He returned to China in 695, and died in 7187. In one of his works which we still possess in Chinese, he gives an account of whet he saw in India, not only among his own co-religionists, the Buddhists, but likewise among the Brithmans *,</p>
+<p>Of the Buddhist priests ho says that after they have learnt to recite the five the ten precepts, they are taught the 400 hymns of Mitriketa, and afterward the 150 hymns of the same poet. When<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">9</a></sup> they are able to recite these, they begin the study of the Stittras of their Sacred Canon. They also learn by heart the GitakamilA, which gives an account of Buddha in former states of existence. Speaking of what he calls the islands of the Southern Sea, which he visited after leaving Indin, I-tsing says: ‘There are more than ten islands in the South Sea. There both priests and laymen recite the Gitakam@lA, as they recite the hymns mentioned before; but it has not yet been translated into Chineso.’</p>
+<p>One of these stories, he proceeds to say, was versified by a king (ié¢-zhih) and set to music, and was before the public with a band and dancing arom a Buddhist mystery play.;</p>
+<p>-tsing then gives a short account of the system of education. Children, he says, learn the forty-nine letters and the 10,000 compound letters when they are six years old, and generally finish them in half a year. This corresponds to about 800 verses, each sloka of thirty-two syllables. It was originally taught by Mahesvara. At eight years, children begin to learn the grammar of Panini, and know it after about eight months, It consists of 1000 slokas, called Shtras. Then follows the list of roots (dhAtu) and the three appendices (khila), consisting again of 1000 slokas, Boys begin the three appendices when they are ten years old, and finish them in three years. When they have reached the ago of fifteen, they begin to study a commentary on the grammar (Sitra)</p>
+<p>spend five years in learning it. And here I-tsing gives the following advice to his countrymen, many<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">10</a></sup> of whom came to India to learn Sanskrit, but seem to have learnt it very imperfectly. ‘If men of China,’ he writes, ‘go to India, wishing to study there, they should first of all earn these grammatical works, and then only other subjects; if not, they will merely waste their labour. These works should be lcarnt by heart. But this is suited for men of high quality only... . They should study hard day and night, without letting a moment pass for idle repose. They should be like Confucius, through whose hard study the binding of his Yih-king was three times cut asunder, being worn away; and like Sui-shih, who used to read a book repeatedly one hundred times.’ Then follows a remark, more intelligible in Chinese than in English: ‘The hairs of o bull are counted by thousands, the horn of a unicorn is only one.’</p>
+<p>T-tsing then speaks of the high degree of perfection to which the memory of these students attained, both among Buddhists and heretics. ‘Such men,’ he says, ‘could commit to memory the contents of two volumes, learning them only once.’</p>
+<p>And then turning to the heretics, or what we should call the orthodox Brahmans, he says: ‘The Brahmans are regarded throughout the five divisions of India as the most respectable. They do not walk with the other three castes, and other mixed classes of people are still further dissociated from them, They revero their Scriptures, the four Vedas, containing about 100,000 verses. ... The Vedas are handed down from mouth to mouth, not written on paper. There are in every generation some intelligent Brihmans who can recite those 100,000 verses. ... I myself saw such men’</p>
+<p>Here then we have an eyo-witness who, in the seventh century after Christ, visited India, learnt Sanskrit, and spent about twenty years in different monasteries—a man who had no theories of his own about oral tradition, but who, on the contrary, as coming from China, was quite familiar with the idea of ® written, nay, of a printed literature :—and yet what does he say? ‘The Vedas are not written on paper, but handed down from mouth to mouth.’ Now, I do not quite agree here with I-tsing. At all events, wo must not conclude from what he says that there existed no Sanskrit MSS. at all at his time. We know they existed. We know that in the first century of our era Sanskrit MSS. were carried from India to China and translated there. Most likely therefore there were MSS. of also in existence. But I-tsing, for all that, was right in supposing that these MSS, were not allowed to bo used by students, and that they had always to learn the Veda by heart and from the mouth of a properly qualified teacher. Tho very fact that in the later law-books severe punishments are threatened against persons who copy the Voda or learn it from a MS., shows that MSS. existed, and that their existence interfered seriously with the ancient privileges of the Brahmans, as the only legitimate teachers of their sacred scriptures. If now, after having heard this account of I-tsing, we go back for about another thousand years, we shall feel less sceptical in accepting the evidence which we find in the so-called isikbyas, that is, collections of rules which, so far as we know at present, go back to the fifth century before our era, and which tell us almost exactly the same as what we can see in India at the present moment, namely that the education of children of the three twice-born castes, the Brahmanas, Kshatriyas, and Vaisyas, consisted in their passing at least eight years in the house of a Guru, and learning by heart the ancient Vedic hymns. The art of teaching had even at that early time been reduced to a perfect system, and at that time certainly there is not the slightest trace of anything, such as a book, or skin, or parchment, a sheet of paper, pen or ink, being known even by name to the of India; while every expression connected with what we should call literature, points to a literature (we cannot help using that word) existing in memory only, and being handed down with the most scrupulous care by means of oral tradition. I had to enter into these details because I know that, with our ideas of literature, it requires an effort to imagine the bare possibility of a large amount of poetry, and still more of prose, existing in any but a written form. And yet here too we only see what we sco elsewhere, namely that man, before the great discoveries of civilization were made, was able by greater individual efforts to achieve what to us, accustomed to easier contrivances, seems almost impossible. So-called savages were able to chip flints, to get fire by rubbing sticks of wood, which bafiles our handiest workmen. paadggetares 1 ghee: yee to preserve some songs Ww ich, as they believed, had ones secured them favour of their gods, had brought rain from heaven, or led them on to victory, they would have found no means of doing sot We have only to read such accounts as, for instance, Mr, William Wyatt Gill has given us in his ‘ Historical Sketches of Savage Life in Polynesia’, to see how<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">11</a></sup> anxious even savages are to preserve the records of their ancient heroes, ki and gods, particularly when the dignity or nobility of certain families depends on these or when they contain what might be called the title-deeds to large estates. And that the Vedic Indians were not the only savages of antiquity who discovered the means of preserving &amp; large literature by means of oral tradition, we may learn from Cresar?, not a very credulous witness, who tells us that the ‘ Druids were said to know a large number of verses by heart; that some of them spent twenty years in learning them, and that they considered it wrong to commit them to writing’—exactly the same story which we hear in India.</p>
+<p>We must return once more to the question of dates. We have traced the existence of the Veda, as handed down by oral tradition, from our days to the days of I-tsing in the seventh century after Christ, and again to the period of the Priitisikhyas, in the fifth century before Christ. In that fifth century 3.0. took place the rise of Buddhism, a religion built up on the ruins of the Vedic religion, and founded, go to say, on the denial of the divine authority ascribed to the Veda by all orthodox Brihmans. Whatever exists therefore of Vedic literature must be accommodated within the centuries preceding the rise of Buddhism, and if I tell you that there are three periods of Vedic literature to be accommodated, the third presupposing the second, and the second the first, and that even that first period presents us with ee eee History of Anciont Sanakrit Litorature, a collection, and a systematic collection of Vedic hymns, I think you will agree with me that it is from no desire for an extreme antiquity, but simply from a respect for facts, that students of the Veda have come to the conclusion that these hymns, of which the MSS, do not carry us back beyond the fifteenth century after Christ, took their origin in the fifteenth century before Christ,</p>
+<p>One fact I must mention once more, because I think it may carry conviction even against the stoutest ici</p>
+<p>I mentioned that the earliest inscription’ discovered in India belong to the reign of King Asoka, the of Kandragupta, who reigned from 259-222</p>
+<p>‘ore Christ. What is the language of those inscriptions? Is it the Sanskrit of the Vedic hymns? Certainly not. Is it the later Sanskrit of the Brihmanas and Sitras? Certainly not. These inscriptions are written in the local dialects as then spoken in India, and these local dialects differ from the grammatical Sanskrit about as much as Italian does from Latin. What follows from this? First, that the archaic Sanskrit of the Veda had ceased to be spoken before the third century B.c. Secondly, that even the later literaryand grammatical Sanskrit was no longer spoken and understood by the people at large; that Sanskrit therefore had ceased, nay, we may say, had long ceased to be the spoken language of the country when Buddhism arose, and that therefore the youth and manhood of the ancient Vedic language lie far beyond the period that gave birth to the teaching of Bu who, though he may have known Sanskrit, and even Vedic. Sanskrit, insisted again and again on the duty that his disciples should preach his doctrines in the language of the people whom they wished to benefit. And now, when the time allotted to me is nearly at an end, I find, as it always happens, that I have not been able to say one half of what I hoped to say as to the lessons to be learnt by us in India, even with regard to this one branch of human knowledge only, the study of the origin of religion. I hope, * however, I may have succeeded in showing you the entirely new aspect which the old problem of the theogony, or the origin and growth of the Devas or gods, assumes from the light thrown upon it by the Veda. Instead of positive theories, we now have positive facts, such as you look for in vain anywhere else; and though there is still a considerable interval between the as of the Veda, even in their highest form, and such concepts as Zeus, Apollon, and Athene, yet the chief riddle is solved, and we know now at last — _ “ss UC what stuff the gods of the ancient world were made of, But this theogonic process is but one side of the ancient Vedic religion, and there are two other sides of at least the same importance and of even a deeper interest to us. There are in fact three religions in the Veda, or, if Imay say 80, three naves in one great temple, reared, as it were, before our eyes by poets, prophets, and philosophers, Here, too, we can watch the work and the workmen. We have not to deal with hard formulas only, with unintelligible ceremonies, or petrified fetishes. We can see how the human mind arrives by a perfectly rational process at all its later irrationan «or oe alitics. This is what distinguishes the Veda from all other Sacred Books. Much, no doubt, in the Veda also, and in the Vedio ceremonial, is already old and unintelligible, hard and petrified. But in many cases the development of names and concepts, their transition from the natural to the supernatural, from the individual to the general, is still going on, and it is for that very reason that we find it so difficult, nay almost impossible, to translate the growing thoughts of the Veda into the full-grown and more than full-grown language of our time. Let us take one of the oldest words for god in the ~ Veda, such as deva, the Latin deus. Tho dictionaries tell you that deva means god and gods, and so, no doubt, it docs. But if we always translated deva in the Vedic hymns da t-g we tg mm ing, but y transformi thoughts o Vedic vee k do woh aa ey that owr idea of God is totally different from the idea that was intended to be oxpreased by deva; but even the Greck and Roman concept of gods would be totally inadequate to convey the thoughts imbedded in the Vedic deva. Deva meant originally bright, and nothing else. Meaning bright, it was constantly used of the sky, the stars, the sun, the dawn, the day, the spring, the rivers, the earth ; and when a poet wished to speak of all of these by one and the same word—by what wo should call a general term—he called them all Devas. When that had been done, Deva did no longer mean ‘the Bright ones,’ but the name com) all the qualities which the sky and the sun and the dawn shared in common, excluding only those that were peculiar to each. Here you see how, by the simplest process, the. Devas, the bright ones, might become and did become the Devas, the heavenly, the kind, the powerful, the invisible, the immortal—and, in the end, something very like the @cof of the Greeks and the Dii of the Romans, In this way one Beyond, the Beyond of Nature, was built up in the ancient religion of the Veda, and peopled with Dovas, and Asuras, and Vasus, and Adityas, all names for the bright solar, celestial, diurnal, and vernal powers of nature, without excluding, however, even the dark and unfriendly powers, those of the night, of the dark clouds, or of winter, capable of mischief, but always destined in the end to succumb to the valour and strength of their bright antagonists, We now come to the second nave of the Vedic temple, the second Beyond that was dimly perceived, and and named by the ancient Rishis, namely the world of the Departed Spirits. There was in India, as elsewhere, another very early faith, springing up naturally in the hearts of the people, that their fathers and mothers, when they departed this life, departed to a Beyond, wherever it might be, either in the East from whence all the bright Devas seemed to come, or more commonly in the West, the land to which they seemed to go, called in the Veda the realm of Yama or the setting sun. The idea that beings which once had been, could ever cease to be, had not yet entered their minds; and from the belief that their fathers existed somewhere, though they could see them no more, there arose the belief in another Beyond, and the germs of another religion. Nor was the actual power of the fathers quite imperceptible or extinct even after their death. Their continued to be felt in the ancient laws and customs of the family, most of which rested on their will and their authority. While their fathers were alive and strong, their will was law; and when, after their death, doubts or disputes arose on points of law or custom, it was but natural that the memory and the authority of the fathers should be appealed to to settle such points—that the law should still be their will. Thus Manu says (IV. 178): ‘On the path on which his fathers and grandfathers have walked, on that path ag aptep arene bey gh gl i the same manner then in which, out of the bright powers of nature, the Devas or gods had arisen, there arose out of predicates shared in common by the departed, such as pitris, fathers, prota, gone away, another general concept, what we should call Manes, the kind ones, Ancestors, Shades, Spirits or Ghosts, whose worship was nowhere more fully developed than in India. That common name, Pitris or Puthers, gradually attracted towards itself all that the fathers shared in common. It came to mean not only fathers, but invisible, kind, powerful, immortal, heavenly beings, and we can watch in the Veda, better perhaps than anywhere else, the inevitable, yet most touching metamorphosis of ancient thought,—the love of the child for father and mother ne eo an instinctive belief in the immortality of the soul.</p>
+<p>It is , and really more than strange, that not only should this important and prominent side of the ancient religion of the Hindus have been ignored, but that of late its very existence should have been doubted. I feel obliged, therefore, to add a few words in support of what I have said just now of the supreme importance of this belief in and this worship of ancestral spirits in India from the most ancient to the most modern times. Mr. Herbert Spencer, who has done so much in calling attention to ancestorworship as a natural ingredient of religion among all savage nations, declares in the most emphatic manner’, ‘that he has seen it implied, that he has*heard it in conversation, and that he now has it before him in print, that no Indo-European or Semitio nation, 80 far as we know, seems to have made a religion of the worship of the dead,’ I do not doubt his words, but I think that on so important a point, Mr. Herbert Spencer ought to have named his authorities. It seems to mo almost impossible that anybody who has ever opened a book on India should have made such a statement. There are hymns in the Rig-veda addressed to the Fathers. There are full descriptions of the worship due to the Fathers in the Brihmanas and Sitras. The epic poems, the law books, the Purfimas, all are brimful of allusions to ancestral offerings. The whole social fabric of India, with its laws of inheritance and marriage’, rests on a belief in the Mancs,—and yet we are told that no Indo- European nation seems to have made a religion of the worship of the dead. The Persians had their Fravashis, the Greeks their deol warpgor and their dafuoves, berOdol, exsx Odor, hidaxes Ovnradv dvOpdmay of fa duddecovely re dleas nal oxérAca épya, pa tooduevos wdvrn povrarres ex” alav, wdovroddéras (Hesiodi Opera et Dies, vv. 122-126);<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">12</a></sup><sup id="fnref:p248-2"><a class="footnote-ref" href="#fn:p248-2">13</a></sup> while among the Romans the Lares familiares and the Divi Manes were worshipped more zealously than any other 1, Manu goes so far as to tell us in one place (IIT, 208): ‘An oblation by Brihmans to their ancestors transcends an oblation to the deities ;’ and yet we are told that no Indo-European nation seems to have made a religion of the worship of the dead. Such things ought really not to be, if there is to be any progress in historical research, and I cannot help thinking that what Mr. Herbert Spencer meant was probably no more than that some scholars did not admit that the worship of the dead formed the whole of the religion of any of the Indo-European nations. That, no doubt, is perfectly trae, but it would be equally true, I believe, of almost any other religion. And on this point again the students of anthropology will learn more, I believe, from the Veda than from any other book. In the Veda the Pitris, or fathers, are invoked together with the Devas, or gods, but they are not confounded with them, The Devas never become Pitris, and though such adjectives as deva are sometimes applied to the Pitris, and they are raised to the rank of the older classes of Devas (Manu III. 192, 284, Yigiavalkya I. 268), it is easy to seo that the Pitris and Devas had each their independent origin, and ee ee human mind in the creation of its objects of worship. This is a lesson which ought never to be forgotten. We read in the Rig-veda, VL 52, 4: ‘May the rising Dawns protect me, may the flowing Rivers<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">14</a></sup> protect mo, may the firm Mountains protect mo, may the Fathers protect me at this invocation of the gods.’ Here nothing can be clearer than the separate existence of the Fathers, apart from the Dawns, the Rivers, and the Mountains, though they are included in one common Devahiti, or invocation of the gods. We must distinguish, however, from the very first, between two classes, or rather between two concepts of Fathers, the one comprising the distant, half-fortten, and almost mythical ancestors of certain ies or of what would have been to the poets of the Veda, the whole human race, the other consisting of the fathers who had but lately departed, and who were still, as it were, personally remembered and revered. The old ancestors in general approach more nearly to the gods. They are often represented as having gone to the abode of Yama, the ruler of the departed, and to live there in company with some of the Devas (Rig-veda VIL 76, 4, deviiniim sadhamiidah ; Rig-veda X. 16, 2, deviniim vasanth). We sometimes read of the great-grandfathers being in heaven, the grandfathers in the sky, the fathers on the earth, the first in company with the Adityas, the second with the Rudras, the last with the Vasus. All these are individual poetical conceptions*.</p>
+<p>Yama himself is sometimes invoked as if he were one of the Fathers, the first of mortals that died or that trod the path of the Fathors (the pitriyfina, X. 2, 7) leading to the common sunset in the West’,<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">15</a></sup><sup id="fnref:p250-2"><a class="footnote-ref" href="#fn:p250-2">16</a></sup> Still his real Deva-like nature is never completely lost, and, as the of the setting sun, he is indeed the leader of the Fathers, but not one of the Fathers himself? Many of the benefits which men enjoyed on earth were referred to the Fathers,as having first been procured and first enjoyed by them. They performed the first sacrifices, and secured the benefits arising from them. Even the great events in nature, such as the rising of the sun, the light of the day and the darkness of the night, were sometimes referred to them, and they were praised for having broken open the dark stable of the morning and having brought out the cows, that is, the days (X. 68, 11)*%, They were even praised for having adorned the night with stars, while in later writings the stars are said to be the lights of the good people who have entered into heaven®. Similar ideas, we know, prevailed among the ancient Persians, Grecks, and Romans, The Fathers are called in the Veda truthful (satya), wise (suviddtea), righteous (ritdvat), poets (kavi), leaders pathikr(t), and one of their most frequent epithets is semagh, Gslightlng in oem, veda fibie ancient intoxicating beverage of the Vedic Ri which was believed to bestow immortality‘, but which had been lost, or at all events had become<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">17</a></sup><sup id="fnref:p251-2"><a class="footnote-ref" href="#fn:p251-2">18</a></sup><sup id="fnref:p251-3"><a class="footnote-ref" href="#fn:p251-3">19</a></sup> difficult to obtain by the Aryas, after their migration into the Punjab’, Tho families of the Bhrigus, the Aiigiras, the Atharvans* all have their Pitris or Fathers, who are invoked to sit down on the grass and to accept the o' placed there for them. Even the name of Pitriyagia, sacrifice of the Fathers, occurs already in the hymns of the Rig-veda’. The following is one of the hymns of the Rig-veda by which those ancient Fathers were invited to come to their sacrifice (Rig-veda X. 15)*:— 1, ‘May the Soma-loving Fathers, the lowest, the highest, and the middle, arise. May the gentle and righteous Fathers who have come to life (again), protect us in these invocations ! 2. ‘May this salutation be for the Fathers to-day, for those who have departed before or after; whether they now dwell in the sky above the earth, or among the blessed people. 8. ‘L invited the wise Fathers .... may they come hither quickly, and sitting on the grass readily partake of the poured-out draught! 4. ‘Come hither to us with your help, you Fathers who sit on the grass! We have prepared these libations for you, accept them! Come hither with your most blessed protection, and give us health and wealth without fail! 5. ‘The Soma-loving Fathers have been called hither to their dear viands which are placed on the grass. Let them approach, let them listen, let them<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">20</a></sup><sup id="fnref:p252-2"><a class="footnote-ref" href="#fn:p252-2">21</a></sup> 6. ‘Bending your knee and sitting on my right, accept all this sacrifice. Do not hurt us, O Fathers, for any wrong that we may have committed against you, men as we are. 7. ‘When you sit down on the lap of the red dawns, grant wealth to the generous mortal! O Fathers, give of your treasure to the sons of this man here, and bestow vigour here on us! 8. ‘May Yama, as a friend with friends, consume the offerings according to his wish, united with those old Soma-loving Fathers of ours, the Vasishthas, who arranged the Soma draught.</p>
+<p>9. ‘Come hither, O Agni, with those wise and truthful Fathers who like to sit down near the hearth, who thi when yearning for the gods, who knew the sacrifice, and who were strong in praise with their songs.</p>
+<p>10, ‘Come, O Agni, with those ancient fathers who like to sit down near the hearth, who for ever praise the gods, the truthful, who eat and drink our oblations, making company with Indra and the gods.</p>
+<p>11. ‘O Fathers, you who have been consumed by Agni, come here, sit down on your seats, you kind guides! Eat of the offerings which we have placed on the turf, and then grant us wealth and strong offspring!</p>
+<p>12, *O Agni, O Gitavedas', at our request thou hast carried the offerings, having first rendered them sweet. Thou gavest them to the Fathers, and they fed on their share. Eat also, O god, the proffered oblations !</p>
+<p>13. ‘The Fathers who are here, and the Fathers who are not here, those whom we know, and those</p>
+<p>T Of, Max Miller, Rig-veda, transl. vol. i. p. 24, whom we know not, thou, Gitavedas, knowest how many they are, accept the well-made sacrifice with the sacrificial portions!</p>
+<p>14. ‘To those who, whether burnt by fire or not burnt by fire, rejoice in their share in the midst of heaven, grant thou, O King, that their body may take that life which they wish for?!’</p>
+<p>Distinct from the worship offered to these primitive ancestors, is the reverence which from an early time was felt to be due by children to their departed father, soon also to their grandfather, and great-grandfather. Tho ceremonies in which these more personal feelings found expression were of a moro domestic character, and allowed therefore of greater local variety. It would be quite impossible to give here even an sbstract only of the minute regulations which have been to us in the Brihmanas, the Srauta, Grihya, and SdmayAMirika Siitras, the Law-books, and a mass of later manuals on the performance of endless rites, all-intended to honour the Departed, Such are the minute prescriptions as to times and seasons, as to altars and offerings, as to the number and shape of the spcrificial vessels, as to the proper postures of the sacrificers, and the different ments of the vessels, that it is extremely difficult to eatch hold of what wo really care for, namely, the thoughts and intentions of those who first devised all these intricacies. Much has been eae on this class of sacrifices by European scholars also, beginning with Colebrooke's excellent essays on ‘ The Religious Ceremonies of the Hindus,’ first published in</p>
+<p>* Noto L. the Asiatic Researches, vol. v, Calcutta, 1798, But when we ask the simple question, What was the</p>
+<p>+ from whence all this outward ceremonial sprang, and what was the natural craving of the human heart which it seemed to satisfy, wo hardly get an intelligible answer anywhere. It is true that Sriddhas continue to be performed all over India to the present day, but we know how widely the modern ceremonial has diverged from the rules laid down in the old Sistras, and it is quite clear from the descriptions given to us by recent travellers that no one can understand the purport even of these survivals of the old ceremonial, unless he understands Sanskrit and can read the old Sitras, We are indeed told in full detail how the cakes were made which the Spirits were supposed to eat, how many stalks of grass were to be used on which they had to be offered, how long each stalk ought to be, and in what direction it should be held. All the things which teach us nothing are explained to us in abundance, but the few things which the true scholar really cares for are passed over, as if they had no interest to us at all, and have to be discovered under heaps of rubbish.</p>
+<p>In order to gain a little light, I think we ought to distinguish between—</p>
+<p>1. The daily ancestral sacrifice, the Pitriyagia, as one of the five Great Sacrifices (Mahiyagfas);</p>
+<p>9, The monthly ancestral sacrifice, the Pinda-pitriyagfa, as part of the New and Full-Moon sacrifice;</p>
+<p>%. The funeral ceremonies on the death of a householder;</p>
+<p>4. The Agapes, or feasts of love and charity, commonly called Sriddhas, at which food and other charitable gifts were bestowed on deserving persons in memory of the deceased ancestors. The name of Sriiddha belongs properly to this last class only, but it bas been transferred to the second and third class of sacrifices also, because Sriiddba formed an important part in them.</p>
+<p>The daily Pitriyagfa or Ancestor-worabip is one of the five sacrifices, sometimes called the Great Sacrifices*, which every married man ought to perform day by day. They are mentioned in the Grihya-sitras (Asv. IIL 1), as Dovayagfa, for the Devas, Bhitayagfa, for animals &amp;o., Pitriyagia, for the Fathers, Brahmayagja, for Brahman, i.e, study of the Veda, and Manushyayagia, for men, i.e. hospitality, &amp;. Moanu (III. 70) tells us the same, namely, that o eee ae be five great religious duties to perorm :—</p>
+<p>1, The Brahma-sacrifice, io. the. studying and teaching of the Veda (sometimes called Ahuta). 2. The Pitri-sacrifice, i. ¢. the offering of cakes and water to the Manes (sometimes called Prisita). 8. The Deva-sacrifice, i.e. the offering of oblations to the Gods (sometimes called Huta). 4. The Bhita-sacrifice, i.c. the giving of food to living creatures (sometimes called Prahuta). 5. The Manushya-sacrifice, i.c. the receiving of guests with hospitality (sometimes called Brihmya huta*). The performance of this daily Pitriyagia seems to<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">22</a></sup><sup id="fnref:p256-2"><a class="footnote-ref" href="#fn:p256-2">23</a></sup> have been extremely simple. The householder had to put his sacred cord on the right shoulder, to say *Svadh&amp; to the Fathers,’ and to throw the remains of certain offerings towards the South’. The human impulse to this sacrifice, if sacrifice it can be called, is clear enough. The five ‘ great sacrifices’ comprehended in early times the whole duty of man from day to day. They were connected with his daily meal*. When this meal was preparing, and before he could touch it himself, he was to offer something to the Gods, a Vaisvadeva offering*, in which the chief deities were Agni, Soma, the Visve Devas, Dhanvantari, a» kind of Aesculapius, Kuhbi and Anumati (phases of the moon), Pragipati, lord of creatures, Dyavi-prithivi, Heaven and Earth, and Svishtakrit, the fire on the hearth. After having thus satisfied the Gods in the four quarters, the householder had to throw some oblations into the open air, which were intended for animals, and in some cases for invisible beings, ghosts, and such like. Then he was to remember the Departed, the Pitris, with some offerings ; but even after having done this he was not yet to begin his own repast, unless he had also given something to strangers (atithis).</p>
+<p>When all this had been fulfilled, and when, besides, the householder, as we should say, had said his daily prayers, or repeated what he had learnt of the Veda, then and then only was he in harmony with the world that surrounded him, the five Great Sacrifices had been performed by him, and he was free from all<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">24</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">25</a></sup></p>
+<p>This Pitriyagia, as one of the five daily sacrifices, is described in the Brihmanas, the Grihya and Simayftirike Stitras, and, of course, in the legal Sambitas. Rajondralil Mitra’ informs us that ‘orthodox Brihmans to this day profess to observe all these five ceremonies, but that in reality only the offerings to the gods and manes are strictly observed, while the reading is completed by the repetition of the Giyatrt only, and charity and feeding of animals are casual and uncertain,’ Quite different from this simple daily ancestral offering is the Pitriyagfa or Pinda-pitriyagiia, which forms part of many of the statatable sacrifices, and, first of all, of the New and Full-Moon sacrifice. Hore again the human motive is intelligible enough. It was the contemplation of the regular course of nature, the discovery of order in the coming and going of the heavenly bodies, the growing confidence in some ruling power of the world which lifted man’s thoughts from his daily work to higher regions, and filled his heart with a desire to approach these higher powers with praise, thanksgiving, and offerings. And it was at such moments as the waning of the moon that his thoughts would most naturally turn to those whose life had waned, whose bright faces were no longer visible on earth, his fathers or ancestors. Therefore at the very beginning of the New-Moon sacrifice, we are told in the Brihmanas* and in the Srauta-sitras, that a Pitriyagiia, a sacrifice to the Fathers, has to be performed. A Karu<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">26</a></sup> or pie had to be prepared in the DakshinAgni, the southern fire, and the offerings, consisting of water and round cakes (pindas), were specially dedicated to father, grandfather, and great-grandfather, while the wife of the sacrificer, if she wished for a son, was allowed to eat one of the cakes*. Similar ancestral offerings took place during other sacrifices too, of which the New and Full-Moon sacrifices form the general type. It may be quite true that these two kinds of ancestral sacrifices have the same object and share the same name, but their character is different; and if, as has often been the case, they are mixed up together, we lose the most important lessons which a study of the ancient ceremonial should teach us. I cannot deseribe the difference between these two Pitriyagiias more decisively than by pointing out that the former was performed by the father of family, or, if we may say 80, by a layman, the latter by a regular priest, or a class of priests, selected by the sacrificer to act in his behalf. As the Hindus themselves would put it, the former is a grihya, a ee ea a domestic, the latter a srauta, a priestly ceremony*. We now come to a third class of ceremonies which are likewise domestic and personal, but which differ<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">27</a></sup><sup id="fnref:p259-2"><a class="footnote-ref" href="#fn:p259-2">28</a></sup> from the two preceding ceremonies by their occasional character, I mean the funeral, as distinct from the ancestral ceremonies, In ons respect these funeral ceremonies may represent an earlier phase of worship than the daily and monthly ancestral sacrifices. They lead up to them, and, as it were, prepare the departed for their future dignity as Pitris or Ancestors. On the other hand, the conesption of Ancestors in general must have existed before any departed person could have been raised to that rank, and I therefore preferred to describe the ancestral sacrifices first.</p>
+<p>Nor need I enter here very fully into the character of the special funeral ceremonies of Indis. I described them in a special paper, ‘On Sepulture and Sacrificial Customs in the Veda,’ nearly thirty years ago}. Their spirit is the same as that of the funeral ceremonies of Greeks, Romans, Slavonic, and Teutonic nations, and the coincidences between them all are often most surprising. In Vedic times the people in India both burnt and buried their dead, and they did this with a certain solemnity, and, after a time, according to fixed rules. Their ideas about the status of the departed, after their body had been burnt and their ashes buried, varied considerably, but in the main they seem to have believed in o lifo to come, not very different from our life on earth, and in the power of the departed to confer blessings on their descendants. It soon therefore became the interest of the survivors to secure the favour of their departed friends by observances and offerings which, at first,<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">29</a></sup> were the spontaneous manifestation of human feelings, but which soon became traditional, technical, in fact, ritual. On the day on which the corpse had been burnt, the relatives (samfnodakas) bathed and poured out a handful of water to the deceased, pronouncing his name and that of his family*. At sunset they returned home, and, as was but natural, they were told to cook nothing during the first night, and to observe certain rules during the next day up to ten days, according to the character of the deceased. These were days of mourning, or, as they were afterwards called, days of impurity, when the mourners withdrew from contact with the world, and shrank by # natural impulse from the ordinary occupations and pleasures of life *. Then followed the collecting of the ashes on the 11th, 18th or 15th day of the dark half of the moon. On returning from thence they bathed, and then offered what was called a Sriddha to the departed. This word Sriddha, which meets us here for the first time, is full of interesting lessons, if only properly understood. First of all it should be noted that it is absent, not only from the hymns, but, so far as we know at present, even from the ancient Brihmanas. It seems therefore a word of a more modern origin. There is o passage in Apastamba’s Dharma-sttras which betrays, on the part of the author, a consciousness of the more modern origin of the Sriddhas *:—<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">30</a></sup></p>
+<p>‘Formerly men and gods lived together in this world, Then the gods in reward of their sacrifices went to heaven, but men were left behind, Those men who perform sacrifices in the same manner a3 the gods did, dwelt (after death) with the gods and Brahman in heaven. Now (seeing men left behind) Manu revealed this ceremony which is designated by the word Sriddha.’</p>
+<p>Sriddha has assumed many? meanings, and Manu’, for instance, uses it almost synonymouasly with pitriyagia. But its original meaning seems to have been ‘that which is given with sraddhi or faith,’ i.e. charity bestowed on deserving persons, and, more particularly, on Brihmanas. The gift was called ariddha, but the act itself also was called by the same name. The word is best explained by Nirfiyana in his commentary on the Grihya-shtras of Asvaliyana (IV. 7), ‘ Sriddha is that which is given in faith to Brihmans for the sake of the Fathers*.</p>
+<p>Such charitable gifts flowed most naturally and abundantly at the time of a man's death, or whenever his memory was revived by happy or unhappy events in « family, and hence Sraddha has become the general name for ever so many sacred acts com-<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">31</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">32</a></sup> memorative of the departed. We hear of Sriddhas not only at funerals, but at joyous events also, when presents were bestowed in the name of the family, and therefore in the name of the ancestors also, on all who had a right to that distinction. It is a mistake therefore to look upon Sriddhas simply as offerings of water or cakes to the Fathers. An offering to the Fathers was, no doubt, a symbolic part of each Sriddha, but its more important character was charity bestowed in memory of the Fathers. This, in time, gave rise to much abuse, like the bestowed on the Church during the Middle Ages. But in the beginning the motive was excellent. It was simply a wish to benefit others, arising from the conviction, felt more strongly in the presence of death than at any other time, that as we can carry nothing out of this world, we ought to do as much good as possible in the world with our worldly goods. At Sriiddbas the Brihmanas were said to represent the sacrificial fire into which the gifts should be thrown!. If we translate here Brihmanas by priests, we can easily understand why there should have been in later times so strong a feeling against Sriddhas. But priest is a very bad rendering of Brahmana. The Brahmanas were, socially and intellectually, a class of men of high breeding. They were a recognised and, no doubt, a most essential element in the ancient society of India, As they lived for others, and were excluded from most of the lucrative pursuits of life, it was a social, and it soon became a religious duty, that they should be supported by the community at large. Great care was taken that<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">33</a></sup> the recipients of such bounty as was bestowed at Sriddhas should be strangers, neither friends nor enemies, and in no way related to the family. Thus Apastamba says’: ‘The food eaten (at a Sriiddha) by persons related to the giver is a gift offered to goblins. It reaches neither the Manes nor the Gods’ A man who tried to curry favour by bestowing Sriddhika gifts, was called by an opprobrious name, a Sriddha-mitra *.</p>
+<p>Without denying therefore that in later times the system of Sriddhas may have degencrated, I think we can perceive that it eprang from a pure source, and, what for our present purpose is even more important, from an intelligible source.</p>
+<p>us now return to the passage in the Grihyastitras of Asvaliyana, where we met for the first time with the name of Sriddha*, It was the Sriddha to be given for the sake of the Departed, after his ashes had been collected in an urn and buried. This Sraddba is called ckoddishta‘, or, as we should say, personal. It was meant for one person only, not for the three ancestors, nor for all the ancestors. Its object was in fact to raise the departed to the rank of a Pitri, and this had to be achieved by Sraddha offerings continued during a whole year. This at least is the general, and, most likely, the original rule, Apastamba says that the Sriddha for a deceased relative should bo performed every day during the year, and that after that a monthly Srdddha only should be performed or none at all, that is, no more<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">34</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">35</a></sup><sup id="fnref:p264-3"><a class="footnote-ref" href="#fn:p264-3">36</a></sup></p>
+<p>Sriddha*, because the departed shares henceforth in the regular Parvana-sriddhas*, Sitikh&amp;yans says the same*, namely that the personal Sriiddha laste for year, and that then ‘the Fourth’ is dropped, i.e, the great-grandfather was dropped, the grandfather became the , the father the grandfather, while the lately Departed occupied the father’s place among the three principal Pitris‘. This was called the Sapindikarana, i.e. the elevating of the departed to the rank of an ancestor. There are here, as elsewhere, many exceptions. Gobhila allows six months instead of a year, or even a Tripaksha®, ie, three half-months; and lastly, any auspicious event (vriddhi) may become the occasion of the Sapindikarana °. The full number of Sriddhas necessary for the Sapindana is sometimes given as sixteen, viz. the first, then one in each of the twelve months, then two semestral ones, and lastly the Sapindana. But here too much variety is allowed, though, if the Sapindana takes place before the end of the year, the number of sixteen Sriddhas has still to be made up*.<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">37</a></sup><sup id="fnref:p265-2"><a class="footnote-ref" href="#fn:p265-2">38</a></sup><sup id="fnref:p265-3"><a class="footnote-ref" href="#fn:p265-3">39</a></sup><sup id="fnref:p265-4"><a class="footnote-ref" href="#fn:p265-4">40</a></sup></p>
+<p>When the Sriddha is offered on account of an auspicious event, such as a birth or a marriage, the fathers invoked are not the father, grandfather, and great-grandfather, who are sometimes called asrumukha, with tearful faces, but the ancestors before them, and they are called nindimukha, or joyful}.</p>
+<p>Colebrooke*, to whom we owe an excellent desoription of what a Sriddha is in modern times, took evidently the same view. ‘The first set of funeral ceremonies,’ he writes, ‘is adapted to effect, by means of oblations, the re-embodying of the soul of the deceased, after burning his corpse. The apparent scope of the second sct is to raise his shade from this world, where it would else, according to the notions of the Hindus, continue to roam among demons and evil spirits, up to heaven, and then deify him, as it were, among the manes of departed ancestors. For this =, a Sriddha should regularly be offered to the deceased on the day after the mourning expires ; twelve other Sriddhas singly to the deceased in twelve successive months ; similar obsequies at the end of the third fortnight, and also in the sixth month, and in the twelfth; and the oblation called Sapindana on the first anniversary of his decease*. At this Sapindana Sriddha, which is the last of the ekoddishta sriddhas, four funeral cakes are offered to the deceased and his three ancestors,<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">41</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">42</a></sup></p>
+<p>Pare Pee ee ee that consecrated to the deceased being divided into three portions and mixed with the other three cakes. The portion retained is often offered to the deceased, and the act of union and fellowship becomes complete*,’ When this system of Sriddhas had once been started, it seems to have spread very rapidly. We soon hear of the monthly Sriddha, not only in memory of one person lately deceased, but as part of the Pitriyagia, and as obligatory, not only on householders (agnimat), but on other persons also, and, not only on the three upper castes, but even, without hymns, on Sddras*, and as to be performed, not only on the day of New Moon, but on other days also ®, whenever there was an opportunity. Gobhils seems to look upon the Pindapitriyagfa as itself o Sraddha‘, and the commentator holds that, even if there are no pindas or cakes, the Brihmans t still to be fed. ‘This Sriddha, however, is di tinguished from the other, the true Sriddha, called Anviharys, which follows it, and which is properly known by the name of Parvana Sriddha. The same difficulties which confront us when we try to form a clear conception of the character of the various ancestral ceremonies, were felt by the Brih-<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">43</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">44</a></sup><sup id="fnref:p267-3"><a class="footnote-ref" href="#fn:p267-3">45</a></sup><sup id="fnref:p267-4"><a class="footnote-ref" href="#fn:p267-4">46</a></sup> mans themselves, as may be seen from the long discussions in the commentary on the Sriddha-kalpa!, and from the abusive language used by KandrakAnta Tarkilatkira against Raghunandana. The question with them assumes the form of what is pradhina (primary) and what is afga (secondary) in these sacrifices, and the final result arrived at is that sometimes the offering of cakes is pradhfina, as in the Pindapitriyagia, sometimes the feeding of Brahmans only, as in the Nitya-sriiddha, sometimes both, as in the Sapindikarana.</p>
+<p>We may safely say, therefore, that not a day passed in the life of the ancient people of India on which they were not reminded of their ancestors, both near and distant, and showed their respect for them, partly by symbolic offerings to the Manes, partly by charitablo gifts to deserving persons, chiefly Brihmans. Theso offertories varied fromthe simplest, such as milk and fruits, to the costliest, such as gold and jewels. The feasts given to those who were invited to officiate or assist at a Sriddha seem in some cases to have been very sumptuous*, and what is very important, the eating of meat, which in later times was strictly forbidden in many sects, must, when the Sitras were written, have been fully recognised at these feasts, éven to the killing and eating of a cow’. This shows that these Sriddhas, though possibly of later date than the Pitriyagfas, belong nevertheless to a very carly phase of Indian life, And though<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">47</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">48</a></sup><sup id="fnref:p268-3"><a class="footnote-ref" href="#fn:p268-3">49</a></sup> much may have been changed in the outward form of these ancient ancestral sacrifices, their original solemn character has remained unchanged. Even at t, when the worship of the ancient Devas is ridieuled by many who still take part in it, the worship of the ancestors and the offering of have maintained much of their old sacred character. They have sometimes been compared to the ‘communion’ in the Christian Church, and it is certainly true that many natives speak of their funeral and ancestral ceremonies with a hushed voice with real reverence. They alone seem still to impart to their life on earth a deeper significance and a higher</p>
+<p>Tcould go even a step further and express my belief, that the absence of such services for the dead and of ancestral commemorations is a real loss in our own religion. Almost every religion recognises thom as tokens of a loving memory offered to a father We, in the North, shrink from these open manifestations of grief, but our hearts know often a deeper bitterness ; nay, there would seem to be « higher truth than we at first imagine in the belief of the ancients that the souls of our beloved ones leave us no rest, unless they are appeased by daily prayers, or, better still, by daily acts of goodness in remembrance of them?.</p>
+<p>* Noto K.</p>
+<p>But there is still another Beyond that found expression in the ancient religion of India. Besides the Devas or Gods, and besides the Pitris or Fathers, there was a third world, without which the ancient religion of India could not have become what we seo it in the Veda, That third Beyond was what the poets of the Veda call the Rita, and which I believe meant originally no more than ‘the straight lino.’ It is applied to the straight line of the sun in its daily course, to the straight line followed by day and night, to the straight line that regulates the seasons, to the straight line which, in spite of many momentary deviations, was disco to run through the whole realm of nature. We call that Rita, that straight, direct, or right line, when we apply it in a more general sense, the Law of Nature; and when we apply it to the moral world, we try to express the same idea again by speaking of the Moral Law, the law on which our life is founded, the eternal Law of Right and Reason, or, it may be, ‘that which makes for righteousness’ both within us and without}. And thus, as a thoughtful look on nature led to the first perception of bright gods, and in the end of a&amp; God of light, as love of our parents was transfigured into piety and a belief in immortality, a recognition of the straight lines in the world without, and in the world within, was raised into the highest faith, a faith in a law that underlies everything, a law in which we may trust, whatever befall, a law which speaks within us with the divine voice of conscience, and tells us ‘this is rita,’ ‘this is right,’ ‘this is true,’ whatever the statutes of our ancestora, or even the Voices of our bright gods, may say to the contrary.<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">50</a></sup> These thres Beyonds are the three revelations of antiquity ; and it is due almost entirely to the discovery of the Veda that we, in this nineteenth century of ours, have been allowed to watch again these early phases of thought and religion, which had passed away before the first beginnings of other literatures *. In the Veda an ancient city has been laid bare before our eyes which, in the history of all other religions, js filled up with rubbish, and built over by new architects. Some of the earliest and most instructive seenes of our distant childhood have risen once more above the horizon of our memory which, until thirty or forty years ago, seemed to have vanished for ever.</p>
+<p>Only a few words more to indicate at least how this religious growth in India contained at the same time the germs of Indian philosophy. Philosophy in India is, what it ought to be, not the denial, but the fulfilment of religion; it is the highest religion, and the oldest name of the oldest system of philosophy</p>
+<p>——eeeaeEE ee in India is VedAnts, that is, the end, the goal, the highest object of the Veda.</p>
+<p>Let us return once more to that ancient theologian who lived in the fifth century 3.0, and who told us that, even before his time, all the gods had been discovered to be but three gods, the gods of the Zarth, the gods of the Aér, and the gods of the Sky, invoked under various names. The same writer tells us that in reality there is but one God, but he does not call him the Lord, or the Highest God, the Creator, Ruler and Proserver of all things, but he calls him Atman, tHE Ssty. Tho one Atman or Self, he says, is praised in many ways owing to the greatness of the godhead. at bes See ee oe ee Oe ee but so many members of the one Atman, Solf, and thus it has boon said that the poets compose their praises according to the multiplicity of the natures of the beings whom they praise.’</p>
+<p>It is true, no doubt, that this is the language of a philosophical theologian, not of an ancient poet. Yot these philosophical reflections belong to the fifth century before our era, if not to an earlier date; and the first germs of such thoughts may be discovered in some of the Vedic hymns also. I have quoted already from the hymns such passages as*—‘Thoy speak of Mitra, Varuna, Agni; then he is the heavenly bird Garutmat; that which is and is one the poeta call in various ways; they speak of Yama, Agni, MAtarisvan.’</p>
+<p>In another hymn, in which the sun is likened to a bird, we read: ‘ Wise poeta represent by their words the bird who is one, in many ways*’ All this is still tinged with mythology; but there are other passages from which purer light beams upon us, as when one poet asks*:</p>
+<p>‘Who saw him when ho was first born, when ho who has no bones bore him who has bones? Where was the breath, the blood, the Self of the world? Who went to ask this from any that know it?’</p>
+<p>Here, too, the expression is still helpless, but though the flesh is weak, the spirit is very willing.<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">51</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">52</a></sup> The expression ‘Ho who has bones’ is meant for that which has assumed consistency and form, the Visible, as opposed to that which has no bones, no body, no form, the Invisiblo, while ‘ breath, blood, and self of the world’ are but so many attempts at finding names and concepts for what is by necessity inconceivable, and therefore unnameable. In the second period of Vedic literature, in the so-called Brihmanas, and more particularly in what ee the Vedinta portion, these thoughts advance to perfect clearness and definiteness. Here the development of religious thought, which took its beginning in the hymns, attains to its fulfilment. The circle becomes complete. Instead of comprehending the One by many names, the many ames are now comprehended to be the One. The old names are openly discarded ; even such titles as PragApati, lord of creatures, Visvakarman, maker of all things, Dhatri, creator, are put aside as inadequate. The name now used is an expression of nothing but the purest and highest subjectiveness,—it is Atman, the Self, far more abstract than our Ego,— the Self of all things, the Self of all the old mythological gods—for they were not mere names, but names intended for something—lastly, it is the Self in which ench individual self must find rest, must come to himself, must find his own true Self. You may remember that I spoke to you in my second lecture of a boy who insisted on being sacrificed by his father, and who, when he came to Yama, the ruler of the departed, was granted three boons, and who then requested, as his third boon, that Yama should tell him what became of man after death. That dialogue forms part of one of the Upanishads, it belongs to the Vedinta, the end of the Veda, the highest aim of the Veda. I shall read you a few extracts from it.</p>
+<p>Yama, the King of the Departed, says:</p>
+<p>‘Men who are fools, dwelling in ignorance, though wise in their own sight, and puffed up with vain knowledge, go round and round, staggering to and fro, like blind led by the blind.</p>
+<p>‘The future never rises before the eyes of the careless child, deluded by the delusions of wealth. This ia the world, he thinks; there is no other; thus ee under my sway (the sway of</p>
+<p>“The wise, who by means of meditating on his Self, recognises the Old (the old man within) who is difficult to see, who has entered into darkness, who is hidden in the cave, who dwells in the abyzs, as God, he indeed leaves joy and sorrow far behi</p>
+<p>‘That Self, the Knower, is not born, it dies not; it came from nothing, it never became anything. The Old man is unborn, from everlasting to everlasting; he is not killed, though the body be killed.</p>
+<p>‘That Self is smaller than small, greater than great; hidden in the heart of the creature. A man who has no more desires and no more grief, sees the majesty of the Self by the grace of the creator.</p>
+<p>‘Though sitting still, he walks far; though lying down, he goes everywhere. Who save myself is able to know that God, who rejoices, and rejoices not?</p>
+<p>‘That Self cannot be gained by the Veda; nor by the understanding, nor by much learning. He whom the Self chooses, by him alone the Self can be gained. The Self chooses him as his own.</p>
+<p>‘But he who has not first turned away from his wickedness, who is not calm and subdued, or whose mind is not at rest, he can never obtain the Self, even by knowledge.</p>
+<p>‘No mortal lives by the breath that goes up and by the breath that goes down. We live by another, in whom both repose.</p>
+<p>‘Well then, I shall tell thee this mystery, the Sef, after death.</p>
+<p>‘Some are born again, as living beings, others enter into stocks and stones, according to their work, and to their knowledge.</p>
+<p>‘But he, the Highest Person, who wakes in us while we are asleep, shaping one lovely sight after another, he indeed is called the Light, he is called Brahman, he alone is called the Immortal. All worlds are founded on it, and no one goes beyond.</p>
+<p>‘As the one fire, after it has entered the world, though one, becomes different according to what it burns, thus the One Self within all things, becomes different, according to whatever it enters, but it exists also apart, ‘As the sun, the eye of the world, is not contaminated by the external impurities seen by the eye, thus the One Self within all things is never contaminated by the sufferings of the world, being himself apart. ‘There is one eternal thinkor, thinking non-eternal thoughts ; he, though one, fulfils the desires of many. The wise who perceive Him within their Self, to them belongs eternal lifo, eternal peace}. 175 2 gploapa ro evedparer (ui) wal epiry. Soo also Ruskin, Sesame, p. 03.</p>
+<p>* Whatever there is, the whole world, when forth (from Brahman), trembles in his breath. That is @ great terror, like a drawn sword. Those who know it, become immortal. nich Cin ae ) cannot be reached by speech, by paren by hi who says, He is, the eye. He cannot be apprehended,</p>
+<p>‘When all desires that dwell in the heart cease, then the mortal becomes immortal, and obtains Brahman.</p>
+<p>*When all the fetters of the heart here on earth are broken, when all that binds us to this life is undone, then the mortal becomes immortal :—hero my teaching ends,’</p>
+<p>This is what is called Vedinta, the Veda-end, the end of the Veda, and this is the religion or the philosophy, whichever you like to call it, that has lived on from about 500 B.c. to the present day. If the people of India can be said to have now any system of religion at all,—apart from their ancestral sacrifices and their Sriddhas, and apart from mere casteobservances,—it is to be found in the Vedinta philosophy, the leading tenets of which are known to some extent in every village’, That great revival of religion, which was inaugurated some fifty years ago by Ram-Mobun Roy, and is now known as the Brahma- Samég, under the leadership of my noble friend Keshub Chunder Sen, was chiefly founded on the Upanishads, and was Vedintic in spirit. There is, in fact, an unbroken continuity between the most modern and the most ancient phases of Hindu thought, extending over more than three thousand years.<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">53</a></sup> To the present day India acknowledges no higher authority in matters of religion, ceremonial, customs, and law than the Veda, and so long as India is India, nothing will extinguish that ancient spirit of Vedintism which is breathed by every Hindu from his earliest youth, and pervades in various forms the prayers even of the idolater, the speculations of the ) , and the proverbs of the beggar. For purely practical reasons therefore,—I mean for the very practical object of knowing something of the secret springs which determine the character, the thoughts and deeds, of the lowest as well as of the highest amongst the people in India,—an acquaintance with their religion, which is founded on the Veda, and with their philosophy, which is founded on the Vedinta, is highly desirable. It is easy to make light of this, and to ask, as some statesmen have asked, even in Europe, What has religion, or what has philosophy, to do with politics ? In India, in spite of all appearances to the contrary, and notwithstanding the indifference on religious matters so often paraded before the world by the Indians themselves, religion, and philosophy too, are great powers still. Read the account that has lately been published of two native statesmen, the administrators of two first-class states in Saurdshtra, Junfigadh and Bhavnagar, Gokulaji and Gaurisankara’, and you<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">54</a></sup> will see whether the Vedinta is still a moral and &amp; political power in India or not.</p>
+<p>But I claim even more for the Vedanta, and I recommend its study, not only to the candidates for the Indian Civil Service, but to all true students of philosophy. It will bring before them a view of life, different from all other views of life which are placed before us in the History of Philosophy. You saw how behind all the Devas or gods, the authors of the Upanishads discovered the Atman or Self. Of that Self they predicated three things only, that it is, that it perceives, and that it enjoys eternal bliss. All other predicates were negative: it is not this, it is not that—it is beyond anything that we can conceive or name,</p>
+<p>But that Self, that Highest Self, the Paramitman, could be discovered after a severe moral and intellectual discipline only, and those who had not yet discovered it, were allowed to worship lower gods, human wants. Tinos whe kaew the other feds to and to employ more poetical names to be but names or persons—personae or masks, in the true sense of the word—pratikas, as they call them in Sanskrit—knew also that those who worshipped these names or persons, worshipped in truth the Highest the highest aim of all. This was the turning-point of his inner life. Whon the celebrated Vedanti anchorite, Rima Bav&amp;, visited ee eiihemin panel teens When another anchorite, Paramahanes Saktidananda, passed through Junfigadh on a pilgrimage to Girnar, Gokulaji was regularly initiated in the secrets of the Vedinta. Ho mon became highly proficient in it, and through the whole course of his life, whether in power or in disgrace, his belief in the doctrines of the Vedanta supported him, and made him, In the opinion of English statesmen, the model of what a native statesman ought to be. Self, though ignorantly. This is a most characteristic feature in the religious history of India. Even in the Bhagavadgité, a rather popular and exoteric of Vedintie doctrines, the Supreme Lord or vat himself is introduced as saying: ‘Even those who worship idols, worship me?’</p>
+<p>But that was not all, As behind the names of Agni, Indra, and Pragipati, and behind all the mythology of nature, the ancient.sages of India had discovered the Atman—let us call it the objective Self-they perceived also behind the veil of the body, behind the senses, behind the mind, and behind our reason (in fact behind the mythology of the soul, which we often call psychology), another Atman, or the subjective Self. That Self, too, was to be discovered by &amp; severe moral and intellectual discipline only, and those who wished to find it, who wished to know, not themselves, but their Self, had to cut far deeper than the senses, or the mind, or the reason, or the ordinary Ego. All these too were mere Devas, bright apparitions—mere names—yet names meant for something, Much that was most dear, that had seemed for a<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">55</a></sup> time their very self, had to be surrendered, before they could find the Self of Selves, the Old Man, the Looker-on, a subject independent of all personality, an existence independent of all life.</p>
+<p>When that point bad been reached, then the highest knowledge began to dawn, the Self within (the Pratyagitman) was drawn towards the Highest Self (the ParamAtman), it found its true self in the Highest Self, and the oneness of the subjective with the objective Self was recognised as underlying all reality, as the dim dream of religion,—as the pure light of philosophy.</p>
+<p>This fundamental idea is worked out with systematic completeness in the Vedinta philosophy, and no one who can appreciate the lessons contained in Berkeley's philosophy, will read the Upanishads and the Brahma-sttras and their commentaries without feeling a richer and a wiser man.</p>
+<p>I admit that it requires patience, discrimination, and a certain amount of self-denial before we can discover the grains of solid gold in the dark mines of Eastern philosophy. It is far easier and far more amusing for shallow critics to point out what is absurd and ridiculous in the religion and philosophy of the ancient world than for the earnest student to discover truth and wisdom under strange disguises. Some progress, however, has been made, even during the short span of life that we can remember. Tho Sacred Books of the East are no longer a mere butt for the invectives of missionaries or the sarcasms of philo-</p>
+<p>They have at last been recognised as historical documents, aye, as the most ancient documents in the history of the human mind, and as palsontological records of an evolution that begins to elicit wider and deeper sympathies than the nobular formation of the planet on which we dwell for a or the organic development of that chrysalis which we call man. r</p>
+<p>If you think that I exaggerate, let me read you in conclusion what one of the greatest philosophical critics—and certainly not a man given to admiring the thoughts of others—snys of the VedAnta, and more particularly of the Upanishads. Schopenhauer</p>
+<p>‘In the whole world there is no study 0 beneficial and so elevating as that of the Upanishads. It has ng ane may eA os aa iy death +.’</p>
+<p>I have thus tried, so far as it was possible in one course of lectures, to give you some idea of ancient India, of its ancient literature, and, moro particularly, of its ancient religion. My object was, not merely to place names and facts before you, these you can find in many published books, but, if possible, to make you see and feel the general human interests that are involved in that ancient chapter of the history of the human race. I wished that the Veda and its religion and philosophy should not only seem to you curious or strange, but aa That Stes "wee Se. Peek, Seamething concerns ourselves, something of our own intellectual growth, some recollections, as it wore, of our own childhood, or at least of the childhood of our own race, I feel convinced that, placed as we are<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">56</a></sup> here in this life, we have lessons to learn from the Veda, quite as important as the lessons we learn at school from Homer and Virgil, and lessons from the Vedinta quite as instructive as the systems of Plato or Spinoza.</p>
+<p>I do not mean to say that everybody who wishes to know how the human race came to be what it is, how language came to be what it is, how religion came to be what it is, how manners, customs, laws, and forms of government came to be what they are, how we ourselyes came to be what we are, must learn Sanskrit, and must study Vedic Sanskrit. But I do believe that not to know what a study of Sanskrit, and particularly a study of the Veda, has already done for illuminating the darkest passages in the history of the human mind, of that mind on which we ourselves are feeding and living, is a misfortune, or, at all events, a loss, just as I should count it a loss to have passed through life without knowing something, however little, of the earth and its goological formation, of the movements of the sun, the moon, and the stars—and of the thought, or the will, or the law, that governs these movements.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0283.jpg" alt="Page 283 of the scan: a picture, a plate or a page with little text." loading="lazy" width="403" height="598">
+<figcaption><strong>Scan page 283.</strong> Page 283 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 229–283 of the <a href="https://www.indianculture.gov.in/rare-books/title=India:_What_Can_it_Teach_Us?/nid=2666199">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p230-1">
+<p>On the early use of lotlers for public inscriptions, see Hayman, Journal of Philology, 1879, pp. 141, 142, 160; Hicks, Manual of Grook Historical Inscriptions, pp. 1 seqq.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>Horod. (vy. 50) says: ‘I mw Phonielan letters on certain tripods in a temple of the Insmonian Apollo at Thobes in Boolian, the most of them like the Ionian letters.”&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-3">
+<p>Manch, Dio Nordiech Germanischen Volker, p. 249.&#160;<a class="footnote-backref" href="#fnref:p230-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>Herod. (vy, 58) mys: ‘The Tonians from of old call Afdur topSdpar, because once, in dofnult of the former, they uaod to employ the latter. And even down to my own time, many of the barbarians write on such diphthorm.’&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Hokatmos and Kadmos of Milotos (620 [Skt.] Charon of Lampsakos (504 n.), Xanthos the Lydian (403 2.c), Pherekydes of Lores (480 3, [Skt.] Hellanikos of Mityleno (450 2.0), &amp;e,&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>Lewis, Astronomy, p. 92.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-2">
+<p>Seo Hayman, Journal of Philobogy, 1879, p. 189,&#160;<a class="footnote-backref" href="#fnref:p232-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>1 Seo M. M., History of Anclont Sanskrit Literature, pp. 497 20q9,, ‘On the Introduction of Writing in India.’&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>Boe my article on the date of the Kasikh in the Indlan Antiquary, 1890, p, 806. Deux Chapitzes oxtralts des Mémoires d'I-tsing, sur son voyage dans I'Inde, par M. Ryauon Fujishima, in Journal Asiatique, 1883, p. 411. ? ‘Tho translation of the moat important passages in I-tstng’s work was made for me by one of my Japsnose pupils, K. Kasawara.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>Seo Bunyia Nanjle’s Catnloguo of the Chineso Tr#ptaka, p. 872, where Aryastra, who must have lived before 434 4. »,, is mentioned es the author of the Gatakamala.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>Wallington, 1880,&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>Principles of Sociology, p. 813.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-2">
+<p>+The Hindu Law of Inheritance fs based upon the Hindu religion, and wo must be cautious that in administering Hindu law wo do not, by acting upon our notions derived from English lnw, inadvertently wound or offend the religious foolings of those who may be affocted by our decisions.’ Bongal Law Reports, 108,&#160;<a class="footnote-backref" href="#fnref:p248-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>Cleoro, Do Leg. IT. 0, 22, ‘ Doorum manium jura sancta sunto; #08 Leto dates divos habonto,’&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Seo Atharva-veda XVIII. 2, 49,&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-2">
+<p>Rig-veda X. 14, 1-2 Ho is called Valvasvatn, the solar (X. 5S, 1), and even the son of Vivasvat (X. 14, 5). Ina later phase of religious thought Yama is conceived as the first man (Atharva-veda [Skt.] 15, es onmpared with Rig-reds X. 14, 1).&#160;<a class="footnote-backref" href="#fnref:p250-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>In the Avesta many of these things are done by Ahura Mazda with the help of the Pravashis.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-2">
+<p>See Satapatha Brihmana I. 9, &#36;, 10; VI 6, 4, &amp;&#160;<a class="footnote-backref" href="#fnref:p251-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-3">
+<p>Rig-veda VIII. 48, 8: “Wo drank Soma, we became we wont to the light, we found the gods ;’ [Skt.] 48, 12. blees, let them protect us!&#160;<a class="footnote-backref" href="#fnref:p251-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>Rig-veda IX, 07,59. * Ibid. X. 14,6, * Ibid, X. 16, 10,&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-2">
+<p>A translation considerably differing from my own is given Ly Sarvidhikari in bis Tagore —* for 1880, p. 34.&#160;<a class="footnote-backref" href="#fnref:p252-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Satapatha Brihmaxa XI, 6, 6, 1; Taitt, Ar. IT 1, 10; Asva Mayana Grihyo-witras ITT, 1, 1; Piraskara Grikys-sitras IT. 9, 1; Apostamba, Dlharma-sitras, translated by Bohlor, pp. 47 seq.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-2">
+<p>In the Sitkhayana Grikya (I, 6) four Pika-yagllas are mentioned, called Huta, ahuta, pralwta, prisita, a SE ee Oe EB the sins arising from a thoughtless and selfish life.&#160;<a class="footnote-backref" href="#fnref:p256-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>Asv, Grihya-sitras I. 3, 10. * Manu INT, 117-118,&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>Manu [Skt.] 85.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>Taittiriyfiranyaka, Proface, p. 23. Tat ma&amp;si vo’sanam iti sruteh; Gebhillya Gribya-sOtras, p.&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>Seo Pindapltriyngia, von Dr. O, Donner, 1870, The restric tlon to three ancestors, father, grandfnther, and great-grandfather, occurs in the Vagasaneyi-samhita, XIX. 86-37,&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-2">
+<p>There fs, however, great variety In these matters, according to diferent stkhia, Thus, according to the Gobhila-sikha, the Pinda Pitriyapta fs to be considered as amirta, not as srauta (pindapitriyagilak khaly asmakttikhayiim nisti); while others maintain that an agnimat should perform the samarta, a sarautdgnizmnat the srauta Pitriyagfia ; seo Gobhiltya Grihya-shtras, p. 671. On page 667 we read: anagner amivasyieraddhé, nanvabAryam ity ddaranlyam.&#160;<a class="footnote-backref" href="#fnref:p259-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>Uber Todtenbestattung und Opfurgubrauche im Veda, in Zeltschrift der Deutschen Morgenliindischen Gesellschaft, vol, ix, 1856.&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Agvalayana Gribya-sitras IV. 4, 10, 9 Manu V. 64-66.</p>
+<p>Sacred&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>As moaning the feed, eriddha occurs in sriddhabhug and similar words, As meaning the sacrificial act, it {s explained, yatraitak kiraddbayd diyate tad eva karma sriddhambdabhidhoyam. Pretam pitrims ka nirdisya bhegyam yat priyam dimanah eraddhayA diyato yntra tat kiraddham parikirtitam. Gobhiliya Grihya-sitras, p, 692. Wo also read sraddhinvitas madidham kurvita, ‘lot a man perform the sriddha with faith ;* Gobhiltya Grihyn-eftras, p. 1063,&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>Manu III. 82. ? Pitrin uddisya yad diyate brihmanebhyat sraddhayA tak whraddham,&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>Apastamba II. 16, &#36;, Brdhmands tv ahavantyarthe.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>Lop. 142 + Manu III. 188, 140,&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>Aev, Grthya-shtras IV. 5, 8.&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-3">
+<p>It in deweribed as a vikriti of the Pirvana-sriddha in Gobhiliya Grihya-sttras, p. 1011.&#160;<a class="footnote-backref" href="#fnref:p264-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>One of the differences between the acts before and after the Sapindikarama is noted by SAlntkiyana :—Sapindik yavad sppelenliats pietaign Replat ee eee eet</p>
+<p>pratyabdikam deceased is mentioned by Gebhila, lL. « p, 1011,&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-2">
+<p>Gobhiltya Grihya-shtras, p. 1089,&#160;<a class="footnote-backref" href="#fnref:p265-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-3">
+<p>Skikh. Grihys, p. 88; Gobh, Grthya, p. 1024. According to some authorities the ckoddishts is called nava, new, during ten days; navamisra, mixed, for six months; and purfina, old, afterwards, Gobhiliya Grihya-aitras, p. 1020,&#160;<a class="footnote-backref" href="#fnref:p265-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-4">
+<p>Gobhillya, 1. « p. 1082.&#160;<a class="footnote-backref" href="#fnref:p265-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>Gobhiltya, 1. [Skt.] p, 1047. * Lifo and Essays, ii. p. 196.&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>Colebrooke adds that in mest provinces the periods for those sixteen ceremonies, and for the lading titled Sapi: are anticipated, and the whole is eomploted on the second or third day ; after which they are again performed at the proper times, but in honour of the whole set of progoniters instead of the deceased singly. It is this which Dr. Donner, in his lkarned paper on the Pindapitriyagils (p. 11), takes as the general rule,&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>Sos this subject most exhaustively treated, partioularly in ite bearings on the Inw of inheritance, in Rajkumar Sarvidhikiri's Tagore Law Lectures for 1850, p. 98,&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>Gobhillya Grihya-attras, p. 892. * Le. p. 597.&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-3">
+<p>Bee p. + p. 1008, eraddhatvam&#160;<a class="footnote-backref" href="#fnref:p267-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-4">
+<p>Gobhila IV. 4, [Skt.] itarad anvahiryam. But the commentators add, anagnor amAvasyfiertddham, ninyiharyam. According Gobhila there ought to be the Valsvadova offering and the offering at the end of each Parvana-sriddha; seo Gobhiltya sitras, p. 1006, bat no Valrvadeva at an ekoddiahta Le, p, 1020.&#160;<a class="footnote-backref" href="#fnref:p267-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>L. &amp; pp. 1005-1010; Nirnayasindhu, p. 270.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>Seo Burnell, The Law of Partition, p. 81.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-3">
+<p>Kalau tavad gavalambho ka eriddhe nish</p>
+<p>miaseradinaes Gobhilenn tu madhyamishakayim vistukarmani ka gavilambho vihital, maswakarus Mnvashtakyasriddho ; Gobhiltya od. Kandrakints Tarkilaskire, Vigtapti, p. 8&#160;<a class="footnote-backref" href="#fnref:p268-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>Soo Hibbert Lectures, new ed., pp. 213-255, T In Chinese wo find that the same three aspects of religion and Confucius says to the Princo of Sung: ‘Honour the sky (worship of Devas), reverence the Manes (worship of Pitris); if you do this, sun and moon will keep their appointed time (7ita).’ Happel, Altehinesischo Rolchsreligion, p. 11.&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>Rig-veda I. 104, 46; Hibbert Lectures, p, 311,&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>Rig-veda X,114, 6; Hibbort Lectures, p.313. * Rig-vedal. 164, 4,&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Majer Jacob, Manual of Hindu Panthelam, Preface,&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>Life and Letters of Gokulaji Sampattirama Zala and his views of the Vedanta, by Ma: kharima Siry Tripaal. Bombay, 1831. As a young man Gokulaji, the son of a good family, learnt Persian and Sanskrit. His chief interest in life, in the midst of &amp; most woccessful political career, was the ‘Vedanta’ A little insight, we are told, into this knowledge turned his heart to higher objects, promising him freedom from grief, and Liessedness,&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>Professor Kuenen discovers a similar idea in the words placed in the mouth of Jehovah by the prophet Malachi, i. 14: ‘Por Iam a great King, and my name is fonred among the-heathen’ “The reference,’ he says, ‘is distinctly to the adoration already the adoration of these other gods by the nations is represented as a dispensation of Yahweh. Malachi goes a step further, and accepts their worship es a tribute which in reality falls to Yahweh,—to Him, the Only True. Thus the opposition between Yahwoh and the other gods, and afterwards between the one tree God and the imaginary gods, makes room here for the still higher conception that the adoration of Yahweh is the essence and the truth of all religion.’ Hibbert Lectures, p, 181,&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>Sacrod Books of the East, vol. i, Tho Upanishads, translated by M.-M. ; Introduction, p, bx.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-vi-vedic-deities.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. LECTURE VI. VEDIC DEITIES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. LECTURE VI. VEDIC DEITIES
+</div>
+</div>
+</a>
+<a href="notes-and-illustrations.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES AND ILLUSTRATIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

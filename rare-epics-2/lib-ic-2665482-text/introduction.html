@@ -1,0 +1,602 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2665482-text/introduction.html">
+<link rel="prev" href="list-of-illustrations.html">
+<link rel="next" href="the-chinese-theatre.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Theatrical Art in Ancient and Modern Times (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-theatrical-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF THEATRICAL ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-chinese-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CHINESE THEATRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-japanese-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE JAPANESE THEATRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE INDIAN THEATRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-greek-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GREEK THEATRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-roman-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ROMAN THEATRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Dr Kart Manrzius, the author of this Hzstory of Theatrical Art, is one of the few actors of note who have also won distinction in the field of serious scholarship. It is by no means uncommon for actors—even apart from the supreme instances of Shakespeare and Moliére—to possess a considerable share of literary talent. David Garrick cut no contemptible figure in the brilliant literary society of his day. John Philip Kemble and Macready were both men of parts and reading. In our own day, by the courtesy of journalism, all actor-managers are “scholarly,” just as all Homer's Greeks are “well-greaved”; but the tangible results of their scholarship are not very apparent. In any case, however ardent their passion for research, the time they can devote to it is necessarily limited. The actor's calling, even without the additional responsibilities of management, is a most exacting one ; so that anything like erudition is very rarely to be expected of him. A great part, at any rate, of the literary work of Louis Riccoboni was done after his retirement from the stage; and Eduard Devrient, when he wrote his Hzstory of German Acting, was not, take it, actively engaged in his profession. It is difficult, then, to find a parallel case to that of Dr Mantzius, who, while holding a leading position in the Royal Theatre of Copenhagen, and constantly employed both as actor and stage-manager, has found time to produce, not a paste-andscissor compilation, such as many actors have lent their names to, but a well-ordered work of thoroughly competent scholarship.</p>
+<p>It need scarcely be said that Dr Mantzius had the groundwork of a solid literary education to build upon. He was born in 1860, the son of a distinguished actor at the Royal Theatre, who died in 1879. At the University of Copenhagen and in Paris, young Mantzius studied the philology and literature of the Romance Languages. He began life as a journalist and teacher ; but the hereditary bias was too strong for him, and in 1883 he joined the company of the Royal Theatre. This institution, founded about the middle of the eighteenth century by the great comedy-writer, Ludvig Holberg, is surpassed by the Comédie Frangaise alone in the antiquity and splendour of its associations. Mantzius began his stage career as a comic actor and “raisonneur” in modern plays, and at first made his way but slowly, because he would not give in to the prevailing fashion of over-emphasis in comedy and declamation in drama, During the past ten years, however, he has unquestionably become one of the three or four leading artists of the company, his position as a tragedian and character-actor being equivalent to that of Olaf Poulsen as a comedian. Harpagon, in Moliére’s L’Avare, may be said to have bridged for him the gap between the comic and the tragic domains. It led him on to Shakespeare's Richard I1I.—a part which he “created” so far as the Danish stage was concerned—to Shylock, and to King Lear. He has also acted many of the leading parts in the plays of Henrik Ibsen—such as Bishop Nicholas in The Pretenders, Daniel Heire in The League of Fouts, Helmer in A Dolls House, Dr Relling in The Wild Duck, and Brack in Hedda Gabler. He is most popular in modern character-parts, though he confesses that his predilection is for the classics.</p>
+<p>In 1901 Mantzius took the degree of Doctor Philosophiae at the University of Copenhagen. This was no honorary distinction such as several universities have conferred (for example) on Sir Henry Irving. Mantzius ‘proceeded doctor” in the ordinary way, by presenting a dissertation, and “defending” it in open session of the Philosophic Faculty. His dissertation was the History of the English Theatre in the time of Shakespeare, which forms the third volume of the present work.</p>
+<p>It will be observed that Dr Mantzius does not profess to write a history of the Drama, but of “ Theatrical Art.” In other words, he studies literary developments only in so far as they are affected by, and in their turn react upon, the actual processes of representation. He takes up mimetic art, indeed, at a period long antecedent to the construction of regular theatres. He seeks out its germs among savage races, and compares the phases of its evolution among widely - separated peoples. And to this task he brings, not only diligent and comprehensive study, but a practical knowledge of the conditions of theatrical representation in which too many of the scholars who have dealt with the history of ancient, medieval and Renaissance drama have been obviously deficient. Numberless errors and absurdities have gained currency in theatrical history, because the documents (literary, graphic and architectural), from which alone the theatres of bygone ages can be reconstructed, have been interpreted by writers who had no clear imaginative realisation of the fundamental laws—the inherent possibilities and impossibilities—of theatrical art. There has been a marked tendency of late, in England, France and Germany, towards what may be called realism in the study of stage history. It has been recognised that the merits and limitations of the drama of the past can be but imperfectly apprehended until we understand, not only the civilisation of the public to which it appealed, but the actual methods and mechanism of its presentation. In order thoroughly to master the Attic drama, we must place ourselves, in imagination, in the Theatre of Dionysus; if we are not radically to misconstrue some of the most characteristic features of Shakespeare's art, we must frequent in spirit the Globe and the Blackfriars Playhouses of his day. Dr Mantzius's work is a very important outcome of this realistic tendency in modern dramatic criticism, It is evident that, if an actor possesses the necessary scholarship, he stands in a position of peculiar advantage for vividly and intelligently reconstructing the bygone manifestations of his art. That Dr. Mantzius has made excellent use of the advantages of his position will be doubted by no one who reads his well-informed, well-ordered, lucid and suggestive chapters.</p>
+<p>WILLIAM ARCHER.</p>
+<p>The Relation of Dramatic Art to other Arts. THERE is in human nature a tendency to reproduce and communicate to others the impressions received from the surrounding world; indeed, the manifestation of such impressions is the basis of every kind of art.</p>
+<p>We shall see that, from this point of view, the domain of art is large, yet sharply defined. In every human being there is a primitive capacity for artistic production; everybody is capable to a certain degree of receiving and reproducing impressions, and it is this universal innate gift that lends art its greatest importance.</p>
+<p>After all, there is no difference of kind between the image of a man or woman drawn by a child on its slate and the statue of the Venus of Milo; both reveal the artistic power of communicating impressions produced by surrounding objects on the human mind. If we do not dignify the child’s attempt by the name of art, it is only because the impression it imparts is so infinitely weak compared with the mighty effect produced by the mature art of a fully-developed man. They differ only in degree, not in kind, while there is an essential difference between a photograph, however excellent, and an image drawn by the human hand. A photograph may reproduce nature with much more accurate outlines than a work of art, yet all it can do is to present the impression of an object on a glass plate; among the many processes through which human ingenuity makes it pass, it Just misses the one which would have raised it to the level of art, and which goes on in the camera obscura of the human mind.</p>
+<p>While thus, on the one hand, a work of art must originate in an impression on the human brain,' on the other, the capacity of reproducing this impression and imparting it to others is a factor at least equally important. Leta person possess the most delicate sensibility to impressions, but at the same time—if possible —be quite devoid of the power of reproduction, and he is absolutely incapable of creating art. Lessing's paradox about Raphael: “Do you think, Prince, that Raphael would have been the greatest painter, even if he had been unfortunate enough to be born without hands?"? is senseless, unless we suppose that man is born under predestination with fully developed artistic capacity; and in that case we might as well alter the sentence and say: “Do you think Raphael would have been the greatest painter, even if by a misfortune he had been born blind?”</p>
+<p>It is even essentially on reproductton, on the communication to others, that the accent must be laid, if we want to give a clear definition of the nature of art: for, while the gift of reproduction necessarily presupposes that of reception, the reverse is not the case. All the higher animals, for instance, are quite capable of receiv-<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup> ing impressions of the outer world similar to our own, but very few of them are able to express them in a way which at all resembles what we call art, viz., to call forth feelings corresponding to those of the communicator. The songs of birds are no doubt a kind of primitive art; the bird sings in memory of the pleasures and pangs of love it has felt : is not this what we call music?</p>
+<p>While we measure the power of art by the impression it produces on ourselves—all appreciation of art is and must be individual—we divide its branches according to its different modes of manifestation. If it expresses itself by sounds, we call it music; if by colours, painting ; if by form, sculpture ; if by steps and gestures, dancing; if by verse, poetry ; if by spoken words combined with gesture, acting.</p>
+<p>It is clear, however, that these different branches, whose domains now appear so sharply limited, did not in the beginning spring into existence fully developed; art had to grope its way and to work on for thousands of years, before its different modes of expression evolved into independent branches, each with a purpose of its own, For instance, we easily understand that music, dancing, acting and poetry were originally combined, none of them existing in the shape which characterises it at present. Among peoples who stood on a low level of civilisation, these arts worked collectively in shouting, singing, acting, talking and jumping.</p>
+<p>Only by degrees and quite slowly did the art of tones detach itself and develop into music, and steps, gambols and gestures form themselves into regular dances. The arts of poetry and acting probably remained combined longer than any others, and naturally enough: the first who arranged his words artistically in order to express his sorrow or his joy and to make others weep or laugh, did not think that anybody but himself would make use of these words, and he sang or recited them as best he might. But later, when the artist, not finding it sufficient to picture his own feelings, but wishing to reproduce those of others as well, introduced several individuals, each speaking for himself, dramatic art developed into an independent branch with a purpose of its own, The First Germs of Dramatic Art—Dancing and its Use in the Service of</p>
+<p>Religion—Secret Societies among Uncivilised Nations—Disguises and Mummeries. Ir we wish to trace the first movements of dramatic art, and to see under what forms and circumstances its earliest germs developed, we naturally refer to accounts of the amusements and festivals of the savage nations, next to the semi-barbarous tribes whose development stopped at a very early stage, and finally to the nations of whose extinct civilisation there are accounts extant.</p>
+<p>What strikes us first of all in making these researches is the astonishing uniformity in the first germs and earliest development of dramatic representation, even in peoples so far removed from each other, geographically and ethnographically, that a mutual influence and imitation must be considered out of the question. It is interesting to notice that the Greek drama—so poetical and perfect in form—does not differ essentially from the religious festivals of the Indians of the North-West, or that the masques and farces which are still performed in civilised Europe find analogies, for instance, among the Melanesian peoples, inhabitants of the South Sea Islands. We have set ourselves the task of first of all pointing out some fundamental features in the earliest stage of dramatic art, during which all nations may be treated nearly alike, and of subsequently giving an account of the forms of acting in use among some nations of more advanced civilisation.</p>
+<p>By investigating the artistic phenomena of primitive tribes we find our above-stated supposition confirmed, viz., that their artistic aspirations manifested themselves in a mixture of the four arts: music, dancing, acting and poetry. Out of this combination of subsequently distinct forms of art, however, dancing seems to have been the first which developed itself into an accepted expression of certain emotions, thus becoming a kind of art. Dancing, indeed, is in its origin nothing but involuntary movements of the body reflecting the joyful emotions of the mind. When the heart is heavy and sad the body is unnerved, the muscles become flabby, the limbs will droop; but as soon as the soul is stirred by a sudden impulse of joy or passion, the body at once feels lighter, the muscles will strain themselves, and the limbs stir—quite instinctively. Indeed, the capers of a happy child indicate the spontaneous origin of the art of dancing.</p>
+<p>Now, as in peoples of rudimentary culture religious feeling is the highest form of emotion, it is natural that dancing, being the most expressive way of exhibiting this emotion, was everywhere taken into the service of religion, first as an involuntary expression of increased excitement, later as a symbol. We see, in fact, that the lowest primitive nations, who have no religious ideas to speak of, or only such simple and poor ones that religious worship is out of the question, have no dancing either; while, on the other hand, the peoples to whom dramatic acting is entirely unknown, perform dances at a few of their religious ceremonies. The Patagonians, whose only religious feelings consist in a panic horror of evil spirits, and who possess no sacred cult whatever, limit their dancing and poetry—if such expressions can be used at all—to a monotonous mumbling of senseless incantations, accompanied by a perpetual rocking of the body. On these occasions they mask themselves in a primitive way by daubing their heads with chalk. This seems to be the most rudimentary form of dancing.</p>
+<p>But even among the Australians we already find the commencements of ritual ceremonies with dances, in which the performers appear fantastically decked out with flowers, feathers and wreaths, and their skin greased and covered with white clay. These dances are usually performed at night by torchlight, but we do not know anything of their real character ; they are considered as religious mysteries, and as such kept strictly secret from strangers. The painting of the skin and the peculiar disguise no doubt have something to do with the mystic character of the dances, and most likely were adopted in order to prevent the dancers from being recognised ; for it is a common feature with otherwise most diverse nations that the performers of sacred i—Masks wed in scenes of disguise by secret societies (North America). ceremonies disguise themselves in some way by paint and masks. Among the Aleutians, for instance, mystic miask-dances form part of their holy ceremonies; some of these dances are performed exclusively by women, others exclusively by men. Hundreds of naked women dance round their idols by moonlight, and all have their faces covered with wooden masks painted in imitation of heads of sea animals. These masks have no apertures for the eyes, only holes beneath the nose, which allow the bearers to look downward, but in no other direction.</p>
+<p>In their religious worship the American Indians also know of mystic festivals at which whole pantomimes are performed and the actors appear disguised, especially as animals, and belong to secret societies (fig. 1). No outsider was admitted to these strictly ritual dances. Secret societies are also a constantly recurring and peculiar feature of the worship of savage nations. For one thing, their original purpose seems to have been to practise dances and plays which were to be performed at religious festivals. The time of apprenticeship, as a rule, was long and severe, and it was by no means everybody who could be admitted into these societies. On the other hand, their members enjoyed particular privileges. Thus the Hamatsa among the North-West Indians were allowed to eat human flesh; a prerogative, however, which advanced civilisation has so far reduced that this corporation, which still exists, must limit its appetite to corpses.</p>
+<p>Among the different tribes on the South Sea Islands secret societies are widely spread under different names, as Quatu on the New Hebrides, Zamaze on the Banks Islands (fig. 2), Matamba/a on the Solomon Islands, Duk-Duk in New Britain, and finally the powerful corporation of the Aveo, which extends all over Polynesia.</p>
+<p>Common features of all these societies are: the mystery which surrounds them ; their religious origin and their agency ; dancing. What enables them to keep up their mysterious character is the inflexible severity with which they exclude outsiders from their meetings. Thus the Duk-Duks mercilessly kill and eat anybody who may happen—even inadvertently—to intrude on their proceedings. Their dances, which differ very much in character, though no doubt they are all of religious origin, are indeed performed in public, but always under disguise and generally with masked faces (fig. 3). Here also the masks serve the purpose of concealment and mystification ; they belong to the religious cult and are not meant to indicate the character of the figure. Asa rule they are quite fantastic, representing either monstrous animal heads or—most frequently — grotesque human figures; they generally cover the whole head like the Greek masks, and, if so, the faces are carved of light wood and gaudily painted in red, black and white; the head is covered with a framework of cane, decorated with vegetable substances to represent hair. Sometimes the masks are made of two tortoise shells put together, elaborately carved and joined with shells (fig. 5). In New Britain a particular kind of mask is used: each dancer takes a skull of one of his deceased relatives, of which he makes a mask for his face, providing it at the back with a transverse bar, which he keeps between his teeth while dancing. The head is covered with a kind<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">2</a></sup> of clay painted with red, white and blue stripes round eyes and mouth (fig, 4).</p>
+<p>The Areoi, however, the most distinguished of all these societies, use no masks at all; they content themselves with painting their faces red and their bodies black. This strange society, which in several respects reminds us of still- existing European corporations, consists of seven degrees, into the uppermost of which not even princes of high rank disdain to enter, Each degree possesses its steadily increasing privileges and its particular tattooing, except the seventh and lowest, which does not use tattooing properly so called, and is laid under an obligation to perform the ritual dances and ceremonies wherever the society appears. The Areoi used to go in boats decorated with flowers from one island to another, where small temples were erected in honour of the god Oros. They were welcomed with respectful joy by the islanders; and, as long as they remained, performed their dances and pantomimes, which in the beginning were of a religious character, but afterwards became historical and comical. The spectators were deeply impressed with these grotesque entertainments, in which vehement gesticulations were accompanied by a queer kind of music—lIs not this indeed the original type of a touring company of actors?</p>
+<p>In all nations, civilised as well as primitive, religious and symbolic dances haye formed part of the divine service. Even some of the most serious peoples and those who showed least aptitude for mimic art, such as the Egyptians, Turks and Jews, all knew dancing. Jewish history, for instance, which nowhere shows the slightest trace of dramatic literature or art, tells us of David's dancing before the Ark, and of the Israelitish women who danced out to meet Saul, as well as of the standing ceremony of jumping up high three times after certain prayers, as a symbolic sign that the soul had left the body and ascended to God. This, as well as other similar customs, was kept up in the Christian service, in which, as we know, dancing is still used among the agencies of the Roman Catholic Church. Mimic Dances—Erotic Subjects—Imitation of Animals—Mimic Representation of Everyday Occupations—War Dances—The Historical</p>
+<p>Pantomime and its Comic Interlude. By degrees, as the symbolic signification of dancing extends to direct imitation of nature, it loses its purely lyrical character; the dramatic element is introduced, and it becomes inimical. Among peoples with some culture mimic dances are known from the earliest times side by side with religious dances, but no doubt the latter were the origin of the former. The most common subject, which, so to say, lay immediately at hand and which everybody could understand, man’s ever youthful desire to win woman’s love, recurs in ever-varying form in innumerable pas de deux. Erotic dances where the man woos, the woman refuses, teases, excites and finally yields, were performed among the most diverse nations, among some with graceful and decent indication of the desire, but as a rule with a naive cynicism which<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">3</a></sup> 5—Tortoise mask, Murray Islands (Melanesian). converted mimic art into unveiled reality. The Greeks danced their Kordaz with such gross licentiousness that it was considered a disgrace to take part in it without being either masked or drunk.! Among the natives in central America the Spaniards found mimic erotic dances which reminded them of those of their home country; the performers—at least on some occasions—seemed to have intoxicated themselves with a kind of snuff. In the South Sea Islands, too, obscene pairing dances were performed under different names (Ekura, Mamma, Memmah-pepeh), and the Areoi had several erotic scenes in their list of performances.</p>
+<p>Out of the first germ of dramatic art, which, we may say, lies hidden in this little mimic dance, and gradually as imitation of nature becomes more and more a favourite entertainment, other scenes grow up and are added to the above-described ; all are quite plain, containing a simple subject easily understood by everybody. One of the earliest and most widely spread of these motives is the imitation of animals. Even in their dances primitive peoples were fond of copying the appearance and movements of animals, at first only by peculiar attitudes and gestures. We see, for instance, that the Australians, in their hunting dances, are capable of imitating the peculiarities of the emu, the kangaroo, the frog, and other animals, merely by movements, especially with their arms, by which they represent the neck either of the emu or of the kangaroo. Later they deck themselves out also either with the hide or feathers of the animal in question, and make masks which, in a more or less<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">4</a></sup> fantastic way, represent heads of birds or other animals; they even cover their skin with imperishable tattooings. The red Indians in particular excel in these animal disguises ; their bear, dog, and buffalo dances are said to be more like pantomimic farces than like what we call dances (fig. 6). Their dramatic point consists in making a comical chase after the supposed animals, some of the dancers representing the hunters, others the beasts.</p>
+<p>This kind of imitation, which in the beginning probably afforded sufficient pleasure in itself, recurs in all nations at a certain stage of their civilisation. Sometimes it consists in grotesque fights, sometimes in regular dances, in which the manners of animals are mimicked. These performances have survived down to our own times in certain national customs and popular games. The sounds of the beasts were copied as well as their movements, and in the delight with which this art is still cultivated as a remarkable accomplishment we recognise the first elements of the sense of rhythm.</p>
+<p>In the course of time, as the different branches of industry grew up, it was found interesting and stimulating to see everyday work idealised and characterised by gestures and choregraphic signs representing the professional movements of the different trades. Thus a kind of industrial pantomime was created. All the Occupations which could be easily represented by fixed movements were arranged into ballets. The d/acksmith’s dances, for instance, illustrated the swinging of the sledge-hammer by the smith; the fishing dances imitated by conventional rhythmic movements the rocking of a boat on the waves and the sweeping of the seine. 6—Indian animal disguise. A Shaman as a bear. Imitative dances of this kind have also survived in the popular games of European nations. We quote some examples from “Kindergarten Songs and Games.” !</p>
+<p>Tue WoopmMen.</p>
+<p>We're the woodmen, busy sawing,</p>
+<p>‘Neath the trees where rooks are cawing,</p>
+<p>Sawing, sawing, see-saw see;</p>
+<p>Short and thin bits,</p>
+<p>Long and thick bits,</p>
+<p>See-saw, see-saw, see-saw see,</p>
+<p>Two rows of children face each other, each child joining hands across with its opposite neighbour, The left arms represent the wood and the right arms the saw. The sawing is done strictly in time to the singing, and at “ See-saw ” in the last line the time is doubled.</p>
+<p>Tue PEASANT.*</p>
+<p>Shall we show you how the peasant,</p>
+<p>In the spring and autumn pleasant,</p>
+<p>With their show'rs and sunshine present,</p>
+<p>Sows the corn for our food ?</p>
+<p>See! ‘tis so, so that the peasant,</p>
+<p>In the spring and autumn pleasant,</p>
+<p>With their show'rs and sunshine present,</p>
+<p>Sows the corn for our food.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">5</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">6</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">7</a></sup> Shall we show you how the peasant, Watched by partridge and by pheasant, When September days are pleasant,</p>
+<p>Reaps the corn for our food ? See! ‘tis so, etc. Shall we show you how the peasant, How the hot and thirsty peasant, With his team and waggon present,</p>
+<p>Carries corn for our food ? See! 'tis so, etc. Shall we show you how the peasant, When no steam-machine is present To relieve his toil unpleasant,</p>
+<p>Threshes corn for our food ? See! "tis so, etc. Shall we show you how the peasant, How the worn-out honest peasant, With contentment in the present,</p>
+<p>Rests when labour's done ? See! ‘tis so, etc. Shall we show you how the peasant, At the Harvest Home so pleasant,</p>
+<p>With the men and master present,</p>
+<p>Sports when labour's done?</p>
+<p>See! ‘tis so, etc.</p>
+<p>The whole of the children stand in a circle, and imitate the actions of the peasant from the words, “ See ! ‘tis so, etc,’ in each verse. To form the waggons the children divide into pairs, and run one behind the other, holding hands.</p>
+<p>5th Verse.—This is sung quietly, the children sitting on their heels, resting the right elbow on their knee, and their head on their hand.</p>
+<p>6/4 Verse.—The children dance round in couples.</p>
+<p>At “ La, la, la" in each verse the circle dances round to the time of the song.</p>
+<p>Nor was war, the chief delight of savage nations, forgotten. Next to religious dances war-dances were probably the most important festive ceremonies among these peoples. They were divided into two kinds : those which were performed before the war, and had for their essential purpose to excite the courage and ferocity of the fighters (the Iroquois, by-the-bye, prepared themselves for every important undertaking by seizing their weapons, knocking their tomahawks against each other with rhythmic movements, and threatening each other with their spears) ;! and those which followed when peace had been concluded, commemorating the war as an event which was happily brought to a close, To the latter category belongs the Kerredéoree of the Australians, of<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">8</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">9</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">10</a></sup> tribes are wont to assemble for this festival, which is held by moonlight. The day before the appointed date the men remain concealed in the bushes, in order to decorate themselves for the festival by rubbing their skin thoroughly with grease and covering it with white clay. Towards sunset the women light a great fire and strike up a monotonous song, in which the same verse is constantly repeated; they accompany it by beating on a piece of opossum-hide, stretched on their knees like a drum-skin, or by knocking together two boomerangs (wooden missiles used by the Australians in war and hunting). Armed with clubs, spears and other weapons, or swinging torches, the men rush out from among the bushes. Conducted by a man who beats the time with two sticks or clubs, they begin their dance by winding and twisting their bodies, stamping on the ground, and making all kinds of gestures and grimaces, From time to time their lines dissolve into a confused crowd; small groups play a game which consists in chasing each other in a circle, running backwards and forwards till the lines close again and dancing begins afresh. This goes on throughout the night till the following morning.” From this description, as well as from the illustration (fig. 7), we see distinctly that this dance really consists of a series of symbolic movements taken from war customs; the small groups playing “eatch" are evidently mimicking enemies who fight with alternating success.</p>
+<p>The Red Indians knew another kind of war-dance, which was also performed when peace had been made; this dance, strangely enough, was executed by women. 7—The Korrobborce (Australian war-dance). CHS. It was the so-called scalp-dance. While the medicinemen—Shamans—sing and mark the rhythm on their primitive musical instruments, the women—painted red and decorated with beads and ribbons—dance in concentric circles round the scalps, which are suspended on a pole in the centre ; sometimes one of the women carries them on her shoulder. At each stroke on the drum the dancers rise on tiptoe, jump up and slide a little to the left, all the time singing in perfect rhythm with the music of the Shamans. After some minutes the women have to rest. During this pause one of them relates events of the past war, especially the deeds and deaths of the fallen men; at last she exclaims: ‘‘ Whose scalps do I now carry on my shoulder?” At these words they all jump up again with cheers and screams of vengeance, and dancing begins afresh. Sometimes this goes on for months, with intervals between the performances. We notice with interest the recitals intermixed with these scalp-dances. In fact, we stand here at the threshold of the real drama, the origin of which—in Greece, for instance —will be found to be quite similar to this Indian dance. If the interspersed tales about the heroes, instead of being told by one person, were put into the mouths of several actors, thus giving a graphic representation of the facts as they had happened, or were supposed ‘to have happened, the drama would have been there.</p>
+<p>This threshold, however, of the great edifice of the drama and the art of acting, no primitive people was able to pass. The Incas perhaps possessed real dramatic literature, but this people had a comparatively high civilisation, which, strictly speaking, placed it beyond</p>
+<p>I ae and above the primitive nations; nor does it seem impossible that their plays (either of a domestic homely kind or real historical tragedies) had been influenced by European culture, or that the specimens preserved may have been, consciously or unconsciously, altered by the Europeans who made them known.?</p>
+<p>The more primitive nations took another course; instead of the drama they created the Aistorical pantomime.</p>
+<p>A people need not be very old to have a history of which certain great events are commemorated on their recurring anniversaries ; but in the course of time the younger generations lose sight of these festivals, and it becomes necessary to revive the memory of them by processions, dances, mimic representations, etc., the drift of which is the illustration of past historical facts. Thusthousands of years ago—in memory of their ancestors’ wanderings in the desert, the Jews celebrated the Feast of Zaéernacles; and though now they are scattered over the whole globe and have ceased to be an independent nation, this feast is still commemorated wherever they live. In Alsace, for instance, the orthodox Jews build arbours in which they spend the seven days this festival lasts.* Out of these commemorative festivals the historical pantomime arose quite naturally. It was probably common to most of the now existing civilised nations, and is still celebrated with great pomp and splendour by many exotic peoples; it is probably the highest display of their dramatic art, The Polynesian Areoi, in addition<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">11</a></sup> to their obscenely erotic dances, perform very long pantomimes, the subjects of which are drawn from legendary lore. The Siamese, Chinese and Japanese show considerable art, and display great scenic apparatus in their pantomimes. Before coming under European influence the Siamese were unacquainted with any other form of drama, whereas in China and Japan the pantomime flourished side by side with a comparatively well developed dramatic art. In Japan, as in the old English drama, dumb show was frequently mingled with the recited scenes.</p>
+<p>It seems to be a strong point with the Japanese to interpret very passionate feelings through dumb show only. In an ancient book of travels the following description is found: ‘‘ Some of their performances consist of dances and the representation of various emotions like that which in former times was exhibited by the Roman pantomimes. The dancers do not speak, but by means of costumes, action and gesticulation accompanied by music, they make it their object to represent the plot in the most natural way. The principal accessories of the stage, such as wells, bridges, gates, houses, gardens, mountains or animals, are represented as naturally as possible, and are so contrived that, just as on the European stage, they can instantly be removed or taken to pieces at a given signal.</p>
+<p>“The actresses are generally young girls who get their training in houses of ill-fame, and the actors are boys from the street where the play is performed, and whose inhabitants pay the expenses of it. As a rule they wear magnificent dresses suitable to their parts, and deserve praise for the boldness and grace of their acting, which is scarcely equalled by European players.""</p>
+<p>Though this account is somewhat vague, and though several points in it, for instance the description of the stage, require explanation (which will be found in the subsequent section about Japan), the author lays particular emphasis on the great superiority of the Japanese in dumb show. A similar judgment is pronounced by a modern traveller, Dr. Hermann Maron.? He says: “One thing in particular strikes me in their theatrical performances—the frequent intermixture of the drama with dumb show. . . . Where the passions culminate, dumb show is resorted to, .. . such emotions as anger, jealousy or agony being rendered in the minutest details, with as much subtlety and perfection as I have ever seen on an imperial or royal stage in Europe. In some of them I particularly admired a surprisingly delicate action of the hands. .. .”</p>
+<p>Sometimes also the pathetic parts of the play are interrupted by simple dances or rhythmic choregraphic figures,* which in a direct way remind one of the origin of the drama.</p>
+<p>In China dumb show is not mixed up with the drama; it forms a separate branch of art, or rather an entertainment which has nothing to do with the particular way in which dramatic art has developed. It<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">12</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">13</a></sup> might most fitly be compared with the lifeless productions manufactured by European managers of circus and variety performances, in which the principal stress is laid on the staging and the mechanical éours d'adresse, while the plot is only an indifferent framework. Lord Macartney in his diary describes a pantomime which was performed at the conclusion of a great festival given in his honour by the Emperor of China, The subject was: The Wedding of the Ocean with the Earth, Bride and bridegroom—sea and earth—poured out their treasures before the eyes of the spectators, and the most frightful monsters from the wet and dry realms danced round on the stage and at last placed themselves in two rows in order to make room for the whale, the king of all monsters. This animal then waddled down to the foreground, where it squirted out barrels of water towards the imperial box, as a delicate attention to the distinguished guest who was sitting there. It must be observed that the floor of the box was pierced with holes, so as to make the water run out at once, This final effect was hailed with a thunder of applause by the select assembly. Some mandarins of the first class and distinguished courtiers who were seated with Lord Macartney, were in raptures, and repeatedly exclaimed: “Hao, hung hao! admirable! splendid ! celestial!"! After all, is there much difference between this enthusiasm, which at first strikes us as ridiculous, and the transport of our select public at water-pantomimes and other wonders of the circus? The pure and unsophisticated historical pantomime which flourished t Life of the Earl of Macartney, vol. i. p. 156, so admirably in our own country’ during this century has probably never been surpassed anywhere. Bournonville’s? national ballets are precisely a modern revival of this primitive form of art; perhaps we may say that it culminated in these works through the artistic finish, the poetic and ingenious mimic art which formed their principal attraction.</p>
+<p>Compared with these conscious works of art, the attempts of the oriental nations naturally appear rude and elementary. Their imagination was incapable of mastering the extensive historical matter, so they reproduced it with a childish and minute attention to unimportant details, which we think fatiguing and quite inartistic. Therefore their performances—after the fashion of medieval mysteries—sometimes went on for months. Nor could they distinguish illusion from reality; from a mistaken realistic tendency (which, by-the-bye, is not quite unknown even in our own days), they performed everything with a naive accuracy and reality which left nothing for the imagination to do. If, for instance, the play prescribed that horsemen should gallop across the stage and run away, this was actually done by riders on living horses, and the spectators felt satisfied that all was real and no sham. Ina Siamese play the desire for reality went so far that, after the actors had left the stage, all the women undressed and took their bath. In the play they were said to be alone, so there was no need to be ashamed<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">14</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">15</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">16</a></sup></p>
+<p>The long historical plays with their solemn heroic subjects naturally became fatiguing even to so naive a public as the primitive nations, and the idea arose of relieving the supreme monotony of the representations by comical inter/udes, just in the same way and for the same reason as comic farces and shows were introduced into the religious performances of the Middle Ages. Indeed, the imitation of animals contains in germ the faculty of comic acting, and even nations who have attained a comparatively very low standard, such as the Australians, have surprised Europeans and called forth their admiration by the perfect way in which they ‘mimicked white men. At the Polynesian Yura, a kind of family balls, when the young girls were tired of dancing, merry clowns came forward and filled up the pauses with burlesque capers and gesticulations ; but the comical intermezzo properly so called, which contains a real action, or at least a dramatic point, and offers an opportunity for genuine mimic art, probably did not exist previously to the historical pantomime. It did not, however, form part of the historical action; its object was to relieve the mind from the impression produced by the seriousness of the play. Sometimes these diversions consisted only of coarse dances or merry love songs, but we also meet with instances of ingenious little scenes which offer good opportunities for artistic and amusing mimic play, as shown in the following scene reported from the Philippine Islands. A wanderer appears who is overcome with fatigue and half starved. All at once he discovers a bee-hive full of honey. Delighted with this lucky discovery, he looks forward to satisfying his appetite on the delicate fare. He sets fire to some twigs, and sneaks on tiptoe up to the hive. First he burns himself, then his throat is filled with smoke, and at last he is attacked by the bees who are heard humming all round, while the man fights about in a ludicrous manner expressive of the pain caused by their stings."</p>
+<p>In the account of Cook's first expedition we are told how one of the members saw the frequently mentioned society of Areoi perform a comic pantomime. The players—all men—were divided into two parties, one of which wore brown clothes, and represented a man of rank with his servants; the other party were dressed in white, and acted as thieves. The master gave his servants a basket with meat, recommending them to take good care of it. Now the joke was to attempt by every means to steal the basket from the servants, who did their best to defend it. All this was done in dancing steps, or at least in regular rhythmic movements. At last the servants became tired; they sat down in a circle round the basket. The awakening of the servants, their discovery of the theft, and their confused searching for the basket, formed a merry conclusion to this little Tahiti ballet.</p>
+<p>The principal motif of the scene from the Philippines, viz,, to express inimically and choregraphically the situation of being pursued by a bee, recurs in one of the favourite pantomimes performed by the Admahs:* a young girl is stung by a bee, and dances round, ex-<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">17</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">18</a></sup> pressing the pain she feels by her gesticulations, and by her cries of: ‘Oh, oh, oh, the bee!” Her friends rush up to help her, and in order to find the painful sting they begin by taking off her veil, then her shawl, the next garment and the next, while she continues screaming: ‘Oh, oh, oh, the bee!” If the spectators’ sense of decorum did not interfere in time, she would be undressed to the skin.’ In the first meeting of Sakuntala with King Dushyanta perhaps we find a similar mimic interlude. While the king is hidden among the bushes observing Sakuntala and her friends, she discovers a bee flying after her, and in her fright she exclaims: “ Ah! a bee, disturbed by the sprinkling of the water, has left the young jasmine, and is trying to settle on my face.” (Her movements indicate that she is pursued by a bee.) The king meanwhile looks at her longingly, and says, “ Beautiful! there is something charming even in her terror.” Then he sings :—<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">19</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">20</a></sup> mimic scene, in which she expressed her childlike and graceful terror of the bee.</p>
+<p>Of course many different subjects were used for these comic interludes ; they were generally taken from everyday life, and from a plainer and lower sphere than the historical pantomime, of which in the beginning they formed part. As a rule, however, these little episodes found so great favour with the naive public that they were soon set apart as independent little dramatic pieces, either pantomimic or in dialogue. Nevertheless, the primitive nations never succeeded in creating either a real comedy ora real tragedy according to our notions. Their imaginative and reflective power was insufficient to create a really connected and finished work of art, and they contented themselves with either playing. detached episodes, or linking together and imitating Scenes of merely outward reality.</p>
+<p>However, before passing on to the history of the European theatre, we have still to examine a few oriental nations whose civilisation was richer and more highly developed than that of primitive peoples, and we shall try to show to what height the theatre and dramatic art were capable of rising among these nations,<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">21</a></sup> Peculiarities of Chinese Dramatic Literature—Original Connection between the Drama and the Temple—Its Grossly Realistic Character—</p>
+<p>Chinese Type of a Miser—Singing as part of the Drama—The</p>
+<p>“ Chalk-circle.” Tue isolation and mental stagnation of the Chinese has become proverbial. Though the “Great Wall of China,”</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0024.jpg" alt="Page 24 of the scan: a picture, a plate or a page with little text." loading="lazy" width="610" height="977">
+<figcaption><strong>Scan page 24.</strong> Page 24 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0025.jpg" alt="Page 25 of the scan: a picture, a plate or a page with little text." loading="lazy" width="629" height="975">
+<figcaption><strong>Scan page 25.</strong> Page 25 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0028.jpg" alt="Page 28 of the scan: a picture, a plate or a page with little text." loading="lazy" width="623" height="976">
+<figcaption><strong>Scan page 28.</strong> Page 28 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="627" height="977">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="619" height="974">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="622" height="977">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="606" height="962">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0037.jpg" alt="Page 37 of the scan: a picture, a plate or a page with little text." loading="lazy" width="622" height="977">
+<figcaption><strong>Scan page 37.</strong> Page 37 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="622" height="978">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="623" height="979">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–53 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Theatrical_Art_in_Ancient_and_Mode.../nid=2665482">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>Compare Zola's well-known definition of a work of art: “Un coin de nature, vu A travers un tempérament.” ? Emilia Galetti, Act 11, Sc. 4&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>2—Member of a secret society in mumming-dress (Tamate), Banks Islands. 3—Fantastic masks (North America). 4—Skull masks from New Britain.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Buxdorf: Synagoga judaica, chap. x. p. 207, quoted by Ed. du Méril La Comédie ancienne, i. p. 66.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Theophrastus’ Céaracters, chap. vi.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>La, la, la, la, la, la, la, la.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Edited by Mrs E. Berry and Mme, Michaelis of the Froebel Society. Published by W. Shepherd,&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>Folk-song.&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>which Bahnson gives the following description :* “Several&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>E. du Meéril: of. at.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>Kr. Bahnson: Anfropologre der Naturwilier, [Skt.] p. 346&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>‘Two Inca plays have survived: one, called O/fenfa, a historical drama of passion, is complete ; of the other, entitled Lica Pancar, only a fragment remains, and its genuineness is contested,</p>
+<p>TE. du Ménl: of. aft i.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>i Engelbrecht Kampfer: Geschichte wad Beschreitune von ofan. Kimpfer was o famous physician and traveller, who lived at the close of the seventeenth and the beginning of the eighteenth century.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>fafan und China, Berlin, 1863, I. 1George Bousquet: Le FaAdire au Japon, (Revue des deux Mondes, 1874, July-August.)&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>of their nudity.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Denmark. 2 A Danish maitre de ballet, 1805-79.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>Bowring : Kingdom and People of Siam, ii. p. 326.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>De laGironiére: Aventures d’un Gentilhomme breton aux fles philippines, p. 232.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>Almah is the oriental name given to female artists who dance and recite for the amusement of the ladies of the harem and their protectors.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Where’er the bee his eager onset plies, Now here, now there, she darts her kindling eyes; What love has yet to teach, fear teaches now, The furtive glances and the frowning brow. Ah, happy bee! how boldly dost thou try To steal the lustre from her sparkling eye; And in thy circling movements hover near, To murmur tender secrets in her ear; Or, as she coyly waves her hand, to sip Voluptuous nectar from her lower lip! While rising doubts my heart’s fond hopes destroy, Thou dost the fulness of her charms enjoy.” We may suppose that while the king was singing his admiration Sakuntala performed a kind of dance or&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>Michaud : Correspondance d’ Orient, V. Pp. 257:&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>Pepita, the Spanish dancer, who in the middle of the last century laid Europe at her feet, is said to have owed her enormous success in a great measure toa dance in which she expressed her fright, and chased—not a bee, but another stinging insect.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-illustrations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: LIST OF ILLUSTRATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</div>
+</div>
+</a>
+<a href="the-chinese-theatre.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE CHINESE THEATRE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE CHINESE THEATRE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

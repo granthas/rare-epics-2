@@ -1,0 +1,699 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2676002-text/introduction.html">
+<link rel="prev" href="part-i.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-introduction" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The History of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-family-traditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. I.—FAMILY TRADITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-introduction">Chapter 2: INTRODUCTION<a class="headerlink" href="#chapter-2-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="21-introduction">2.1 INTRODUCTION<a class="headerlink" href="#21-introduction" title="Permanent link">&para;</a></h2>
+<p>uistory or Hindtis themselves is almost a blank to the European. parr, Indeed the subject is generally regarded as perplex- Diffcutiesin ing and wearisome. The religion appears complithe history of cated, unmeaning, and often repulsive. The caste system excites no sympathy. The whole framework of society is opposed to European ideas. The names of persons and places are strange, and remembered with difficulty. The result has been, that whilst the ruling powers have ever exhibited a genuine desire to promote the well-being of the governed, they have in many cases but imperfectly apprehended the ideas Personalobserv- and aspirations of the masses. Englishmen who paratively small have passed the greater part of their lives in India, would yet find it difficult to draw up an imaginary dialogue between two Hindus which should approx- Imperfect know: imate to truth. Even Oriental scholars, who have scholars, familiarized themselves with the stores of Brahmanical learning, are but partially acquainted with the thoughts and ways of the many millions who are living under British rule. Nor will this ignorance Knowledge ot be surprising when it is considered how little Eng- England ofre- lishmen knew, until late years, of the middle and lower classes of their own countrymen, although bound to them by a common language, a common literature, a common faith, and a common nationality.?<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">1</a></sup></p>
+<p>The history of India, properly so called, is to be HISTORY OF , found in the two voluminous Epics known as the Pasrt Mahé Bharata, or ‘‘ Great War of Bharata,” and the history ot india to be found in Ramayana, or “ Adventures of Rima.” These ex- the Mata Bna.</p>
+<p>rata and Ramatraordinary poems comprise the whole of what re- }#"%</p>
+<p>Comprehensive character of the mains of the political, social, and religious history two poems. of India, and may be regarded as the reflex of the Hindti world. But at the same time they are of Interminable length and econsuch an interminable length, and exhibit such a Sven of trad tions and ideas. complicated intertwining of traditions and fables, referring to widely different periods, races, and religions, that the student is frequently lost in a literary jungle. It is certain, however, that a familiarity Famitiaritywitn the two peems with these two poems is as indispensable to a know- mp mableto eee a know teuge ot ledge of the Hindtis, as a familiarity with the Old tt‘ Testament is indispensable to a knowledge of the Jews. They form the great national treasuries out of which the bards have borrowed the stories of their ballads, the eulogists and genealogists have taken the materials for their so-called histories, and the later Bréhmans have drawn the subject-matter of their religious discourses and the groundwork of their moral teaching ; whilst nearly every plot in a Hindt drama, or sculptured group in a Hind pa- We do not, we cannot, associate with the natives. We cannot see them in thar houses, and with their families. We are necessarily very much confined to our houses by the heat. All our wants and business which would ceate a greater intercourse with the natives is done for us, and we are, ip fact, strangers in the land.” A great deal of information may however be gathered from native students in the Government Schools, who will ficely communicate their ideas and evperiences to any masters or professor who may have obtained their confidence. During the three or four years that the present writer held the post of Protcsor of Moral Philosophy and Logic at the Madras Presidency College, he is conscivus of having acquired many facts respecting Hindd life which are not generally known; as well as a respect for that better and brighter side of the native character which is not generally appreciated, such as the warm attachment which subsists between friends and relatives, and the chivalrous devotion of sons to the wishes of their parents. HistoRY oF goda, refers to some character or scene belonging to</p>
+<p>INDIA. . z parr, one or other of these famous poems. Few Hindus may perhaps be acquainted with the whole of these</p>
+<p>Epics, and none have ventured to subject them to a Yastinfuence critical analysis and investigation ; yet their influence {vo poems upon Hon the masses of the people is beyond calculation, and infinitely greater and more universal than the influence of the Bible upon modern Europe. The</p>
+<p>- leading incidents and scenes are familiar to the</p>
+<p>Hindus from their childhood. They are frequently represented at village festivals, whilst the stories are chaunted aloud at almost every social gathering;</p>
+<p>+ and indeed form the leading topic of conversation</p>
+<p>‘ amongst Hindtis generally, and especially amongst Their extrar. those who have passed the meridian of life. In a ty. """ word, these poems are to the Hindts all that the</p>
+<p>Library, the Newspaper, and the Bible are to the</p>
+<p>European ; whilst the books themselves are regarded with a superstitious reverence, which far exceeds that which has ever been accorded to any other revelation, real or supposed. To this day it is the Belief in bene. Common belief that to peruse or merely to listen to ficial results of reading them or the perusal of the Maha Bharata or Ramayana, will read. ensure prosperity in this world, and eternal happiness hereafter; will give wealth to those who are poor, and children to the woman who is barren. At the same time they are cherished by the Hindis as national property, belonging to the national soil, and containing the records of the deeds of their fore- Long chrono. ‘@thers in the days when the gods held frequent Jogical interval, communion with the children of men. Long chrono. . .. i hich th : : :. events took. Before, however, reproducing in a historical form place and the . o,° . .. age in which the the main traditions which are embodied in these i hich th were composed, ancient Epics, there is one point which may be briefly indicated, especially as it will form a fre- mistory oF quent subject of future discussion. The leading frst events belong to one age; the poems belong to another and a later period. In other words, the Maha Bharata and Ramayana were not composed in their present form until a period long after that in which the heroes of the two poems lived and died. The result has been that the events of one Events coloured an wa ~ by the ideas of age have been coloured by the ideas of another ; the subsequent and this chronological interval, which could scarcely have been less than one or two thousand years, is rendered more important from the fact that the re- Changes in re. te . . . . . heion during the ligion which flourished in the age in which the ™er events occurred, had more or less passed away, and a new one been established in the succeeding age, in which the poems were composed. The former Distinction bemay be called the Vedic period, the latter the Brah- andthe Brn: manic period. \~The term Vedie is here borrowed from the Rig- The¥edeperiod coeval with the main events re- Veda, which is a very ancient collection of hymns, Cntedin the or mantras, addressed to different deities who will ‘wo Epics. be presently described. These hymns are of considerable value, inasmuch as they did not originally form part of a laboured and artificial ritual, but are the genuine outpourings of simple minds, eagerly praying to the gods for material and temporal blessings.” Evidence will be furnished hereafter to show<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">2</a></sup> nistorY OF that the Vedic age was the one in which the main part. traditions of the Mahé Bh4rata and Ramayana seem TheBrhman to have taken place; whilst the Brahmanic age, tke composition Which succeeded to the Vedic period, was the one ofthetwo Epics. ,.</p>
+<p>in which the two poems were composed. ‘The leading points of difference between the Vedic and Characteristics, Brahmanic periods may be thus indicated. In the riod. Vedic period the Brahmans were scarcely known as a separate community; the caste system had not been introduced, and gods were worshipped who were subsequently superseded by deities of other Characteristics names and other forms. In the Brahmanic period manic period. the Brahmans had formed themselves into an exclusive ecclesiastical hierarchy, endowed with vast spiritual powers, to which even the haughtiest Rajas were compelled to bow. The caste system had been introduced in all its fulness, whilst the old Vedic gods were fast passing away from the memory of man, and giving place to the three leading Brah- Patriarchal sim- manical deities—Brahma, Vishnu, and Siva. Again, phiity of the Vedue pervod want- the Vedic period is characterized by a patriarchal d od t- Vedic j 1 . ay Are iGscodaney, Simplicity, which is wanting in the Brahmanic age, when the luxury and splendour of the Hindu Rajas had reached a climax side by side with the increased power and influence exercised by the Brahmanical Necessity for hierarchy. It will thus be seen that before entering civilization and upon the story of the two Epics, it will be advisable commencine tue tO glance more particularly at the civilization and ‘ahd Bharata aan .. andRbimé religion of the Vedic age, and thereby establish a ceremonies, of an unmeaning or artificial character, although of course a mystic significance is ascribed to each. The Aitareya Brahmanam is however of some value, as it illustrates the Brahmanical sacrifices of animals which were practised in that early age of Brahmanical ascendancy which partly preceded and partly overlapped the age of Buddhism. The Sanskrit text of the Aitareya Brahmanan,</p>
+<p>Peether with an English translation, has recently been published by Dr Haug of</p>
+<p>Bombay.. standartl by which to clear the events which belong “story or to that age from the Brahmanical husk which they Pane © subsequently seem to have received from the hands of the Brahmanical compilers of the Mahé Bharata and Rimayana.</p>
+<p>The Vedic people, whose wants and aspirations The Vedic peoare expressed in the hymns of the Rig-Veda, are Th white-complexioned Arydescribed as ‘‘ fair-complexioned” Aryas, or Aryans, ans of the Punjab, who had migrated at a remote period from some. colder climate in central Asia, and subsequently settled in the Punjab, or “ Land of the Five Rivers,” in the north-western quarter of India, from whence, in the course of ages, they gradually pushed towards the east and south. T hey seem to have been called te tsck com- “ fair-complexioned” in opposition to the darker Hers who ean complexioned tribes who had previously settled in aed ne India, and who are generally regarded as aborigines, smonene® and alluded to under a variety of names, such as Rakshasas, Asuras, Danavas, Dasyus, and Daityas.’<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">3</a></sup> uistory or The simple patriarchal life of the Aryans {s indi- INDIA. . . ° “ e. parr. cated in the Vedic hymns precisely as it is depicted Similarity be in the main tradition of the Maha Bharata. They archal lena: Were a people partly pastoral and partly agriculcated in the Ve- . .. dichymnsand tural; keeping cows for the sake of their milk, that indicated mn nas butter, and curds, and sowing the land with grain.</p>
+<p>They also seem to have had some acquaintance with the manufacture of weapons and coats of mail, and to have sometimes undertaken sea-voyages for the Prayers for rain, sake of gain. These people prayed to their gods, as abundant harvers protic such a people might be expected to pray, for plenty numerous pro.’ Of rain, abundant harvests, and prolific cattle; for Benge te bodily vigour, long life, numerous progeny, and protection against all foes and robbers, such as the Yoiic deities, cattle-lifting aborigines. Their gods appear to have cies oporers Deen mere abstractions; personifications of those fnature powers of nature on whom they relied for good harvests. They wanted seasonable rain, warmth, and fresh breezes. Accordingly, they prayed to the god of rain, the god of fire and light, and the Confusioninthe pod of wind. But from the very first, there appears to have been some confusion in these personifications, which led both to a multiplicity of deities, and the confounding together of different deities. tweeninara tae Thus the conception of the god of rain was Indra, wnosetine and he was identified with the firmament as well as rain, and Varu- .. na, the goat with the unseen power which smote the rain-cloud ocean. ° and brought down the waters; and so important was the acquisition of rain in due season, that Indra is regarded as the sovereign of the gods, and subsequently became a type of sovereignty. But rain and water are frequently different things, and thus History or there was another, and perchance an older, deity, pant [ named Varuna, who was particularly worshipped as the god of the waters, and deity of the ocean. Again, the conception of the god of fire was Agni, Sonceptio or and Agni was not only the flame which burns upon oft feet vel the hearth or altar, but also the lightning which manifests itself in the clouds, and even the light of the sun, moon, and stars. Yet both the sun and Separatedeiticnmoon appear as separate and individual deities, the 4 Mow former under the name of Surya, and the latter under the name of Soma or Chandra. Again, there seems to have been a striking difference as regards wind. The god of wind, or air, was Vayu; but the Distinction beween Vayu, the different breezes which bring on or accompany the fpegvine and rain, are called Maruts, and are represented as“ the attendants of Indra. Thus, whilst there is a Leading vedic Pantheon of separate and individual deities, the conception of one deity frequently overlapped the conceptions of other deities; and whilst the more prominent powers of nature, such as water, fire, and wind, were separately individualized, a monotheistic tendency was always at work, ascribing the attributes of every deity to each one in turn. Of these deities, the following appear to be the most important :—</p>
+<p>Rain.</p>
+<p>Indra, god of the firmament. Indra</p>
+<p>Varuna, god of the waters. Varuna</p>
+<p>Fire.</p>
+<p>Agni, god of fire. Agni.</p>
+<p>Surya, the sun. Surys</p>
+<p>Soma, or Chandra, the Moon. Soma, or Chan- _ ane Vayu, the god of wind. Meets Maruts, the breezes who attended upon Indra. Yematheedot —‘T'o these must be added a god of death, or judge ofthedead. gf the dead, who was known as Yama. The characteristics of Yama as a Vedic deity would open up a large field of inquiry; but the subject at present is vague and speculative. In the Epics, Yama appears distinctly as a judge of the dead; and men who are about to die are frequently said to be about to go to the mansions of Yama. Fanciful person. The foregoing deities appear to have been the ifications which . .. appear tohave prominent gods in the Vedic Pantheon; but yet es uinor dae there are many fanciful personifications to whom hymns were addressed, such as Earth,* Sky, Food,</p>
+<p>Wine, Months, Seasons, Day, Night, and Dawn.</p>
+<p>The religious ideas connected with these personifications are difficult of apprehension ; and it can only be inferred that the abstractions were regarded as spiritual existences, and worshipped accordingly.</p>
+<p>Perchance a better acquaintance with Rig-Veda may serve to solve the problem, for at present philologists appear to be occasionally divided as regards the true meaning of passages; and, indeed, seem inclined to depend upon the interpretation of commentators who flourished thousands of years after the composition of the hymns, and when the national mind had been entirely recast in a Brahmanical mould.*<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">4</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">5</a></sup></p>
+<p>The form of worship which prevailed amongst History oF the Vedic Aryans, throws still further light upon Part the simplicity of ancient rites and ideas. Indeed, Ginainerm their whole religious system may be regarded as a“ ""™"” child-like make-believe. They appear to have had Noidotsortemno idols and no temples, but either performed their sacrifice in the open air, or else in a sacrificial chamber set apart in each dwelling. The so-called Presentation of simple articles sacrifice was nothing more than the preparation of gf food tothe such simple viands as clarified butter, curds, wine, dum ire” cakes, and parched grain; and the presentation of such articles to the different deities through the medium of fire. In other words, having deified The gods investhuman certain abstractions, they personified such abstrac- wantsandaspirations, and intions as beings with human wants and aspirations ; spycuPartake and then invoked the gods with hymns to attend and partake of the food which had been prepared for them, and made believe that the gods accepted the invitation. Moreover, the offerings do not ap- Fiesh offerings. pear to have been always of a bloodless character, for Indra is described as rejoicing in roasted buffalo, and it is certain that a horse was occasionally sacrificed either to Indra or the Sun.</p>
+<p>These religious rites were thus intimately com- Religious rites. nected with eating and drinking, and appear to have gusty fe dat been performed at dawn, noon, and sunset. Ac- every meat conquest of Canaan ; but still it cannot be denied that some of the hymns may be of far earlier date, whilst the composition of others may have belonged to a much later age. The popular appreciation however of the Vedic hymns and the Vedic deities seems to have died away in the subsequent ages of Brahmanism and Buddhism, and later commentators must have proceeded to the task of interpretation with their minds deeply imbued with the religious ideas of the Brahmanic period., The most famous commentator of the Rig-Veda was Sfyana Acharya, who flour- i ished about the fourteenth century of the Christian era, or about three thousand years after the composition of the works upon which he commentated ; an interval corresponding to that which scparatcs the books of Joshua and Judges from some of our early English divinos. HIsToRY OF cordingly, it is easy to conceive that they may have pant formed an accompaniment to every meal, and may have been regarded almost as a part of the cookery.</p>
+<p>Thus the hymns may have been the expression of the aspirations of a simple people whilst the food was being cooked; and the so-called sacrifice may have been nothing more than the propitiation of the gods by the presentation of a portion of the Connection of victuals and liquors. Indeed, the preparations for sacrifice, cooking and sacrifice would be much the same. A fire would be kindled upon the ground, or upon a raised altar; the food would be either baked, or toasted, or boiled in kettles; bundles of a common but sacred species of grass, known as Kusa grass, would be sprinkled all round the altar for the make-believe gods to sit upon, and upon which the worshippers also sat themselves; ghee and soma juice® would be presented to the fire in ladles; and the god of fire would be invoked in a Vedic hymn, either to accept the offering, or to carry it away in flame to the other gods; after which the worshippers themselves partook of the meal which had been Greatness of the provided. Of course, such preparations would vary preparations vaportanes ofthe With the importance of the occasion. At the daily occasion. Daily meals, meal it may have been deemed sufficient to chaunt a few strains, and sprinkle a little ghee on the fire times 9nd grass; but on a set occasion, such as a marriage, an installation of a chieftain, or an assertion of sovereignty, the soma juice would be elaborately<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">6</a></sup> prepared in large quantities, and presented to the mistory or invisible gods with curds, cakes, ghee, and milk; pasrt and the so-called sacrifice would be followed by a great feast amongst the guests assembled. In the hymns recited on such festivals, the worshippers ear ners would exult in the joy and satisfaction which the thon cr fhe gods. gods would feel in quaffing the soma, or in consuming the choice viands which had been prepared. In one vigorous hymn it is said that the gods, filled with food, are as impatient to enjoy the soma as bridegrooms long for their brides.? Sometimes @ The deities supdeity is supposed to be attracted by the grateful tracted by the noise of the mortar and churnsound of the stone and mortar by which the soma ingstiexs juice was expressed from the plant; or by the musical noise of the churning-sticks by which the wine was apparently stirred up and mixed with curds; and the eager invokers implore the god not to turn aside to the dwelling of any other worshipper, but to come to them only, and drink the liba. tion which they had prepared, and reserve for them all his favours and benefits. Indeed, the relations retations be-</p>
+<p>. . “ae tween the Vedic between the Vedic Aryans and their deities appear Aryansandtheir deities resemto have been of a child-like and filial character ; the bins those beevils which they suffered they ascribed to some ™**™"* offence of omission or commission which had been given to a deity; whilst the good which they received was in like manner ascribed to his kindness and favour. In order, however, the more fully to appre- Necessity fora ee further develophend the general scope and character of the religious ment ofthe ch» ideas of the Vedic Aryans, it may be advisable to tes. ~*~<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">7</a></sup> uistoryjor indicate, with a greater degree of detail, the leading INDIA. . )° e,e. parrt, Characteristics of those deities who are prominent \~~ both in the Epics and the Rig-Veda. Characteristics, = The most prominent and popular deity in the fae °’"'™* Vedic ritual appears to be Indra, the giver of rain, and subsequently regarded as the sovereign of the Attributes of a gods. This deity, more than any of the others, is Tose of the goa Lepresented in the character of a human hero, rather met." than as a spiritual divinity, or, in other words, is more distinctly and intensely personified. It is true that he appears prominently as the god of the firmament, the hurler of the thunderbolt, who smote the rain-cloud and brought down the waters;</p>
+<p>and his worshippers implore him for blessings, such as robust health and plentiful harvests, long life and numerous progeny, and other good things of this world, which none but deity can bestow. But in many of the hymns he is represented as a warrior chief, endowed perhaps with supernatural strength and energy, but still with more of the human than of the miraculous type, and who especially shielded and protected those who were his friends, and smote Frequently ad and destroyed those who were his foes.* Moreover, larterms. he is frequently addressed in familiar terms, and in tones of remonstrance, which are incompatible with Pactiality for the idea of an omniscient and invisible deity. He is supposed to take especial delight in quaffing the soma juice; and his capacity in drinking it is celebrated with all the sympathetic praise and exaggerated description with which the northern bards loved to celebrate the Bacchanalian exploits of their<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">8</a></sup> heroes of the olden time. Indeed, he is hymned as uustory or the discoverer of the soma plant, which was said to Pant I have been brought from heaven, and to have pre- yincaas te viously lain hidden in a rock like the nestling of a gie‘sinne’ bird? In many passages however, as already Spiritualization stated, his existence seems to have been spirit pervonified idea ualized until he becomes a mere personified idea of ™™" the god of the sky or the firmament, and the winds are declared to be his followers, with whom he battles against the clouds in order to release the rain. Even in this capacity the popular imagination still delighted in depicting him in a human form, driving furiously in a chariot drawn by champing and foaming steeds; as the hero and protector Ind the hero of the fair-complexioned Aryans, who worshipped 274 for ofthe him with acceptable hymns and large oblations, and (rarcter of the the enemy and destroyer of the black-complexioned ““*?™"™ aborigines,—the Rakshasas, the Dasyus, the Asuras, the Krishuas, and the Pisachis,—who neither sung his praises nor offered him the delicious and inebriating soma. He was thus a national deity, showering gifts upon his worshippers, but trampling upon those who gave him no libations, as a strong man tramples upon a coiled-up snake. He slew his enemies by thousands, and destroyed their cities by hundreds ; he brought back the spoil, and recovered the cows which they had carried away. His wor- Inyocations to shippers called upon him to hasten, assail, subdue ;™"°"" to destroy his enemies with his thunderbolt; to smite the rain-cloud Vritra and bring down the waters.’° “Slayer of Vritra, ascend thy chariot,<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">9</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">10</a></sup> HISTORY OF for thy horses have been yoked by prayer; may the sound of the stone that bruises the soma attract Part I, thy mind towards us.”" ‘ Showerer of benefits, destroyer of cities, propitiated by our new songs, reward us with gratifying blessings.” In one hymn the worshippers are naively represented as saying :—“‘ Quaff the soma juices, satiate thy appetite, and then fix thy mind on the wealth that is to be given to us.” * In another Indra is told that the minds of his worshippers adhere to him, as affectionate wives to a loving husband.** Thus there are verses which describe him as a mere human chief, a strong man rejoicing in his strength, a warrior delighting in war, as well as in eating and drinking; and there are others in which his deeds and attributes are lauded with an Oriental exagecration which renders his deification complete :~—</p>
+<p>“He who as soon as born is the first of the deities, who Tnvocations to Indra as the Suhas done honour to the gods by his exploits; he at whose preme Being.</p>
+<p>might heaven and earth are alarmed, and who is known by the greatness of his strength; he, men, is Indra.</p>
+<p>“ He who fixed firm the moving earth ; who tranquillized the incensed mountains; who spread the spacious firmament; who consolidated the heavens; he, men, is Indra.</p>
+<p>“He who, having destroyed Ahi, set free the seven rivers; who recovered the cows detained by Bala; who generated fire in the clouds; who is invincible in battle;</p>
+<p>he, men, is Indra.</p>
+<p>“He under whose control are horses and cattle, and villages, and all chariots; who gave birth to the sun and to<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">11</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">12</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">13</a></sup><sup id="fnref:p95-4"><a class="footnote-ref" href="#fn:p95-4">14</a></sup><sup id="fnref:p95-5"><a class="footnote-ref" href="#fn:p95-5">15</a></sup> the dawn ; and who is the leader of the waters; he, men, is History oF Indra. INDIA.</p>
+<p>“He to whom heaven and earth bow down; he at me whose might the mountains are appalled; he who is the drinker of the soma juice, the firm of frame, the adamant armed, the wielder of the thunderbolt; he, men, is Indra.”</p>
+<p>“May we envelope thee with acceptable praises, as youthful husbands are embraced by their wives.”</p>
+<p>Another famous Vedic deity, and one perhaps Characteristics who is superior to Indra, although he never acquired the sovereignty of the gods, is Agni, or Fire. Even Mysterious atto the eye of the man of science there is something spiritual in the varied manifestations of fire, and something divine in its powers of destruction and purification. To this must be added the fact that ramity associain colder climates, like that from which the Vedic mith ie in oot Aryans appear to have emigrated, the presence of fire is associated with home pleasures and family ties, and the domestic hearth becomes a vivid conception embodying pleasant memories and warm affections. But to man in a primitive state of existence, the Reverence excited amongst presence of fire excites feelings of reverence. Its primitive peopowers raise it to the rank of a deity whose opera- *™°°f*™ tions are felt and seen. It burns and it consumes. It dispels the darkness, and with it drives away, not only the imaginary horrors which the mind associates with darkness, but also the real horrors, such as beasts of prey. In its lower manifestations as mere General utility heat, it cooks the food and warms the dwelling, and " it enables the artisan to forge weapons for the warrior, or to fashion jewelled ornaments to enliven the<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">16</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">17</a></sup> History oF charms of female beauty. In its higher manifestapast tions it becomes identified with the light of the sun Higher mani- and moon; with the lightning which shoots from the festations of .. fire, sky and shatters the loftiest trees and strikes down the strong man; with the deity who covers the field with grain and ripens the harvest; with the divine messenger who licks up the sacrifice and carries it Prosence of fre to the gods. Thus fire was regarded by the Vedic marriegeeere- Arvans as in every way a sacred thing; and, as if to associate this deity with all that is nearest and dearest to the human heart, a fire was considered to be indispensable to the due performance of the marriage ceremony ; and the presence of fire as a divine witness was deemed in some instances sufficient to sanctify the union of an impatient and impassioned pair. Agni, or Fire, re Thus Agni, or Fire, is depicted in the Vedas in a vous forms. variety of forms: as a priest, a divine messenger, a devouring element, and a deity who is the source and diffuser of light throughout the universe. In Agni asan im. SOME hymns he is personified as an immortal being enjoying perpetual youth, and travelling in a car drawn by red horses.’* He is frequently invoked as Asni asa priest a priest, and like an officiating priest he is said to senger. have brought prosperity to the worshipper. As a divine messenger he was implored to bring the gods to the sacrifice,'® and the loving wives of the gods to Agni asthe de partake of the soma juice.” As a devouring element ment. he is invoked as the bright and purifying deity who Character of the was charged with all the invocations of the gods; Vedic hymns ad- . . .. dressed to Agni whilst the mere operations of Agni as a consuming<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">18</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">19</a></sup> fire are frequently described in language eminently istory or poetical. ‘When generated from the rubbing of Puer L sticks, the radiant Agni bursts forth from the wood invocations to like a fleet courser.” *' ‘‘ When excited by the wind, sthoyers he rushes amongst the trees like a bull, and consumes: the forest as a Raja destroys his enemies.” ‘‘ His path is blackened, and the birds are terrified at his roaring.” * In his more domestic capacity, Agni is Invocations to described as an ornament in the sacrificial chamber, ™*"¢ Pity. like a woman in a dwelling.* He is young and golden-haired, the domestic guardian, the protector against evil spirits, malevolent men, and noxious animals.“ Like the divine Sun he is the supporter Inveestions to of the universe, but he abides on earth like a prince surrounded by faithful friends, and men sit down in his presence like sons in the dwelling of a father. “‘Such as thou art, Agni, men preserve thee constantly kindled in their dwellings, and offer upon thee abundant food: Do thou, in whom is all existence, be the bearer of riches.” * But still there are Invecations to passages referring to Agni, as indeed there are verses "™™*° 3" referring to almost every other Vedic deity, in which that individual god is represented as supreme and absolute.** Thus in two particular hymns, Agni is<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">20</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">21</a></sup><sup id="fnref:p98-3"><a class="footnote-ref" href="#fn:p98-3">22</a></sup><sup id="fnref:p98-4"><a class="footnote-ref" href="#fn:p98-4">23</a></sup><sup id="fnref:p98-5"><a class="footnote-ref" href="#fn:p98-5">24</a></sup> HISTORY OF called the ruler of the universe, the lord of men, the Pazrt. wise king, the father, the brother, the son, the friend \~ of men; whilst the powers and even the names of the other deities are distinctly applied to this god.”’ Language of Care must however be taken not to confound the Hnguished from Janouage of praise with the expression of thought. ofthovht. The extravagance of Oriental adulation will permit an Asiatic courtier to address some petty chief or</p>
+<p>Raja as the king of kings, but this by no means implies an idea of universal empire. At the same time, the language of praise, eager to propitiate and boundless in expression, may have to some extent originated that later conception of the one Supreme</p>
+<p>Being, the God above all gods, which is undoubtedly to be found in the Vedas. tne chet code ae These two deities—Indra and Agni, Rain and the Rig-Veda. F'ire—are the chief gods which were worshipped by the Vedic Aryans. In the hymns they are sometimes identified with each other, and sometimes they are associated in the same hymn; but even as individuals more hymns were apparently addressed to each than to any other divine being in the Vedic pantheon. The remaining gods, however, though less prominent and perhaps less popular, are still well worthy of attention. They comprise the personifications of water, and the sun and moon, air and the winds, all of which were associated with the ideas of<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">25</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">26</a></sup> to fire, perhaps water has always occupied the most usrory oF</p>
+<p>. . oe . . INDIA. prominent place in the religious worship of nations pasr 1. in general. It purifies, and it is an emblem of Mysterious at-</p>
+<p>. : . tributes of purity; and is as necessary in every household as vater. fi A h : : Water a purifier re. At the same time, the ever-flowing current of and a household a great river awakens ideas of life and infinity; of Ides awakened a past and a future ; of going on ever and ever, we of great rivers. know not whence and we know not where, but ever flowing. Springs and rivers, however, are generally springs ana rivers generally separated into individual abstractions, which are separated into personified as divine beings; and the highest con- *™“""* ception of one universal god of the waters seems to Conception of a have been gathered from a familiarity with the sea. Thus amongst a maritime people, the god of the ocean, the lord of tempests, the ruler of the rushing, boiling waves, ever occupies an important place in the sphere of religious thought; and here it should be remarked that the Vedic Aryans were evidently acquainted with the sea, for the hymns contain allusions to merchants, to sea voyages, and to ships with a hundred oars. In a more material or credulous Distinction betweena material age this deity might be depicted as a mere monster, conception of a sea monster, and half fish and half human; but in the higher Aryan te ray co conception he is represented as a spiritual existence, munennenee powerful to destroy but mighty to save, that could sink the strong man into the depths of the sea, or bear him in safety to the shore. In a later stage Yarmacon: the conception rises higher and higher, until a deity tines ana is shadowed forth that rewards goodness and pun- ome ishes sin. The following hymn to Varuna, felicit- Pep misious feeling ina hymn addressed ously translated by Prof. Max Miiller, exhibits this toVaruna. deity in the two-fold character of controlling temto the personification of day. In the Epis he is invariably regarded as water, and is emphatically the god of the ocean. uistory oF pests and punishing sin; and in so doing indicates INDIA. oo. x qe part a tone of religious feeling not so far removed from modern ideas as might have been expected :—</p>
+<p>“ Let me not yet, O Varuna, enter into the house of clay;</p>
+<p>have mercy, almighty, have mercy !</p>
+<p>“Tf I go along trembling, like a cloud driven by the wind; have mercy, almighty, have mercy !</p>
+<p>“Through want of strength, thou strong and bright god, have I gone to the wrong shore; have mercy, almighty, have mercy !</p>
+<p>“Thirst came upon the worshipper, though he stood in the midst of the waters; have mercy, almighty, have mercy !</p>
+<p>“Whenever we men, O Varuna, commit an offence before the heavenly host, whenever we break thy law through thoughtlessness; have mercy, almighty, have mercy.”” Characteristics Surya, or the Sun, is another important Vedic oO jury a, OF ; .. Sun. deity; and indeed seems under different names Prominence of £0 have always held a high place amongst the cient religions. primitive gods of every nation, by virtue of its prominence in the heavens, and the extent to which its influence is felt upon earth. Its daily course and its annual course, its welcome rising in the morning and its glorious setting in the evening, must all have excited the keenest curiosity amongst a child-like and inquisitive people; and, at the same time, the imagination alone was left to account for the existence of phenomena which in a non-scientific age Personification are altogether beyond human ken. Thus it seems of the earliest extremely probable that one of the earliest efforts of bards poetical genius was to personify the Sun as the deity of light, travelling through the blue ether in a mhe golden che- ZOlden chariot which all men might see, drawn not and inyisiblesteeds., however by steeds which were invisible to the out-<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">27</a></sup> ward oye, but which were easily assumed to be uistony or white, resplendent, and beautiful beyond expression. Pant L In the Vedas the attributes of this deity are fre- atrivutes or quently the same as those of Agni, especially that thoect Amn.” of originating and diffusing light; but still the Sun Saya a distinct stands forward as a deity altogether distinct from "45 Fire, when described as journeying through the firmament in an upward and downward course, and especially in his character of measuring days and nights. This god is apparently addressed under a variety of names, such as Surya, Savitri, Mitra, Aryaman, and others; but in the Epics he is chiefly known by the name of Stirya, and was regarded as Strvarecarded as the mythical the great ancestor of the solar race who appear in westorof the</p>
+<p>Solar race o: the Ramayana. In the higher conceptions the sia Terarde ' Divine Sun is regarded and invoked as a spirit per- petra al all vading all things, as the soul of the world and supporter of the universe ;* and this idea is said to be indicated in the celebrated Vedic verse known as the Gayatri. the Gayatri, which down to the present day still forms a part of the daily devotions of the Brahman.”</p>
+<p>In connection with the worship of the Sun, The twelve Adi there are some obscure deities, known as the "<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">28</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">29</a></sup> HISTORY OF Adityas.” These are said to be the sons of Aditi, pazr&lt; Who is apparently identified with the universe.”</p>
+<p>It is not sufficiently clear how these Adityas were regarded by the Vedic worshippers, but at a later period they were represented as being twelve in number, and were apparently identified with the twelve signs of the zodiac, or rather with the sun in twelve different characters, each character corresponding to the sign through which it passed in The god Vishme succession. The most important fact connected Aditya. with this circle of divinities is that the god Vishnu, so prominent in the later mythology, appears in the</p>
+<p>Rig-Veda merely as one of the Adityas. Also Aryaman, Mitra, Varuna, and Savitri, are identified both with the Sun and with certain of the Adityas, Characteristics Of the remaining Vedic deities but little remains Vedhiedethes. to be said. Their individual character may be easily inferred from their names, whilst their form of worship appears to differ in no way from that of the Soma, or Chan- deities already described. Soma, or the Moon, , ‘which appears in some Pantheons as a female divinity corresponding to the male personification of the Sun, is chiefly celebrated in the Vedas in Connectedinthe connection with the soma plant; but it appears in Vedas with the Tented as me tHe Mahé Bharata, indifferently under the names of mythical pro. Chandra and Soma, as the mythical progenitor of the mitor of the f ole Bharata great Lunar race of Bharata. Two obscure deities, ThetwoAswins. known as the Aswins, are apparently a personifica-<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">30</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">31</a></sup> tion of light and moisture, and as sons of the Sun uistory or seem sometimes to be identified and multiplied as Pasrt the sun’s rays.* They are invoked in several hymns, but do not appear to have been invested with any peculiar attributes, beyond that of being young and handsome, and riding on horses. The deifications of Vayu, or the air, and of the Maruts, vayu. or the winds, are frequently invoked, in many instances, in conjunction with Indra and Agni. The Maruts especially, whose power was manifest, The Maruts. are described in such figurative language as is usually applied to the strong and impetuous winds by poets of all nations and ages. In this way they are depicted as roaring amongst the forest trees, and blowing up the clouds for rain; but they are also personified in the imaginations of the Vedic psalmists as youthful warriors bearing lances on their shoulders, delighting in the soma juice like Indra, and, like him, the bestowers of benefits upon their worshippers.</p>
+<p>The next Vedic deity who may be taken into Chararteristcs consideration is Ushas, or the personification of the &gt;. dawn. This divinity scarcely appears in the Epics, Contrast beand can hardly have been extensively worshipped, genenotU thas but yet is especially deserving of notice from the “™ remarkable contrast which the conception presents to those of other gods, and especially to the idea of Indra. In the place of the impetuous warrior, strong and drunk with wine, and cleaving the clouds with his thunderbolt, we have the vision of early morning, of the first pale flush of light, imaged as HISTORY OF world as a young wife awakens her children. This Parr poetical conception seems to have had peculiar Poetry ofthe Charms for the old Vedic bards; and, in truth, the conception of . . . ° * Ushas. dawn of early morning in India is singularly grateful to the feelings, and in the mind of the Vedic worshipper was associated with early prayer as well Associations as with early duties. In addition to the refreshing egewn in coolness and delightful stillness of the hour, there is a peculiar whiteness in the atmosphere, not so expressive as moonlight, but infinitely more delicate and more suggestive of innocence and purity. Thus the night with all the horrors of darkness—the fear of ghosts, demons, snakes, tigers, and midnight robbers—is supposed to have passed away before the rising of this white-robed maiden, the first in all the world who is awake, and the first to appear at the invocation of the gods. But notwithstanding the unsubstantial character of the original personification, it nevertheless became in many hymns a Yedichymnsad- vivid conception of a deity. As a mere female, ssamaden’ Ushas is likened to a young bride, with perhaps more warmth of painting than would suit modern taste :—</p>
+<p>*“‘ Goddess, manifest in person like a maiden, thou goest to the resplendent and beautiful sun; and, like a youthful bride before her husband, thou uncoverest thy bosom with a smile.” * Foils dean of But as a divinity, the language respecting Ushas is much more elevated :—</p>
+<p>“Ushas, daughter of heaven, dawn upon us with riches;</p>
+<p>diffuser of light, dawn upon us with abundant food; beauti-<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">32</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">33</a></sup></p>
+<p>This auspicious Ushas has harnessed her vehicles from yisrory or afar, above the rising of the sun, and she comes gloriously Pe upon man with a hundred chariots.” ”</p>
+<p>“First of all the world is she awake, triumphing over transitory darkness; the mighty, the giver of light, from on high she beholds all things; ever youthful, ever reviving, she comes first to the invocation.’’®</p>
+<p>Such were the chief gods of the Aryans, and to Minor Vediodrithem may be added some others less prominent, reronifications such as the personifications of Food, of Day and Night, and of the Seasons. These require no special description, inasmuch as they are little more than poetical personifications ; and probably at the period of their composition they were as little connected with religious worship as the songs of Hafiz were connected with the sentiments of Mahomedan devotion. These creations of the fancy have ever been Comparison of the favourite product of the Aryan mind, and thus 4m personifithe Vedic “ Hymn to Pitri, the Divinity of Food,” is even surpassed in intensity of personification by Burns’s ballad of ‘“ John Barleycorn,” and Tennyson’s exquisite poem on the ‘Death of the Old Year.”</p>
+<p>Having thus sketched generally the individual Yeaic concep. character of the leading deities of the Aryans as Preme Being. they appear in the Rig-Veda, it may be advisable to glance at that conception of One Supreme Being, as in all and above all, which finds full expression<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">34</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">35</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">36</a></sup><sup id="fnref:p106-4"><a class="footnote-ref" href="#fn:p106-4">37</a></sup> nistoRY OF in the Vedic hymns. Upon this point the follow- INDIA, pasrt, ing passages will be found very significant :— Monotheistic “Who has seen the primeval being at the time of his vues being born; what is that endowed with substance which the unsubstantial sustains ; from earth are the breath and blood, but where is the soul; who may repair to the sage to ask this?​??"</p>
+<p>“What is that One alone, who has upheld these six spheres in the form of an unborn?”</p>
+<p>The following hymn, translated by Professor Max</p>
+<p>Miller, still further expresses the conception of monotheism, and indeed seems to indicate that the idea itself is a necessary idea forced upon the mind by a thoughtful consideration of the phenomena of the universe.” Grandmonothe. “In the beginning there arose the Source of golden tic tYied by light: He was the only born lord of all that is. He estab- Mais’ “** lished the earth, and this sky:—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>‘‘He who gives life, He who gives strength; whose blessing all the bright gods desire ; whose shadow is immortality ; whose shadow is death :—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“He who through His power is the only King of the breathing and awakening world: He who governs all, man and beast :—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“‘He whose power these snowy mountains, whose power<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">38</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">39</a></sup><sup id="fnref:p107-3"><a class="footnote-ref" href="#fn:p107-3">40</a></sup> the sea proclaims, with the distant river: He whom these</p>
+<p>HISTORY OF</p>
+<p>INDIA. regions are as it were His two arms:—Who is the God to</p>
+<p>Part L whom we shall offer our sacrifice ?</p>
+<p>“He through whom the sky is bright and the earth firm: He through whom the heaven was established, nay, the highest heaven: He who measured out the light in the air: —Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“He to whom heaven and earth, standing firm by his will, look up, trembling inwardly : He over whom the rising sun shines forth :—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“Wherever the mighty water-clouds went, where they placed the seed and lit the fire, thence arose He who is the only life of the bright gods :—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“He who by his might looked even over the water-clouds, the clouds which gave strength and lit the sacrifice, He who is God above ail gods :—Who is the God to whom we shall offer our sacrifice ?</p>
+<p>“May He not destroy us, He, the creator of the earth; or He, the righteous, who created the heaven; He who also created the bright and mighty waters :—Who is the God to whom we shall offer our sacrifice ?””</p>
+<p>The true conception of marriage, involving the</p>
+<p>Vedic conception of marriage. idea of the union of one woman to one man, also finds expression in the Vedas. Husbands and wives in twos and twos are described as presenting their oblations together ; and in one hymn which dwells upon the duality of the two Aswins, the pair of deities are compared with pairs of almost everything that runs in couples, including a husband and a wife, and two lips uttering sweet sounds.*<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">41</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">42</a></sup> uisToRy OF = Such, then, were the leading characteristics of Past. the principal deities of the Aryans in the old Vedic age, when the new colonists were still dwelling in Subsement de the neighbourhood of the five rivers. During the Sliion in te. ” subsequent age of Brahmanism, the spiritual conof the V . oe Brahmanic age, ceptions and aspirations passed in a great measure away; a new dynasty of deities arose ; and the gods of the Vedas lost their hold upon the national sympathies, and shrivelled more and more into human Changes in cir Heroes with human instincts and passions. Meangeoerphil po time the circumstances of the people, and their — geographical position, had undergone a great and significant change. In the Vedic age the Aryan people were a band of agriculturists and herdsmen, and were still dwelling in the neighbourhood of the</p>
+<p>Punjab; but in the Brahmanic age they had become a conquering power, and had made their way down the fertile valleys of the Ganges and Jumna, and established kingdoms which are still famous in an- Existence of a cient story. This period of conquest implies the audinsatution existence of a large military class; and in connection with this subject it may be remarked that the most significant change which appears to have taken place about this time was the institution of caste.</p>
+<p>In the Vedic age there appears to have been no direct traces of a caste system; but in the Brahmanic age the distribution of the people into castes is one of the most prominent features, and this caste system has prevailed more or less down to the pre- Origin of the sent day. Thus the caste system seems to have caste system in the period be. arisen in the period which intervened between the arg Brabmanic ‘Vedic and Brahmanic age; in other words, between the time when the Aryans appeared as simple colonists in the land of the five rivers, and the time when they had become a conquering power, and HISTORY OF established Aryan empires at Delhi, Oude, Tirhtit, Pasrt. and Bahar, under the ancient names of Bhérata, Kosala, Mithila, and Magadhd4. The question ac- Question of how</p>
+<p>. . . . theestablishcordingly remains for consideration of how far the metstthe Aryans, as &amp; concircumstances which attend the invasion of a well- Was calculated quering power, populated country by a band of foreign emigrants, int introduction of and the subsequent establishment of the settlers as a dominant and imperial power, are calculated to lead to the introduction of caste, and the perpetuation of a caste system for ages afterwards. This Importance of question is of more general importance than is fomuhescyral generally supposed. The tendency of all foreign fo cen cast conquests is to create a caste feeling between the conquerors and the conquered; and this feeling becomes intensified when the difference is one not merely of political relations, but of colour, language, and religion. In the progress of another century, for instance, from the present date, the old caste antagonism amongst the Hindus may in some measure have passed away; but in its place there will be a caste feeling between Europeans, East Indians, and Natives, altogether different from that exclusiveness in different ranks of society which prevails amongst European nations.</p>
+<p>Many of the difficulties connected with this in- Question othow</p>
+<p>‘at the elements teresting subject of inquiry will be cleared up, a ais of mt opposition of classes are to far as the Hindtis are concerned, by means of the tig-veia evidence furnished by the Maha Bharata and Ramayana. But still it appears necessary for the continuous identification of the Aryan people, and their separation from the Turanian populations by whom they were apparently surrounded, and with whom they must to some extent have intermingled, to HISTORY OF ascertain which of the castes had an Aryan origin,</p>
+<p>Part and how far the elements of an opposition of classes is to be found in the Rig-Veda. Fourcastesex- In the Brahmanic age the great body of the Brahmanic 28°. neople were divided into four castes, as follows :— Brahmans. 1st, Brdhmans, or priests ; sometimes called preceptors. Keshatrivas o 2nd, Kshatriyas, or soldiers; also called Rajas, or sovereigns. Vaisyas. 3rd, Vaisyas, or merchants and farmers. Budras. 4th, Sudras, a servile class who tilled the soil. Outeastes and Below these was a nondescript population who slaves, were treated as outcastes, and who appear as the Brihmans, _ Slaves of the Stidras. Of the four castes, the three Kshatriyas, an ‘asyas distin- first mentioned are distinguished from the fourth fiat dine caste in a very particular manner. The Brahmans, “wwicetom Keshatriyas, and Vaisyas, are each invested at a certain age with the sacred thread, from which circumstance they are entitled the “twice born,” to distinguish them from the Stidras, who are not permitted to wear the thread. This line of demarcation between the three twice-born castes and the Sudras is far broader according to caste ideas than that between the Brahman and the Kshatriya, or the Hypothesis that Kshatriya and the Vaisya. Accordingly the most born castes are plausible conjecture appears to be that the three twicedescendants of the Arvansof born castes may be identified with the descendants Gre areapre, Of the Aryans of the Rig-Veda; whilst the Suidras, Aryan people..</p>
+<p>who form the mass of the population, may be regarded as the descendants of a Turanian people, who settled in India ages before the Aryans, and at some remote period contemporary perhaps with the earliest Antiquity of the Lgyptian dynasties. As to the outcastes, known in the ques.’ south of India by the general name of Pariahs, they probably were the descendants of an aboriginal HISTORY OF people possessing a still more remote antiquity, who Pane were originally conquered by the Suidras, and of whom some may have escaped to the hills and become the ancestors of the existing hill tribes.</p>
+<p>Now although no caste system appears in the Rig Three distinct classes of wor- Veda, the hymns certainly present glimpses of three Sin the” distinct classes of worshippers. One class, the most Me A venceful prominent of all, comprised a people who evidently ets He ata possessed strong religious instincts. They prayed in ™s earnest language to primitive deities for such simple benefits as colonists in a new country might be expected to crave; namely, seasonable rains, abundant harvests, prolific cattle, and plenty of children. They were certainly a peaceful community, and appear to have been altogether indisposed for war, for they prayed not for victory but for protection. They do not even seem to have sacrificed to any god of war, unless Indra may be regarded as such; but their offerings were exclusively made to what might be termed family or domestic deities, who were supposed to supply the daily wants of a simple but contemplative people. Moreover, with the exception of the soma wine, which was especially quaffed by Indra, there was nothing of an orgiastic character in their worship. They invoked the gods, and propitiated them with such bloodless offerings as butter, curds, and milk. Again, whilst they implored the gods for protection, and lauded their exploits against robbers, cattle-lifters, and other enemies, they manifested no warlike spirit, no direct aspiration for revenge, such as would find expression in the prayers or hymns of a people devoted to deeds of arms. Indeed, it might almost be said that the flow of religious feeling which wistory oF runs through the greater number of the Vedic hymns,</p>
+<p>INDIA. ° . .. pasrt is altogether at variance with that exultant delight in blood and slaughter which is generally manifested in the ballads of a warlike people. Altogether the hymns of the Rig-Veda, as far as peaceful pursuits are concerned, are of such a character that it is not difficult to identify the people who gave them utterance with the ancestors of the later Brahmans. ond,Amilitay A second class of Vedic worshippers adopted a class, the ances- _, ee . tosofthe different order of religious rites, namely, the sacrifice of animals; thus they immolated horses to Indra and the Sun, and Indra is also said to have delighted in Marks of differ- roasted buffalo. Tis difference in sacrifice involved ence between thepeacefuland a difference of food, and in all probability a difference class. of avocation. A peace-loving community might be contented with a milk and vegetable diet; but a military community, to whom physical strength was of the highest importance, would delight in flesh meat, and such they would offer to the gods. It is a significant fact that the allusions to animal sacrifice are by no means frequent in the hymns of the Rig-</p>
+<p>Veda, whilst they find full expression in the ritualistic works of a later age, in which the Brahmans Increasedpreva- are represented as the sacrificers.“® From this it lence of animal sacrifices when may be inferred that so long as the Vedic Aryans far poren were dwelling in the Punjab, the priestly orders still retained their bloodless sacrifices; but as they advanced further and further into the interior, and depended more and more upon their military protectors, so they found it more and more necessary to propitiate the warriors by the worship of their gods and the performance of animal sacrifices. The<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">43</a></sup> military community thus referred to may therefore</p>
+<p>HISTORY OF</p>
+<p>INDIA. be identified with the ancestors of the Kshatriyas.</p>
+<p>Part I.</p>
+<p>The third class of worshippers cannot be traced</p>
+<p>8rd, A mercantile class, the anquite so casily, but still glimpses are to be obtained gevtors of the of a mercantile and maritime community, who especially worshipped Varuna, the god of the ocean, and who may be identified with the Vaisyas. Here it may be remarked that no opposition seems ever to have arisen between the Vaisyas and the other two castes, like that which broke out between the Brahmans and the Kshatriyas. Indced the wealth of the Vaisyas rendered them at a later period of considerable influence, inasmuch as they employed Brihmans to perform sacrifices, and took Kshatriyas into their pay as soldiers and guards.</p>
+<p>The early separation of the Brahmans from the</p>
+<p>Origin of the difference between Kshatriyas, the priest from the soldier, is a question the Brahmans and the Kshatriy as. of much historical importance, and will be further discussed hereafter. For the present it may be sufficient to remark that the separation does not appear to have originated so much in those superstitious caste ideas which prevailed at a subsequent period, as in the difference of avocations, sentiments, and aspirations. What the priest was to the feudal Chieftain of the Dark Ages, such was the Bréhman to the Kshatriya. The Brahman subsisted upon a diet of Characteristics milk and vegetables, and spent his time in tending mans. his flocks and herds, in composing hymns to the different deities, and in speculative inquiries as to the origin of man and the universe, and their relationship to the Supreme Being. As to the history of the past, apart from religion, he cared nothing, excepting so far as he might succeed in converting ancient traditions into a vehicle for religious teaching. Ac- History oF cordingly in a later age he readily falsified those panri. traditions for the purpose of promulgating Brahman- "ial ideas and exalting the pretensions of his own caste; and it was doubtless by this process that the</p>
+<p>Brahmans ultimately succeeded in forming themselves into a sacerdotal community, who sought to bring all classes and ranks, Turanians as well as</p>
+<p>Aryans, under the yoke of ecclesiastical or caste su- Characteristics premacy. ‘The Kshatriyas, on the other hand, were yas. eaters of flesh meat, and delighted in war and the chase, and especially gloried in the exploits of their forefathers. The consequence was that they possessed a rich stock of traditions which appear to have been handed down from generation to generation in the form of ballads. Thus the Kshatriyas appear as a fighting and conquering class, and originally exercised such influence over the masses as to be known as Kings or Rajas, whilst their god Indra was worshipped as the emblem of sovereignty. Ultimately, however, they appear to have degenerated into effeminate priest-ridden sovereigns and mercenary soldiers ; and whilst such sovereigns served the Brahmans out of superstitious fear, the soldiers entered the service of the Vaisyas for the sake of pay. Extent of the The question of how far the two classes of Brahseparation between the Bréh- mang and Kshatriyas were really separated from the Vedcoge each other in Vedic times does not appear to be indicated in the Rig-Veda; but it may be inferred from the data which will appear hereafter. Originally they probably grew up side by side, and their cause was identical, namely, the subjugation of the country. Indeed it is by no means improbable that the duties of priest and warrior were originally fulfilled by one and the same individual, the father, the Chieftain, or the Raja. Gradually, however, uistory or the Chieftains or Rajas may have found it convenient part to engage priests specially for the performance Of Rise of Brak sacrifices and other rites and ceremonies; and at ag." such a stage, a stage to which the original story of the Maha Bharata appears to belong, the haughty Kshatriyas would look down with some disdain upon the mercenary or mendicant priest. But in due course the priests, as already indicated, formed themselves into a class, and exercised a vast and mysterious influence upon the masses; and in later times of peace and luxury, they established a spiritual and caste ascendancy, which overshadowed and overawed the mightiest Raja of the Kshatriyas. Indeed whilst the more ancient Kshatriyas seem to have regarded the Bradhmans with much the same disdain as might have been exhibited by the half-converted warriors of the Dark Ages towards the wandering Friars, no priest or confessor ever possessed a more powerful sway over King or Baron, than was exercised by the later Brélmans over the Hindti Rajas.</p>
+<p>The original traditions and institutions which ‘Tratitions ana institutions in appear in the Mahd Bharata and Ramayana are the Maha Bha undoubtedly of Kshatriya origin, and in their Feira cre earliest form were probably little more than bal-"" lads, which were sung or chaunted by bards and eulogists at the feasts and festivals of the Kshatriyas. Under such circumstances the details may have been Exazserations exaggerated by the old Kshatriya bards in order to shat glorify the ancient Rajas, and gratify the Chieftains present by extravagant praises of their ancestors. Occasionally too the bards seem to have introduced poetical embellishments, and artificial turns of a wistorY oF plot, which were more in accordance with a later INDIA.</p>
+<p>and luxurious stage of civilization, and also better Part I, calculated to awaken and keep alive the interest of IaterBrahman- large and mixed audiences. But the latest comical compilers of pilers of the Maha Bharata were unquestionably the Maha Bharata Their falsifications and</p>
+<p>Brdéhmans; and they appear to have resolutely and interpolations consistently falsified the Kshatriya traditions, for the purpose of promulgating their own tencts of religion and morality ; and especially for asserting their own supremacy as an ‘hereditary sacerdotal caste, invested with supernatural powers, and superior not only to the Rajas but to the very gods of the Kshatriyas. Ancient Brihman sages, under the name of Rishis, are abruptly and absurdly introduced in order to work miracles of the wildest and most senseless character, and to compel the reverence and obedience of such deities as Indra to Brahmanical authority. Moreover acts which are contrary to morality and common decency, are occasionally introduced for the depraved purpose of representing the more famous Brahmans as the direct progenitors of the more famous Rajas. Again, Rajas are described as paying a reverence to Brahmans amounting to worship, and as rewarding them with extravagant profusion, probably as examples for later Rajas to follow. Fortunately however for the Data by which the fact of an interpolation can purposes of history, these interpolations can generbe establish ally be detected by the supernatural character of the details, and may therefore be largely eliminated ; excepting in those cases where the later fable has been so intertwined with the more authentic narrative, that it is impossible to separate the one from the other without danger of mutilating the original Kshatriya tradition.</p>
+<p>Besides these exaggerations of Kshatriya bards uistory ov and Brahmanical compilers, an element of Buddhism —Pasr 1 is frequently perceptible in these ancient legends. pyadnistic ce. But inasmuch as it is often difficult to decide upon Maha Bharata. the exact line of separation between Brahmanism and Buddhism, much in the same way as it is often difficult to draw the precise line between Protestantism and Roman Catholicism, it will be sufficient for the present to indicate very briefly such traces of Buddhism as they arise, and reserve the general question for separate discussion hereafter.</p>
+<p>The form in which the contents of these poems rom in which the two Epics will be hereafter exhibited in the present volumes are exhibited in the present hisrequires perhaps some explanation. A mere trans- ‘¥:</p>
+<p>Neither a translation would be unreadable to any but the practised lation nor an analysis, buta condensed paracritic; a bare analysis without sufficient detail, phrase mterspersed with cawould be a skeleton without life and blood, and con- planation, commentary, and sequently would be comparatively useless for the historical inferpurposes of history. Accordingly a middle course has been adopted. Large masses of supernatural matter have been either briefly indicated, or cut away altogether. Brahmanical discourses and religious myths have been generally eliminated, to be reconsidered subsequently in connection with the religious ideas and belief of the people. Many episodes have been excluded, especially from the Maha Bharata where they mostly abound, but a sufficient number have been exhibited in outline; whilst three favourite stories, which are apparently types of three different epochs of Hindu history, have been preserved by themselves under a separate head, Finally, the residue has been recast in English prose in such a condensed form as would preserve the life and spirit of the ancient traditions HISTORY OF without oppressing the reader with necdless repeti- Panrt. tion and unmeaning dialogue ; and has been interspersed with such explanations and commentary, and such indications of the inferences to be derived from different phases in the traditions, as might serve to render the whole acceptable to the general reader.” Degree of credi- But when the main stories of the ‘‘ Great War of ort wer Bharata,” and the ‘‘ Adventures of Rama” have thus exited ‘een reproduced from the ancient poems, and cleared of most of the non-essential and non-historical matter, a question arises as to the degree of credibility to be given to the residue. Upon this point it may be remarked that where there is no motive for deception, and no departure from nature, a general belief may be accorded to the incidents; and even when the incidents themselves are doubtful, there is no occasion for withholding a general belief in the pictures of life and manners which the descriptions Bxaggerations convey. It has already been admitted that the and embellishments to he treated with le. aNCient bards did occasionally indulge in Oriental mney exaggeration and embellishment, which a critical age refuses to accept as abstract truth. Deeds of heroism and feats of skill or strength are frequently described in the language of hyperbole; and so too are the goodness of men and the beauty of women, or the wickedness and deformity of those aboriginal tribes with whom the ancient Hindus were occasionally at war. Garlands of jewels are substituted for garlands of flowers; thrones of gold and silver for<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">44</a></sup> seats of a less rare and costly material ; gorgeous HisToRY oF palaces for rude forts of mud or stone. Again, the pant L humour of incidents is often heightened by the interpolation of telling words in the dialogue; or the interest of the plot is increased by the introduction of new but trivial details. Such additions, however, Simple characare both allowable and natural in a primitive age, Hindu hutonwhen the historian is little more than a narrator of stories, and is appreciated, not for his critical powers, or his impartiality, or his rigid adherence to abstract truth, but for the interest he excites and the amusement he conveys. Such history should of course Batad histories be accepted, not as a sober narrative or unimpassioned disquisition, to be perused in silence and calmness in the study, but rather as a romantic ballad to be chaunted with modulated voice before a large and mixed audience of men and women of all ages, with uncultured minds probably, but with every passion of the human heart in full and healthy play. Under such circumstances the reader Escitement of or chaunter is rewarded, not by calm approval, but by tears and laughter, and by the excitement which is perceptible in lips and eyes. These conditions of Hindu historical literature will be fully indicated in the progress of the narrative; but if the European reader would really identify himself with a Hindu audience, he must enter the covered court-yard of a wealthy zemindar during a marriage-feast, or approach a shady tree on the evening of some village festival. Then when the gods have been worshipped, Circumstances</p>
+<p>&gt; under which rtions of the and the dancing-girls are weary, he may watch the Biiceare chaunted or appearance of a Brdéhman with his sacred palm-leaves, resa and soon perceive that the ears of young and old are all open to the ancient song.</p>
+<p><em>Scan pages 81–120 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_History_of_India_:_From_the_Earliest_Ages_V.../nid=2676002">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p81-1">
+<p>The extent to which European residents in India are ignorant of the domestic life of the Hinds was thus indicated by Lord William Bentinck sixty years ago; and the conditions specified are at least as true in the present day. “The result of my own observation during my residence in India is, that the Europeans generally know little or nothing of the customs and manners of the Hindds. We are all acquainted with some prominent marks and facts, which all who run may read; but their manner of thinking, their domestic habits and ceremonies, in which circumstances a knowledge of the people consists, is, I fear, in great part wanting to us. We understand very imperfectly their language. They perhaps know more of ours; but their knowledge is by no means sufficiently extensive to give a description of subjects not easily represented by the insulated words in daily use.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>The Vedas are four in number, but the first and oldest, known as the Rig- Veda, is the one which principally demands attention, as the other three belong to a.subsequent and ritualistic age, and indeed are hittle more than recasts of the Rig- Veda. (See Wilson's Rig-Veda, Vol. I. Introduction ; also Goldstucker’s paper in the English Cyclopedia upon the Vedas.) The four Vedas are respectively termed the Rig-Veda, the Yajur-Veda, the Sama-Veda, and the Atharva-Veda. ; Each Veda is divided into two parts, viz.— lst, The Hymns, or Mantras, which express the wants and aspirations of the worshippers, and thereby throw some light upon the social condition of the people.</p>
+<p>2nd, The Brahmanas, which belong to a ritualistic age, and refer to rites and&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Whilst the term Aryan is applied to the Vedie invaders of India, the so-called aborigines are generally reraided ay a Turaman race. These terms, Aryan and Turanian, ae so frequently uscd that some explanition of their opposition seems necessary. In language the difference is one not only of roots but of grammars. In race the Aryan comprises the Greck, the Roman, and the modern European, whose tendencics have been to form themselves into national and political communities, to marry one wife, and to worship one supreme and spiritual deity. The Turanian, on the other hand, is represented by the modern Tartars, whose tendencies are apparently the reverse, they have little national or political cohesion, marry one or more wives without much sentiment, and worship gods and heroes without much idea of spiritual existence beyond that implied in the notion of ghosts and demons.</p>
+<p>So far the opposition is intelligible, and the application of the terms Aryan and Turanian is convenient for the purpose of distinguishing one class of tendencies from another. But when the terms are broadly applied to families of mankind, and regarded as characteristics by which to distinguish the members of one great family from those of another, they are apt to mislead. Both the Aryan and the Turanian clemeuts spring from a common human nature, and do not arise from a difference of instinct but from a difference of training, or rather a difference in the past and present conditions of national existence. Men speaking Aryan languages may abandon themselves to polygamous aspirations and to a superstitious reverence for material existences ; and in like manner the Turanian may be led to feel that his highest bliss on earth is derived from his marriage to one wife, and that the most elevated form of worship is that of one God,—the omniscient, the unseen, and the supreme.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>In a later and more mystic age, Earth became personified as the cow; but the conception of Earth in the Rig-Veda is more simple and primitive.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>The chronology of the Vedas is still a subject of discussion, but the data are vague and unsatisfactory. The Rig-Veda has been referred to about the twelfth or fifteenth century before Christ, and would thus synchronize with the Hebrew&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Wilson’s Rig-Veda, Vol. I. Introduction, p. xxiii. The Soma plant is the l acid Asclepias, or Sarcostema viminalis, which yields to expression @ copious milky juice of a mild nature and sub-acid taste. It does not appear to have been used in sacrifices until it had gone through the process of fermentation, and had become a { strong spirituous beverage. Ib. p. 6, note.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Rig-Veda, Mand. I. Hymn 83, v. 2. Wilson’s Translation. It may here be noted that all references are made to Wilson’s translation of the Rig-Veda, unless otherwise stated.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Comp. Rig-Veda, Mand. I. Hymns 51 and 56, for the human character of Indra. ?&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Rig-Veda, Mand. I. Hymn 130, vy. 3.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>Rig-Veda, Mand. I. Hymn 80, v. 3.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Rig-Veda, Mand. I. Hymn 87, v. 3.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Rig-Veda, Mand. I. Hymn 130, v. 10.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>Rig-Veda, Mand. J. Hymn 54, v. 9.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-4">
+<p>Rig-Veda, Mand. I. Hymn 62, v. 11.&#160;<a class="footnote-backref" href="#fnref:p95-4" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-5">
+<p>Ahi is another name for Vritra, or the rain-cloud. Sometimes Vritra, or Ahi, is represented as a heavy cloud charged with water, and sometimes as a chief among the aboriginal tribes with whom the Aryas are at war.&#160;<a class="footnote-backref" href="#fnref:p95-5" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Rig-Veda, Mand. IL. Hymn 12, vy. 1, 2, 3, 7, 15.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Rig-Veda, Mand. 11. Hymn 16, v. 8. VOL. 3. 2&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Rig-Veda, Mand. I. Hymn 36, v. 15; Mand. IV. v. 8.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Rig-Veda, Mand. I. Hymn 3], v. 17.</p>
+<p>[Skt.] Rig-Veda, Mand. I. Hymn 22, v. 9.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Rig-Veda, Mand. V. Hymn 29, v. 6.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>Rig-Veda, Mand. I. Hymn 658, v. 4; Hymn 65, v. 4; Hymn 94, v. 10 and 11. [Skt.] Rig-Veda, Mand. I. Hymn 66, v. 3.&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-3">
+<p>Rig-Veda, Mand. J. Hymn 36, v. 5, 15.&#160;<a class="footnote-backref" href="#fnref:p98-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-4">
+<p>Rig-Veda, Mand. I. Hymn 73, The whole of this hymn is singularly illustrative of the worship of Agni.&#160;<a class="footnote-backref" href="#fnref:p98-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-5">
+<p>This coexistence of Monotheism and Polytheism is very clearly explained by Prof, Max Miiller in the following very eloquent passage :—‘ When these individual gods are invoked, they are not conceived as limited by the power of others, as superior or inferior in rank. Each god is to the mind of the supplicant as good as all the gods. He is felt, at the time, as a real divinity—as supreme and absolute, in spite of the necessary limitations which, to our mind, a plurality of gods must entail on every single god. All the rest disappear for a moment from the vision deity. er arunas or The god of waters was named Varuna.” Next ater. of the poet, and he only who is to fulfil their desires stands in full light before the eyes of the worshippers.” Hist. of Ancient Sanskrit Literature, p. 532.&#160;<a class="footnote-backref" href="#fnref:p98-5" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Rig-Veda, Mand. I. Hymns 1 and 2. Comp. Max Miller, Hist. of Sanskrit Lit. p. 533.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>Upon this point there is some obscurity. Varuna was undoubtedly regarded as the deity of water, but the name is in some verses applied to the sun and even&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Max Miiller, History of Sanskrit Literature, p. 540.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Rig-Veda, Mand. I. Hymn 73, v. 3.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>Rig-Veda, Mand. I1I. Hymn 62, v.10. The original Sanskrit of this verse appears to be simple enough. Wilson’s translation is as follows :—‘‘ We meditate on that desirable light of the divine Savitri, who influences our pious rites.” Sir William Jones’s paraphrastic translation was as follows :—‘“ Let us adore the supremacy of that divine sun, the godhead, who illuminates all, who recreates all, from whom all proceed, to whom all must return, whom we invoke to direct our understandings aright in our progress towards his holy seat.’” Colebroke proposes the following version :—“ Earth! Sky! Heaven! Let us meditate on (these and on) the most excellent light and power of that generous, sportive, and resplendent Sun, (praying that) it may guide our intellects.’ From information gathered personally from educated Brahmans, the writer has been led to infer that Colebroke’s translation exhibits the nearest approximation to the religious ideas involved in the words. The verse is apparently an invocation to the several deities who are implored by the worshipper to aid his intellect in the apprehension and adoration of God.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Comp. Wilson, Rig-Veda, Vol. I. Introd. p. xxxiii. Also Muir’s Sanskrit Texts, Part IV. p. 101.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>The Vedic verse is as follows :—“ Aditi is heaven ; Aditi is the firmament; Aditi is mother, father, and son; Aditi is all the gods; Aditi is the five classes of men; Aditi is generation and birth.’ Upon this verse Sayana remarks :—“ Aditi is hymned as the same with the universe.” Wilson, Rig-Veda, Vol. I. p. 230, and note. a pure and lovely maiden awakening a sleeping [Skt.] In the Epics they are said to have been the physicians of the gods, and ara constantly represented as twins. ful goddess, dawn upon us with wealth of cattle.” *&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Rig-Veda, Mand. I. Hymn 123, v. 1.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>Rig-Veda, Mand. I. Hymn 48, v. 1.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Rig-Veda, Mand. I. Hymn 48, v. 7.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Rig-Veda, Mand. I. Hymn 128, v. 2.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>Rig-Veda, Mand. I. Hymn 187.&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-4">
+<p>The great master in the power of personifying abstractions, until they become objects of actual interest, is John Bunyan; an interest however which is derived more from the religious experiences of the author than from a large know- « ledge of human nature.&#160;<a class="footnote-backref" href="#fnref:p106-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Rig-Veda, Mand. I. Hymn 144, v. 4.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>Rig-Veda, Mand. I. Hymn 144, v. 6,&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-3">
+<p>The translation which follows has been borrowed from Mr Max Miiller’s History of Sanskrit Literature, p. 569. That eloquent scholar is perhaps mistaken in alluding to the idea as ‘‘an instinctive monotheism.” The theory that the Aryan nations may possess an instinct which is denied to the Turanian peoples seems untenable. An instinct is an element of human nature, and not a mere B characteristic of a race; and it appears more probable that what are called characteristics of a race, arise ‘from peculiarities of development and history rather than from any original diversity in human nature.&#160;<a class="footnote-backref" href="#fnref:p107-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Rig-Veda, Mand. I. Hymn 131, v. 3. Also Mand. Hymn 43.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>Rig-Veda, Mand. II. Hymn 39. There is however an exceptional passage in which a young Rishi named Kakshivat celebrates the generosity of a Raja who had given him his ten daughters in marriage. (Rig-Veda, Mand. I. Hymn 126.) This reference to polygamy as well as two hymns relating to a horse sacrifice, will be considered hereafter.&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>See especially the Brahmanam Aitareya. Haug’s translation.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Some idea of the enormous bulk of the Mahé Bharata and Ram4yana may be formed from the estimate that a literal translation of the former would occupy about fifteen volumes octavo, whilst a similar version of the latter poem would fill about six volumes octavo,&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. PART I.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. PART I.
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. PART II.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. PART II.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,490 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2641335-text/lecture-iii.html">
+<link rel="prev" href="lecture-ii.html">
+<link rel="next" href="lecture-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. LECTURE III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-lecture-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The History and Literature of Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-theories-in-india-before-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. RELIGIOUS THEORIES IN INDIA BEFORE BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO LECTURE II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-lecture-iii">Chapter 3: LECTURE III<a class="headerlink" href="#chapter-3-lecture-iii" title="Permanent link">&para;</a></h1>
+<h2 id="31-lecture-iii">3.1 LECTURE III<a class="headerlink" href="#31-lecture-iii" title="Permanent link">&para;</a></h2>
+<p>Tue Lire or THE Bupoita Ir is a strange thing, and very characteristic of the real meaning of the true Buddhism, that there is no life of Gotama the Buddha in the Buddhist Scriptures. Indeed the only work, so far known to us, that can be called a biography in our Western sense is a quite modern book called the Malalankera Watthu, of unknown date, but almost certainly quite two thousand years later than the Buddha himself! There is a much older sketch of the first part of the Buddha's life, down to his thirty-sixth year, in the Introduction to the collection of Buddhist Folk-Lore called the Jataka Book, and written about the fifth century of our cra.? Both of these prose works rest on the same tradition, and are written in Pali, one in Burma and the other in Ceylon, Then there is a Pali poem called the Jina Carita, ““The Conqueror's Career,” written in Ceylon by Buddhadatta in the thirteenth century of our era, and dealing at length with the traditional episodes down to the thirty-sixth year, and also with the events of the last few months of the Teacher's life There are also two well known Sanskrit poems, the Buddha Carita and the Lalita Vistara, both of which</p>
+<p>*It has been translated into English by Bigandet under the title ‘The Life or Legend of Gaudama’ (3d ed,, London, 1887).</p>
+<p>* This also has been translated into-English by myatt ie the ‘Buddhist Birth Stories,’ London, 188i, pp.</p>
+<p>? Edited and translated by Rouse in the Journal of the Pali Text Society, 1905. have been translated, the first into Enblish by Cowell* and the second into French by Foucaux.* The former, of which a portion is lost, can be dated with considerable certainly at the end of the first century of our era, and. the second (though its date is unknown) is probably even later still.</p>
+<p>These poems are not historical biographies. Milton's Paradise Regained is of value not for what it tells us about the life of its hero, but for the literary ability with which it has recast a story derived entirely from older” documents. The historical value of those documents must be determined by a criticism which will, of course, take no notice of the later poetical version. A corresponding argument ought to hold good with respect to these Pali and Sanskrit poems, and @ fortiori with respect to the Chinese and Tibetan reproductions of the Sanskrit ones, They are literary not historical documents, and such historical value as they have is the very instructive way in which they show how far the older beliefs about the life of the Buddha had been, at the time when these books were composed, developed (or rather corrupted) by inevitable hero-worship of the followers of his religion.</p>
+<p>It is unfortunately precisely these later Sanskrit poetical accounts which have been the source of modern popular notions about the life of the Buddha, and the beautiful poem of Sir Edwin Arnold entitled the Light of Asia, no doubt well known to many of you, is an * eloquent expression in English verse of the Buddhist beliefs at the stage when those later poems were composed. Clearly the only proper course to pursue is to go back, behind these later poetical documents, to the actual text of the Three Pitakas themselves, to collect there whatever is said incidentally about the life, family, and</p>
+<p>* Sacred Books of the East, Oxford, 1894.</p>
+<p>* Musee Guimet, Paris, 1888. personal surroundings of the Buddha, and to piece them together into a canal whole, This has not yet been done, and cannot of course be done in a satisfactory way umtil the whole of the text of the Sacred Canon shall have been published by the Pali Text Society or elsewhere. = *</p>
+<p>But certain progress has been made. There are accounts more or less circumstantial, in the introductory parts of many of the Dialogues, of various episodes in “Gotama’s career, Occasionaily in an argument in. - port of one or another ethical proposition, au graphical reminiscences are placed in the mouth of the Buddha himself as the principal interlocutor in the dialogue. Some of the ancient poems also relate to similar episodes, and in the introductory stories to certain of the rules of the Order, specifying the occasion on which the Tule in question was originally established by the Founder, other autobiographical incidents are incidentally alluded to.</p>
+<p>It will be impossible for me, within the limits of time at my disposal, to do more than summarise the results which can be reached from a comparison of such passages as these,</p>
+<p>As you are all aware, the actual date of the birth of the Buddha is still a matter of controversy, but may be fixed approximately at about 2.c. 600. He was born in . the city of Kapila-vastu, about one hundred miles due north of the city of Benares, This was one of those portions of the valley of the Ganges which had not yet been brought under the influence of the Brahmins. It was far to the east of the Holy Land of Brahmin tradition, and there can be but little doubt that, at the time of which we speak, the inhabitants of that district were in many respects more independent of the Brahmins than the countries farther west. We have no evidence that there was any large number of Brahmins settled in the country, which was inhabited by a high-caste tribe, forming te Sakya clan. Beal, translator of to many Chinese Buddhist books, was of opinion that this very word “Sakya” was sufficient evidenec to show that the clan was of Scythian, and therefore of Mongolian, origin. This seems to me a very wide conclusion to draw from a chance similarity of name, and also a very rash conclusion when so many details confirm the native tradition that the clan, or at least its principal members, was of Aryan descent. Its government was certainly aristocratic, We find indeed, in the sixth century before Christ, in the valley of the Ganges, a stage of social evolution very similar to that reached in Greece at the time of Pilato. With one or two exceptions, kingdoms had not yet arisen. The country was politically split up into small communities, governed under republican institutions, some aristocratic, and some more democratic in character. These were just beginning to lose their independence by being merged into kingdoms formed by some successful despot. The later legends represent the Buddha as having been the son of such a king. But this is distinctly contradicted by the earliest documents. The texts are most particularly, almost ludicrously, careful to speak of everyone with the exact degree of reverence or respect due to their worldly position. Now Gotama's father is not spoken of as a king until we come to later documents,® whereas his first cousin, Bhaddiya, is addressed. by the title of Raja. Even Raja, however, is not necessarily the same as “king” in English. It means ‘‘ruler,” and may well have no stronger signification than that of “‘archon” or “consul.”</p>
+<p>The probability therefore is that Gotama was born in a family belonging to the highest ruling caste of the small Aryan community centred at Kapila-yastu in Kosala. The later accounts would lead one to infer that</p>
+<p>*For instance Mahapadana Sutta, and Buddha Vamsa (both included in the Canon). the Sakya domain was a rich and extensive country. There is nothing in the older books to confirm this opinion. Indeed, from the references to the adjoining states, it would seem to have been a small territory; not much more than 1500 square miles in extent.</p>
+<p>His people were agriculturists and, no doubt, the economic position even of the principal families among them was of a very simple kind. All the marvellous details of the wealth and glory of the royal palace, in which he lived in Oriental luxury, are due to the natural desire to magnify the splendour. of the position he renounced, when, for the sake of others, he ‘‘came out” as a mendicant teacher. The name of his mother has not yet been found in the oldest texts, but it is given in the Buddhavansa as Maya, and we are told that she died when he was seven days old, and that he was brought up by his aunt, Maha Pajapati of the Gotamids. We also know that he was married (though the name of his wife is not given), that he had a son named Rahula, and that this son afterwards became an insignificant member of the Order founded by his father, Of Gotama’s childhood and early youth we know next to nothing from the earlier texts. But there are not wanting even there descriptions of the wonders which attended his birth, and of the marvellous precocity of the boy. “He was not born as ordinary men are; he had no earthly’ father; he descended of his own accord into his mother's womb from his throne in heaven; and he gave unmistakable signs, immediately after his birth, of his high character and of his future greatness. Earth and heaven at his birth united to pay him homage, the very trees bent of their own accord over his mother, and the angels and archangels were present with their help. His mother was the best and the purest of the daughters of men, and’ his father was of royal lineage, a king of wealth and Pipi It was a pious task to make his abnegation ‘and is condescension greater by the comparison between the splendour of the position he was to abandon, and the poverty an which ae afterwards Jivea. Ana in coantries wistane from Aapila-vastu the inconsistencies between such glowing accounts, and the very names they contain, unnuaced by credulous hearers.”’</p>
+<p>duch Jegenas are indeed of the greatest possible historical value from the comparative poine ot view. Similar legends are related of all the founders of great religions, and even ot the more famous kings and conquerors in the ancient world, In a certain stage of intellectual progress it is a necessity of the human mind that such legends should grow up. They are due, in every case, to similar causes, and most instructive is it to watch those causes at work. I have dealt with this most interesting subject at considerable length both in my manual Budditism and in my Hibbert Lectures. I have there pointed out the sources of the Buddhist Legend, and have shown how the two ideas of the King of the Golden Age and of the Prophet-Sage have influenced Buddhists in precisely the same way as the two ideas of the Messiah and the Logos have influenced Christians, and how strikingly similar are the results attained by each. I will therefore content myself with referring on this occasion to those expositions, and will only remind you of the extreme importance of noting, not only the source of each particular incident in the legend, but also the date, as nearly as possible, when each episode became actually incorporated into the ever-growing tale. How long docs it take people, perfectly sincerely and honestly, to believe in the Divine fatherhood of their hero, in his immaculate conception, in the extraordinary and even supernatural instances of the precocity of the child, and so on through all the list?</p>
+<p>In this respect it is desirable to call attention to the publication by Robert Chalmers in the last volume of</p>
+<p>’ Rh, D., Buddhism, 1894, pp. 182, 183. the Journal of the Royal Asiatic Society of the important text entitled the Acchariya Abbhuta Sutta, or ‘Lhe Discourse on Wonders and Marvels.” ‘This is one of the dialogues referred to in the last chapter, No. 128 in the shorter collection. In it is laid down as true of each Buddha (and therefore also of the historical Buddha) that the universe is illumined with brilliant light at the moment of his conception; that the womb is transparent so that his mother can see the babe before it is born; that the pregnancy lasts exactly 280 days; that the mother stands during parturition; that on the birth of the babe it is received first into the hands of heavenly beings, and that supernatural showers provide first hot and then cold water in which the child is bathed; that the future Buddha walks and speaks at once, and that the whole universe is again illumined with a brilliant light. There are other details, but this is enough to show—as- the collection of dialogues is certainly one of the very oldest texts we have—how very short is the time (less than a century) required for such belief in the marvellous to spring up.</p>
+<p>We know that in his twenty-ninth year Gotama abandoned his home, his young wife, and his infant son, and went forth into the world to become a homeless wanderer, and to spend. his life, first in thinking out for himself the deepest problems of experience, and then in spreading abroad to others the good tidings of the salvation which he deemed himself to have discovered. It may seem strange to western people, even of the most earnest and cultured sort, that any man, aiming at such results, should have thought it necessary to take this step. But the conditions of life at that time in the valley of the Ganges were very different from those obtaining at present. To work in one’s study for the regeneration of mankind was almost impossible. There were no written books through which to communicate with the outside world. On the other hand the necessities were much fewer and much simpler. In that gorgeous climate and in that half occupied country, to retire into the woods and devote one’s self to the higher life was not only practicable, but was even not uncommon. We hear of many instances of a similar kind. In the law-books, by which the lives of the Brahmins were re gulated, it is considered so much a matter of course that a man should retire from the world, that the life of the</p>
+<p>Brahmin is divided into three stages, during the first of which he is to be a student—during the second of which he is to marry, rear a family, and perform all the religious rites and sacrifices, and the household duties of a good Brahmin—and during the third of which he is to leave his home and retire, with or without his wife, into the forest, and live, as a recluse, a life of meditation. We are not unfamiliar, even among Christians, with the idea of a Retreat, into which a man may retire and, getting rid of the world, Gevote himself to the education of his heart. And at that time in India the doctrine of the Retreat was a favourite one, not only among Brahmins, but among the numerous sects which each in a different way, to propound a solution, independent of the Brahmin theories, of the problems of life. We have constant reference in the Buddhist books to wandering ascetics of every race and caste and sect, men and women alike, who wandered from village to village, and were ready to hold discussions with all the world.</p>
+<p>Thus we are told, in the just published Paramattha Dipani, of a lady who was in the habit of wandering from village to village, and setting up at the entrance to the village a broomstick with the announcement, that she was willing to discuss with anyone who should overturn the broomstick. At one village which she reached a follower of the Buddha accepted her challenge. On the following day a public discussion was held between the two in the presence of all the village, The Buddhist answered all her puzzles, but she could not answer his, and full of confusion at a defeat (which for so many years she had never suffered) she threw hersclf at the feet of her opponent, and acknowledged herself a disciple from that day forth of the Blessed One. Again, in the Ratthapala Suttanta, one of the dialogues of Gorama, translated by Lupton, in the Journal of the Royal Asiatic Society for 1894, there is a full discussion of the motives which led at that time in India to the adoption of such a life. Ratthapala, I may add, who is the recluse of this dialogue, is represented as young and rich, and in. every sense of the word happy, when he retired from the world. And he explains to the king why persons. should. adopt this course from other motives than those of disappointment, poverty, or old age.</p>
+<p>Having “gone forth,” as the technical expression runs, Gotama went first to Rajagaha, the capital city of the neighbouring kingdom of Magadha. His visit is described in one of the ancient poems I have referred toas being included in the canon, and I will quote it as a specimen of the kind of biographical material we find im these records. It is called the Pabbajja Suita, and is contained in the Sutta Nipata. Of course all the beauty of the rhythm in the Pali text of the simple ballad is lost in my prose version.</p>
+<p>1, I will praise the homeless life, such as the Far- Secing One led, such as when he had thought the matter o'er he deliberately chose as the homeless life.</p>
+<p>2. “Full of hindrances is this household life, the haunt of passion; free as the air is the homeless state."" Thus he considered, and went forth.</p>
+<p>5. And when he had gone forth he gave up wrongdoing, both in action and in words, and he made his mode of livelihood quite pure,</p>
+<p>4. To the King’s town the Buddha went, to Giribbaja in Magadha; full of outward signs of worth, he collected alms for food, eee eee</p>
+<p>5. Him saw Bimbisara, standing on the u terrace of his palace. On seeing him with such signs, he spake as follows:</p>
+<p>6. “Be careful, Sirs, of this man, handsome is he, great and pure; guarded in conduct, he looks not more than a fathom's length before him.</p>
+<p>7. “With downcast eye, and self-possessed is he. Such an one is of no low caste, Let the king’s messengers run forth and ask: Where is the mendicant goinge”</p>
+<p>8. Thus sent, the messengers hurried after him. They asked: ‘‘Where is the Bhikkhu going? Where does he mean to stay?”</p>
+<p>9, Wandering straight on from house to house, guarded as to the door (of his senses), well restrained, mindful and self-possessed, he quickly filled his bowl.</p>
+<p>10. When he had finished his round for alms the Sage went forth from the city, and gained the mountain Pandava. ‘‘There shall my dwelling be.”</p>
+<p>Tl. On seeing where he stopped, there the messengers stayed; and one messenger went back, and told this to the king:</p>
+<p>12, “The mendicant, O King, is now seated on Pandava hill, like to a mighty tiger, like a lion in a mountain cave.”</p>
+<p>18, On hearing the messenger's words the prince in a state chariot hurriedly went forth towards the Pandava rock.</p>
+<p>14. And where the carriage road ended there alighting from his car, on foot the prince went on till he came near; and then sat down.</p>
+<p>15. On sitting down, the King, with courtesy, exchanged with him the greetings of a friend. Then he spake thus:</p>
+<p>16. ‘Young art thou and delicate, a lad in his first youth; fine is thy colour, like a high-born noble’s.</p>
+<p>17. “The glory of the vanguard of the army, at the head of a band of heroes. I will give thee wealth. Do thou accept it, and tell us thy lineage, when</p>
+<p>18. “Hard by Himalaya’s slopes, O King, there is a country strong in wealth, the dwellers therein are of the Kosalas,</p>
+<p>19. “Descendants of the Sun by race, Sakyas they are by birth. ‘T is from that stock I have gone forth, longing no more for sensual delights.;</p>
+<p>20. “Seeing the danger therein, looking on going forth as bliss, I shall go on in the struggle, for in that my mind delights.”</p>
+<p>Here ends the Pabbajja Sutta.</p>
+<p>Having thus rejected the royal offer the recluse placed himself as a pupil under one of the recluses who had established themselves in the mountains near Rajagaha. We have an account in the Ariya Pariyesana Sutla, given by Gotama himself,* of the essence of the teaching of this sage, whose name was Alara Kalama, and of the reasons which led Gotama to be dissatislied with the result.</p>
+<p>He then went to another of these recluses, to ‘Uddaka, the son of Rama, but was again dissatisfied with the teaching that he heard.</p>
+<p>We have other accounts of these two sages, @ propos of certain propositions which they put forward, in passages of the Samyutta, in which similar propositions are discussed. From these passages it appears that the teaching of these masters was of no simple kind. It was an @laborately thought-out solution of the problems discussed (as already pointed out in our first lecture) by such later schéols as the Sankhya and Vedanta. And it is certainly evident that Gotama, either during or before this period, must have gone through a very systematic and continued course of study in all the deepest philoso-<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">1</a></sup> by of the time, All the oldest accounts agree in stating that after working as a pupil under Alara and Uddaka, Gotama devoted himself, during a period the length of which is not known, to a regular system of what we should now call penance.</p>
+<p>It was a matter of common belief at that time, that by the practice of austere self-mortification a man could compel the gods to manifest themselves to him and re veal the truth; and also that the suppression of bodily feeling would in itself open out the way to a greater vigour of the mind, and to extraordinary insight. From one or other of these motives Gotama accustomed himself gradually to live on smaller and smaller quantities of food, and, by checking and repressing _his breath, sought to plunge himself into that state of trance in which he might experience the illumination that he sought for.</p>
+<p>In carrying out these self-mortifications he was watched by five ascetics, who wondered at his self-resolution and waited to see him made partaker of the long-expected enlightenment. We need not, therefore, be surprised to learn that his fame is said to have spread round about like the sound of a great gong hung in the canopy of the skies.”</p>
+<p>But he found himself no nearer the goal; and one day, after he had suddenly staggered and fallen in a faint to the ground, he determined to give up this method also, and again gradually to return to the ordinary life of a recluse. Then, when he was apparently most in need Of sympathy, when his sense of failure might have been assuaged by the tender trust and respect of faithful ‘followers, his companions forsook him, and went away to Benaras. To them it was an axiom that mental conquest lay through bodily suppression. In giving up his _pgnance he had to give up their esteem; and, in what</p>
+<p>Rh, D., Buddhism, p. 35. might have been his sore distress, they left him to bear, alone, the bitterness of doubt.</p>
+<p>There then ensued that mental struggle which culminated on the day when, under the Bo Tree, Gotama the recluse attained to Buddhahood and to Nirvana, deemed himself to have discovered at last the right solution of the mysteries of life, and became henceforth Gotama the Buddha. The later legends have described this, the most important event in Gotama’s career, in poetical language not found in the earliest tests.*° Even the well-known scene of the temptation by Mara, the Evil One (which fills so many pages in the later records, and in Edwin Arnold's beautiful poem), is in those accounts entirely wanting. And when it is first incidenally referred to' we find only the bare mention of a suggestion to the Blessed One that now, having solved the mystery, his work is done, and that the time had arrived for him to pass away without attempting to proclaim to others the glad tidings of the Noble Way.</p>
+<p>But he rejected the thought (veiled. under this figure of a suggestion from without), and resolved to preach his gospel to the world. First he sought out and proclaimed it to the five recluses who had been till lately his companions. In the oldest account of this episode’</p>
+<p>The Ariya Pariyesana Sutta in the Majjhima Nikaya, vol. i., p. 167; and Maha Vagga, i., i, 1 to i., 4, 5.</p>
+<p>"In the Book of the Great Decease, iii., 42-45. Translated in my Buddhist Suttas, p. 53. Compare also the Padhana Sutta in the Sutta Nipata (Fausboll’s translation, pp. 69-72) where the suggestion is quite different. The origin of this whole legend of Mara, to which we have two of these carly references, inconsistent with one another, is perhaps to be found in the simple words at the end of the Ariva Pariyesana Sutta (pp. 174, 175).</p>
+<p>™ Maha Vagga, i., vi., 10, a dittle more expanded than Ariya Pariyesana Sutta, loc, cit. it is stated that when they saw him coming, they concerted with each other, saying:</p>
+<p>“Friends, there comes the Samana Gotama, who lives in abundance, who has given up his exertions, and Jnas turned back to a life of ease, Let us not salute him, nor rise from our seats when he approaches, nor take his bowl and his robe from his hands. But Jet us just put there a seat. If he likes, let him sit down.”</p>
+<p>But when the Blessed One gradually approached nigh unto those five recluses, the five could not keep their agreement. They went forth to meet the Blessed One. One took his bowl and his robe, another prepared a seat; a third brought water wherewith to wash his feet, and a footstool thereto and a towel. ‘Then the Blessed One sat down on the seat they had prepared.</p>
+<p>Now they addressed the Blessed One by his name, and with the appellation ‘‘Friend." But he said to ahem: “Do not address the Tathagata by his name, or by the appellation ‘Friend.’ The Tathagata has become an Arahat, the supreme Buddha. Give ear, O recluses. “The ambrosia has been won by me. I will teach you. To ‘you I preach the Dharma (the Law, the Norm). If you walk in the way that I will show, you will ere long, having yourselves known it and seen it face to face, live in the possession of that highest goal of the holy life, for the sake of which dansmen give up the world and. go forth into the homeless state.”</p>
+<p>They then object that, having given up his austerities, how can he claim to have gained the insight he had been secking. But he repeats to them his assurance of knowledge; and when they again object, he says: “‘Do you admit that I have never unburdened myself to you an this way before this day?”</p>
+<p>“You have never spoken so, lord,” is the reply. He then sets out to them his view of life in a discourse called the Dkamma-cakka-ppavattana-sutla, or the ‘Foundation of the Kingdom of Righteousness.”.</p>
+<p>In my next lecture I shall give you the actual words which he is related to have used on this important occasion, which the later accounts have surrounded once again with poetical legends which are sometimes of surite beauty, and are remarkable as anticipating some of the very expressions used in the Christian legend of the day of Pentecost’?</p>
+<p>The five recluses were converted to the new doctrine, and Gotama stayed with them in the hermitage near Benares. There he preached his doctrines and made other conversions until, after three months, the number of his disciples amounted already to sixty persons. Them he sends out his disciples'* to wander through the villages, and preach the glorious gospel to the world; and himself goes on to Uruvela with a similar purpose irt view.</p>
+<p>From this time his career as a teacher may be fairly said to have commenced. Henceforth till his death his mode of life was very simple. Like other recluses of the time he was in the habit of spending three months of each year—the three months of the rainy season—in residence at some particular spot. The other nine months of the year he wandered from village to village. through the valley of the Ganges, preaching and. teaching his new gospel. I have not time, and it would be tedious, to attempt to follow him through all these wanderings. It is true that, in each dialogue and poem. we have the account of the place at which it was spoken, and of the ‘octasion which Rave rise to it. But it is difficult to trace any chronological sequence, as the principal thing in the minds of the narrators has always been, not the time at which any word was spoken, but the portion of truth which it revealed,</p>
+<p>We know that he returned eventually to his home,<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">2</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">3</a></sup> and very affecting is the account of his interview with his father, his wife, and his only son. And there are a number of other episodes which are both interesting in themselves as stories, and as throwing light upon the character of the Buddha. I have given in my Manual a statement of the most important of these episodes for the first twenty years of his career as a teacher. But I can here only deal with the more general Leatures.</p>
+<p>Now there is a very interesting picture in Buddhaghosa’s commentary on the first of the Dialogues of Gotama, of the manner in which Gotama was wont, under ordinary circumstances, to spend each day. As this has never been translated, it may interest you to hear it. It runs as follows:</p>
+<p>“For the Blessed One used to rise up carly (i¢., about 5 A.M), and, out of consideration for his personal attendant, was wont to wash and. dress himself, without calling for any assistance. Then, till it was time to go on his round for alms, he would retire to a solitary place and meditate. When that time arrived he would dress himself completely in the three robes (which every member of the Order wore in public), take his bow! in his hand and, sometimes alone, sometimes attended by his followers, would enter the neighbouring village or town for alms, sometimes in an ordinary way, sometimes wonders happening such as these. As he went towards the village soft breezes would waft before him cleansing the way, drops of rain would fall from the sky to lay the dust, and clouds would hover over him, spreading as it were a canopy protecting him from the sun. Other breezes would waft flowers from the sky to adorn the path; the rough places would be made plain and the crooked straight, so that before his feet the path would become smooth and the tender flowers would receive his footsteps. And betimes a halo of rix hues would radiate frém his form (as he stood at the threshold of the houses) illuminating with their glory, like trails df yellow gold” or streamers of gay cloth, the gables and verandahs round about. The birds and beasts around would, each in his own place, give forth a sweet and gentle sound in welcome to him, and heavenly music was wafted through the air, and the jewellery men wore jingled sweetly of itself. At signs like these the sons of men could know—- ‘To-day it is the Blessed One has come for alms.’ Then clad in their best and brightest, and bringing garlands and nosegays with them, they would come forth into the street and, offering their flowers to the Blessed One, would vie with one another, saying, “To-day, Sir, take your meal with us; we will make provision for ten, and we for twenty, and we for a hundred of your followers.’ So saying they would take his bowl, and, spreading mats for him and his attendant followers, would) await the moment when the meal was over. Then would the Blessed One, when the meal was done, discourse to them, with due regard to their capacity for spiritual things, in such a way that some would take the layman's vow, and some would cntcr on the paths, and some would reach the highest fruit thereof, And when he had thus had mercy on the multitude, he would arise from his seat and, depart to the place where he had lodged. And when he had come there he would sit in the open verandah, awaiting the time when the rest of his followers should also have finished their meal. And when his attendant announced they had done so, he would enter his private a Thus was he occupied up to the mid-day meal,</p>
+<p>“Then afterwards, standing at the door of his chamber, he would give exhortation to the brethern such as this: ‘Be earnest, my brethren, strenuous in effort. Hard is it to meet with a Buddha in the world. Hard is to attain to the state of (that is to be born as) a human being. Hard is it to find a fit opportunity. Hard is it to abandon the world. Difficult to attain is the opportunity of hearing the word,’</p>
+<p>“Then would some of them ask him to suggest &amp; subject for meditation suitable to the spiritual capacity “of each, and when he had done so they would retire each to the solitary place he was wont to frequent, and medit- ‘ate on the subject set. Then would the Blessed One retire within the private chamber, perfumed with flowers, and calm and seli-possessed would rest awhile during ‘the heat of the day. Then when his body was rested the would arise from the couch and for a space consider the circumstances of the people near that he might do them good. And at the fall of the day the folk from the neighbouring villages or town would gather together at the place where he was lodging, bringing with them offerings of flowers. And to them, seated in the lecture hall, would he, in a manner suitable to the occasion, and suitable’ to their beliefs, discourse of the Truth. Then, seeing that the proper time had come he would dismiss the folk, who, saluting him, would go away. Thus was he occupied in the afternoon.</p>
+<p>“Then at close of the day should he feel to need the refreshment of a bath he would bathe, the while some brother of the Order attendant on him would the divan in the chamber. perfumed with flowers. And in the evening he would sit awhile alone, still in all his yvobes, till the brethren returned from their meditations began to assemble. Then some would ask him questions on things that puzzled them, some would speak of their meditations, some would ask for an exposition of the Truth. Thus would the first watch of the night pass. as the Blessed One satisfied the desive of each, and then they would take their leave. And part of the rest of the night would he spend in meditation, walking up and down outside his chamber; and part he would rest lying down, calm and self-possessed, within. And as the day began to dawn, rising from his couch he would seat himself, and calling up before his mind the folk in the world he would consider the aspirations which they, in previous births, had formed, ana think over the means by which he could help them to attain thereto.”</p>
+<p>It is true that this picture is charged with supernatural details such as we must expect to find in the wording of a tradition which had been handed down for about a thousand years, but the expressions used. are not without a certain poetical beauty of their own; and in the incidents which are here said to have filled up the time of the teacher, we have a picture substantially confirmed, as to its main features, by the incidental references in the earlier books. I have no doubt that this was actually the way in which the Buddha used to spend the working days of his useful and peaceful career; and that the tone of the narrative, the life of intellectual activity, the peace and harmony and gentleness pervading the picture, may be actually regarded as true: Of course we have here the description of a day spent altogether at one place, and it should not be forgotten that the Buddha was conctantly moving about, and that then the hours of the carly morning as well as of the close of the day would have been occupied, not in meditation, but in actual walking from one plaice to another.</p>
+<p>There is one book or chapter, included in the Dialogues, and the longest of them all, which approaches in character to a gospel, and gives a detailed description of all the events of the last three months of his career, This Sutta’® I have translated in full in my volume entitled Buddhist Suitas, and have analysed in my Manual. It is plain from this document, as well as from other passages in the earlier books, that, in his wandcrings during the nine ‘months of good weather, the Buddha was accustomed, as a regular practice, to walk from fifteen to twenty miles a day; and this may account,<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">4</a></sup> im great ameasure, for the vigorous health which he cn joyed, and tor the ripe old age to which he attained, Ie retired from the world at twenty-nine; he spent six years in study and meditation prior to his appearance as a teacher, and for forty-five years after that he tived this life of constant travelling, teaching, thinking. He had time, therefore, during this long period, to think out very thoroughly the views of lite which are set out in the Dialogues and which will form the subject of our next two lectures. And by his constant intercourse with all the most cultured and earnest thinkers of the day through a large extent of territory, stretching from Patna in the south-east to Savatthi in the north-west, about three hundred miles long by one hundred miles in breadth, he had frequent opportunitics of comparing his views with those of such men..</p>
+<p>Morcover, by mixing daily with all sorts and conditions of men, from kings and wealthy merchants down to the peasants in the villages, as well as with Brahmins and leaders of sects, he was able, in an extraordinary degree, to enter into the needs and aspirations, the hopes and fears, of our common humanity.</p>
+<p>It is very interesting, as evidence of the wonderful ‘toleration which prevailed at that time, through the valley of the Ganges, that a teacher, whose whole system was so diametrically opposed to the dominant creed, and logically so certain to undermine the influence of the Brahmins, the parsons of that day, should, nevertheless, have been allowed to carry on his propaganda so ceaselessly and so peacefully through a considerable period of time. It is even more than that. Wherever he went, it was precisely the Brahmins themselves who often took the most earnest interest in his speculations, though his rejection of the soul theory, and of all that it involved was really incompatible with the whole theology of the Vedas, and therefore, with the supremacy of the Brahmins. Many of his chief disciples, many of the most distinguished members of his Order, were Brahmins.</p>
+<p>He admitted equally, it is true, men from all the other castes, and there were certain individuals, among. the dominant school, who foresaw that this course of action would, in the long run, be fatal to the maintenance of the distinguished social position and pecuniary advantages of the Brahmins, But on the whole he was regarded by the Hindus of that time as a Hindu, We hear of no persecution during his life, and of no persecution of his followers till many centuries afterwards. And it is a striking result of the permanent effect which this spirit of toleration had, that we find the great Buddhist Emperor Asoka, in his famous edicts, inclucating reverence to the Brahmins and to the teachers of rival ~ sects, as much ds to the leaders of his own persuasion. ‘Throughout the long history of Buddhism, which is the history of more than half the people in the world for more than two thousand years, the Buddhists have been uniformly tolerant; and have appealed, not to the sword, but to intellectual and moral suasion, We have not a single instance, throughout the whole period, of even one of those religious persecutions which loom so largely in the history of the Christian church. Peacefully the- Reformation began; and in peace, so far as its own action a the Buddhist church has continued till</p>
+<p>But this is only one proof out of many of the fact we should never forget, that Gotama was born and brought up and lived and died a Hindu. His teaching, far-reaching and original as it was, and really subversive of the religion of the dav, was Indian throughout. Without the intellectual work of his predecessors his: own work, however original, would have been impossible. He was no doubt the greatest of them all; and most probably the world will come to acknowledge him as, in many respects, the most intellectual of the religious: teachers of mankind. But Buddhism is essentially an Indian system. The Buddha himself was, throughout his career, a characteristic Indian. And, whatever his position as compared with other teachers in the West, we need here only claim for him, that he was the greatest and wisest and best of the Hindus,</p>
+<p>[Note on page 70.—Since the above was in type Windisch, of Leipzig, has published his very able and interesting monograph—Mara and Buddha, in which alt the documentary evidence as to the growth of the legends about the relation of the Buddha to Mara is critically set forth.)</p>
+<p><em>Scan pages 73–94 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_History_and_Literature_of_Buddhism/nid=2641335">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p83-1">
+<p>Majjhima Nikaya, vol.-i., pp. 163-5.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>See my manual, ‘Buddhism’ ; p. 45. -&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>‘Maha Vagga’,i., ii, I.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>‘Sumangala Vilasini’, pp. 45-48. “The Maha Parinibbana Sutta from the Digha Nikaya.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. LECTURE II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. LECTURE II
+</div>
+</div>
+</a>
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. LECTURE IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

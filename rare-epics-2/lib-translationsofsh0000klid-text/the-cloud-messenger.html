@@ -1,0 +1,758 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-translationsofsh0000klid-text/the-cloud-messenger.html">
+<link rel="prev" href="the-birth-of-the-war-god.html">
+<link rel="next" href="the-seasons.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>The Cloud-Messenger - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-cloud-messenger_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+The Cloud-Messenger
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Translations of Shakuntala and other works (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translations-of-shakuntala-and-other-works-by-ryder.html" class="md-nav__link">
+<span class="md-ellipsis">
+Translations of Shakuntala and Other Works by Ryder
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Shakuntala
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Act II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Act III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Act IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Act V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Act VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Act VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-shakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Story of Shakuntala
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-minor-dramas.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Two Minor Dramas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dynasty-of-raghu.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Dynasty of Raghu
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birth-of-the-war-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Birth of the War-God
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+The Cloud-Messenger
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-cloud-messenger.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+The Cloud-Messenger
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-cloud-messenger_1" class="md-nav__link">
+<span class="md-ellipsis">
+The Cloud-Messenger
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-seasons.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Seasons
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-cloud-messenger_1" class="md-nav__link">
+<span class="md-ellipsis">
+The Cloud-Messenger
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-cloud-messenger">The Cloud-Messenger<a class="headerlink" href="#the-cloud-messenger" title="Permanent link">&para;</a></h1>
+<h2 id="the-cloud-messenger_1">The Cloud-Messenger<a class="headerlink" href="#the-cloud-messenger_1" title="Permanent link">&para;</a></h2>
+<p>In The Cloud-Messenger Kalidasa created a new genre in Sanskrit literature. Hindu critics class the poem with The Dynasty of Raghu and The Birth of the War-god as a kavya, or learned epic. This it obviously is not. It is fair enough to call it an elegiac poem, though a precisian might object to the term.</p>
+<p>We have already seen, in speaking of The Dynasty of Raghu, what admiration Kalidasa felt for his great predecessor Valmiki, the author of the Ramayana ; and it is quite possible that an episode of the early epic suggested to him the idea which he has exquisitely treated in The Cloud-Messenger. In the Ramayana, after the defeat and death of Ravana, Rama returns with his wife and certain heroes of the struggle from Ceylon to his home in Northern India. The journey, made in an aérial car, gives the author an opportunity to describe the country over which the car must pass in travelling from one end of India to the other. The hint thus given him was taken by Kalidasa; a whole canto of The Dynasty of Raghu (the thirteenth) is concerned with the aérial journey. Now if, as seems not improbable, The Dynasty of Raghu was the earliest of Kalidasa’s more ambitious works, it is perhaps legitimate to imagine him, as he wrote this canto, suddenly inspired with the plan of The Cloud-Messenger. This plan is slight and fanciful. A demigod, in consequence of some transgression against his master, the god of wealth, is condemned to leave his home in the Himalayas, and spend a year of exile on a peak in the Vindhya Mountains, which divide the Deccan from the Ganges basin. He wishes to comfort and encourage his wife, but has no messenger to send her. In his despair, he begs a passing cloud to carry his words. He finds it necessary to describe the long journey which the cloud must take, and, as the two termini are skilfully chosen, the journey involves a visit to many of the spots famous in Indian story. The description of these spots fills the first half of the poem. The second half is filled with</p>
+<p>© &amp;9 183 a more minute description of the heavenly city, of the home and bride of the demigod, and with the message proper. The proportions of the poem may appear unfortunate to the Western reader, in whom the proper names of the first half will wake scanty associations. Indeed, it is no longer possible to identify all the places mentioned, though the general route followed by the cloud can be easily traced. The peak from which he starts is probably one near the modern Nagpore. From this peak he flies a little west of north to the Nerbudda River, and the city of Ujjain; thence pretty straight north to the upper Ganges and the Himalaya. The geography of the magic city of Alaka is quite mythical.</p>
+<p>The Cloud-Messenger contains one hundred and fifteen four-line stanzas, in a majestic metre called the “ slow-stepper.” The English stanza which has been chosen for the translation gives perhaps as fair a representation of the original movement as may be, where direct imitation is out of the question. Though the stanza of the translation has five lines to four for the slow-stepper, it contains fewer syllables; a constant check on the temptation to padding.</p>
+<p>The analysis which accompanies the poem, and which is inserted in Italics at the beginning of each stanza, has more than one object. It saves footnotes; it is intended as a real help to comprehension; and it is an eminently Hindu device. Indeed, it was my first intention to translate literally portions of Mallinatha’s famous commentary; and though this did not prove everywhere feasible, there is nothing in the analysis except matter suggested by the commentary.;</p>
+<p>One minor point calls for notice. The word Himalaya has been accented on the second syllable wherever it occurs. This accent is historically correct, and has some foothold in English usage; besides, it is more euphonious and better adapted to the needs of the metre.</p>
+<p>FORMER CLOUD</p>
+<p>A Yaksha, or divine attendant on Kubera, god of wealth, ts exiled for a year from his home in the Himalavas. As he dwells on a peak in the Vindhva range, half India separates him from his young bride.</p>
+<p>On Rama’s shady peak where hermits roam, Mid streams by Sita’s bathing sanctified,</p>
+<p>An erring Yaksha made his hapless home, Doomed by his master humbly to abide, And spend a long, long year of absence from his bride.</p>
+<p>After eight months of growing emaciation, the first cloud warns him of the approach of the rainy season, when neglected brides are wont to pine and die.</p>
+<p>Some months were gone; the lonely lover’s pain Had loosed his golden bracelet day by day</p>
+<p>Ere he beheld the harbinger of rain, A cloud that charged the peak in mimic fray, As an elephant attacks a bank of earth in play.</p>
+<p>Before this cause of lovers’ hopes and fears Long time Kubera’s bondman sadly bowed</p>
+<p>In meditation, choking down his tears— Even happy hearts thrill strangely to the cloud; To him, poor wretch, the loved embrace was disallowed.</p>
+<p>Unable to send tidings otherwise of his health and unchanging love, he resolves to make the cloud his messenger. Longing to save his darling’s life, unblest With joyous tidings, through the rainy days, He plucked fresh blossoms for his cloudy guest, Such homage as a welcoming comrade pays,; And bravely spoke brave words of greeting and of praise. Nor did it pass the lovelorn Yaksha’s mind How all unfitly might his message mate With a cloud, mere fire and water, smoke and wind— Ne’er yet was lover could discriminate ’Twixt life and lifeless things, in his love-blinded state.</p>
+<p>He prefers his request,</p>
+<p>I know, he said, thy far-famed princely line, Thy state, in heaven’s imperial council chief, Thy changing forms; to thee, such fate is mine, I come a suppliant in my widowed grief— Better thy lordly “no” than meaner souls’ relief.</p>
+<p>VII</p>
+<p>O cloud, the parching spirit stirs thy pity; My bride is far, through royal wrath and might;</p>
+<p>Bring her my message to the Yaksha city, Rich-gardened Alaka, where radiance bright From Shiva’s crescent bathes the palaces in light.</p>
+<p>VIII hinting at the same time that the cloud will find his kindly labour rewarded by pleasures on the road,</p>
+<p>When thou art risen to airy paths of heaven, Through lifted curls the wanderer’s love shall peep And bless the sight of thee for comfort given; Who leaves his bride through cloudy days to weep Except he be like me, whom chains of bondage keep?</p>
+<p>and by happy omens. While favouring breezes waft thee gently forth, And while upon thy left the plover sings His proud, sweet song, the cranes who know thy worth Will meet thee in the sky on joyful wings And for delights anticipated join their rings.</p>
+<p>He assures the cloud that hts bride is netther dead nor faithless;</p>
+<p>Yet hasten, O my brother, till thou see— Counting the days that bring the lonely smart—</p>
+<p>The faithful wife who only lives for me: A drooping flower is woman’s loving heart, Upheld by the stem of hope when two true lovers part.</p>
+<p>further, that there will be no lack of travelling companions.</p>
+<p>And when they hear thy welcome thunders break, When mushrooms sprout to greet thy fertile weeks,</p>
+<p>The swans who long for the Himalayan lake Will be thy comrades to Kailasa’s peaks, With. juicy bits of lotus-fibre in their beaks.</p>
+<p>XII</p>
+<p>One last embrace upon this mount bestow Whose flanks were pressed by Rama’s holy feet,</p>
+<p>Who yearly strives his love for thee to show, Warmly his well-belovéd friend to greet With the tear of welcome shed when two long-parted meet.</p>
+<p>XHI</p>
+<p>He then describes the long journey,</p>
+<p>Learn first, O cloud, the road that thou must go, Then hear my message ere thou speed away;</p>
+<p>Before thee mountains rise and rivers flow: When thou art weary, on the mountains stay, And when exhausted, drink the rivers’ driven spray.</p>
+<p>XIV beginning with the departure from Rama’s peak, where dwells a company of Siddhas, divine beings of extraordinary sanctity. Elude the heavenly elephants’ clumsy spite; Fly from this peak in richest jungle drest; And Siddha maids who view thy northward flight Will upward gaze in simple terror, lest The wind be carrying quite away the mountain crest. Bright as a heap of flashing gems, there shines Before thee on the ant-hill, Indra’s bow; Matched with that dazzling rainbow’s glittering lines, Thy sombre form shall find its beauties grow, Like the dark herdsman Vishnu, with peacock-plumes aglow.</p>
+<p>XVI</p>
+<p>The Mala plateau. The farmers’ wives on Mala’s lofty lea, Though innocent of all coquettish art, Will give thee loving glances; for on thee Depends the fragrant furrow’s fruitful part; Thence, barely westering, with lightened burden start.</p>
+<p>XVII</p>
+<p>The Mango Peak. The Mango Peak whose forest fires were laid By streams of thine, will soothe thy weariness;</p>
+<p>In memory of a former service paid, Even meaner souls spurn not in time of stress A suppliant friend; a soul so lofty, much the less.</p>
+<p>XVIII</p>
+<p>With ripened mango-fruits his margins teem; And thou, like wetted braids, art blackness quite;</p>
+<p>When resting on the mountain, thou wilt seem Like the dark nipple on Earth’s bosom white, For mating gods and goddesses a thrilling sight.</p>
+<p>XIX</p>
+<p>The Reva, or Nerbudda River, foaming against the mountain side,</p>
+<p>His bowers are sweet to forest maidens ever; Do thou upon his crest a moment bide,</p>
+<p>Then fly, rain-quickened, to the Reva river Which gaily breaks on Vindhya’s rocky side, Like painted streaks upon an élephant’s dingy hide.</p>
+<p>and flavoured with the tchor which exudes from the temples of elephants during the mating season. Where thick rose-apples make the current slow, Refresh thyself from thine exhausted state</p>
+<p>With ichor-pungent drops that fragrant flow; Thou shalt not then to every wind vibrate— Empty means ever light, and full means added weight.</p>
+<p>XXI</p>
+<p>Spying the madder on the banks, half brown, Half green with shoots that struggle to the birth,</p>
+<p>Nibbling where early plantain-buds hang down, Scenting the sweet, sweet smell of forest earth, The deer will trace thy misty track that ends the dearth.</p>
+<p>XXII</p>
+<p>Though thou be pledged to ease my darling’s pain, Yet I foresee delay on every hill</p>
+<p>Where jasmines blow, and where the peacock-train Cries forth with joyful tears a welcome shrill; Thy sacrifice is great, but haste thy journey still.</p>
+<p>XXIII</p>
+<p>The Dasharna country,</p>
+<p>At thine approach, Dasharna land is blest With hedgerows where gay buds are all aglow,</p>
+<p>With village trees alive with many a nest Abuilding by the old familiar crow, With lingering swans, with ripe rose- apples’ darker show.</p>
+<p>XXIV and tts capital Vidisha, on the banks of Reed River, There shalt thou see the royal city, known Afar, and win the lover’s fee complete, If thou subdue thy thunders to a tone Of murmurous gentleness, and taste the sweet, Love-rippling features of the river at thy feet.</p>
+<p>XXV A moment rest on Nichais’ mountain then, Where madder-bushes don their blossom coat As thrilling to thy touch; where city men O’er youth’s unbridled pleasures fondly gloat In caverns whence the perfumes of gay women float.</p>
+<p>XXVI Fly on refreshed; and sprinkle buds that fade On jasmine-vines in gardens wild and rare By forest rivers; and with loving shade Caress the flower-girls’ heated faces fair, Whereon the lotuses droop withering from their hair.</p>
+<p>XXVII</p>
+<p>The famous old city of Ujjain, the home of the poet, and dearly beloved by him; Swerve from thy northern path; for westward rise The palace balconies thou mayst not slight In fair Ujjain; and if bewitching eyes That flutter at thy gleams, should not delight Thine amorous bosom, useless were thy gift of sight.</p>
+<p>XXVIII and the river, personified as a loving woman, whom the cloud will meet just before he reaches the city. The neighbouring mountain stream that gliding grants A glimpse of charms in whirling eddies pursed, While noisy swans accompany her dance Like a tinkling zone, will slake thy loving thirst— A woman always tells her love in gestures first.</p>
+<p>XXIX</p>
+<p>Thou only, happy lover! canst repair The desolation that thine absence made:</p>
+<p>Her shrinking current seems the careless hair That brides deserted wear in single braid, And dead leaves falling give her face a paler shade.</p>
+<p>XXX</p>
+<p>The city of Ujjain ts fully described,</p>
+<p>Oh, fine Ujjain! Gem to Avanti given, Where village ancients tell their tales of mirth</p>
+<p>And old romance! Oh, radiant bit of heaven, Home of a blest celestial band whose worth Sufficed, though fallen from heaven, to bring down heaven on earth!</p>
+<p>XXXI</p>
+<p>Where the river-breeze at dawn, with fragrant gain From friendly lotus-blossoms, lengthens out</p>
+<p>The clear, sweet passion-warbling of the crane, To cure the women’s languishing, and flout With a lover’s coaxing all their hesitating doubt.</p>
+<p>XXXII</p>
+<p>Enriched with odours through the windows drifting From perfumed hair, and greeted as a friend</p>
+<p>By peacock pets their wings in dances lifting, On flower-sweet balconies thy labour end, Where prints of dear pink feet an added glory lend.</p>
+<p>XXXIII especially its famous shrine to Shiva, called Mahakala;</p>
+<p>Black as the neck of Shiva, very God, Dear therefore to his hosts, thou mayest go</p>
+<p>To his dread shrine, round which the gardens nod When breezes rich with lotus-pollen blow And ointments that the gaily bathing maidens know.</p>
+<p>XXXIV Reaching that temple at another time, Wait till the sun is lost to human eyes; For if thou mayest play the part sublime Of Shiva’s drum at evening sacrifice, Then hast thou in thy thunders grave a priceless prize.</p>
+<p>XXXV The women there, whose girdles long have tinkled In answer to the dance, whose hands yet seize And wave their fans with lustrous gems besprinkled, Will feel thine early drops that soothe and please, And recompense thee from black eyes like clustering bees.</p>
+<p>XXXVI and the black cloud, painted with twilight red, is bidden to serve as a robe for the god, tnstead of the bloody elephant hide which he commonly wears tn his wild dance. Clothing thyself in twilight’s rose-red glory, Embrace the dancing Shiva’s tree-like arm; He will prefer thee to his mantle gory And spare his grateful goddess-bride’s alarm, Whose eager gaze will manifest no fear of harm.</p>
+<p>XXXVII</p>
+<p>After one night of repose in the city,</p>
+<p>Where women steal to rendezvous by night Through darkness that a needle might divide,</p>
+<p>Show them the road with lightning-flashes bright As golden streaks upon the touchstone’s side— But rain and thunder not, lest they be terrified.</p>
+<p>XXXVII</p>
+<p>On some rich balcony where sleep the doves, Through the dark night with thy belovéd stay,</p>
+<p>The lightning weary with the sport she loves; But with the sunrise journey on thy way— For they that labour for a friend do not delay.</p>
+<p>XXXIX</p>
+<p>The gallant dries his mistress’ tears that stream When he returns at dawn to her embrace—</p>
+<p>Prevent thou not the sun’s bright-fingered beam That wipes the tear-dew from the lotus’ face; His anger else were great, and great were thy disgrace.</p>
+<p>the cloud ts besought to travel to Deep River. Thy winsome shadow-soul will surely find An entrance in Deep River’s current bright, As thoughts find entrance in a placid mind; Then let no rudeness of thine own affright The darting fish that seem her glances lotus-white.</p>
+<p>XLI</p>
+<p>But steal her sombre veil of mist away, Although her reeds seem hands that clutch the dress</p>
+<p>To hide her charms; thou hast no time to stay, Yet who that once has known a dear caress Could bear to leave a woman’s unveiled loveliness?</p>
+<p>XLII</p>
+<p>Thence to Holy Peak,</p>
+<p>The breeze ’neath which the breathing acre grants New odours, and the forest figs hang sleek,</p>
+<p>With pleasant whistlings drunk by elephants Through long and hollow trunks, will gently seek To waft thee onward fragrantly to Holy Peak.</p>
+<p>XLII the dwelling-place of Skanda, god of war, the child of Shiva and Gauri, concerning whose birth more than one quaint tale ts told. There change thy form; become a cloud of flowers With heavenly moisture wet, and pay the meed</p>
+<p>Of praise to Skanda with thy blossom showers; That sun-outshining god is Shiva’s seed, Fire-born to save the heavenly hosts in direst need.</p>
+<p>XLIV God Skanda’s peacock—he whose eyeballs shine By Shiva’s moon, whose flashing fallen plume The god’s fond mother wears, a gleaming line Over her ear beside the lotus bloom— Will dance to thunders echoing in the caverns’ room.</p>
+<p>XLV</p>
+<p>Thence to Skin River, so called because tt flowed forth from a mountain of cattle carcasses, offered in sacrifice by the pious - emperor Rantideva. Adore the reed-born god and speed away, While Siddhas flee, lest rain should put to shame The lutes which they devoutly love to play; But pause to glorify the stream whose name Recalls the sacrificing emperor’s blessed fame.</p>
+<p>XLVI Narrow the river seems from heaven’s blue; And gods above, who see her dainty line Matched, when thou drinkest, with thy darker hue, Will think they see a pearly necklace twine Round Earth, with one great sapphire in its midst ashine.</p>
+<p>XLVII</p>
+<p>The province of the Ten Cities.</p>
+<p>Beyond, the province of Ten Cities lies Whose women, charming with their glances rash,</p>
+<p>Will view thine image with bright, eager eyes, Dark eyes that dance beneath the lifted lash, As when black bees round nodding jasmine-blossoms flash.</p>
+<p>XLVIII</p>
+<p>The Haliowed Land, where were fought the awful battles of the ancient epic time.</p>
+<p>Then veil the Hallowed Land in cloudy shade; Visit the field where to this very hour</p>
+<p>Lie bones that sank beneath the soldier’s blade, Where Arjuna discharged his arrowy shower On men, as thou thy rain-jets on the lotus-flower.</p>
+<p>XLIX</p>
+<p>In these battles, the hero Balarama, whose weapon was a plough-share, would take no part, because kinsmen of his were fighting tn each army. He preferred to spend the time in drinking from the holy river</p>
+<p>Sarasvatt, though little accustomed to any other drink than wine.</p>
+<p>Sweet friend, drink where those holy waters shine Which the plough-bearing hero—loath to fight With a loving bride’s reflected eyes alight; Then, though thy form be black, thine inner soul is bright.</p>
+<p>The Ganges River, which originates in heaven.</p>
+<p>is fall is broken by the head of Shiva, who</p>
+<p>Stands on the Himalaya Mountains;</p>
+<p>otherwise the shock would be too great for the earth. But Shiva’s goddess-bride is displeased.</p>
+<p>Fly then where Ganges o’er the king of mountains Falls like a flight of stairs from heaven let down</p>
+<p>For the sons of men; she hurls her billowy fountains Like hands to grasp the moon on Shiva’s crown And laughs her foamy laugh at Gauri’s jealous frown.</p>
+<p>The dark cloud ts permitted to mingle with the clear stream of Ganges, as the muddy</p>
+<p>Jumna River does near the city now called</p>
+<p>Allahabad.</p>
+<p>If thou, like some great elephant of the sky, Shouldst wish from heaven’s eminence to bend</p>
+<p>And taste the crystal stream, her beauties high— As thy dark shadows with her whiteness blend— Would be what Jumna’s waters at Prayaga lend.</p>
+<p>LII</p>
+<p>The magnificent Himalaya range.</p>
+<p>Her birth-place is Himalaya’s rocky crest Whereon the scent of musk is never lost,</p>
+<p>For deer rest ever there where thou wilt rest Sombre against the peak with whiteness glossed, Like dark earth by the snow-white bull of Shiva tossed.</p>
+<p>LII If, born from friction of the deodars, A scudding fire should prove the mountain’s bane, Singeing the tails of yaks with fiery stars, Quench thou the flame with countless streams of rain— The great have power that they may soothe distress and pain.</p>
+<p>LIV If mountain monsters should assail thy path With angry leaps that of their object fail, Only to hurt themselves in helpless wrath, Scatter the creatures with thy pelting hail— For who is not despised that strives without avail? Bend lowly down and move in reverent state Round Shiva’s foot-print on the rocky plate With offerings laden by the saintly great; The sight means heaven as their eternal fate When death and sin are past, for them that faithful wait.</p>
+<p>LVI The breeze is piping on the bamboo-tree; And choirs of heaven sing in union sweet</p>
+<p>O’er demon foe of Shiva’s victory; If thunders in the caverns drumlike beat, Then surely Shiva’s symphony will be complete.</p>
+<p>LVII</p>
+<p>The mountain pass called the Swan-gate.</p>
+<p>Pass by the wonders of the snowy slope; Through the Swan-gate, through mountain masses rent</p>
+<p>To make his fame a path by Bhrigu’s hope In long, dark beauty fly, still northward bent, Like Vishnu’s foot, when he sought the demon’s chastisement.</p>
+<p>LVIIT</p>
+<p>And at Mount Kailasa, the long journey ts ended;</p>
+<p>Seek then Kailasa’s hospitable care, With peaks by magic arms asunder riven,</p>
+<p>To whom, as mirror, goddesses repair, So lotus- -bright his summits cloud the heaven, Like form and substance to God’s daily laughter given,</p>
+<p>LIX</p>
+<p>Like powder black and soft I seem to see Thine outline on the mountain slope as bright</p>
+<p>As new-sawn tusks of stainless ivory; No eye could wink before as fair a sight As dark-blue robes upon the Ploughman’s shoulder white.</p>
+<p>Should Shiva throw his serpent-ring aside And give Gauri his hand, go thou before</p>
+<p>Upon the mount of joy to be their guide; Conceal within thee all thy watery store And seem a terraced stairway to the jewelled floor.</p>
+<p>LXI</p>
+<p>I doubt not that celestial maidens sweet With pointed bracelet gems will prick thee there</p>
+<p>To make of thee a shower-bath in the heat; Frighten the playful girls if they should dare To keep thee longer, friend, with thunder’s harshest blare.</p>
+<p>LXII</p>
+<p>Drink where the golden lotus dots the lake; Serve Indra’s elephant as a veil to hide</p>
+<p>His drinking; then the tree of wishing shake, Whose branches like silk garments flutter wide: With sports like these, O cloud, enjoy the mountain side.</p>
+<p>LXIII for on this mountain ts the city of the Yakshas. Then, in familiar Alaka find rest, Down whom the Ganges’ silken river swirls, Whose towers cling to her mountain lover’s breast, While clouds adorn her face like glossy curls And streams of rain like strings of close-inwoven pearls.</p>
+<p>LATTER CLOUD</p>
+<p>The splendid heavenly city Alaka, Where palaces in much may rival thee— Their ladies gay, thy lightning’s dazzling powers—</p>
+<p>Symphonic drums, thy thunder’s melody— Their bright mosaic floors, thy silver showers— Thy rainbow, paintings, and thy height, cloud-licking towers.</p>
+<p>where the flowers which on earth blossom at different seasons, ave all found in bloom the year round. Where the autumn lotus in dear fingers shines, And lodh-flowers’ April dust on faces rare,</p>
+<p>Spring amaranth with winter jasmine twines In women’s braids, and summer siris fair, The rainy madder in the parting of their hair.</p>
+<p>IIt</p>
+<p>Here grows the magic tree which yields whatever ts desired. Where men with maids whose charm no blemish mars Climb to the open crystal balcony</p>
+<p>Inlaid with flower-like sparkling of the stars, And drink the love-wine from the wishing-tree, And listen to the drums’ deep-thundering dignity.</p>
+<p>Where maidens whom the gods would gladly wed Are fanned by breezes cool with Ganges’ spray</p>
+<p>In shadows that the trees of heaven spread; In golden sands at hunt-the-pearl they play, Bury their little fists, and draw them void away.</p>
+<p>Where lovers’ passion-trembling fingers cling To silken robes whose sashes flutter wide,</p>
+<p>The knots undone; and red-lipped women fling, Silly with shame, their rouge from side to side, Hoping in vain the flash of jewelled lamps to hide.</p>
+<p>Where, brought to balconies’ palatial tops By ever-blowing guides, were clouds before</p>
+<p>Like thee who spotted paintings with their drops; Then, touched with guilty fear, were seen no more, But scattered smoke-like through the lattice’ grated door.</p>
+<p>VII</p>
+<p>Here are the stones from which drops of water ’ o ize when the moon shines on them.</p>
+<p>Where from the moonstones hung in nets of thread Great drops of water trickle in the night—</p>
+<p>When the moon shines clear and thou, O cloud, art fled— To ease the languors of the women’s plight Who lie relaxed and tired in love’s embraces tight.</p>
+<p>VIII</p>
+<p>Here are the magic gardens of heaven.</p>
+<p>Where lovers, rich with hidden wealth untold, Wander each day with nymphs for ever young,</p>
+<p>Enjoy the wonders that the gardens hold, The Shining Gardens, where the praise is sung Of the god of wealth by choirs with love-impassioned tongue.</p>
+<p>Where sweet nocturnal journeys are betrayed At sunrise by the fallen flowers from curls</p>
+<p>That fluttered as they stole along afraid, By leaves, by golden lotuses, by pearls, By broken necklaces that slipped from winsome girls.</p>
+<p>P 629</p>
+<p>Here the god of love ts not seen, because of — the presence of his great enemy, Shiva. _</p>
+<p>Yet his absence ts not severely felt. Where the god of love neglects his bee-strung bow, Since Shiva’s friendship decks Kubera’s reign; His task is done by clever maids, for lo! Their frowning missile glances, darting plain At lover-targets, never pass the mark in vain.</p>
+<p>Here the goddesses have all needful ornaments.</p>
+<p>For the Mine of Sentiment declares:</p>
+<p>“ Women everywhere have four kinds of ornaments—hair-ornaments jewels, clothes, cosmetics ; anything else ts local.” Where the wishing-tree yields all that might enhance The loveliness of maidens young and sweet: Bright garments, wine that teaches eyes to dance, And flowering twigs, and rarest gems discrete, And lac-dye fit to stain their pretty lotus-feet.</p>
+<p>XII</p>
+<p>And here ts the home of the unhappy Yaksha, There, northward from the master’s palace, see Our home, whose rainbow-gateway shines afar; And near it grows a little coral-tree, Bending ’neath many a blossom’s clustered star, Loved by my bride as children of adoption are.</p>
+<p>XII with tts artificial pool; A pool is near, to which an emerald stair Leads down, with blooming lotuses of gold Whose stalks are polished beryl; resting there, The wistful swans are glad when they behold Thine image, and forget the lake they loved of old.</p>
+<p>XIV its hill of sport, girdled by bright hedges, like the dark cloud girdled by the lightning 8</p>
+<p>And on the bank, a sapphire-crested hill Round which the golden plantain-hedges fit;</p>
+<p>She loves the spot; and while I marvel still _ At thee, my friend, as flashing lightnings flit About thine edge, with restless rapture I remember it.</p>
+<p>tts two favourite trees, which will not blossom while their mistress is grieving;</p>
+<p>The ashoka-tree, with sweetly dancing lines, The favourite bakul-tree, are near the bower</p>
+<p>Of amaranth-engirdled jasmine-vines; Like me, they wait to feel the winning power Of her persuasion, ere they blossom into flower.</p>
+<p>XVI its tame peacock; A golden pole is set between the pair, With crystal perch above its emerald bands As green as young bamboo; at sunset there Thy friend, the blue-necked peacock, rises, stands, And dances when she claps her bracelet-tinkling hands.</p>
+<p>XVII and tts painted emblems of the gud of wealth. These are the signs—recall them o’er and o’er, My clever friend—by which the house is known, And the Conch and Lotus painted by the door: Alas! when I am far, the charm is gone— The lotus’ loveliness is lost with set of sun.</p>
+<p>XVIII Small as the elephant cub thou must become For easy entrance; rest where gems enhance The glory of the hill beside my home, And peep into the house with lightning-glance, But make its brightness dim as fireflies’ twinkling dance.</p>
+<p>XIX</p>
+<p>The Yaksha’s bride. The supremest woman from God’s workshop gone— Young, slender; little teeth and red, red lips, Slight waist and gentle eyes of timid fawn, An idly graceful movement, generous hips, Fair bosom into which the sloping shoulder slips— Like a bird that mourns her absent mate anew Passing these heavy days in longings keen, My girlish wife whose words are sweet and few, My second life, shall there of thee be seen— But changed like winter-blighted lotus-blooms, I ween.</p>
+<p>XXI Her eyes are swol’n with tears that stream unchidden; Her lips turn pale with sorrow’s burning sighs; The face that rests upon her hand is hidden By hanging curls, as when the glory dies Of the suffering moon pursued by thee through nightly skies.</p>
+<p>XXII</p>
+<p>The passion of love passes through ten stages, eight of which are suggested in this stanza and the stanzas which follow. The first stage ts not indicated; tt is called Exchange of Glances. Thou first wilt see her when she seeks relief In worship; or, half fancying, half recalling,</p>
+<p>She draws mine image worn by absent grief; Or asks the cagéd, sweetly-singing starling: “Do you remember, dear, our lord? You were his darling.”</p>
+<p>XXIII</p>
+<p>In this stanza and the preceding one ts suggested the second stage: Wistfulness.</p>
+<p>Or holds a lute on her neglected skirt, And tries to sing of me, and tries in vain;</p>
+<p>For she dries the tear-wet string with hands inert, And e’er begins, and e’er forgets again, Though she herself composed it once, the loving strain.</p>
+<p>XXIV</p>
+<p>Here ts suggested the third stage: Desire.</p>
+<p>Or counts the months of absence yet remaining With flowers laid near the threshold on the floor,</p>
+<p>Or tastes the bliss of hours when love was gaining The memories recollected o’er and o’er— A woman’s comforts when her lonely heart is sore.</p>
+<p>XXV</p>
+<p>Here is suggested the fourth stage: Wake-</p>
+<p>Sulness.</p>
+<p>Such daytime labours doubtless ease the ache Which doubly hurts her in the helpless dark;</p>
+<p>With news from me a keener joy to wake, Stand by her window in the night, and mark My sleepless darling on her pallet hard and stark.</p>
+<p>XXVI</p>
+<p>Here ts suggested the fifth stage: Emactation.</p>
+<p>Resting one side upon that widowed bed, Like the slender moon upon the Eastern height,</p>
+<p>So slender she, now worn with anguish dread, Passing with stifling tears the long, sad night Which, spent in love with me, seemed but a moment’s flight.</p>
+<p>XXVII</p>
+<p>Here is suggested the sixth stage: Loss of</p>
+<p>Interest 1» Ordinary Pleasures. On the cool, sweet moon that through the lattice flashes She looks with the old delight, then turns away And veils her eyes with water-weighted lashes, Sad as the flower that blooms in sunlight gay, But cannot wake nor slumber on a cloudy day.</p>
+<p>XXVIII</p>
+<p>Here is suggested the seventh stage; Loss of</p>
+<p>Youthful Bashfulness. One unanointed curl still frets her cheek When tossed by sighs that burn her blossom-lip; And still she yearns, and still her yearnings seek That we might be united though in sleep— Ah! Happy dreams come not to brides that ever weep.</p>
+<p>XXIX</p>
+<p>Here is suggested the eighth stage: Absentmindedness. For if she were not absent-minded, she would arrange the braid so as not to be annoyed by tt. Her single tight-bound braid she pushes oft— With a hand uncared for in her lonely madness— So rough it seems, from the cheek that is so soft: That braid ungarlanded since the first day’s sadness, Which I shall loose again when troubles end in gladness.</p>
+<p>XXX</p>
+<p>Here ts suggested the ninth stage: Prostration.</p>
+<p>The tenth stage, Death, is not suggested.</p>
+<p>The delicate body, weak and suffering, Quite unadorned and tossing to and fro</p>
+<p>In oft-renewing wretchedness, will wring Even from thee a raindrop-tear, I know— Soft breasts like thine are pitiful to others’ woe.</p>
+<p>XXXI</p>
+<p>I know her bosom full of love for me, And therefore fancy how her soul doth grieve</p>
+<p>In this our first divorce; it cannot be Self-flattery that idle boastings weave— Soon shalt thou see it all, and seeing, shalt believe.</p>
+<p>XXXII</p>
+<p>Quivering of the eyelids</p>
+<p>Her hanging hair prevents the twinkling shine Of fawn-eyes that forget their glances sly,</p>
+<p>Lost to the friendly aid of rouge and wine— Yet the eyelids quiver when thou drawest nigh As water-lilies do when fish go scurrying by.</p>
+<p>XXXIII and trembling of the limbs are omens of</p>
+<p>Speedy union with the beloved, And limbs that thrill to thee thy welcome prove, Limbs fair as stems in some rich plantain-bower, No longer showing marks of my rough love, Robbed of their cooling pearls by fatal power, ‘The limbs which I was wont to soothe in passion’s hour.</p>
+<p>XXXIV</p>
+<p>But if she should be lost in happy sleep, Wait, bear with her, grant her but three hours’ grace, And thunder not, O cloud, but let her keep The dreaming vision of her lover’s face— Loose not too soon the imagined knot of that embrace.</p>
+<p>XXXV</p>
+<p>As thou wouldst wake the jasmine’s budding wonder, Wake her with breezes blowing mistily;</p>
+<p>Conceal thy lightnings, and with words of thunder Speak boldly, though she answer haughtily With eyes that fasten on the lattice and on thee.</p>
+<p>XXXVI</p>
+<p>The cloud is instructed how to announce himself</p>
+<p>“ Thou art no widow; for thy husband’s friend Is come to tell thee what himself did say—</p>
+<p>A cloud with low, sweet thunder-tones that send All weary wanderers hastening on their way, Eager to loose the braids of wives that lonely stay.”</p>
+<p>X¥XXVII tn such away as to win the favour of his auditor.</p>
+<p>Say this, and she will welcome thee indeed, Sweet friend, with a yearning heart’s tumultuous beating</p>
+<p>And joy-uplifted eyes; and she will heed The after message: such a friendly greeting Is hardly less to woman’s heart than lovers’ meeting.</p>
+<p>XXXVIII</p>
+<p>The message ttself.</p>
+<p>Thus too, my king, I pray of thee to speak, Remembering kindness is its own reward;</p>
+<p>“ Thy lover lives, and from the holy peak Asks if these absent days good health afford— Those born to pain must ever use this opening word.</p>
+<p>XXXIX</p>
+<p>With body worn as thine, with pain as deep, With tears and ceaseless longings answering thine, With sighs more burning than the sighs that keep Thy lips ascorch—doomed far from thee to pine, _ He too doth weave the fancies that thy soul entwine.</p>
+<p>He used to love, when women friends were near, To whisper things he might have said aloud</p>
+<p>That he might touch thy face and kiss thine ear; Unheard and even unseen, no longer proud, He now must send this yearning message by a cloud.</p>
+<p>XLI</p>
+<p>According to the treatise called ‘‘ Virtue’s</p>
+<p>Banner,” a lover has four solaces tn separation: first, looking at objects that remind him of her he loves;</p>
+<p>“I see thy limbs in graceful-creeping vines, Thy glances in the eyes of gentle deer,</p>
+<p>Thine eyebrows in the ripple’s dancing lines, Thy locks in plumes, thy face in moonlight clear— Ah, jealous! But the whole sweet image is not here.</p>
+<p>XLII second, painting a picture of her; And when I paint that loving jealousy With chalk upon the rock, and my caress As at thy feet I lie, I cannot see Through tears that to mine eyes unbidden press— So stern a fate denies a painted happiness.</p>
+<p>XLUI third, dreaming of her; And when I toss mine arms to clasp thee tight, Mine own though but in visions of a dream— They who behold the oft-repeated sight, The kind divinities of wood and stream, Let fall great pearly tears that on the blossoms gleam.</p>
+<p>XLIV fourth, touching something which she has touched. Himalaya’s breeze blows gently from the north, Unsheathing twigs upon the deodar And sweet with sap that it entices forth— T embrace it lovingly; it came so far, Perhaps it touched thee first, my life’s unchanging star!</p>
+<p>XLV</p>
+<p>Oh, might the long, long night seem short to me! Oh, might the day his hourly tortures hide!</p>
+<p>Such longings for the things that cannot be, Consume my helpless heart, sweet-glancing bride, In burning agonies of absence from thy side.</p>
+<p>XLVI</p>
+<p>The bride is besought not to lose heart at hearing of her lover's wretchedness,</p>
+<p>Yet much reflection, dearest, makes me strong, Strong with an inner strength; nor shouldst thou feel</p>
+<p>Despair at what has come to us of wrong; Who has unending woe or lasting weal? Our fates move up and down upon a circling wheel.</p>
+<p>XLVII and to remember that the curse has tts appointed end, when the rainy season ts over and the year of extle fulfilled. Vishnu spends the rainy months in sleep upon the back of the cosmic serpent Shesha. When Vishnu rises from his serpent bed The curse is ended; close thine eyelids tight And wait till only four months more are sped; Then we shall taste each long-desired delight Through nights that the full autumn moon illumines bright.</p>
+<p>XLVIII</p>
+<p>Then is added a secret which, as tt could not possibly be known to a third person, assures her that the cloud is a true messenger. And one thing more: thou layest once asleep, Clasping my neck, then wakening with a scream; And when I wondered why, thou couldst but weep A while, and then a smile began to beam: “Rogue! Rogue! I saw thee with another girl in dream.”</p>
+<p>XLIX This memory shows me cheerful, gentle wife; Then let no gossip thy suspicions move: They say the affections strangely forfeit life In separation, but in truth they prove Toward the absent dear, a growing bulk of tenderest love.’</p>
+<p>The Yaksha then begs the cloud to return with a message of comfort,</p>
+<p>Console her patient heart, to breaking full In our first separation; having spoken,</p>
+<p>Fly from the mountain ploughed by Shiva’s bull; Make strong with message and with tender token My life, so easily, like morning jasmines, broken.</p>
+<p>I hope, sweet friend, thou grantest all my suit, Nor read refusal in thy solemn air;</p>
+<p>When thirsty birds complain, thou givest mute The rain from heaven: such simple hearts are rare, Whose only answer is fulfilment of the prayer.</p>
+<p>LII and dismisses him, with a prayer for his welfare.</p>
+<p>Thus, though I pray unworthy, answer me For friendship’s sake, or pity’s, magnified</p>
+<p>By the sight of my distress; then wander free In rainy loveliness, and ne’er abide One moment’s separation from thy lightning bride.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0211.jpg" alt="Page 211 of the scan: a picture, a plate or a page with little text." loading="lazy" width="424" height="706">
+<figcaption><strong>Scan page 211.</strong> Page 211 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0212.jpg" alt="Page 212 of the scan: a picture, a plate or a page with little text." loading="lazy" width="424" height="706">
+<figcaption><strong>Scan page 212.</strong> Page 212 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 211–238 of the <a href="https://archive.org/details/translationsofsh0000klid">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-birth-of-the-war-god.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: The Birth of the War-God">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+The Birth of the War-God
+</div>
+</div>
+</a>
+<a href="the-seasons.html" class="md-footer__link md-footer__link--next" aria-label="Next: The Seasons">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+The Seasons
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

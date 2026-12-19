@@ -1,0 +1,1193 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2682854-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="ancient-india.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Text-book of Indian History (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text-book-of-indian-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+TEXT-BOOK OF INDIAN HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ancient-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ANCIENT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="afghan-dynasties.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. AFGHAN DYNASTIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mogul-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MOGUL EMPIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-summary-of-the-history-of-the-dakhan.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A SUMMARY OF THE HISTORY OF THE DAKHAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahratta-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE MAHRATTA HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-portuguese-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PORTUGUESE IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="european-east-india-companies.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. EUROPEAN EAST INDIA COMPANIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rivalries-of-the-french-and-english.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. RIVALRIES OF THE FRENCH AND ENGLISH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foundation-of-british-power-in-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE FOUNDATION OF BRITISH POWER IN BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="governors-general.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GOVERNORS-GENERAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>T I.—POLITICAL DIVISIONS OF INDIA.</p>
+<p>INTRO. §1, 2.. Our subject is India, and more especially</p>
+<p>Boundaries, oe INDIA. er this name is included the immense tract from war, and the Suleiman and Hala mountains, on the to the banks of the Salwin and the island of yore on the §.E.; and from the imdlayan chain “N., to Cape Comorin, or Gncluding Ceylon) to ‘4, Head in the South. . 3 is a vast and varied field. 3. The accompanying sketch-map should be carer studied and copied. ‘will be well to observe the following particulars :— .) The latitude of Srgapore, 1° 15' N.: wearily on</p>
+<p>Singapore. gquator. Longitude, 104° Hf..</p>
+<p>Peshawar. ¥.) The latitude of Pe shiwar,the British frontier canment on the N.W., 33°57 N. Longitude, 71°40’ E.</p>
+<p>Dondra Lead. 3.) The latitude of Dondra Head, the most southerly 2 of Ceylon, 5° 56' N. Longitude, 80° 30° E. 4.) The latitade of Cape Comorin, the most southerly</p>
+<p>Cape Comorin. e of the Peninsula of India, 8°4' N. Longitude, 30" i. 4 ge INTRODUCTION. INTRO. § 3-7. The Bengal Presidency. \: Extent of 5 § 3. India extends about 1,900 miles fre</p>
+<p>‘ south, and 1,500 miles from east to west, a</p>
+<p>1,500,000 square miles. 7 ‘</p>
+<p>From Karachi in Sind to the eastern borders of Assam is, Population. § 4, Its population is about 187 millions;</p>
+<p>from 600 to a syuare.mile in Bengal, to 10 1 the hill districts. Grand divisions! § 5, Inghisgvast territory we must disting of India. I. The British dominions strictly so called; II. Provinces wnder British protection, and less dependent upon Britain ; é,</p>
+<p>Ill. Indeperdent States, in alliance with Gree jand acknowledging her as the paramount pow</p>
+<p>IV. A few small spots belonging to other powers. oe</p>
+<p>It will be useful to the student to have a « account of the political divisions of the count approaching its history. Political divi- § 6, The British dominions in India are div sions of British Presidencies, Vice-presidencies, and provinc</p>
+<p>Commissioners. There are three Presidencies. The Bengal § 7, (1.) The Bunein Presrpency. (See m: Presidency.</p>
+<p>this Calcutta is the capital, and here the Vice</p>
+<p>Governor-General, whose authority is supreme ‘</p>
+<p>India, resides. The Governor-General’s leg The supreme council makes laws for all India in general, and Government.</p>
+<p>but Madras, Bombay, and Bengal in detail.</p>
+<p>Every act of the subordinate councils must firmed by the Governor-General.</p>
+<p>The Secretary of State for India can advis " The home</p>
+<p>Majesty to veto any act of the Governor-Ge Governmc nat, of State for India, wi</p>
+<p>|Council. The Secretary</p>
+<p>council of iftees members, is thus supreme.</p>
+<p>e i . r</p>
+<p>Ps tj POLITICAL DIVISIONS OF BRITISH INDTA. 8</p>
+<p>Sub-divisions of Bengal. INTRO, § 8. r § 8, In this Presidency, (1.) Beneén itself bas been under a Lieutenand- Bengal. Governor since 18538, His control extends over Bihér ela ob x (Bakar) and Bengél proper, Orissa and Assdi. The number of divisions here is eleven, and of dis. " . tricts fifty-six.. The following is a table of the sub-divisioas of the Bengal territory. (See map.) . °</p>
+<p>Divisions, Districts, DIVISIONS. _ Diéretcre.</p>
+<p>‘i 1 Bhagutpir. ( 28 Gya (Gaya).</p>
+<p>I, 2 Monghyr. 29 Chumparun, Budeuretr J 38 Purneah(Pirnia), VIL J| 80 Patna, (Bogliptir). 4 Santél Pergun- PATNA, &#36;1 Saran.</p>
+<p>nahs. 32 Shahabad, a &amp; Bancoora. 33 Tirhit,</p>
+<p>6 Beerbhim. "| 84 Rungptir.</p>
+<p>If. J| 7 Burdwan, 80 Bogra. BURDWAN, 8 Higit. VHI 86 Dinajpdr.</p>
+<p>9 Howrah. Rissa Aut «= 37 MAlda,</p>
+<p>5 10 Midnapir. " 88 Mursheddébad.</p>
+<p>11 Noakhally. ag Rajshaht.</p>
+<p>Lt 7" eB Ongs . 40 pubna.</p>
+<p>oe “ ipperah. 1 Durrung. CHivTaGone. 14 The Chittagong 2 Nowgome. \: Hill Fracte, &amp; Seebsigar, IV. r 15 Balasér. TX. 4 Kémrtp. Carrack. &lt;{ 16 Cattack, ASSAM. 1] 5 Lukhimpétr. (Ch. v. § 56.) (| 17 Puri (Pooree), 6 Cossyah and Jyn-</p>
+<p>(| 18 Backergunj. tia, Hills.</p>
+<p>19 Dacca. .| ¥ Naea Hills.</p>
+<p>Vv. 20 Furridptr. X. ‘| 8 Hazaribagh. Dacca. Y] 21 Mymensing, CHOTA. i| 9 Lohardugga,</p>
+<p>22 Sylhet, NAcpPaonr. 10 Manbhim, ~~</p>
+<p>|| 23 Cachar. {(Chuttia.) (! 11 Singbhim.</p>
+<p>rt 24 Jeasér 12 Western Duis.</p>
+<p>20 Nuddea. Xf. 13 Darjeeling.</p>
+<p>VI. 26 The 24 Pergun- CoocH 14 Gowalpara. Nuppea, J nahe. Bing. 15 Garrow Hills.</p>
+<p>27 The City of Cal- _ 16 Cooch Bahar,</p>
+<p>LC cutta. INTHO. § 8, 9. The North-Western Provinces, Population. The total population of this province is above</p>
+<p>40,000,000. It is considerably larger than France: beimg more than two hundred thousand square miles in area. \~ Sikhim. Sikhim is independent. Darjiling (a favourite santarium) was purchased in 1835. On the south-west Comp. chy, {frontier are twenty-one Mehials, or small districts, and the Cattack tributary Mehals now number nineteen.</p>
+<p>These mostly came under England in 1803. Orissatributary These latter are--- States, tL. Angul. 8. Dhenkanal, 15, Nayagarh.</p>
+<p>2, Athgarh, 9. Hindol. 16, Pal Lahara.</p>
+<p>3. Athmallik, 10, Keunjhar. 17. Ranpur,</p>
+<p>4. Banka. 11. Khandpari. 18. Talcher, and</p>
+<p>5. Baraoiba, 12. Morbhanj. 19. Tigaria.</p>
+<p>6, Bod. 13. Narsinhpur,</p>
+<p>?. Daspalla, 14. Nilgiri. Cossyah and Connected with Assim are the Cossyah and Jyntia Jyntin. hill territories, in which are many semi-independent chiefs; and the Garrow country, with which we have little intercourse.</p>
+<p>The flourishing tea-plantations of Assam have attracted an immense body of immigrants, chiefly irom Lower Bengal, the highlands of Beerbhium, and the Santal country generally. Munniptr. The state of Munnipir pays no tribute. Vooch Bahar. Cooch Bahar, in 1772, became tributary, paying half its revenues to the British, in return for the expulsion \: of the Butias., ' ‘Tipperah, Here is independent Tipperah, which was never subjected by the Moguls, and is perfectly independent. North-West § 9, (2.) The Norta-Wesr Provinces are also Provinces, under a Liewtenant-Governor (since 1834); ita capital is</p>
+<p>ALLAHABAD. Extent, This territory extends, as seen in the map, along the banks of the Jamnah and Ganges, including Allahabad,</p>
+<p>; Agra, and Bendéres, the heart of the ancient Hindustan.</p>
+<p>Delhi has now been put under the Panjib Government. Se a ee</p>
+<p>North-West Provinces. he Panjab, INTRO. § 9, 10.</p>
+<p>It contains thirty-six districts, under seven Commis. Districts. sloners, , ,,</p>
+<p>Here are the Rajas of Gurhwél and shahpira. (Ch. x. §°74,}</p>
+<p>There are also here nineteen Hill States, to whose Hill States, rulers the right of adoption has been conceded by the! - _: Paramount power. ( § 24.) _ __ The following is the ‘table of the sub-divisions of the North-West Provinces :—</p>
+<p>DIivisrows. ! Districts. ! Divisions. Distkictrs.</p>
+<p>(2 Mirat.* on (| 19 ANlahabad.*</p>
+<p>2 Alighar. _ 20 Khinpir.*</p>
+<p>I, . 8 Sehdrunptr, * «&lt; IV. J| 21 Futtebpir,</p>
+<p>Minar, Ji 4 Muzatiy Nagar. AnLAnABAn, 22 Banda.</p>
+<p>5 Boolundshohur’ . f. « 23 Hummeerptr.</p>
+<p>x 6 Déra Din. eT Ts ,| 24 Jounpir.</p>
+<p>7 Bareilly.* 25 Bendres.*</p>
+<p>8 Bijndr. 26 ‘Gorakhpir.*</p>
+<p>XT. J Morddibad.* Y. 27 Busii. ROHILKHAND. 10 Budaon. BENARES, 28 Azimehar.</p>
+<p>11 Shahjehanpdr. 29 Mirzdipir.*</p>
+<p>12 Terai, || 80 Ghazipar, m 13 Agra,# VI ‘| 81 Jhansi.</p>
+<p>14 Muttra.¥ Tuins? &gt;, 32 Jalonun, ill. (Mat’hura). ANSI 33 Lullutpir.</p>
+<p>Acra — 4| 15 Farruck4bd.¥ r| 34 Kumdon. (or AcRAn). 16 Mynpiiri. VII. 30 GarhwaAl.</p>
+<p>17 Etawah, Kumion. ] 36 Ajmtr (Rajpa-</p>
+<p>18 Kiah. a tana).</p>
+<p>The places marked * are the great cities. The population of this great territory is about! Population, 30,000,000. It is nearly equal in area to Great Britain. § 10. (8.) The Pawsis is under a Lieutenant- The Panjap, Governor, and is divided into thirty-two districts, [Map, p. 384] ' under ten Commissioners. (Comp. ch.'xi. § 46.) INTRO. §10. The Panjab.</p>
+<p>There are 61x Cis-Satlaj- States, to whose rulers. the right of adoption has been given. (§ 24.)</p>
+<p>Kashmir and the Trans-Sattaj States may be here mentioned. Kashmir, The treaty of Umritsir, 16th March 1846, put Golib</p>
+<p>. Sing in pessession of Kashmir (ch. xi. § 84), between</p>
+<p>' thé “indua and the Ravi. .The Maha:aja died in 1857, Sikh protected [and his son, Rumbir Sing, succeeded. The right of tates. adoption has been granted to him.</p>
+<p>There are also the: Rajas of Kapurthala, Mandi,</p>
+<p>Chamba, and Sukhét, and the Sirdars Shamshir Sing</p>
+<p>Sindhanwala, and Te] Sing, who are included in the list</p>
+<p>In § 24, ma Bhéwalptr. The Khan of Bhawaipar j is protected by the terms of a treaty made in 1838. ° He receives a pension for his lservices in 1849. (Ch xi. § 36.) ~ (Comp. ch. xi. The following is a list of the sub-divisions of the » Ko} Panjab territory :— (VISIONS. Districts. DIVISIONs. Districts.</p>
+<p>T 1 Delhi. 19 Riiwal Pind,</p>
+<p>Dew 2 Gurgaon. 20 J hilum.</p>
+<p>. 8 Karnal. RAWAL tarot. 21 Guiarit.</p>
+<p>IT. 4 Hissar. 22 Shahpir, i Iss AR 3) Rohlak. 23 Miltan.--</p>
+<p>° 6 Sirsa. Vil. 24 Jhung.</p>
+<p>D1 7 Umbala. MULTAN, 25 Montgomery. Unpadr A. 8 Lidiana. 26 Muzaffirghar.</p>
+<p>9 Simla. 27 Déra Ismacl ly. 10 Juliindhur, TX. Khan. JUCLINDIICE 11 Hnshiarpir. DERAJAT. 28 Déra Ghazi Khan. (J CLINDAR). 12 Kangra. 29 Bannu. Unnitsiz. 15 Gurdasptr. Pusuiwan, 32 Hazara.</p>
+<p>ta . ONT,</p>
+<p>VI: 16 Laéhér. LAnéE 17 Ferdz-pur.</p>
+<p>" 18 Gujarinwala.</p>
+<p>.. Oudh. The Central India Agency,, INTRO, § 11,32.</p>
+<p>ee es lee</p>
+<p>The population of this territory is nearly 15,000,000. It is: about the size of Italy. § It. 4 Ovpn is entrusted to a Chief Commisstoner, Qudh. under whom are four Commissioners, with twelve dis- ” tricts. (See map.) -</p>
+<p>DIvIsions. Districts. Divisions. DIstRicts.</p>
+<p>I 1 Lucknow. Ut % Baraitch,</p>
+<p>" 2 Oona. Aa &amp; Fyzabad. Lucknow. 3 Durridbad, HYZABAD. 9 Gonda.</p>
+<p>i 4 Sitar. 10 Sultanpir. KUYRABAD. ; &amp; Mabundi. BalswarRa. tapghar).</p>
+<p>ka &amp; Hurdul. IV. i LL Pertabghar (Pra-</p>
+<p>12 Roy Bareilly.</p>
+<p>wee</p>
+<p>The population is 8,500,000. It 1s about equal in extent to Holland and Belgium together,</p>
+<p>§ 12, (5.) The Cawrean Inpra, or Inpér, AcEncy.</p>
+<p>Central India</p>
+<p>Agency, Here are no less than seventy-one states.</p>
+<p>This large district includes Malwah, Bandelkhand, and other districts between the Chambal and the Jamnah. The principal tributary States of Central India are six in number :—Gwalhar, Indoér, Bhépal,</p>
+<p>Six states. Dhar, Déwas, and Jowra.</p>
+<p>The agent to the Governor-General mm Central India</p>
+<p>Governor-General’s agent and resides at Imdér. This w the capital of the Maharaja ; Holkir, (Comp. ch. v. § 160.) Connected with this feven Arbor-.</p>
+<p>dinates, ‘are Déwas and Baqli. He has besides seven agencies ; under him. These. are :-—</p>
+<p>1. The political agent at Gwaliar. This is the capital</p>
+<p>Sindia’s domi. of the Maharaja Sindia. (Comp. ch. v. § 161.)</p>
+<p>nions.</p>
+<p>2. The political agent of Bhopal. (Ch. -. § 96.)</p>
+<p>Bhépal. This ise capital of the Rani of Bhépal. Connected</p>
+<p>‘The Central India Agoncy. INTRO, § 12,18.</p>
+<p>with this are the petty districts of Rajghar, Narsinghir, i (Ch, x, § 102.)</p>
+<p>Kilghipir,’ Kurwat, Muxudanghar, Muhammadchar,</p>
+<p>Patharea, Baséda, and Larawat..</p>
+<p>3. The Bhil agent and political assistant. Under Bhil Agency.</p>
+<p>him are Dhér, Jhabbta, Ali Rajpir, and Jobutt. (Ch. v.</p>
+<p>- ee ed</p>
+<p>165.</p>
+<p>A, Phe Deptty Bhil agent. Under him are Manpur Deputy Bhil Agency.</p>
+<p>(a British Pergunnah), Burwani, and other smaller districts.</p>
+<p>5. The polttical agent of Western Malwah. He t Western Mal. ' ‘wal.</p>
+<p>superintends Jowra, Rutlam, Sita-mhow, Sillana, and</p>
+<p>Jhalra Patan.</p>
+<p>6. The political agent of Gina. Under him are Gina,</p>
+<p>Ragighur, Ghurra, Parone (or Narwar), Omri, Bhadowra, Dundioda, and Sirsi.</p>
+<p>The pelitical agent of Bandélkhand. These states Bandélkhand, are thirty-five in number, and include Réwa, Oorcha, {Camp. ch. x,</p>
+<p>Duttia, Sumptur, Punna, Churkari, Chatterpir, and</p>
+<p>Adjyghur. oe</p>
+<p>Opium is one of the great products of Malwah, The Opium, revenue from this was 21,660,600 rupees in 1868-69.</p>
+<p>Education, railways, and other products and means of civilisation, have effected slow but real changes in this whole district.</p>
+<p>§ 13. (6.) The Centra Provincns. These include Central Proviuces, a great portion of the table-land of Central India. Here the Narbaddah, the Tapti, the Mahanadi, and several important tributaries of the Godavari, have their rise.</p>
+<p>Here was the kingdom of the Eastern Mahrattas, founded by Raghujt Bhonslé 1. (Ch. v. § 45-109.)</p>
+<p>It is about the size of the Madras Presidency, or as large as Great Britain and [reland together.</p>
+<p>It is divided, as shown in the following table, into four Commissionerships, in which are eighteen districts and fourteen Feudatoyy Chieftainships.</p>
+<p>he 6</p>
+<p>Hajpatana, Mysér. INTRO, § 13-14. COMMISSIONER- Disteqcrs, COMMISSIONER- “Disrricrs.</p>
+<p>SHIPS, SHIPS. ~ r 1 Nagpir. . ri 10 Hoshungabad. -</p>
+<p>I. 2 Bundara. III 11 Baittil,</p>
+<p>NAcpur. |]! 38 Chanda. 12 Narsinghor, c 4, Warda. NARBADDAH. , 18 Chindwara.</p>
+<p>f! § Jubbulpiir. 14 Nimar, *</p>
+<p>II 6 Sagar. _—V 15 Raepir. J pop. 2 Dumoh. Cararise 16 Belaspiir.</p>
+<p>VBBUE a 8 Sioni. R tamnthe ) 1{ 17 Sumbulpir.</p>
+<p>i 9 Mundla. ! (Rattenpar:) |; 18 Upper Godavari.</p>
+<p>he population is a little above 9,000,000.</p>
+<p>he chief feudatories are thé Bustar Raja, the chief of a wild tribe of mountaincers, Kharond, and Makrdi. i This province is called Gondwdna, as beme the resi- ' dence of the Gonds (or Khénds, who are nearly identical), an ancient race, of simple habits, though some of their tribes have been guilty of offering human sacrifices. (Ch. x. § 138.)</p>
+<p>Kisptwina. This immense region stretches from</p>
+<p>Rajpos 23° to 20°, north latitude, and from 69° 30' to 78° 15’, east longitude, and contains an area of 128,000 square miles, witha population of about 10,000,000, It con-</p>
+<p>These are under the N.W. Prosists of twenty provinces, of which two, viz., Ajmir and vinces, §9% ~ Mairwarra, are British territories, while the other i eighteen states are independent, under British protec- ; tion, with a political agent immediately under the Governor-General. (Comp. § 86.) § 14, (7) Mysér (Maisir) is under a Chief Com-</p>
+<p>Mysér. Comp.</p>
+<p>Map. Chap. xii, missioner, and though geographically within the limits ¢1 of the Madras Presidency, is directly subject to the Bengal Government. _ In regard to military matters Mysér is under Madr... ~ 10 so INTRODUCTION. INTRO. § 15, 16. Birma. The Madras Presidency.</p>
+<p>The following are the divisions of Mysér —</p>
+<p>FF et</p>
+<p>I. Nanpipria,</p>
+<p>DIvIsions. ; IE. AsHTAGRAM,</p>
+<p>. Ill. and NaGak.</p>
+<p>The population is nearly 4,000,000. (See ch. xi.) Kirg- - _ The district of Kére (Coorg) is under the Mysér Government.</p>
+<p>Its length is about 60 miles, and its breadth about 40. It lics on the summit and slopes of the Western Ghatg, on the south-east of Mysér. Its chief town is Markira,</p>
+<p>Hero the Kavéri rises.</p>
+<p>Coffee is cultivated with success in this district.</p>
+<p>The population is about 113,000; of whom 30,000 are of the</p>
+<p>Kodaga or ancient Kurg tribe. Birma, . §15. (8) The Barrisa Possessions if BremMa.</p>
+<p>Population 2,300,000. This comprises all the maritime See Map. districts on the east side of the Bay of Bengal. They consist of Arakdn, Pequ, and the Tenasserim provinces.</p>
+<p>(Comp. ch. &amp;. § 79, 140.) British Some The following is a table of the Commissionerships and Divisions of British Burma :— “ DIvIsions. DistRicts. ' DIVISIONS. DIstRicrs.</p>
+<p>‘| 1 Rangoon. i rt 6 Amherst.</p>
+<p>t P 2 Bassein. if il. i] &amp; Tavoy-</p>
+<p>PE GU -; 3 Myanoung. TrvasseRimM. |! 8 Mergui.;</p>
+<p>° 4° Promea. 9 Shoaygheen.</p>
+<p>(| 5 Tongt. ill.;</p>
+<p>ARAKAN. 10 Akyab.</p>
+<p>The population is about 2,500,000. Madras Pre- § 16. (IL) The Mapras PRESIDENCY. (See map.) sideney. Population 26,500,000..</p>
+<p>The Madras Presidency, INTRO. §16. + This includes twenty Collectorates. Within its limits are the protected states of— os Gi.) Travancors. Population 1,000,000. (Comp. Protected ch. x. § 61.) ° - states, (u.) Cocuzy. . Population 300,000. (Ch. x. § 64.) Qu.) Viztanacaram and Jevrtr. - These are both in the Vizagapatam district.. Visianagaram is under a Maharaja, Gajapata Raz. It ' contains eleven Taifiks, and a population of 570,000. Jeypir is in the hills, formimg the Eastern Ghats. Here are found the Khénds, Kols, and Savars, (Ch. x. Or, Kandhe. § 133.) Its population is about 400,000. Giv.) Pupuxréra. Population 60,000. The Raja is often called the Tondimin Raja. His estates have bedn guaranteed to him as a reward for services rendered by his ancestors during the wars in} the Carnatic. _The following are the Collectorates of Mapnas. There is but one Commissionership :-— . DISTRICTS, Distuicts.</p>
+<p>1 Madras City. 12 South Arcot (Cuddalér),</p>
+<p>2 Ganjam (Chitterpore). 138 Tanjore. ]</p>
+<p>3 Vizacapatam. 14 Trichinopoly.</p>
+<p>4 Godavari (Coconiéda, Raja- [| 15 Madura.</p>
+<p>mandri). 16 Tinnevelly (Palamcottah}, 6 Kishtna (Masulipatam, Gunttir).| 17 Coimbatér.</p>
+<p>6 Nellore, 18 Salem. "7 Cuddapa (Kadapa). 19 South Canara (Mangalore).. 8 Bellary (Ballér?). 20 Malabar (Calicut, Cannanir, Telli- . 9 Kurniil. chéri). ‘10 Madras (Chingleput). 2) The Nilagiri Plateau. (Undera 11 North Arcot (Chittir, Arcot). Commissioner.) (Ootacamund.) The area is a little more than that of Great Britain -with Ireland. -</p>
+<p>The Bombay Presidency. ] INTRO. §17, 18.</p>
+<p>§ 17, There are also the French settlements of—- French Settle-</p>
+<p>Gi.) Pondicherry, on the Coromandel coast; ments, Ch. vii. § 7; viii.</p>
+<p>Gi.) Mahé, on the Malabar coast; Ch. vii. § 7; xii,</p>
+<p>(iii.) Keéricdl, on the Coromandel coast; h. vil. +9</p>
+<p>-(iv.) Chandernagér, on the Higli; and</p>
+<p>73 1x..</p>
+<p>(v.) Yanéon @anam) on the Orissa coast, 6 miles from Coringa, on the Godavari. They have a total population of about 229,000.</p>
+<p>§ 18, (II1.) The Bomsay Presmpency., (See map.) The Bombay</p>
+<p>This includes twenty-one Collectorates. Within its Presidency.</p>
+<p>limits are, )</p>
+<p>G.) The Gaekwir of Baréda. Population 330,000. Protected states, i.) The four Kolhaptr Rajas. Population 500,000. Ch y tay</p>
+<p>123.</p>
+<p>(ii.) The Rao of Katch. Population 500,000. Katch,</p>
+<p>Notre.—Karcy is governed by a Réo .and chiefs whose tribe Comp. ch. ¥, 122,;</p>
+<p>name is Jharejas. It came fully under the subsidiary system in</p>
+<p>1819. There has been great difficulty in repressing female infanticide there. The most populous town is Mandavt.</p>
+<p>(iv.) The petty states of Gujarat.</p>
+<p>Population Gujarat.</p>
+<p>400,000.</p>
+<p>Among these are— -</p>
+<p>1. Pahinnpdir, Radhanpir, and many petty states around.</p>
+<p>2. The Miht.Kédnte, divided among many petty chiefs, of which the Raja of Edar and Ahmednagar is the chief.</p>
+<p>Its area is 4,000 square miles.</p>
+<p>3. The Réwa Kanta. Here is the Raja of Rajpipla.</p>
+<p>Lesser chiefs are those of Déoghar Baria, Mohan, Lunéwira, —</p>
+<p>Sonith, Balasinér, and others.</p>
+<p>“This beautiful province for hundreds of miles may vie with the finest parks in England, covered with verdure and the most</p>
+<p>Inxurious vegetation.”</p>
+<p>war. Population</p>
+<p>(v.) The petty states of Kati Kathiwar.</p>
+<p>1,500,000.</p>
+<p>Notzt.—A large portion of the Kéthiwdr peninsula belongs to the Gaekwar of Baréda. Buvthere are several chiefs who holu</p>
+<p>Tie</p>
+<p>BOMBAY?</p>
+<p>Koliba 7S</p>
+<p>TH E BOMBAY PRESIDENCY</p>
+<p>English Miles</p>
+<p>Loy yg teh C i ri Tir Laat noo 240 ie cine</p>
+<p>Tidewodiy ke te Bthe london. Wi Allen dio London, SOW ~ POLITICAL DIVIST ONS OF BRITISH INDIA. 1</p>
+<p>The Bombay Presidency. INTRO, §28; 19, their territories directly as feudatories of the Britiah Gévernment, These aré the chiefs of —</p>
+<p>‘1. Jinmaghar. 4. Porebunder.</p>
+<p>2. Nowanagar. 5. Wudwar; and</p>
+<p>3. Bhionagar. 6. Rajkot. To the first three the right of adoption has been conceded. (vi.) The Satara Jagirs. (Ch. v. § 166.). (vit) Sawant-Wadi. Population 120,000. Or, Wirt, (viu.) Southern Mahratta Jagirs. Population 420,000. ", These are—</p>
+<p>Jamkanai. Nargund.</p>
+<p>Kunwar. Sangli.</p>
+<p>Mira}. Bavantir; and</p>
+<p>Mudhol, Shedbid. The following is a list of the Commissionerships and Collectorates of the Bombay Presipency. (See map.) Pry DISTRICTS, po ows. DISTRICTS, S105. , DrsTRicra,</p>
+<p>, . [1 Bombay Island|| , . 9 Pana. 1N7 Karachi (Westerly</p>
+<p>= &amp; 2 Ahmedabad. a Be {40 Ahmednagar. m . Mouth of the Indug). OH 3 Kaira. 72 «| LL Sholapar. a |18 Hyderabad (On the</p>
+<p>» &amp; 4 Panch Mahals, .7% 7142 Ratnagerry. a4 Falali Branch of the a a - o Broach, Fi i 13 Belgaum, = S Pa Indus)..</p>
+<p>xo 6 Strat. ee 14 Dharwar. —.% |19 Shikarpir (Very po--</p>
+<p>Ba |¥ Tanna, E2@ 15 North Canara. a nlous),</p>
+<p>Om |8 Khandésh, Of 10 Satara, wa 20 Frontier Upper Sind, a8 , , a 21 Thurr and Parkur, The population 1s about 13,000,000. The area slightly exceeds that of the Madras Presidency. Here the chief languages are the Mardthi and the Gujariti, § 19, There is also the Island of Goa, which, with a</p>
+<p>Portuguese small tract of surrounding country, and the towns of</p>
+<p>India. didi and Daman, are the sole remainder of the vast</p>
+<p>Comp, Ch, yi, Portuguese dominion in the Hast. The population of this tveeble remnant of “Portuguese India” is about 500,000,</p>
+<p>Berar. Straits settlements. Ceylon. INTRO. § 20-23,</p>
+<p>—§ 20, Berirz is managed by the British Resident of Berar. mee map of</p>
+<p>Hyderaibid for the Nizam. Cultivation is rapidly NWizims terrion the merease. LOFies,</p>
+<p>; . I. Oompawurty (Amnavatt),</p>
+<p>DIVISIONS H. AKOLA.</p>
+<p>" FIT. Mexuur (MaAIKER).</p>
+<p>I¥. Woon,</p>
+<p>” Its an is one million and a half. (Comp. ch.</p>
+<p>i. § 16 [131.)</p>
+<p>lt is a little larger than Denmark..</p>
+<p>Of this district, as of the whole territery of the Nizim, Hindfiwstini may almost be regarded as the Fernacular langnase,</p>
+<p>§ 21, There are besides these the “ Straits ,Settle- Straits Settle. ments, ments,” of which there are three-—-Singapore, Penang, and Malacca. These were transferred to the Enghsh</p>
+<p>Colonial Office in 1866; and with them the history of</p>
+<p>India is no further concerned. (Comp. ch. vi. § 18, 20;</p>
+<p>ch. x. § 82.)</p>
+<p>§ 22, Ceylon does not fall within our subject, being Ceylon.</p>
+<p>a British Crown colony, having no political connection with Peninsular India. A slight sketch of its history and geography will be found in § 37..</p>
+<p>§ 93, Chapters vii., viii., and ix. will show how rapid Progress of and how wonderful 3 in every way has been the attein- British power, ment by Great Britain of this domijions,«*</p>
+<p>“We subjoin a table, giving the date of the acquisition of each portion of the Indian Emprre :-— l Madras (with five miles round) 1639 Ch. vil. § 6, 1.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">1</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">2</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">3</a></sup><sup id="fnref:p36-4"><a class="footnote-ref" href="#fn:p36-4">4</a></sup></p>
+<p>Acquisition of British</p>
+<p>IN'TEO. &#36;28.</p>
+<p>indian Territories. Masulipatam and surrounding country tee</p>
+<p>1758</p>
+<p>From the Nizim, Ch. ix. § 14 \: Burdwan, Midnapir, and Chitbagong was</p>
+<p>1760</p>
+<p>From Mir Kasim. Ch. ix. § 16.. Bengal, Bahar, and Orissa ...</p>
+<p>176d:</p>
+<p>From Shah Alam II. Ch. ix. § 28. The Five Norther Circars ...</p>
+<p>1764</p>
+<p>From Shah Alam Il.- Ch. si. § 16. Chinglepof (round Madras) ...</p>
+<p>1765</p>
+<p>From the Nuwab of the Carnatic. Guntir</p>
+<p>1788</p>
+<p>From the Nizim of Hyderabad. Ch. Baramahél (Salem)</p>
+<p>1792</p>
+<p>From Tippt. Sir T. Munro,</p>
+<p>Fit Dindigal</p>
+<p>1792</p>
+<p>Do. Do, Ch. x. § 22. Malabar re</p>
+<p>1792</p>
+<p>Do, Do. Kanara, Coimbatér, Wynaad, and the Nilagiri Hills -</p>
+<p>1799</p>
+<p>After Tippt’s fall. Ch. x. § 42; xii. Ceded districts of Hyderdbad</p>
+<p>1800</p>
+<p>The Nizdm, for subsidiary force, Ch.</p>
+<p>iii. § L6,. Tanjér ~ -</p>
+<p>1800</p>
+<p>By consent.</p>
+<p>Ch. x. § 44, i Furruckibad</p>
+<p>1801</p>
+<p>Ch. x. § 39.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">5</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">6</a></sup> INTRO. § 24. The Fenddtories of England: 40 } Oudh . 4. 1856 Ch.-x. § 150. 4] Penang, Malacca, and Sings-</p>
+<p>“pore .» 1824 Transferred to the-Colonial Office in</p>
+<p>1866. Ch. x. § 82. Feudatories. § 24, This slight. sketch of Indian Political Geo-</p>
+<p>— —_e os graphy would ‘not be complete without a more definite</p>
+<p>* tstatement of the Frupatrories of England. (Comp.</p>
+<p>ch, x. § 187.) 1 j Adjyghur Raja Bandélkhand. C.1. Agency. §12; ch. 2) Akulkot Raja ... Mahratta. Ch. v. § 45 and 166. 3 Alipura Jaghirdar — .. Bandélkhand, § 12. _ Bansda Chief .. Gujarat.,</p>
+<p>5 Baoni Nuwab. Bandélkhand.</p>
+<p>6 Banswara Chief Rajpitana. § 36.</p>
+<p>7 Bija Chicf Hill State. Panjab.</p>
+<p>8 ‘Behri Chief Bandélkhand. § 12.</p>
+<p>9 Behut Jaghirdar Bandélkhand., § 12. # 10 Bilasptr Chief (Kuhlér) Between Satlaj and Jamna. Panjab. . 11 Bendres Raja Hindi. Ch. ix. § 86; mm § 4, 11. 12 Beronda Raja Bandélkhand. C.I. Agency. -§ 12. 13 Bagul Chief .» Hill State In Panjab. 14 Bhopal Begum .. Malwah. C.L Agency. Ch. v. § 48, 163;</p>
+<p>x. § 102. 15 Bhaonagar Chief ...| Bombay. Kattiwar Peninsula. ,§ 18. 16 Bughat Chief ... Hill State. Panjab. 17 Budji Chief (Bhujee) .. Hill State. Panjab. 18 Bhartpir Maharaja Jat Principality. § 36; ch. v. § 137; 19 Bikanir Mahdrdja w. Rajpuitina, § 36, 20 Bijdwar Raja Bandélkhand. § 12. 21 Bija Chief (Beejah) Hill State. Panjab..<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">7</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">8</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">9</a></sup><sup id="fnref:p38-4"><a class="footnote-ref" href="#fn:p38-4">10</a></sup> i. : = 5 ee ee ‘</p>
+<p>THE Sa NIZAM'S DOMINIONS ~~ Acttt</p>
+<p>English Miles F ie .. io ae i j 1 j ntl » Baitil 0 zg 4) 60 80 00 Ah ey Re 2a Nigunda ¢ = St ei ee.</p>
+<p>\: Ea Sed</p>
+<p>Bijapur Shorapur)™ , ee oy. t un i ray: Ft ae a ort a as</p>
+<p>“Principality Daverconda Life, i E Ak rs ‘ : i, oe oe a feet tar” Bama. A, e 3 Raichur : eng &lt;? f q 4</p>
+<p>Mud poab : ™ © a od avarys = ' Ps : : ; o a3 Madape, 75 Longitude East et Grouch ee Bo i ra &gt; Allon Ln london, SW. sRintity i : Mechety th Bake dow’ okie a</p>
+<p>\: INTERO.'§ 34.</p>
+<p>The Feudatories“of England. ‘Kambay Nuwaib</p>
+<p>Gujarat. Kashmir Maharaja</p>
+<p>Sikh. Ch. x. § 7, oO Churkari Raja</p>
+<p>Bandélkhand. C.I. Agency. § 12. - Chamba Chief</p>
+<p>Trans-Satlaj State. Panjab. § 10.</p>
+<p>Bandélkhand. C.I. Agency. § 12.</p>
+<p>anf Chatterpir Raja aan Cochin Raja</p>
+<p>Hindi. £€ 16; ch. x. 3 64.</p>
+<p>ona Cooch Bihar Raja</p>
+<p>K. Bengal. -— Sixteen Chiefs, Teibotary Mo ein ie 40-54 hals</p>
+<p>Cuttack. Déwas Chief (Piar Raj a).</p>
+<p>alwah. C.J. Agency. § 12.. Dhar Chief, Raja</p>
+<p>Iweh. €.I. Agency. § 12. Dhami Chief</p>
+<p>Hill State. Panjab. Dholapir Rina (Géhud)</p>
+<p>ane</p>
+<p>Jat. § 36; ch. v. § 137. Dharwiii i Chief (J aghirdar) ... i.</p>
+<p>Bandélkhand. § 12. — Diana Nuwab</p>
+<p>North-Western Provinces. Delhi. Durkéti Chief (Thakir)</p>
+<p>Hill State. Panjab. Dharamptir Chief</p>
+<p>Gujarat. Dungarnir Chief</p>
+<p>Rajputana. § 36. ‘ Duflékar of Jat</p>
+<p>Mahratta. Ch. v. § 166. Duttia Raja</p>
+<p>Bandélkhand. C.I. Agency. § 12. Edar Chick (Thakur)</p>
+<p>Gujarat. Mahi-Kanta. Bombay. § 18. Furridkét Raja</p>
+<p>Cis-Satiaj] State. Panjab. Gerouli Ja ohirdar</p>
+<p>Bandélkhand. § 12. Gurhwal Raja</p>
+<p>N. W. Himalayas. Faithful in the mutinies. Introd. § 9.</p>
+<p>Mahratta, § 18; ch. v. § 122, 89. Gaekwir of Bardéda Girihar Jaghirdar</p>
+<p>Bandélkhand. § 12. Holkar Mah4rija</p>
+<p>Mahratta. § 12; ch. v. §160, 75. Haideribad Nizam</p>
+<p>Muhammedan. Ch. iii, Jeisalmir Chief</p>
+<p>Rajpiitina. § 36, Jeyptr Mahdraja</p>
+<p>Rajptitana. § 36; ch. x, §102; v. § 163. Jhind Raja</p>
+<p>Cis-Satlaj State. Panjab. Ch. xi. § 9, Jhallawar Rana</p>
+<p>Rajpitana. § 36. Jigni Jacrhirdar</p>
+<p>Bandélkhand. § 12. Joobul Chief</p>
+<p>Hill States. Panjab.</p>
+<p>Kattiwar. Guj art, § 18. Jdinaghar Nuwab</p>
+<p>Rajputana. § 36; ch. x.§102; vy. § 163. Jédhptr Chief</p>
+<p>Contral India Agenoy. Malwa. Jowra Nuwab Jussi Jaghirdar</p>
+<p>Bandélkhand. § 12. Karond Raja</p>
+<p>Central Provinces. Keonthul Chief</p>
+<p>Hill States. Panjab. - Kerowli Chief</p>
+<p>Rajptitdna. § 36. Kishnagar Chief</p>
+<p>Rajpitina. § 36. Khulsia Chief _.</p>
+<p>Cis-Satlaj State. Panjab. INTRO. § 24. The Poutatories of England, SS i KReothapir Raja Mahbretta. § 18; ch. . § 477 90 Koomharsein Chief --» Hill State. Fanjéb. 91 Koonhiir Chief w. Hill State. Panjab. 92 Kota Unief Rajpitana. § 36. 93 Kothar Chief w- Hill State. Panjab. _9t Kothi Jachirddr Bandélkhand. § 12. 95 Kunnya Dhina Jaghirdar . Bandélkhand. § 12. ; Kapurtha'a Raja » .. Stkh Protecied. Trans-Satlaj. § 10.</p>
+<p>Katch Réo (Cutch) w. Mahratta. § 18. 98 Logassi Jaghirdir .- Dandélkhand. § 12. 99 Loharoo Nuwab w. North-Western Provinces. Delhi. 100 Makrai Chicf .. Central Provinces. 101 Mallcir-Kotla Nuwab Cis-Satlaj State. Panjab. 102 Mudhoél Chief Bombay. Southern Mahratta, 103 Mandi Chieti Trans-Satlaj. Panjab. § 10. 104 Mungat Chief Hill State. Panjab. 105 Myhere Chicf = Bandélkhand. § 12, 106 Mylog Chief . Hill State. Panjidb. 107 Mysore Maharidia . Chapter xii. 108 Nabha Raja Cis-Satlaj State. Panjab. Oh. xi. § 9. 109 Nagéde Chief (Oocheyra) . Bandélkhand. § 12. 110 Nahun Chief (Sirmiur) .. Hill State. Panjab, 111 Nalaghar Chicf (Hindér} Hill State. Panjab. 112 Nambalkur of Phultun Mahratta. Ch. v. § 166, 113 Nowanagar Chief .. Kaittiwdr Peninsula. § 18. 114 Ny agaon Rebai Jaghirdir ...}j Bandélkhand. C.I. Agency. § 12, 115 Oudiptiir Maharaja “(Méwé ae) Rajptitana. § 36; ch. x. §7102. 116 Pahari Chief .| Bandélkhand. 117 Patowdi Nuwaéb .{| North-Western Provinces. Delhi. 118 Pablunpir Raja .| Gujardt. Bombay. § 18. 119 Pudakéta Chief .. Hindi. Carnatic. Madras P. § 16. 120 |) Punna Raja ..) Bandélkhand. C.I. Agency. § 12. 121 Pant Prithi Nidhi Mahratta. Ch. v. § 166. Bombay P. 122 Pant Suchéo (Pina Collte) .. Mahratta. Ch. v. § 166. Bombay P. 123 Prataberhar Raja Rajputina. § 36. R. Agency. 124 Five Potwurdhung Mahratta. Ch. v. § 166. Bombay P. 125 Pattidla Maharaja Protected Sikh State between Jamua and Satlaj. Ch. x. § 8. 126 Radhanptir Nuwib Gujarat. Bombay Presidency. 127 Ra&amp;jpipla Chief .. Between Kindéshand Gujarat. Bombay</p>
+<p>Presidency. § 18. 128 Ramdrig Chief ww. Bombay. 129 Rimpur Nuwih ..| BRohilkhand. The descendant of the</p>
+<p>Rohillas. Ch. ix. § 26.</p>
+<p>RAJPUTANA</p>
+<p>\: ae i WH Atless he Co</p>
+<p>Durden, ah</p>
+<p>The Penudatory States.</p>
+<p>INTRO, § 24, 25. 130</p>
+<p>Réwa Raja</p>
+<p>Bandélkhand, § 12.</p>
+<p>Sawant. Wadi Chief</p>
+<p>Mahratta, Ch. v. § 166.</p>
+<p>Sirdhi Chief 132</p>
+<p>Rajpitana. § 36.</p>
+<p>Shilipdra Raja (Intro. § 9.)</p>
+<p>North-Western Provinces, a Rigoit aeascended from Suraj Mul. Ch, iii. § 20.</p>
+<p>Mahratta. Ch. v. § ‘46.</p>
+<p>Sindia Maharaja 135</p>
+<p>Sohawul Chief</p>
+<p>Bandélkhand. § 12, 136</p>
+<p>Sukhét Chief</p>
+<p>North Bank of the Satlaj... Sikh. § 10. 137</p>
+<p>Sucheen Nuwab</p>
+<p>Near Strat. Gujarit. 138</p>
+<p>Sundir Chief</p>
+<p>Ceded Districts. Ch. x. § 40, 1359</p>
+<p>Sumptur Raja</p>
+<p>Bandelkhand. C.1. Agency. § 12.</p>
+<p>Sindhan-</p>
+<p>Sirdar Shamahir, 140 wala Sing</p>
+<p>Sikh. Panjab. § 10, 141</p>
+<p>Surila, Chief -</p>
+<p>Bandélkhand. § 13, 142</p>
+<p>Tehri Chief (Oorcha), and</p>
+<p>Husht Bhya Jaghirdirs (4)</p>
+<p>Bandélkhand. § 12,</p>
+<p>Téj Sing 143</p>
+<p>Sikh. Panjib. § 10, 14-4</p>
+<p>Tonk (Tank) Nuwab</p>
+<p>Rijptitina. § 86; ch. y, § 153. 145</p>
+<p>Toree Chief</p>
+<p>Kajputana. § 36; ch. v. § 153. 146</p>
+<p>Travancore Maharaja</p>
+<p>Hindi. § 16; ch. x, § 61. 147</p>
+<p>Turoch Chief</p>
+<p>Hill State. Panjib.</p>
+<p>Rajpitana. § 36. 148</p>
+<p>Ulwar Chief (Machéri) § 25. The following table exhibits twelve of the</p>
+<p>Twelve chict chief Frupatory States :-— states, Nizam of Haidaribad fo OO ST 2 on ie Oh i</p>
+<p>95,237 10,666,080 £1,650,000 Maharaja Sindia, of Gw&amp;lidr ae 2,500,000 1,110,910 Gaekwir of Baréda</p>
+<p>4,399 1,710,404 600,000 Maharaja of Jeypir</p>
+<p>15,250 1,900,000 500,000. Maharaja of Travancore</p>
+<p>6,653 1,262.647 AA8 003 Maharaja of Kashmir</p>
+<p>25,000 7G0,000 400,000 Maharaja of Jédhpir</p>
+<p>35,672 1,783,6U0 850,000 Maharaja Holkie</p>
+<p>8,318 576,000 820,000 Maharaja of Pattiala</p>
+<p>5,412 1,586,000 300,000<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">11</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">12</a></sup></p>
+<p>India—Hither and Purther. INTRO. § 26, 27,</p>
+<p>PART IL.—SKETCH OF THE GENERAL GEO.</p>
+<p>GRAPHY OF INDIA.</p>
+<p>§ 26, After this brief survey of the political relations tof Great Britain to this country, we may proceed to a somewhat closer examination of the general geography of India.</p>
+<p>(.) Inpia, in its widest acceptation, includes both India, the great peninsulas separated by the Bay of Bengal.</p>
+<p>It is divided into—</p>
+<p>(i.) Furtuur Inpra, or India beyond the Ganges, Further India.</p>
+<p>consisting of the Indo-Chinese peninsula, and the (Ch. x. § 79, 82.)</p>
+<p>islands of the great Indian Archipelago.</p>
+<p>(it.) Hrrner Inpra, or India within the Ganges: Hither India,</p>
+<p>Hindistan, and the Dakhan.</p>
+<p>§ 97, This latter territory is divided into— Himalayan f1.] The Himdlayan region, occupying the slopes and region, § Sd.</p>
+<p>valleys between the various ranges of those stiblime mountains. ©</p>
+<p>Here are the districts of—(1) Assam, (2) Bhutan, Hill districts.</p>
+<p>(3) Sikhim, (4) Nepal, (5) Kumaén, (6) Gurhwél, (7)</p>
+<p>Sirmair, and (8) the famed valley of Kashmir. See sketch map, page 1.)</p>
+<p>GENERAL GEOGRAPHY OF INDIA.</p>
+<p>North-Western India.</p>
+<p>INTRO, § 28-80, Along the southern boundary of Nepal is the Terdi or TariyAnt,</p>
+<p>[Ch x, § 181.] a long narrow belt of low land, covered with jungle and very deadly. Among the hills and valleys of this region are found the aboriginal tribes of uncertain origin) called Bode, Kocch, Dhimal, Gdro, Kachdri, Lepeha, hopa, Kirantt, and many others, § 28. [2.] The great plain extending -from the</p>
+<p>The yreat northern plain, Brahmaputra to the Indus, and’from the Himalaya mountains to the high tableland of the Southern peninsula, This includes—(1) Bengal; (2) Bihar; (8) parts</p>
+<p>Compare § 8, 9,</p>
+<p>10, 11, of Orissa ; (4) Oudh ; the ancient provinces of (5) Allahibid; (6) Agra; (7) Delhi; (8) the Panjib; and (9) part of Smd. This region is watered by the Brahmaputra, the</p>
+<p>Rivera, § 84. Ganges, the Jamna, and the Indus, with their numerous and important tributaries. (See sketch map.) This was anciently divided into Hindéstén and Parb. From Allahébid eastward was the Pérb or front land. Hencalthe kings of Bengal were sometimes called Pdrbtas, § 29, [3.] The desert between the Ardvalli hills and</p>
+<p>The North-</p>
+<p>Western desert, the Indus, comprising portions of Rajpitina and Sind. This belongs to the great plain, but differs from it in physical character, being for the most part barren. (See map). § 30, [4.] The Dakhan or Southern Peninsula. This</p>
+<p>The Dakban, is a vast table-land, possessing an average elevation of 2,000 feet above the level of the sea. (Ch. iv.) Its northern border consists of the Vindhya chain</p>
+<p>Ite boundaries, (from 2,000 to 3,000 feet high), a tract of high country from the border of Gujardt to the Ganges, between the 23d and 25th parallels of north latitude. There ts the Vindhya chain; at its base flows the</p>
+<p>The fourfold boundary. Nerbudda; south of it is the Sathpura range, and then</p>
+<p>The Mountains -of Mnuidia. INTRO. § 31-38.</p>
+<p>the Tapti, completing the “fourfold girdle round the waist of India.”</p>
+<p>§ 31, From the extremities of this transverse boun- &gt; Pre Fascern and Western Ghats.</p>
+<p>dary two chins called the Western and Eastern Ghits run to the south, and join at the Nilagiri table-land Gn north latitude 11°), whose highest peak is 8,760 fvet.</p>
+<p>(See sketch map.)</p>
+<p>§ 32. [5.] The lower land between the Eastern and ' The Coasts on the west and</p>
+<p>Western Ghats, and the sea on either hand. This Oust.</p>
+<p>belongs to the Dakhan, but historically must be conisidered apart from it.</p>
+<p>a. From the mouth of the Mahdnadi to the Krishna Northern Mirkara, are the Northern Sirkdrs. (Ch. in. § 16.)</p>
+<p>b. The region between the Krishna, the Eastern Carnatic. (Wh, Vil, vill, )</p>
+<p>Ghats, and the Ghats after their union at the Nilagiris to Cape Comorin, 1s the Carnatic, sometimes divided into northern, central, and southern, The name is a mistake, a mere corruption of Karnitaka (the Kanarese country), with which it has really no connection.</p>
+<p>ce. The narrower district between the Western Ghats Western const, (Ch. ¥. vi. xii, and the sea is divided into—(a} the Konkan, ¢b) G&lt;a,</p>
+<p>(c) Kanara, (d) Malabar, and (e) Travancore with</p>
+<p>Cochin. This is the region connected with the names of Sivaji, Albuquerque, Hyder, and Tippa. Its harhours have been visited by ships from all the mercantile regions of the earth.</p>
+<p>Some slicht notice of necessary recgraphical particulars is given as each istrict is mentioned in the history.</p>
+<p>§ 33. We may now take a separate survey of the Mountains, mountains of India. The Himilayas., (1.) The Himdélaya range (=abode of snow), the</p>
+<p>‘escarpment of the plateau of Central Asia.</p>
+<p>This is the highest chain in the world. Northof Afghanistén it is</p>
+<p>GENERAL GHOGRAPHY OF INDIA.</p>
+<p>The Mountains of India.</p>
+<p>IN'TRO. § 39. called the Hindii Koosh. The northern is the Kailisarange. The highest peaks are— (1.) Nanda Dévi in Kumaén , 25,749 feet.</p>
+<p>[ These numbers are variously (2.) Dhavala-Giri in Nipal . ‘ 26,861 ,, stated.</p>
+<p>(Here the Gunduk rises. § 34.) (3.) Mount Everest, Nipai . : . 381,000 ,, (4.) Kunchinganga __,, . . .- 28,620 ,, (5.) Jumouri » oe . 25,000 ,, (6.) Chimalari yy ee 23,944 ,, This chain has forty peaks exceeding Chimborazo in height (21,424 feet). (IL.) The Vindhya mountains. These extend through</p>
+<p>The Vindhyas, Bihar, Allahabad, and Malwah, along the north bank of the Nerbudda, to the neighbourhood of Broach. They nowhere exceed 6,000 feet in height. (IIt.) The Western Ghats, extending from the Tapti</p>
+<p>Western Ghats, to Cape Comorin. (Comp. ch. v. § 4.) - The Bhér Ghat is the pass that leads from Bombay to Pina. The Great ee Peninauls railway ascends this Ghat by an incline whose ascent is , eat. The Palni hills, near Madura, are an offshoot of</p>
+<p>(Parani.) these. - (IV.) The Hastern Ghats extend, but not continuously,</p>
+<p>Fastern Ghats, from Orissa to the Nilagiri plateau, where they join * Western Ghdts. One of the highest peaks in Souther India is Dodda-betta (= big-hill), on the Nilagiris, whic is 8,760 feet high. To the south of these, about sixty miles distant, are the Antmallt hilla (Anai-malai—Eilephant hill), which are almost unexplored. Here is a peak about 9,000 feet high. On the N.W., between the Nilagiris and Myasér, is the valley of Wynaad (Wainid), celebrated for its coffee plantations. (V.) The Sularmin, with the Héla mountains, run</p>
+<p>Sulaiman and</p>
+<p>Hala moun from north to south, dividing India from Afghanistin taing. ° and Belichistain. The highest peak, Takht-i-Sulaimén,</p>
+<p>= Solomon's is 11,000 feet high.</p>
+<p>hrone.} INTRO. § 34. The Rivers of India. The Satbpura (VI) The Sdthpurd hille divide the basins of the (ch v.§2) {|Nerbudda and the Tapti.</p>
+<p>They are called also the Injédri mountains. fray as (VIT.) The Ardvalli mountains cross Réjpitina from</p>
+<p>4°" gouth-west to north-east. Sewalik hills, (VUE) The Sewélk hills, a sub-Himdélayan range, between Sirmtr and GurhwéAl. Rajmahal hits, (IX.) The Réjmahdt hills are to the north of Mirshedabid, at the bend of the Ganges, southward, dividing “the lofty plateau of Central {ndia from the valley of the Ganges.” The Garrows. (X.) The Garrows are to the east of the Brahmaputra, where if takes its great aouthern bend. me Bhevaroys. (XI.) Near to Salem, in the Carnatic, are the Shevaroy hills, the highest point being 5,000 feet.</p>
+<p>§ 34. The river system of India consists of the EIVEE SY#Tem, following :-—</p>
+<p>(1.) The Brahmaputra. This rises in Tibet, flows The Brahm, putra.</p>
+<p>due east, under the name of the Tsanpu, skirting the</p>
+<p>Himalayas, then west, and south-west, and south, through Assam and Eastern Bengaél; where, near</p>
+<p>Dacca, 1 is joined by many streams, and takes the feral of Mégna. Then, joining the Ganges, and many smaller rivers, it rushes with a mighty tide into the</p>
+<p>Bay of Bengal. The Ganges and</p>
+<p>(2.) The Ganges and its tributaries. The various ita tributaries, streams that form the Ganges, and its great branch, the</p>
+<p>Jamna, rise beyond the Himdlayas. These unite at</p>
+<p>Alldhdbdd, to which place steamers ascend.</p>
+<p>The Bhigirati and Alcananda, which rise in Gurhwél, unite at</p>
+<p>Dévapraydga, and form the Ganges.</p>
+<p>Tributaries of the Ganges :— a. On the north:—1, the N. Bhagirati; 2, the Ram</p>
+<p>Ganga; 3, the Tista; 4, the Gimti; 5, the Gégra; 6,</p>
+<p>{the Gunduk (or Sulagrémi); 7, the Kést.</p>
+<p>@ENERAL GEOGRAPHY OF INDIA.</p>
+<p>INTEO. § 34.</p>
+<p>The Rivers of India, The Raptt is a tributary of the Gégra. b. On the south :—1, the Séne; 2, “the Hielil; 3, the Damida; 4, the Kusi. The Higlt is the name given to the 8, Bhagiratiafter it is increased by some smaller streams. Tributaries of the Jamna i-—</p>
+<p>The Jamra, or</p>
+<p>Juinid. “On the south :—1, the Chambal (§ 86); 2, the Sind; 3, the Betwa; 4, the Kén; and 5, the Tons. The Banas is a tributary of the Chambal, as are the Parbati, the Kdli Sind, and the Supra. (3.) The Indus and its tributaries The Indus rises</p>
+<p>The Indus and ite branches. in Tibet in the Kailasa, or northern range of the Himilayas, near the sources of the Satlaj, and not far from those of the Ganges. It flows north-west, skirting Kashmir; then enters the Panjib to the east of the Mahaban peak; and so through Sind into the Arabian bea. Tribuiaries -—</p>
+<p>Tributaries of the Indus, 4, the Kabul. 2 2,the Jhilam -. (Hydaspes); { which unite at Trimu Ghat; ° &gt; 3, the Chinab. a (Acesines) ; which unite at Ahmedpir;</p>
+<p>[Comp ch, xi.] Pim 4, the Ravi "| ra-% (Hy draotes); Ra a 5, the Bris All these joim.</p>
+<p>(Hy phasis); == Ghara.</p>
+<p>_6, the Satlay.</p>
+<p>The Narhecdah, (4.) The Narbaddah (Narmada=softener) rises im</p>
+<p>[Nerbudda.j Gondwana near the Sén, at Oomerkantak, flows from east to west, and formsa part of the great division between Hindistin and the Dakhan. (5.) The Tépti rises in Gondw.ina, and flows nearly</p>
+<p>The Tapti. INTRO, § 34. The Rivers of India. Northern east to the sea near Strat. The Northern Pérna is its Fara. only tributary of importance. The Mahanadi, (6.) The Mahdnadi (= great river) rises in Gondwana;</p>
+<p>and after a winding course of 550 miles, flows, by many __ _ }mouths, into the Bay of Bengal, near Kattack.</p>
+<p>Its only important tributary is the Tél. The Godévari. (7.) The S@oddvart rises in the Western Ghats, at</p>
+<p>. |Trimbak near Nasik (about 53 miles from the Indsan</p>
+<p>Ocean), and runs across the peninsula, in a generally south-east direction, to Rajamandri and Coringa. Tributaries of fis tributaries are :— e Godavari. ., (Ch. v. § 2.) 1, the Wain-Ganga ; 4, the Pain-Ganga ; i</p>
+<p>9, the Manijira ; 5, the Northern Warda;</p>
+<p>3, the Southern Pirna; 6, and the Indravati.</p>
+<p>YWain= Vana, an arrow=the arrow Ganges.)</p>
+<p>Norz.—The Didhna is a small tributary,.on which shands Aurnngabad. The Kishtna. (8.) The Krishna [Kishina| rises at Mahabaléshwar, black} near Satérdé, and flows across’ the peninsula to near</p>
+<p>Masultpatam.</p>
+<p>It is 800 miles long. . -</p>
+<p>Tis tributaries are :— Trimutaries of the Krishna.</p>
+<p>On the south,</p>
+<p>On the north, (Ch. xii. § 1.)</p>
+<p>1, the Gutpiirba ; t</p>
+<p>1, the Bhima;</p>
+<p>2, the Malapirba;</p>
+<p>9, the Sina;</p>
+<p>3, the Must; (Haider-; 3, the Tinga; : = Tim- Be adras excel</p>
+<p>Abad is onit.){| 4,theBhadra; } ) bhadra. wait, {Ch. v. § 15.}</p>
+<p>A, and the Nima. 5, the 8. Warda,</p>
+<p>(Ch. v. § 2.) 6, and the Hugri.</p>
+<p>Wore.—l. Bhima-=territle. Jt rises about 40 miles N. of Pina, and passes within 15 miles of if.;<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">13</a></sup></p>
+<p>GENERAL GHOGRAPHY OF INDIA.</p>
+<p>Rivers of Endia.</p>
+<p>The Penndr rises near Nandidriig, in Mysér, ! The Ponnar. north to Giti, then east; divides the Northern and Central Carnatic; and falls into the Bay of Bengal, near Nellér. (10.) The Pélér rises near the Pennar ; flows through</p>
+<p>The Palar, Mysér, and the Central Carnatic, past ‘Arcot into the eM ommeiver, sea, near Sadras. (11.) The Cévért (Chaberis) rises in Kirg, flows</p>
+<p>The Cavéri.</p>
+<p>Lidvéert or through Mysor, forms an island on which stands</p>
+<p>Cauvery, } Serlngapatam, divides Coimbatér from Salem; at _ Cartr, turns east, forms the island of Srirangam, near Trichinopoly ; thence is divided into two branches, of which the northern 1s called the Colleroon, and falls</p>
+<p>[Kollidam. ] into the sea .at Dévikéta; while the other splits into</p>
+<p>(Ch. xii, §1,) many little streams, reaching the sea at Negapatam and T'ranquebar. The Bhavani (Bowani), which mses im the Nilagiris, is one of the tributaries of the Caveri. The Moyar again is an affluent of the Bhavani. (12.)} Lesser rivers are— (a.. The Dini rises near Ajmir, and falls into the</p>
+<p>The Lini, Rann of Katch. This is a salt river. (b.) The Banas mses in the Aravulli hills, and falls</p>
+<p>The Banas</p>
+<p>(enstern}, into the Rann of Katch. {c.) The Madi rises in Malwah, near Mandi, and falls</p>
+<p>The Bai.</p>
+<p>(Ch. v. § 91.) into the Gulf of Cambay. (d.) The Vargat rises in the Western Ghats, and</p>
+<p>The ¥aigai. ‘flows past Madura into the Gulf of Manar near Ramnad. {e.) The Taémbarapirni rises in the Western Ghats,</p>
+<p>The Tambara- - parni, and flows past Palameottah. (f). The Pundr (or 8. Pennar) rises among the Nan-</p>
+<p>The Punar, didrig hills, in Mys6r, and flows into the sea at Cuddalar. (g.) The Gundigéma, which rises mm the ceded dis-</p>
+<p>The Gandi+ rama, tricts, and divides the N. Carnatic from the N. Cirears. INTRO. § 35, 38,</p>
+<p>BAjpttans. The Sabmurika,</p>
+<p>(h.) The Sabmuriita nses in Bihar, and flows into the (Suvarnarekha</p>
+<p>Bay of Bengal near Balasore. - cstreak of gold. ]</p>
+<p>(z.) The Brahmani (or Bahmini) flows into the Bay - The Bréhmani.</p>
+<p>of Bengal near the Mahianadi. The Byturnt,</p>
+<p>(j.) The Byturnt falls into the Bay of Bengal near for Bait. na]</p>
+<p>Pt. Palmyras.</p>
+<p>§ 35. As certain parts of India will not come prominently and separately before us in the history, we give here a general sketch of their history and geography for reference.</p>
+<p>These are—(1) Rajpitana, (2) Ceylon, (3) The lesser igiands on the Indian coast.</p>
+<p>3 86. Rijpitana. (See Intro. £. § 18.) Raipitaina.</p>
+<p>This immense district is divided into twenty provinces or states.</p>
+<p>Of these (1) Azmtr and (2) Marrwarra are imperial Imperial possessions in Rajpapossessions. tana.</p>
+<p>Eighteen are separate and independent states, under</p>
+<p>British protection.</p>
+<p>They are— -</p>
+<p>I. Rajput principalities</p>
+<p>1. Méwar or Oudipur, (Ch. |] °9. Jeisalmir; \: (Ch, v. § 153.)</p>
+<p>i. § 6); 10. Ulwar (Machérs or</p>
+<p>2. Jeypir ; Méwéf).</p>
+<p>3. Marwar or Jodhpir ; ll, Siréhi; (In the 8.W.) Sandy,</p>
+<p>4. Bindi, (Ch. v. § 186); 12. Dungarpir;</p>
+<p>5. Bikanir ; 18. Banswara;</p>
+<p>6. Kota ; 114, Pratabghar;</p>
+<p>i. Kerowlt ; : 15. and Jhallawar,</p>
+<p>8. Kishnagar;</p>
+<p>TT. Jat principalities</p>
+<p>16. Bhartpir, (Ch. v. §</p>
+<p>17. and Dholapér or Géhud. Divisions of Rajpitaina.</p>
+<p>(Ch. vy. § 187.)</p>
+<p>GENERAL GEOGRAPHY OF INDIA. 29</p>
+<p>-‘Bajphtana, INTRO. § 96, TI. Muhammadan principality</p>
+<p>- +18, Tonk (or Tank.) (Ch. v..§ 153.) Tonk. ° Bindi, Kota, and Jhallawar form the old district of To the N.X. of Haréoti. “ B. Rajpiitaina is an irregular pentagon, bounded on| Boundaries. the north and north-east by Bhawalpir, Mariana, Gur- (These are the gion, Muttra, and Agra; east by Stndia’s territory;</p>
+<p>old names for two districta south by Holkar’s dominions,-the Méhi Kanta, the lying to the 8. Réwa Kanta, of the Panjab.)</p>
+<p>Palanpair, and Gujarat; and west by Sind. c. The hills are—</p>
+<p>Hills of Rajpt- (a) ‘The Ardvalli chain, running from north-east to tana,</p>
+<p>The Aravallis. south-west, dividing the ce into two portions.</p>
+<p>9 Jo. This is the water-shed. ‘Phe highest peak is Mount</p>
+<p>Mount Abu, Abu, which is 5,800 feet above the level of the sea. Here is an asylum for soldigrs’ children, founded by the late Sir Henry Lawrence’in 1854, when he was agent to the Governor-General in this province. In</p>
+<p>Mountain these hills the wild tribes of Bhils and Grassias, who tribes, live by plunder, have their home. (6.) There are also sandstone hills in various parts</p>
+<p>= Yuddhapir= of Raypitana. On one of these stands Jédhpir.</p>
+<p>City of war. (c.) The Mokhundra range, the pass through which</p>
+<p>The Mokhundrs was rendered memorable by Monson’s retreat. (Ch. v.</p>
+<p>Range. § 137.) It is in Hardott. D. a. The river Chambal rises between Mand’ and</p>
+<p>Chambal, Mhow, enters R. at Hingluzghur, separates Bindi from</p>
+<p>(The Sambus of j</p>
+<p>Arrian. } Kota, and leaves Jeypir, Kerowli, and Dholapir on the</p>
+<p>Sh: ae west, while Sindia’s dominions skirt its eastern bank. it falls into the Jamna. its tributaries are—the (1) Kali Sind (Ahf, Newaj),</p>
+<p>Tributaries of (2) Parbatti, (8) Banas (western).</p>
+<p>the Chambal. 6, The Bamganga, with its tributary the Gambhir. This springs from the hills near Jeypir, and flows through Bhartpir into the Jamna. c. ‘The Dhind rises in Jeypir. ~-</p>
+<p>The Dhind.</p>
+<p>Rajitana. “Ceylon. ™ INTRO. § 37. d. The Lint. This is a salt river, issues from. the The Lini, Ajisir lake, and falls into the Rann of Katch. x. Splendid artificial lakes are foucd in this district: Lakes. The finest are at Rajnagar, Sambhur, and Deybur. yw. The districts to the west and north-west of the Aravulli hills are mostly desert, with a few interspersed fertile spots. “The eastern and central portions are more level, more fertile, and, consequently, more populous. § 37, (2.) Crrton is a large island about 150 miles Covlon, ee ee from Cape Comorin. From Point Pedro (9° 46' north) to Dordra head (5° 56' north) is about 270 miles. Its average breadth is about 100 miles. The highest peak of its inland mountains is 600 feet. It was originally under various . Fiistory of Ceylon, chieftains, who were all subdued by the king of Candy;. (Oh, vil, § 4) was then conquered by the Dutch (4.p. 16038-1656) ; from whom it was taken by the English in 1796. The latter conquered the whole island m 1819. Its proper name Le ee is Singhdla, from whence Ceylon. Its Sanskrit name is ‘' Dankd. The Arabs call 1t Serendid (—Singhala-dwipa). The ancient Romans knew it by the name of Taprobane (=Dwipa-Révana, Ravana’s island). Ravana (ch. i. § 6) seems to have governed not onty Ceylon, but a considerable portion of Southern India. The inhabitants of this island are Singhalese, who speak a dialect of Pali allied to ancient Sanskrit; Tamuilans from the Continent; Indo-Portuguese, and English. The Singhalese are mostly Buddhists. Vijaya (Wijeya}, who led a colony of settlers from Magactha to Ceylon (perhaps) in the 6th century B.¢., is said to have married the daughter of the Pandyan king of Madura. Ch, iv. 35, Its chief towns are Jafina, Colombo, Trincomalee, Towns jm Ceylon, Point-de-Galle, and Candy. Itis a Crown colony.</p>
+<p>GENERAL GEOGRAPHY OF INDIA.</p>
+<p>Islands connected with India.</p>
+<p>INTRO, § 38. § 38. The other lesser islands, connected more or</p>
+<p>Lasser islands connected with less with India, are— A. The Andamans in the Bay of Bengal; of which</p>
+<p>The Andamang. there are two, the greater and the lesser Andaman. The inhabitants are very degraded. These islands are used now as a penal settlement. Port Blair is the chief settlement. Port Cornwallis is on the east side of the Great Andaman. Barren Island is 50 miles east of the</p>
+<p>Barrea Island. Great Andaman. B. The Nicobar Islands, in the Bay of Bengal, are a</p>
+<p>The Nicobars. group to the south of the former, whose inhabitants are very savage. A valuable species of cocoa-nut is brought from them. c, The Laccadives (=100,000 islets), in the Arabian</p>
+<p>The Laccadives. Sea, about 75 miles from the coast of Malabar, were discovered by De Gama in his first voyage. The inhabitants are Moplas. Coir (the cocoa-nut fibre) is exported from them to Cochin. These islands are now British territory ; they belonged to the Bibi of Cannanur, and were annexed in 1808. D. The Maldives (= Malaya Islands), in the Arabian</p>
+<p>The Maldives, sea, about 1,200 in number, divided into seventeen clusters ¢alled Attollons, are inhabited by Arab colonists, whose chief calls himself Sultan. These people speak Hindistani.</p>
+<p>Summary of the Work. INTEO. § 39. PART fII.—~ARRANGEMENT OF THE SUBJECT. § 39, The student of Indian history and geography may profitably begin by taking a general survey of the present political divisions and physical geography of the field which he is afterwards to examine more minutely. The introductory chapter enables him to do this. He will then notice— Firstiy, Wheat has been stated with regard to ancient indva. This includes al! that demands our attent:on before the time of Mahmid of Ghazni, a.p. 1,000. n this division of the subject must ‘be considered—</p>
+<p>Hindit legends and traditions. To this may be ndded all that can be gleaned from purely Hindti sources. ii, Information gatuered from Kuropean sources. The student will examine— SEconDLY, The history of India from the earliest appearance of the Muhammadans therein, to the (so-called) first (second) battle of Panipat, av. 1526. This includes notices cfi. Muhbammadans before the Ghaznivides. 977,</p>
+<p>ARRANGEMENT OF THE SUBJECT.</p>
+<p>Contents of the, History. -INTRO. § 39. li, The Ghaznivides. a.p. 977-1152, “fii. The Lahér Muhammadans, and especially Mu-| chit hammad of Ghér, whose slaves founded the empire of which Delhi became the capital. iv.,.The Muhammadan power in Delhi, from Kutbud-din to [brahim Lédi, The next grand division is— Turrpiy, The history of the Mogul Empire from a.v.| Ch. tit</p>
+<p>1526, the (first) battle of Panipat, to the death of the last Mogul Emperor, Muhammad Bahddar, a.p.</p>
+<ol>
+<li>The student must consider— Fourtuiy, The history of the Dakhan; and especially Ch. iv.</li>
+</ol>
+<p>the rise, revolutions, sub-divisions, and struggles of the Muhammadan powers in the Dakhan, from a.v.</p>
+<p>1294, the invasion ef Alah-ud-din Khilji, to the present time. We come to— Firrtuuy, The history of the Mahrattas, from the birth cn. v of Sinai, a.D. 1627, to the present time. It will now be expedient to turn to— SIxTHLY, Phe Portuguese in the East, from a.p. 1498, ! cn. vi.</p>
+<p>when Vasco-de-Gama landed in Calicut, to the present tine. Of lesser importance are— SEVENTHLY, The other Huropean Companies who strove to obtain a share in the Hastern trade, to aA.p. 1744. This prepares us for— EientaHiy, The rivalries and wars of the French and</p>
+<p>English Hast India Companies, terminated by the surrender of Pondicherry to the English, a.p. 1761. INTRO. § 39. General hints for students.</p>
+<p>The student must then turn to— Ch, ix, Nintuuy, The foundation of British power in Bengal, the events of 1765, and the interval to the appointment of the first Governor-General. - This leads to— Ch, x. Tentuiy, The Governors-General of British India, from</p>
+<p>- Warren Hastings, 1774, to the present time,</p>
+<p>A separate chapter must be given to— Ch, xi, ELEVENTHLY, The history of the Panjab;</p>
+<p>And to— Ch. xii, Tweirrauy, The history of Mysér.</p>
+<p>Notr.—In these twelve chapters the student’s attention will be directed to four points -—</p>
+<p>(1.) Hisrorican racts, which must be distinctly mastered, and the student must accustom himself to re-state them in his own language. Compare the Chronological Index.</p>
+<p>(2.) Persons. The student must not pass over any person of historical importance, without obtaining a fair view of hia entire history. Here the Biographical index will afford help.</p>
+<p>(3.) Praces. These must be looked for on the map, and the foot-notes studied. The Geographical index muat be referred to.</p>
+<p>(4.) ConTEMPORARY EVENTS. No matter of Indian history is thoroughly known till it is inseparably connected in the mind with its corresponding event in European history,</p>
+<p>CHAP. £. §1,2. Hindt legends and traditions.</p>
+<p>CHAPTER I.</p>
+<p>ain</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0017.jpg" alt="Page 17 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1400" height="1353">
+<figcaption><strong>Scan page 17.</strong> Page 17 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1400" height="1215">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0021.jpg" alt="Page 21 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1169" height="1400">
+<figcaption><strong>Scan page 21.</strong> Page 21 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0022.jpg" alt="Page 22 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1169" height="1400">
+<figcaption><strong>Scan page 22.</strong> Page 22 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0027.jpg" alt="Page 27 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1169" height="1400">
+<figcaption><strong>Scan page 27.</strong> Page 27 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1400" height="1169">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1400" height="1169">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1169" height="1400">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 15–58 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Text-book_of_Indian_History:_With_Geographica.../nid=2682854">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p36-1">
+<p>Bombay ... 1669 Given by Portugal to Charles IT. in</p>
+<p>1661. Ch. vii. [Skt.] 6, q.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Fort.6t. David ‘1691 Ch. viik [Skt.] 6.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>Caicntta and villages ayonnd 1696 , Ch. vii. [Skt.] 6, r.&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-4">
+<p>The Twenty-four Pergunnahs 1757 From Mir J affir, Ch, ix. [Skt.] 11,&#160;<a class="footnote-backref" href="#fnref:p36-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Ceded Districts of Oudh</p>
+<p>1801 ; The Carnatic</p>
+<p>IBO1</p>
+<p>For debts. Ch. x. [Skt.] 44,</p>
+<p>wf - na i Kuttack</p>
+<p>1803</p>
+<p>Conquest. Ch, v. [Skt.] 134, \: Delhi, Agra, Bandélkhand</p>
+<p>1803</p>
+<p>Lord Lake’s conquests. Oh, vy. [Skt.] 135. (essions from [Skt.] '__,,,</p>
+<p>18li</p>
+<p>Ch. x. [Skt.] 74, ) Pina and Tracts of Mahratta territery.</p>
+<p>1818</p>
+<p>Ch. v. [Skt.] 165. Arikan, &amp;e,</p>
+<p>1824</p>
+<p>Ch, v. [Skt.] 79.</p>
+<p>aan Cachir</p>
+<p>1832</p>
+<p>Lapsed. Since famous for tea-plain-</p>
+<p>tations,</p>
+<p>1832 Assim</p>
+<p>Lapsed,</p>
+<p>1839 Kirg ; sas</p>
+<p>Lé34</p>
+<p>Ch. x. [Skt.] 90. Burin (the Daard) wee</p>
+<p>1841</p>
+<p>Taken in consequence of arpressions,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Korn</p>
+<p>‘reason in theNuwab, Ch. x. [Skt.] 112. The Cis-Satda] States</p>
+<p>18438 Sind</p>
+<p>1843</p>
+<p>Ch. x, [Skt.] 125,</p>
+<p>(Panjab) The Jullindhur Do&amp;éb</p>
+<p>1845</p>
+<p>Ch. xi. [Skt.] 34, The Paniab</p>
+<p>1838</p>
+<p>Ch. xi. [Skt.] Pegu te</p>
+<p>1852</p>
+<p>Ch. x. [Skt.] 140. Tula Ram’a Hill Districts of Cachir</p>
+<p>1853</p>
+<p>Lapsed. Berar aoa,</p>
+<p>1858</p>
+<p>MJh. iii [Skt.] 16 (18). Nacpur , aes</p>
+<p>1854,</p>
+<p>Ch. x7 [Skt.] 144. [Skt.] f J hinst war</p>
+<p>Oh. x. [Skt.] 147.</p>
+<p>1854,&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Bindi Raja Rajpatana. Ch. v. [Skt.] 162.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Bulsun Chief Hiil State. Panjab. 24} Banganpully Jaghirdar Madras Presidency. Cuddapa.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>) Buasahir Chief Hill State. Panjab.&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-4">
+<p>Bustar Raja Nagpir. Central India. [Skt.] _39 Bandélkhand. [Skt.] 12.</p>
+<p>Six Kalinjir Chobeys</p>
+<p>cn i.&#160;<a class="footnote-backref" href="#fnref:p38-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Maharaja of Oudipdir</p>
+<p>11,614 1,161,140 266,127 ll Mahiraja of Bhartpir</p>
+<p>1,974 743,710 263,692&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Begum of Bhépal</p>
+<p>6,764 “663,656 240,060</p>
+<p>Total</p>
+<p>en eee 6,458,792&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>The Sina rises 20 miles W.N.W. from Ahmednagar, and falls into the Bhima. 3. There are two small rivers called the Mita and the Mala, at the junction of which stands Piina.- These streams after their union fall inte the Bhima. _. 4. The Véna rises near th. Krishna, and joins it near Satara.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="ancient-india.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ANCIENT INDIA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ANCIENT INDIA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

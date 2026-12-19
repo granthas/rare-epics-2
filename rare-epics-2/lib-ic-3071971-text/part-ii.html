@@ -1,0 +1,818 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-3071971-text/part-ii.html">
+<link rel="prev" href="part-i.html">
+<link rel="next" href="../lib-ic-3072371-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. PART II. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-part-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. PART II.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chronological Account of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-account-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHRONOLOGICAL ACCOUNT OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-afghaun-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST AFGHAUN DYNASTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-afghaun-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THIRD AFGHAUN DYNASTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART I.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. PART II.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. PART II.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-part-ii" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PART II.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-part-ii" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PART II.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-part-ii">Chapter 4: PART II.<a class="headerlink" href="#chapter-4-part-ii" title="Permanent link">&para;</a></h1>
+<h2 id="41-part-ii">4.1 PART II.<a class="headerlink" href="#41-part-ii" title="Permanent link">&para;</a></h2>
+<p>CHRONOLOGICAL ACCOUNT OF THE PRINCIPAL EVENTS CON-</p>
+<p>NECTED WITH THE EUROPEAN SETTLEMENTS AND</p>
+<p>CONQUESTS IN INDIA. 1a86, The Cape of Good Hope discovered by Bartholomew</p>
+<p>Diaz, sent by King John the Second of Portugal. 1497. Vasco de Gama, in the reign of Emanuel, King of</p>
+<p>Portugal, sails round the Cape of Good Hope, and arrives at Calicut, in India, in 1498; but, after a stay of some months, is compelled, through the jealousy of the Moors (or Arabs), to return without effecting any settlement or being allowed to trade. 1500. Alvarez Cabral sails to India, but comes to hostilities with the King of Calicut, and proceeds to Cochin, where he is amicably received.</p>
+<p>On his return, Gama again proceeds to India with fifteen vessels, batters the city of Calicut, and captures several vessels in the Indian sea. 1500. The King of Cochin being invaded from Calicut, is supported by the Portuguese.</p>
+<p>Alfonso Albuquerque and his brother arrive in</p>
+<p>India with an expedition from Portugal, but after some hostilities return to Europe.</p>
+<p>The forces of the King of Calicut are defeated in several engagements by the Portuguese under acheco. 1505. Francisco Almeyda is appointed Portuguese Viceroy of India. He takes Onor, but is compelled to</p>
+<p>_ ,relinquish it. 1505. The Sultan of Cairo, assisted by the Venetians, fits out a large fleet in the Red Sea, commanded by</p>
+<p>Meer Hossein, who sails to India, and being supported by Melique Az, the Viceroy of Diu, he defeats and kills Lorenzo Almeyda, the son of the</p>
+<p>Portuguese Viceroy. 1505. The coast of Ceylon occupied by the Portuguese. 1506. Alfonso Albuquerque arrives at Cochin with a commission as Governor General of India. But Almeyda refuses to give up his command, until he had avenged his son's death. Ife attacks and burns the city of Damul, and then sails to the</p>
+<p>Gulf of Cambay, where he engages the Egyptian and Indian fleets, and captures several vessels.</p>
+<p>He then returns to Cananor, and having massacred his prisoners, sets sail for Europe, but landing in the Hottentots’ country, is killed in a skirmish with the natives. 1510, Albuquerque attacks Calicut, but after surprising the city and obtaining partial possession, is driven out with great loss, and is brought back wounded to</p>
+<p>Cochin.</p>
+<p>On his recovery he attacks Goa, which is surrendered to him in the absence of its King, who was engaged in war with the King of Narsinga</p>
+<p>(or Bisnagar) in the interior. He, however, returns with an army of 40,000 men, and, after much hard fighting, drives the Portuguese out of Goa, Albuquerque subsequently surprises and defeats the</p>
+<p>Indians, and having refitted at Cananor, again attacks and captures Goa, where he forms a permanent settlement.</p>
+<p>He repels fresh attacks upon Goa, and sails to</p>
+<p>Aden, which he endeavours to take, but fails in two attacks upon it, and is forced to relinquish the attempt. He then proceeds to Ormuz, in the Persian Gulf, where he obtains leave to erect a fort, and forms a Portuguese establishment. 1511. Malacca occupied by the Portuguese. 1515. Albuquerque is superseded as governor of India, by a personal opponent, Lope Soarez, and dies soon after, leaving the Portuguese dominion established in upwards of thirty factories and settlements in</p>
+<p>India and the East. 1534. Macao established as a settlement by the Portuguese. 1586. The Mahomedan kingdom of Gujerat being invaded by the Emperor Hoomayoon, who defeats Sultan</p>
+<p>Bahadur, the latter applies to the Portuguese for aid, by means of which he recovers his kingdom.</p>
+<p>He subsequently quarrels with the Portuguese, and is slain in a skirmish with their forces. Nuno d'Acunha, the Portuguese Governor Gencral, erects a fort at Diu, but being killed in a contest with the Indians, he is suedeeded by Sylveira, who is besieged at Diu by 20,000 of the troops of Gujevat, assisted by Soliman Pasha, Governor of</p>
+<p>Cairo, with 70 ships and 7000 men. After a desperate defence and great slaughter on both sides, the enemy are repulsed, and Soliman returns to egypt. 1545, The Portuguese are again besieged in the fort of</p>
+<p>Diu by the forces of the King of Cambay, but</p>
+<p>Juan de Castro, the new Governor General, arriving with reinforcements, defeats and disperses the Indians, and gives up the city of Diu to plunder and massacre. 1570. Adel Khan and Nizam-ool-Moolk attack Goa with</p>
+<p>100,000 men, but the Viceroy, Don Luis de</p>
+<p>Ataide, succeeds, with a small, garrison, in defending it. They also attack Chaul, but are defeated by the Portuguese, who establish their supremacy over the coasts and seas of India, 1577. Sir Francis Drake sails round the world, and arrives at the Spice Islands, returning in 1580. 1589, An expedition sent overland to India by the Levant</p>
+<p>Company. 1596. The Dutch arrive at Bantam, in Java. 1598. The Dutch occupy the Island of Cerne, which they name the Mauritius. They send out a fleet to the Hast, which returns 1599. laden with spices. . First charter granted by Queen Elizabeth to the English East India Company, who send Mildenhall as ambassador to the Emperor Akbar. The Dutch commence hostilities with the Portu- 1600. guese settlements, then- subject to Philip the Second of Spain. They capture the Portuguese forts in Amboyna, and 1605. the other Spice Islands; and establish their supremacy in the Indian seas. They attack Malacca, but are defeated. They then form a settlement in Ceylon, and engage in hostilities with the Portuguese there. Mildenhall obtains commercial privileges for the 1606. English from the Emperor Jehangheer. Further charter granted to the East India Company. 1609. Sir H. Middleton defeats the Portuguese ships at 1611. Surat. The English form a settlement at Bantam, in Java, Sir Thomas Roe goes as ambassador to the Emperor 1611. Jehangheer, sent by James the First. The English have factories at Surat and Ahmed- 1616. abad, also at Calicut, on the Malabar Coast. Tranquebar settled as a factory by the Danes. 1617. The Shah of Persia, assisted by the English, drives 1625. the Portuguese from Ormuz, and the English establish a factory at Gambroon. 1635, They form a settlement at Masulipatam, The Dutch capture Trincomalee in Ceylon, and 1632. burn three Portuguese galleons in the harbour of Goa. The English form a settlement at Piply, in Orissa 1632. They conclude a treaty with Portugal, and have 1635. access to its ports in India. They erect Fort St. George at Madras, and form a 1639, settlement there. 1640, The Dutch, after repeated attempts, capture Malacca. 1640. The Portuguese become independent of Spain, the Duke of Braganza being made king, as John the Fourth. 1642, He sends a viceroy to India, but the Dutch impede the recovery of the Portuguese dominion there. 1653. The English trade thrown open by Cromwell. 1654, The Presidency of Madras created by the English. 1654. Treaty between the Dutch and English India Companies. Cromwell compels the Dutch to pay a compensation for their proccedings at Amboyna. 1655, Trade opencd for three years to India by Cromwell. 1656. The Dutch besiege and take Colombo, and expel the Portuguese from Ceylon, after they had possessed settlements there for about 150 years. . The English form a factory at Hoogley. . The English East India Company reinstated, after four years’ cessation of privileges. 1661. Bombay ceded by the King of Portugal to Charles the Second on his marriage with the Princess Katharine. 1663. The Dutch capture the fort of Cochin from the Portuguese, 1664. Sevajee the Mahratta makes an attack on Surat, which is defended by the English, who obtain further privileges from the Emperor. The French East India Company established, who 1664. endeavour to colonize Madagascar, but are unfortunate in several attempts. " 1665. English trade with China commenced. 1668, Bombay transferred to the Hast India Company. 1668. The French establish a factory at Surat, and subsequently at Pondicherry. "] C. 1673. St. Helena granted to the East India Company by Charles the Second. 1683. Bombay erected into an English Presidency. Chuttanutty (now Calcutta) established by the Eng- 1686. lish. The English transfer their factory at Surat to Bom- 1687. bay. Pondicherry formed into a factory by the French. 1687. The English attack Chittagong, but are repulsed, 1688, and their factories at Patna and Cossimbazar are plundered.</p>
+<p>They defeat the Mogul forces, and burn forty vessels in the harbour of Balasore. But they are compelled to evacuate Bengal, and the Emperor Aurungzebe commences a general attack on their factories.</p>
+<p>He captures those at Surat, Masulipatam, and Vizigapatam, and besieges Bombay, but without success. He at length concludes peace with the English. The English determine to establish an independent 1689. footing in India. 1691. Fort St. David established by the English. They erect a fort at Chuttanutty. 1696. A new company incorporated by the English. 1698. The English purchase Calcutta and two other town- 1700. ships from Prince Azim Ooshaun, viceroy of Bengal, under his grandfather Aurungvebe, and erect Fort William. 1702. Madras besieged by Aurungzebe. Union of the old and new India Companies. 1702. Removal of the Company’s factory in Bengal to 1704. Fort William, at Calcutta. Fort William erected into an English Presidency. 1707, Azim Ooshaun, on the death of Aurungzebe, marches 1708. from Bengal to assist his father, Shah Alum, in his contest for the empire, leaving his son, Ferokseer, as deputy in Bengal. The Mauritius abandoned by the Duteh. 1712. 1713, Ferokseer, the son of Azim Ooshaun, being summoned from Bengal, after his father’s defeat and death, to contest the throne with his uncle, Jehander Shah, is succeeded by Jahier Khan as viceroy or soubah of Bengal. The English send an embassy from Calcutta to the 1715. Emperor Ferokseer, who obtain important privileges through the services of Mr Hamilton, a surgeon. 1717. Jaffier Khan is appointed soubah of Bahar and</p>
+<p>Orissa in addition to Bengal. 1721. The isles of Mauritius and Bourbon (formerly called</p>
+<p>Cerne and Mascarenhas) occupied by the French. 1723. The Empevor of Germany grants a charter to the</p>
+<p>Ostend Company. 1725. Jaffier Khan dies, and is succeeded as soubah of</p>
+<p>Bengal, Bahar, and Orissa, by his sda-in-law,</p>
+<p>Shujah Khan, who removes from Patna to Moorshedabad, and is accompanied by Aliverdi (Khan)</p>
+<p>and Hadji Hamet, two brothers, natives of Tartary, who had arrived at Kuttack with the recommendation of the Vizier at Delhi to Shuja Khan, and soon ingratiated themselves with him.</p>
+<p>Hadji Hamet is appointed Prime Minister to</p>
+<p>Shujah Khan, and his brother Aliverdi to a command of horse. 1726. Mayor's courts established at the English Presidencies.. 1729. Aliverdi Khan is appointed by Shujah Khan to be</p>
+<p>Nabob of Patna. 1782. On the death of Sadatulla, Nabob of the Carnatic,</p>
+<p>@ his nephew, Dost Ali, seizes the government. 1787. Aliverdi Khan procures or forges a firman from</p>
+<p>Delhi, constituting him independent governor or soubah of Bahar, under the Emperor. 1788. Shujah Khan being provoked by Aliverdi’s conduct, prepares to attack him, but dies suddenly, supposed to be poisoned by Hadji Hamet, and is succeeded as soubah of Bengal and Orissa by his son Siruffraz Khan, who is violent ,and . tyrannical. 1740. Sahojee, Rajah of the Mahrattas, dies, having previously obtained authority froni Delhi to collect the chout, or one-fourth share of the net revenue, in all the provinecs of the empire except Bengal. He leaves territories 1000 miles long by 700 wide, extending from Agra to the Carnatic, and to Orissa, the capital being Sattarah.</p>
+<p>-After his death, his dominions become virtually divided, Ballojee Rao, the Minister or Peishwa, governs at Poonah, the nominal Rajah being kept under his control.</p>
+<p>Ragojee Bhoonsla, the general, rules over Berar. He invades the Carnatic, kills the Nabub Dost Ali, and captures Trichinopoly, taking the governor, Chanda Sahib, prisoner.</p>
+<p>Mulhar Rao Holkar, a military chief, had Indore assigned to him in 178, for the support of his troops.</p>
+<p>He subsequently established a large dominion in Kandeish Jeypore, and part of the Deccan</p>
+<p>Ranojee Scindia, a soldier of the Peishya, also rose to considerable power in Malwa. And Gujerat was under the government of another chief, called the Guicowar, or herdsman.</p>
+<p>The above-named five powers formed the principal Mahratta States opposed to, or connected with, the English. 1741. Aliverdi Khan, being assisted by his brother Hadji Hamet, marches with an army from Patna to Moorshedabad, attacks and kills Siruffrar Khan, and usurps the soubahdary of Bengal and Orissa. 1742. The Mogul empire having fallen into a state of dissolution after the capture of Delhi by Nadir Shah, the Mahrattas obtain permission from Mahomed Shah to collect chout in Bengal. They march there with an army of 80,000 horse under:Boschar Pundit, and attack Aliverdi Khan, who, however, with a much inferior army, defeats them in a battle; but they, avoiding general actions, disperse themselves in different bodies, and succeed in plundering the whole country. Aliverdi proposes an interview to negotiate, at which he treacherously kills the Mahratta general and many officers, when - the Mahrattas in revenge commit the greatest outrages, but are at length compelled to quit Bengal.</p>
+<p>Two other Mahratta armies of 60,000 each, under Ragojee Rao and Ballajee Rao, soon after invade the Bengal provinces, and destroy the whole country. Aliverdi at length buys off one army, and the other is compelled to retreat. 1744. gBallojee and Ragojee, with large armies, again invade Bengal, and after several years of contest and devastation, in which the Mahrattas renew their attacks periodically, Aliverdi is compelled in 1750 to make terms of peace with them, and submit to payment of the chout. 1745. War commenced between the English and French on the Coromandel Coast. Madras taken by Labourdonnais, the Governor of 1746. the Isle of France. 1747. Dupleix, Governor of Pondicherry, fails in besieging Fort St. David. 1748. He interferes in the affairs of the Deccan. The Isnglish fail in an attack on Pondicherry. 1748. 1749. Peace concluded with the French, and Madras re- «stored to the English. Chanda Sahib having effected his ransom fom the 1749. Mahrattas, enters into arrangements with Dupleix, the Governor of Pondicherry. On the death of Nizam-ool-Mulk, Soubahdar of the 1749. Deccan, he is succeeded by his second son, Nazir Jung. But Mirzapha Jung, a grandson of Nizam, contests the succession.</p>
+<p>The French thereupon take a leading part in the Deccan, Dupleix supporting the pretensions of Mirzapha, and of Chunda Sahib to be Nabob of the Carnatic. They jointly attack Anwar-ood-Deen Khan, the reigning Nabob of the Carnatic, who is defeated and slain; but his second son, Mahomed Ali, escapes to Trichinopoly, of which he was governor, and seeks assistance from the English. 1749, The fortress of Devi-cottah taken from the King of Tanjore by the English. 1749. Ragojee is succeeded as Rajah of Berar by Janojee.</p>
+<p>The French acquire from Chanda Sahib eightyone villages in the neighbourhood of Pondicherry. 1749, The French and their allies invade Tanjore and levy a large tribute as a means of continuing the war in the Deccan with effect ; but the Nizam Nazir Jung returns from the northern territories with a numerous army, and effects a junction with Mahomed</p>
+<p>Ali, who is assisted by a small body of English under Major Lawrence. 1750. The Trench, after a dispute with their allies, leave them in confusion, and they are dispersed by the army of Nazir Jung, to whom Mirzaphadis comspelled to surrender; Chanda Sahib escaping to</p>
+<p>Pondicherry. 1750. Bassein and Salsette taken from the Portuguese by the Mahrattas.. 1751. The French, after capturing the fort of Gingee, surprise Nazir Jung’s camp, and throw his army into confusion; on which he negotiates with them, but is shot by some of his own officers ; and Mirzapha</p>
+<p>Jung, with the assistance of the l'reuch, is brought from a prison, and assumes the government as.</p>
+<p>Soubahdar of the Deccan.</p>
+<p>Mirzapha is soon after slain in a skirmish with some mutinous chiefs, on which event, Bussy, the</p>
+<p>French commander, proclaims as viceroy Salabat</p>
+<p>Jung, his brother, instead of his infant son. 1751. The English send assistance to Mahomed Ali to defend Trichinopoly and other places in the Carnatic, but are defeated. They also fail in an attempt on Madura, and aguin suffer a repulse near</p>
+<p>Volconda. 1751. Clive suddenly attacks and takes Arcot; but is besieged there. He makes great efforts in its defence with a small force for fifty days, and the siege is raised. He then pursues Chanda Sahib’s troops, and captures Conjeveram. 1751. A body of the Mahrattas, and the Regent of</p>
+<p>Mysore, agree to assist Mahomed Ali; and the allies having surrounded Chanda Sahib’s army and his French auxiliaries at Seringham, compel them</p>
+<p>*to capitulate.</p>
+<p>Chanda surrenders to the King of Tanjore, who, on a dispute as to his custody, puts him to death;</p>
+<p>and the French are conveyed as prisoners to Fort</p>
+<p>St. David and Trichinopoly. 1753. European Courts of Justice ave established at the</p>
+<p>British Presidencies. ‘ 1754. Peace concluded between the English and French in India, and neither party to interfere with the native chiefs. 1755. Commodore James defeats the pirate Angria at</p>
+<p>Severndroog. 1756. War renewed between the English and French. 1756. Admiral Watson and Colonel Clive capture the piratical fort of Gheriah. 1758. Aliverdi Khan, who had always been on friendly terms with the English, dies, and is succeeded as</p>
+<p>Soubahdar of Bengal, Bahar, and Orissa, by his grandnephew and adopted son Mhirza Mahomed, who assumes the name of Surajah Dowlah. 1756. Surajah Dowlah quarrels with the English, takes</p>
+<p>Calcutta, and confines the prisoners in the Black</p>
+<p>Hole, where most of them are suffocated. 1756. Colonel Clive and A'dmiral Watson sail from Madras, and retake Calcutta in January, 1757. 1757. Clive captures Hoogley, and defeats Surajah Dowlah, who enters into a treaty with him. He then takes</p>
+<p>Chandernagore from the French. 1757. Clive enters into arrangements with Mcer Jaffier to dethrone Surajah.</p>
+<p>Battle of Plassey—Surajah defeated artd afterwards put to death.</p>
+<p>Meer Jafficr is substituted as Nabob of Bengal by the aid of the English, who are invested with the government of the twenty-four Pergunnahs, near Calcutta. 1758. Bussy and the French auxiliaries of the Nizam are recalled by Lally, to assist in operations against the English in the Carnatic. 1758. Fort St. David besieged and taken from the English by Lally, who also captures the fort of Devi-cottah.</p>
+<p>He, however, fails in an attack on Tanjore, but captures Arcot.</p>
+<p>He then besieges Madras, but on the arrival of</p>
+<p>Admiral Pocock with succour for the English, he is compelled to abandon the siege. 1759. The English take Conjeveram. Colonel Forde defeats a French force at Rajahmund, under M.</p>
+<p>Conflans, who retreats to Masulipatam, where he is besieged by Forde, and the place taken by assault, although the garrison are more numerous than the besiegers. 1759. Masulipatam is ceded to the English by the</p>
+<p>Nizam Salabat Jung, who abandons his alliance with the French. 1759. An expedition from Bombay captures Surat. The</p>
+<p>Company obtain from Shah Aulumgeer the Second the appointment of admiral to the Emperor. 1759. The Dutch India Company having increased their</p>
+<p>*force in the River Hoogley, a dispute arises with the English, who, by order of Clive, attack and capture the Dutch vessels; and Colonel Forde, with 500 men, defeats 1100 Dutch troops near</p>
+<p>Chinsura, and on preparing to attack the place, the Dutch come to terms of agreement. 1759. The Shazada Ali Gohur having received from his father Aulumgeer Shah the appointment of Viceroy of Bengal, endeavours to establish his authority there; he levies a large force and defeats the army of Jather, Nabob of Bengal, at Patna. THe is, however, driven back by a force under the Nabob's son, Meeran, accompanied by Colonel Caillaud with a body of English troops.</p>
+<p>He subsequently advances towards Moorshedabad, but being checked there, he returns, and, with the assistance of a French force under M. Law, besieges Patna, from which he is again driven by the English. 1759. Ghazi-ed-Din, the late Vizier, assisted by the</p>
+<p>Mahrattas, besieges Delhi, which he captures, and puts to death the Emperor Aulumgeer. 1760, The Shazada, after the murder of his father Aulumgeer at Delhi, is proclaimed emperor in Bengal as Shah Aulum the Second. 1760. Jaffier, the Nabob of Bengal, is deposed by the</p>
+<p>English, who elevate his son-in-law Cossim as</p>
+<p>Nabob. The latter cedes Chittagong, Burdwan, and Midnapore to the Company.</p>
+<p>Cossim, assisted by the English troops under</p>
+<p>Major Carnac, defeats Shah Aulum and M. Law, and takes them prisoners.</p>
+<p>The Shah is soon after set at liberty. 1760. Colonel Coote defeats Lally in a pitched battle at</p>
+<p>Wandewash, the French being considerably superior in number.,</p>
+<p>He then captures Arcot.</p>
+<p>Carical is taken by Admiral Cornish and Major</p>
+<p>Monson.</p>
+<p>Covte besieges and takes Pondicherry with the garrison of 1400 Kuropeans, and the French are completely driven out from their continental possessions in India. 1760. Soon after the departure of Bussy and the French auxiliaries from the Deccan, Salabat Jung, the</p>
+<p>Soubahdar, is put to death by his brother Nizam</p>
+<p>Ali, who obtains the government of the Deccan, and attempts to establish his supremacy over the</p>
+<p>Carnatic, but on the advance of an English force against him he withdraws his troops.</p>
+<p>But he continues to resist the attempts of the</p>
+<p>English to take possession of the Northern Circars, until they agree to pay him an annual tribute, and to assist him with an auxiliary force when required. 1761. The Mahrattas are defeated in a great battle at Paniput, and their army almost annihilated, by the</p>
+<p>Afghauns under Ahmed Shah, who retakes Delhi. 1761. Ballajee Rao dies at Poonah, and is succeeded as</p>
+<p>Peishwa by Mhader Rao. 1762. Tae English under General Draper capture Manilla from the Spanish, but it is restored the next year. 1763. Peace made between the English and French, and</p>
+<p>Pondicherry restored to the latter; Mahomed Ali being acknowledged by both parties as Nabob of the Carnatic. ' 1763. Hyder Ali, a military adventurer under the Rajah of</p>
+<p>Mysore, having obtained the chief authority, deposes the Rajah, and assumes the government. 1763. The Nabob Cossim having acted in opposition to the English in Bengal, and attempted to render himself independent of them, Mr. Ellis, the Resident at Patna, takes possession of the city, but is overpowered, and compelled to fly.</p>
+<p>He is pursued by the Nabob’s troops, and his whole party killed or taken.</p>
+<p>The English Council at Caleutta thereupon depose Cossim, and reinstate Jaffier as Nabob of</p>
+<p>Bengal. 1763. Major Adams repeatedly defeats Cossim's troops, and captures Moorshedabad, Monghir, and Patna.</p>
+<p>Cossim having massacred his English prisoners, flies from Bengal, and takes refuge with Shuja</p>
+<p>Dowlah, the Nabob of Oude, who had been ap.</p>
+<p>pointed as vizier of the empire by Shah Aulum. 1764, Cheyte Singh, Rajah of Benares, is taken under the protection of the English. 1764</p>
+<p>. Mutiny in the Bengal army suppressed, and twenty-four sepoys blown from guns by Major Monro. 1764</p>
+<p>. Cossim having obtained help from Oude, advances with 50,000 men to attack the English, but is defeated at Buscar by Major Monro, with 7000 men.</p>
+<p>Shah Aulum abandons the Vizier Shuja Dowlah and takes refuge with the English. Monro fails in an attack on Chandergeer.</p>
+<p>The Mahratta chief Scindia Icaves at his death two illegitimate sons, Tukajee and Madhajee</p>
+<p>Scindia, the latter of whom becomes the head of the family, the greatest in power of the Mahratta chiefs, and the virtual ruler of Hindostan, although nominally a subject of the Peishwa. 1764, On the death of Holkar without surviving issue,</p>
+<p>Ahalya Baee, the widow of his son, assumes the government of his dominions, which she retains with great ability for nearly thirty years, though the Peishwa, Ragonaut Rao, attempts to displace her.</p>
+<p>She adopts Tukajee Holkar, who commands her army, and finally succeeds to her government. 1765. The Jaghire, near Madras, ceded to the Company by the Nabob of the Carnatic. 1768. On the death of Jaffier, his son Nujim-ood-Dowlah is proclaimed as Nabob of Bengal by the English. 1765. Lord Clive arrives at Fort William as governor. 1765. Several members of Council and others at Calcutta are dismissed from the Company's service, for accepting presents contrary to regulations made in</p>
+<p>London.</p>
+<p>¢ Shuja Dowlah, the Nabob of Oude and vizier of the empire, who had given assistance to Cossim and been defeated by the English, again advances, with the aid of a body of Mahrattas, but is attacked and driven back by General Carnac, and a peace is at length concluded, by which ho is secured in the possession of Oude, except Korah and Allahabad, which are given to Shah Aulum. 1765. Lord Clive enters into a treaty with Shah Aulum, who invests the Company with the Dewanny or financial government of Bengal, Bahar, and Orissa, on receipt of a stipulated allowance. 1766. A military combination of the officers of the Bengal</p>
+<p>Presidency takes place, in consequence of the re-duction of batta or field allowance, but is put down by Lord Clive, the principal officer Sir R.</p>
+<p>Fletcher, being tried and cashiered, but subsequently restored.; 1766. The Northern Circars ceded to the English by the</p>
+<p>Nizam. 1766. Hyder Ali, having established himself as ruler of</p>
+<p>Mysore, and extended his dominions along great part of the Malabar Coast, enters into a treaty by which he grants privileges to the Company, they agreeing to support him. 1767. Lord Clive returns to England, and is succeeded as</p>
+<p>Governor of Bengal by Mr. Verelst. 1767. Hyder having required the assistance of the English to attack the Mahrattas, which is refused him, makes terms with the latter, and prevails on the</p>
+<p>Nizam of the Deccan to join with hint in war against the English and the Nabob of the Carnatic,</p>
+<p>The joint forces of the Nizam and Hyder are defeated by Colonel Smith, but Hyder's cavalry plunder the Company’s territory up to the vicinity of Madras. 1768, Colonels Smith and Wood are successful in further operations against the enemy, and the Nizam is compelled to make peace. 1768. Mangalore and several other fortresses are captured from Hyder, but by his superiority in cavalry he is enabled to harass the English troops, and force them to retreat.</p>
+<p>A mutiny takes place in the garrison at Coimbatoor, who surrender the place to Hyder’s forces;</p>
+<p>and a panic ensues in the Company's army, on which several other forts are given up to the enemy.. 1769. Hyder, after ravaging the Carnatic, advances suddenly with a body of cavalry to Madras, which he finds unprotected, and compels the Governor to make peace, and enter into a defensive alliance with him. Admiral Lindsay arrives at Madras as Minister from the Crown, and acts in opposition to the Governor.. The Sikhs form a confederacy in the Punjaub and 1470. adjoining States of India. The Rajah of ‘Tanjore is deposetl by the English, 1771. but is subsequently restored by Lord Pigot, Gowernor of Madras. The Mahrattas defeat Hyder Ali in a battle near 1771. Seringapatam. Scindia captures Delhi, and agrees tagsupport Shah 1771. Aulum. ° Warren Hastings appointed Governor of Bengal. 1772. Mhader Rao succeeded as Peishwa by his son Narrain. Narrain Rao is murdered at Poonah, and his uncle 1773. Ragonaut Rao succeeds. The Mogul Shah Aulum having placed himself under 1773. the control of the Mahrattas at Delhi, Corah and Allahabad are reoccupicd by the English, and ceded to the Nabob of Oude. The Supreme Court of Judicature established at 1773. Calcutta. Warren Hastings appointed as the first British Go- 1774, vernor-General of India. Hyder Adi subdues Calicut and the rest of the 1774, Zamorin’s dominions on the Malabar Coast. The English, on receipt of a subsidy from the vizier 1774, Shuja Dowlah, Nabob of Oude, assist him in subduing the Rohillas. 1775. Shuja Dowlah dies, and is succeeded as Nabob of</p>
+<p>Oude by his son Asoph-ool-Dowlah, who is subse-</p>
+<p>* quently invested by Shah Aulum with the nominal office of vizier of the empire.</p>
+<p>Benares is ceded to the Company by the Nabob of Oude, on a new defensive treaty being signed.</p>
+<p>Serious disputes occur between Warren Hastings and the majority of the Council at Calcutta. 1775. Janojee is succeeded as Rajah of Berar by his nephew Ragojcc, whose father Moodajee governs for ham. 1795. Salsette is taken from the Mahrattas, and with Bassein and other places, is ceded to the Company by</p>
+<p>Ragonaut Rao, in consideration of their assisting to maintain him as Peishwa, but before their aid arrives, Ragonaut’s army is defeated by his opponents, and he takes refuge with the English at</p>
+<p>Surat.</p>
+<p>Colonel Keating, with 2500 men, joins Ragonaut’s adherents at Cambay, and they march towards Ahmedabad. 1776. Nundcomar (the former dewan or receiver of the revenue of Bengal) is sentenced to death by Sir</p>
+<p>Elijah Impey, and executed at Calcutta, on a charge of conspiracy against the Governor-General Hastings, and of forging a letter. 1776. The Supreme Government in Bengal countermand the assistance to Ragonaut, and enter into a treaty with his opponents at Poonah, headed by the minister Nana Furnavese, who governs on behalf of the young Peishwa Mhadoo Rao, son of</p>
+<p>Narrain. . Lord Pigot, Governor of Madras, is arrested by the majority of the Council, who assume the direction of the Presidency. . Nagore ceded to the Company by the Rajah of Tanjore. 778. Hyder defeats the Mahrattas in two battles. . A revolution takes place among the Mahrattas at</p>
+<p>Poonah, in favour of Ragonaut Rao, and the</p>
+<p>Bombay Presidency agree to assist him with 4000 men. 1778. The English take Pondicherry from the French. The army advances towards Poonah under Colonel 1779.</p>
+<p>Egerton, but the chiefs opposed to Ragonaut muster a large force, and Colonel Cockburn (who had succeeded to the command upon Colonel</p>
+<p>Egerton's illness) commences a retreat in which he is attacked by the Mahrattas and compelled to retire to Worgaom, where a convention is signed by which the army on giving hostages is permitted to return to Bombay, and it is agreed that the</p>
+<p>English should give up Ragonaut to his enemies, and surrender Salsettc and Bassein. But the</p>
+<p>Council at Bombay and the Supreme Government refuse to ratify the convention. A league formed for the expulsion of the English by 1779,</p>
+<p>Hyder, the Nizam, and the Mahrattas. 1779, General Goddard, with a force from Bengal, arrives at Surat, having traversed the Deccan, and is joined by Ragonaut with 4000 troops. Te con- 1780.</p>
+<p>cludes a treaty with the Guicowar, who engages to supply 3000 horse, and to cede a portion of Gujerat to the Company, on being put in possession of</p>
+<p>Ahmedabad and adjoining districts.</p>
+<p>Goddard besieges and takes Ahmedabad, and then proceeds to attack the Mahrattas, under</p>
+<p>Scindia and Holkar, whom he defeats,eand dis.</p>
+<p>perses after several engagements ; and Bassein is surrendered to the English. 1780. Gohud taken from the Mahrattas, by Captain Popham, who also captures the fortress of Gwalior. 1780. Hyder Ali having been invaded by the Mahrattas, and the Company declining to assist him according to treaty, he makes war upon the English, with an army of 90,000 men, and ravages the</p>
+<p>Carnatic. Colonels Baillie and Fletcher, with nearly 4000 men, are defeated and taken by Hyder.</p>
+<p>and Sir Hector Monro, who was advancing to join them with 6000 men, retreats before Hyder's army. Hyder captures Arcot, and besieges Wandewash, Vellore, and other forts. 1781. Peace made with Madajce Scindia, who agrees to act as mediator between the English and Hyder</p>
+<p>Ali.</p>
+<p>The Nabob of Arcot assigns his revenue to the</p>
+<p>Madras Presidency, during the war with Hyder. 1781. Sir Kyre Coote arrives at Madras with assistance from Calcutta, and takes the command of the troops amounting to 7000, with whom he marches to attack Hyder, raises the sieges of Wandewash and Permacoil, and defeats Hyder at Cuddalore. 1781. Another battle is fought at Polilloor, with doubtful success, but Hyder is at length defeated at</p>
+<p>Sholinghur with a loss of 5000 men, and Coote raises the siege of Vellore, which had been blockaded for sixteen months. He then captures Chitoor. 1781. War declared between the English and Dutch. Lord</p>
+<p>Macartney, Governor of Madras, sends Sir H.</p>
+<p>Monro, with 4000 men, who captures Negapatam and the other Dutch settlements on that coast.</p>
+<p>Trincomalce is also taken by the English. 1781. The Governor-General (IIastings) proceeds to Benares to obtain a supply of money, and arrests the</p>
+<p>Rajah Cheyte Sing, who, however, effects his escape, and the English force is attacked by the Rajah’s troops and several officers killed. The Governor-</p>
+<p>General having received military succour from</p>
+<p>Cawnpore, deposcs Cheyte Sing, who had fled, and proclaims Baboo Narrain as rajah. 1782. Sir Edward Hughes, with nine ships of the line, engages Admiral Suffrein, with twelve ships, off</p>
+<p>Trincomalee, without any decisive result, After an interval of two months, the fleets being refitted and joined by fresh ships, another indecisive action takes place, in which several vessels are disabled. 1782. Peace concluded with the Mahrattas, at Sableye;</p>
+<p>Bassein and other districts surrendered by the</p>
+<p>English to the Peishwa, Baroach given to Scindia aad Ragonaut to receive an allowance. 1782. Colonel Braithwaite, with 2000 men, is surprised in</p>
+<p>Tanjore, by Tippoo, son of Hyder, and his whole force killed or taken. 1782, The French land 8000 men and take Cuddalore.</p>
+<p>Hyder besieges Permacoil, which he captures; he then attacks Wandewash, but Sir Kyre Coote relieves the place, and defeats Hyder and the French at Arnee.</p>
+<p>The Bombay troops capture Calicut, and defeat</p>
+<p>Hyder’s forees, but are checked by the arrival of</p>
+<p>Tippoo and M. Lally with a powerful army. Hyder</p>
+<p>Ali dies, and is succeeded by his son Tippoo. 1782. The French, under Admiral Sufirein, recapture</p>
+<p>Trincomalee from the English. 1783. Sir Eyre Coote resigns the command of the Madras army, and is succeeded by General Stuart, when great disputes arising between the latter and the</p>
+<p>Governor, Lord Macartney, the proceedings of the</p>
+<p>English are paralysed.</p>
+<p>Sir Eyre Coote is again appointgd to the commarmd at Madras, but dies two days after his arrival there from Calcutta, having been chased by several</p>
+<p>French vessels sent to intercept him. Cuddalore is besieged by the English, but Admiral Suffrein lands a force to support the place; the garrison are defeated in a sally, but the English are finally compelled to give up the siege. 1783. Peace proclaimed between the English and French, and Bussy withdraws the French officers from Tippoo’s army. Bednore is captured by General Mathews, but he is 1788. surrounded there by Tippoo’s troops, and ¢ompelled to surrender upon conditions, which are broker by Tippoo, and the prisoners are confined in his fortresses, and treated with great hardship. * Mangalore is besieged by 'Tippoo, and taken after nine months’ investment. Fox’s India Bill thrown out by the House of Lords, 1783. and Pitt appointed Prime Minister. Peace made with Tippoo Sultan, both parties retain- 1784. ing their former possessions. 1784, The Board of Control established by Parliament. 1785. Warren Hastings returns to Jingland, and Mr. Macpherson, the senior member of Council, succeeds as Governor-General. War between Tippoo Sultan and the Mahrattas, in 1785, which the former obtains the advantage. 1786. Impeachment of Warren Hastings. 1786. Earl Cornwallis arrives as Governor-General. 1788. The trial of Warren Hastings commences. 1788. The Guntoor Circar surrendered to the English by the Nizam, on a promise of military support. 1790. Tippoo having invaded the State of Travancore (in alliance with the English), Lord Cornwallis enters into a treaty with the Mabrattas and the Nizam of the Deccan, for hostilities against Tippoo. 1790, General Meadows, the Governor of Madras, invades Mysore, but his advanced force, under Colonel</p>
+<p>Floyd, is defeated, and Tippoo descends into the</p>
+<p>Coromandel territory and ravages the country. 1791. Lord Cornwallis takes the command of the army against Tippoo, and advances with 40,000 men to</p>
+<p>Bangalore, which he besieges and takes,</p>
+<p>After receiving assistance from the Nizam, he marches to Seringapatam, and defeats Tippoo’s army under the walls of that fortress; but from want of supplies is compelled to retreat without attacking the place, leaving his whole battering train and equipments in the hands of the enemy.</p>
+<p>General Abercromby having taken Cananor, advances from Malabar to assist Cornwallis, but receives orders to retreat, which he effects with the loss of his cannon.</p>
+<p>The Mahrattas in the meantime advance into the north of Mysore, and after a siege of six months, capture Darwar. They then join Lord</p>
+<p>Cornwallis, and bring a supply of provisions. 1791. General Meadows takes Nundidroog by storm. Colonel Stuart takes Savandroog, but an attempt on</p>
+<p>Kistnaghery is unsuccessful. °</p>
+<p>Tippoo sends an expedition which captures Coimbatoor, and in violation of the capitulation, sends the garrison prisoners to Seringapatam. 1792. Lord Macartney goes on an embassy to China. 1792. Lord Cornwallis again advances to Seringapatam with forces amounting to 30,000 men, and is supported by the Nizam and the Mahrattas.</p>
+<p>He defeats Tippoo with 55,000 men before</p>
+<p>Seringapatam, who loses nearly half his army by rout and dispersion. ‘'Tippoo concludes peace with the surrender of half his dominions to the allies, the payment of £4,000,000 sterling, and the delivery of two of his sons as hostages; having lost in the war 50,000 men, upwards of 60 forts, and</p>
+<p>800 guns. Malabar, Dindigul, and other districts fre ceded to the English. 1798. The Board of Control rendered permanent on the</p>
+<p>Company's charter being renewed.</p>
+<p>The permanent settlement of the land revenue in Bengal is made with the zemindars. 1793. Sir John Shore succeeds Marquess Cornwallis as</p>
+<p>Governor-General. 1798. On the commencement of the war of the French revolution, Pondicherry is besieged and taken by the</p>
+<p>English. 1794, Tippoo having fulfilled the terms of the treaty with him, his sons are released. 1794. The celebrated Mahratta chief, Madajee Scindia, dies, and is succeeded by his grandnephew, Dowlut</p>
+<p>Rao Scindia, thirteen years old. 1794. Hostilities break out between the Mahrattas and the</p>
+<p>Nizam of the Deccan, each assisted by French officers. The English remain neuter, though requested by the Nizam to assist him with the troops subsidized by him, and he is forced to submit to the terms dictated by the Mahrattas,</p>
+<p>The influence of the English in the Deccan is diminished, and the Nizam places his confidence in M. Raymond and other French officers, under whom a large force is disciplined at Hyderabad. 1794. Fizoola Khan, the Rohilla chief, dies, and his successor being murdered by his brother Gholaum Khan, who usurps the government, hostilities take place with him, in which the English support the authority of the Nabob of Oude over the Rohillas, and Gholaum Khan is forced to retire “with an annual allowance. 1795. Warren Hastings is acquitted by the House of Lords. . Madhoo Rao, the young Peishwa, dies, and the 1795</p>
+<p>Minister at Poonah, Nana Furnavese, sets up an infant under whose name he attempts to carry on the government, but on the arrival of Scindia,</p>
+<p>Bajee Rao (the son of Ragonaut Rao) is placed at the head of the Mahratta Government as</p>
+<p>Peishwa. 1796. . The Vizier Asoph-ool-Dowlah dies, and Vizier Ally succeeds as Nabob of Oude, but being a violent youth, he’is set aside as illegitimate, and Saadat</p>
+<p>Ali established as Nabob by the Governor-General,</p>
+<p>Sir J. Shore, an increase being made to the English subsidy. 1796 . The Mughs of* Arracan begin to emigrate to the</p>
+<p>British territory. 1796 . The Dutch having joined with the French in war against the English, their settlements in Ceylon are captured, and the dominion over that island, after 140 years’ possession by the Dutch, is transferred to the English.. 1797. Tukajee Holhar dies, leaving two legitimate sons,</p>
+<p>Casee Rao and Mulhar Rao, and two illegitimate sons, Jeswunt Rao and Etajee Rao.</p>
+<p>Casee Rao is of weak intellect, bat is supported by Scindia, who enters into terms with Mulhar</p>
+<p>Rao, and then secretly surrounds his camp at night and makes an attack on it, in which Mulhar is killed, but Jeswunt Rao escapes, and after several adventures establishes himself at the head of Holkar’s dominions. 1798. Jeswunt Rao Holkar ravages Scfndia’s territories, who after some contests proposes terms of peace, which are rejected by Holkar. 1798. The Karl of Mornington (afterwards Marquess</p>
+<p>Wellesley) arrives in India as Governor-General.</p>
+<p>He requires Tippoo Sultan to give up all correspondence with the I'rench, and he enters into a treaty with the Nizam for the dismissal of his</p>
+<p>French officers, and disarms a disciplined corps of</p>
+<p>14,000 men at Hyderabad. 1799. The government of Tanjore surrendered to the</p>
+<p>English by the Rajah. 1799. Lord Mornington declares war against Tippoo, and</p>
+<p>General Harris, with an army of 20,000 men, assisted by the Nizam’s force under British officers of 16,000 men, advances towards Seringapatam.</p>
+<p>General Stuart, with 6000 men, marches from</p>
+<p>Malabar to assist them, but is suddenly attacked by Tippoo at Sedaseer, when, after a severe engagement, Tippoo's forces are compelled to retire.</p>
+<p>General Harris defeats the Sultan at Malavilly 1799. and besieges Seringapatam, which is taken by storm on the 4th May, by General Baird, and Tippoo slain in the attack.</p>
+<p>The territories of Mysore are divided. The English take a large portion, including Canara and Coimbatoor ; other districts are givento the Nizam, while the interior is formed into a dependent State under one of the descendants of the formey Rajahs of Mysore. Dhoondia ‘Waugh defeated and slain by Colonel 1800. Wellesley. 1800. The Mahrattas, not having aided in the last war against Mysore, Lord Mornington offers them a portion of the Mysore territory, on condition of their receiving a subsidiary force, which they decline. 1800, On the death of the Guicowar, the English capture Baroda, and enter into an alliance with his successor. Surat ceded to the Company, and the Nabob pen- 1800. sioned. The Nizam cedes Ballary and other portions of the 1800. Mysore territory to the Company in lieu of payment for subsidiary troops. General Baird sails from India with a force to aid in 1801. expelling the French from Egypt. On the death of Omdut-ul-Omrah, Nabob of the Car- 1801. natic, his successor surrenders the administration of Vellore, Arcot, Madura, Tinnevelly, and the re-mainder of the Carnatic to the Madras Presidency. 1801. Scindia defeats Holkar in a battle near Indore. 1801. The Vizier Nabob of Oude cedes Bareilly, Allahabad, and other extensive provinces, in lieu of subsidy. 1802. Ceylon is retained by the English on the general peace in Kurope. 1802, Holkar advances towards Poonah, devastating the whole country, and Scindia sends troops to support the Peishwa, when a battle is fought in which Holkar totally defeats the forces of the Peishwa and</p>
+<p>Scindia. The Peishwa, Bajee Rao, flies to Bassein, where he enters into a treaty with the Company to support a subsidiary force, and the English undertake to re-establish him at Poonah, as the head of the Mahratta confederation. 1802. Colonel Symes goes on a mission to Ava. 1802. Districts in Bundelkund are ceded to the English by the Peishwa, 1802. Macao is occupied by the English, but they are compelled by the Chinese to abandon it. 1803. General Wellesley, with 11,000 men, advances into the Mahratta territory, and is joined by some of the Peishwa’'s officers. Holkar retires northwards, leaving Poonah in the possession of Amrut Rao, who prepares to burn the city on the approach of the English, but by a forced march of General</p>
+<p>Wellesley is compelled precipitately to evacuate</p>
+<p>Poonah, and the Peishwa is in a few days re-established in authority, 1808. Scindia and the Rajah of Berar having assumed a hostile attitude, the Governor-General, Marquess Wellesley, determines to commence offensive operations against them. General Lake defeats Scindia’s forces in the 1803. upper provinces (disciplined by French officers, and commanded by M. Perron), and captures the fortress of Alighur. The Mahratta force is again defeated by Lake, near Delhi, who enters the city and takes the aged Mogul Emperor (Shah Aulum) under the protection of the English, he being the same Emperor who was engaged in hostilities with them at Patna in 1760. 1803. General Wellesley captures Ahmednuggcr, and with 4500 men defeats Scindia and the Rajah of Berar with 50,000 men at Assaye. Lake takes Agra, and again defeats Scindia’s army at Laswaree. An armistice is effected with Scindia by General Wellesley, who defeats the Rajah of Berar at Argaom, captures the fort of Gawilghur, and forces the Rajah to make peace, with the surrender of Kuttack and Balasore to the Company, and of territory south of the river Wurda to the Nizam. Scindia makes peace and cedes the Upper Dooab, including Delhi, Agra, and other provinces, to the Company. Ahmednugger and some provinces in Gujerat are ceded to the Bombay Presidency, and Scindia agrees not to employ French or other European officers hostile to the English. 1804. Jeswunt Rao Holkar makes war on the English with forces amounting to nearly 90,000 wen. He defeats Colonel Monson, commanding a detachment</p>
+<p>(from Lake’s army) of 5000 men at Kooshalgur, and compels him to retreat to Agra with the loss of all his guns. He then attempts to take Delhi, which is bravely defended by Colonel Ochterlony.</p>
+<p>* Holkar, at the head of his cavalry, is pursued and attacked and his troops dispersed by General</p>
+<p>Lake ; while his infantry and artillery are defeated at Deeg by General Frazer, who is, however, killed in the action. Holkar flies to Bhurtpore, where the Rajah receives and assists him.</p>
+<p>Colonel Murray overruns Malwa, and captures</p>
+<p>Indore, Holkar’s capital. 1805. Lord Lake besieges Bhurtpore, but after losing nearly 3000 men in several desperate attempts to take it by storm, he is unable to capture the fortress. The Rajah, however, being alarmed, agrees to terms of peace, and compels Holkar to quit his territories.</p>
+<p>Holkar takes refuge with Scindia, who seizes the British Resident, and prepares for a renewal of the war, 1805. Runjeet Singh (born in 1780) establishes his dominion over the Punjaub. 1805. A subsidiary treaty is effected with the Guicowar</p>
+<p>Anund Rao, who cedes territories to the English. « 1805. Marquess Cornwallis arrives as Governor-General for the second time, but dies in three months, and is succeeded by Sir George Barlow, the senior mem..</p>
+<p>ber of Council, who enters into a fresh treaty with</p>
+<p>Scindia, restoring Gwalior and Gohud to him.</p>
+<p>He also makes peace with Holkar, who had been driven from Hindostan, restoring the greater part of his dominions. And the alliances entered into by Lord Wellesley with the Rajpoot States are given up, leaving them to be subjected by’ Scindia and Holkar. 1806. A mutiny breaks out among the Company's native troops at Vellore, on account of new regulations as to dress and wearing turbans, when more than</p>
+<p>100 Europeans, including fourteen officers, are killed. On the orders being revoked, the mutiny is quelled; and 600 of the mutineers are imprisoned. Lord William Bentinck, Governor of</p>
+<p>Madras, advocates a lenient course towards them, but in consequence of the mutiny, he is suddenly recalled by the Court of Directors. 1806. The Mogul Shah Aulum dies, and his son Akbar succeeds as nominal Shah. 1807. The Earl of Minto arrives as Governor-General, Sir</p>
+<p>George Barlow's appointment being vacated by the King’s Government: the latter is afterwards appointed Governor of Madras. 1809. A friendly treaty is entered into between the English and Runjeet Singh of Lahore, who had obtained possession of that city in 1800.</p>
+<p>He agrees not to make any conquests south of the Sutlege. The Mauritius taken from the French by an expe- 1810. dition from India. The English also capture the Dutch Spice Islands. Runject Singh establishes a force disciplined by 1810. Europeans, but is defeated in an attack on Moultan. 1811. An expedition under Sir Samuel Auchmuty, accompanied by the Governor-General, Lord Minto, proceeds to Java, and after a battle, in which the Dutch are defeated, the colony is surrendered to the English. Jeswunt Rao Holkar dies, having previously been 1811. insane for several years, and his dominions falling into decay, his infant son Mulhar Rao is proclaimed rajah. 1812. The fort of Kalinjer in Bundelkund taken by Colonel Martindell. 1813, The Karl of Moira (afterwards Marquess of Hastings) appointed Governor-General. 1818. Shujah Shah of Afghaunistan takes refuge in the English territory, having escaped from Lahore. 1814, Further renewal of the Company's chartex and opening of the India trade. 1814. Saad ut Ali, Nabob of Oude, dies, and his son Ghazee-ood-Deen advances two crore of rupees to the Company. 1814, The Nepaulese having made gradual encroachments on the Company's territory, Lord Moira declares « war against them, and General Ochterlony successfully invades the Ghoorka territory, and takes possession of the country from the Sutlege to the Jumna; but General Gillespie and numerous officers and men are killed at the capture of fort Kalunga, and the English fail in an attack on the fort of Jytuk. 1815, Colonel Nicolls invades the province of Kumaon, and takes Almora, the capital. 1816, Terms of peace being delayed to be ratified by the Rajah, Sir David Ochterlony obtains further advantages over the Nepaulese, defeating them in several actions, and taking the fortress of Hurriapore, on which they conclude a peace, and cede the province of Kumaon and other territory to the Company. Mandavie and Anjar, in the Cutch country, ceded to 1816. the Bombay Presidency. 1816. Lord Amherst goes on an embassy to China. Lord Moira makes war on the Pindarees, who are 1816. secretly supported by the Mahratta confederacy. They are defeated at various points, but sugceed in ravaging the dominions of the Nizam and the Reishwa, and part of the Company's territory., 1816. The Rajah of Berar dies, and his son Pursajee being blind, Appa Sahib is appointed regent, and enters into a treaty with’ the English. 1817. The Patan chiefs in Holkar’s army assume the command, and render assistance to the Pindarees. Thi Peishwa’s troops plunder and burn the British Re sidency, on which Poona is taken possession of by General Smith. 1817. The fort of Hatrass in the Dooab is taken by storm:</p>
+<p>from the zemindar, who had given protection to plunderers. 1817. Mr. Metcalfe, the Resident at Delhi, enters into a treaty with Ameer Khan, the leader of a force of</p>
+<p>Patans (or Afghan mercenaries), who had been in the service of Holkar, and received an assignment of territory from him, and who had lately been engaged in plundering Jeypore and Joudpore.</p>
+<p>Ameer Khan agrees to disband the greater part of his troops, on being guaranteed in the territory which he held. 1817, The Peishwa is compelled by the English to re-nounce his claims as head of the Mahratta confederacy. 1817, Lord Moira inereases the army acting against the</p>
+<p>Pindarees to 110,000 men, under Sir T. Hislop,</p>
+<p>Sir J. Malcolm, and others. ‘</p>
+<p>Scindia having been secretly engaged in supporting the Pindarees and giving them protection, a</p>
+<p>, further treaty is entered into with him, by which he engages to co-operate with the English, and to supply 5000 auxiliary horse; and after various contests, the Pindarees are dispersed or annihilated. 1817. Holkar’s army is defeated at Mahidpore by the</p>
+<p>English under Sir T. Hislop and Sir John Malcolm, and his Government submits to their demands.</p>
+<p>The Peishwa Bajee Rao having, under the influence of his favourite Trimbuckjee, taken up arms against the English, is defeated and pursued. 1818. After several actions and marches, he is at length surrounded and compelled to resign his authority, and the Rajah of Sattara, a descendant of the re-nowned Sevajee, having been rescued from the</p>
+<p>Peishwa, is placed by Mr. Elphinstone, the Resident at Poonah, over a portion of the ex-Peishwa’s dominions, as a tributary sovereign dependent on the English. «</p>
+<p>The Concan, Poonah, Kandeish, and territories in Gujerat, are assigned to the Bombay Presidency. 1818. Moultan is captured by Runjeet Singh. 1818. Appa Sahib, the Rajah of Berar, having acted in hostility to the English, General Doveton, after defeating the Rajah’s troops, takes possession of</p>
+<p>Nagpore, aid the Rajah is arrested by Mr. Jenkins, the British Resident, but subsequently effects “his escape.</p>
+<p>He is dethroned, and the grandson of a former</p>
+<p>Rajah who had been murdered in 1816 by Appa</p>
+<p>Sahib, is proclaimed as rajah.</p>
+<p>Some districts on the Nerbudda, and other territories, are ceded to the Company, and other districts to the Nizam.</p>
+<p>The Rajahs of Jeypore, Joudpore, Oudeypore, and other States which had been freed from the Pindarees and from the Mahratta influence, become tributary to the English, and Ajmere is ceded by</p>
+<p>Scindia to the Company. 1819. The Nabob of Oude assumes the title of King of</p>
+<p>Oude. 1819. The Marquess of Hastings is presented with £60,000 by the Company, in consideration of his services. Lands in Southern Concan ceded to ‘the Com- 1820. pany. Districts in Bejapoor and Ahmednugger ceded to 1822, the Company by the Nizam. . The Marquess of Hastings leaves Bengal, and Mr. Canning is appointed to suceced him as Governor- General of India, but soon after accepts office as Secretary of State.</p>
+<p>Mr. Adam acts as temporary Governor until the arrival of Lord Amherst. 1823, Lord Amherst arrives in India as Governor-General. The British Government enter into a treaty with the 1824, King of the Netherlands, by which Malacca and Singapore and the Dutch settlements on the continent of India, are ceded to the Finglish, who give up in exchange their claims and possessions -in Sumatra. 1824, War with the Burmese. Sir Archibald Campbell proceeds with an expedition to Rangoon, which he captures. He then advances up the river Irrawaddy, and repeatedly defeats the Burmese forces.</p>
+<p>Tavoi and Martaban, on the coast of Tenasserim, are taken, and the whole of the Burmese coast is subjected by the English. 1824. A mutiny at Barrackpoor, and many sepoys killed before it is suppressed. General Campbell advances towards Prome, which 1825.</p>
+<p>he captures, after sustaining a severe loss at Dona.</p>
+<p>bew. 1825. Assam and Arracan are taken possession of by the English. Negotiations for peace are entered upon, but prove fruitless. The Burmese army of</p>
+<p>60,000 men attack the British at Prome, but are totally defeated, and General Campbell advances to Meeaday. ‘ 1826, A treaty of peace is concluded, but not being ratified by the King of Ava, the English attack and defeat the Burmese and march towards Ummerapoora.</p>
+<p>Another battle takes place at Pagahm Mew, in which the Burmese are again defeated, and on the</p>
+<p>English army arriving within sight of the capital, the Burmese finally agree to a treaty of peace, by which they give up all their conquests, cede Arracan and provinces in Assam to the Company, and pay 10,000,000 rupees for the expenses of the war. 1826, The Rajah of Kolapore is compelled by a force under Colonel Welsh to enter into terms of alliance with the English. 1826. Bhurtpore is taken by storm by Lord Combermere, with 25,000 men, after a siege of six weeks. The usurper Doorjunt Sall is taken prisoner, and the rightful Rajah restored. 1827. The King of Delhi is divested by the English of his nominal sovereignty over India., 1828. Lord William Bentinck succeeds Lord Amherst as</p>
+<p>Governor-General He effects great reductions in the military and civil 1829. departments, and abolishes suttees in India. 1830. He proceeds on a tour of the provinces, and has a state interview with Maharajah Runjeet Singh of Lahore. 1832. A congress of Rajput princes meet Lord W. Ben- _ tinck at Ajmere, and the Rajah of Joudpore is compelled to make satisfactory terms. The administration of the Government of Mysore 1882. is assumed by the Company. The Rajah of Coorg, a sanguinary tyrant, is taken 1834. prisoner by a force under Gencral Lindsay, and deposed, his territory being placed under the Company’s Government. 1834. On the renewal of the Company’s charter they cease from trade, and surrender all their property to the Crown, retaining the government of India, subject to the directions of the India Board, and their dividend being charged on the territorial revenue. 1835. Mr. Frazer, the British Resident at Delhi, is murdered. The assassin and his employer are executed.. Lord Heytesbury is appointed Governor-General, but 1835, a change of Ministry taking place prior to his embarkation, his appointment is revoked, and Lord Auckland is appointed in his place. 1887, The King of Oude dies, and his uncle, Nusseer-ood- Dowlah, is established by the English in preference to two supposititious sons. 1838. New criminal code established in India by the</p>
+<p>British Government. 1388. Mahomed, Shah of Persia, is compelled to abandon the siege of Heraut, after attacking it for nine months with an army of 40,000 men. 1838. Lord Auckland agrees with Runjeet Singh of Lahore to support Shah Shujah against the Baurukzye rulers of Afghaunistan, they having assisted the</p>
+<p>Persians against Kamram, Shah of Heraut, and a</p>
+<p>State interview takes place on the Sutlej, 1889. Sir John Keane proceeds with an army from Bombay to Scinde, and the Ameers refusing a passage, he captures Hyderabad.</p>
+<p>The port of Kurrachee is also taken, and the</p>
+<p>Ameers become tributary to the English.</p>
+<p>The original Amecrs of Scinde were four brothers, chiefs of a Beloochee tribe called Talpoor, who, in the close of the eighteenth century, established their authority over Scinde, as a tributary</p>
+<p>State to Timour Shah of Afghaunistan, but subsequently asserted their independence.</p>
+<p>The last surviving brother, Mourad Ali, died in</p>
+<p>1888, when 2 contest arose among their sons, which ended in the establishment of three distinct governments, namely, the Ameers of Hyderabad,</p>
+<p>Khyrpore, and Meerpore. 1839. The Bengal army unites with the Bombay force and</p>
+<p>Shah Shujah’s troops at Shikarpore.</p>
+<p>March. The army advances through the Bolan</p>
+<p>Pass to Quettah, after suffering great losses and hardships from want of provisions, and the attacks of the Beloochees. 1839. April. Candahar is taken by the English, Kohandil-Khaun, the ruler, having fled to his brother at</p>
+<p>Cabul.</p>
+<p>July. Sir John Keane takes Ghuznee by storm, and Hyder Khaun, the governor (a son of Dost</p>
+<p>Mahomed), is made prisoner.</p>
+<p>August. Dost Mahomed Khaun’s troops disperse, and he is compelled to fly to Bokhara. Cabul is taken possession of by the English, who reinstate</p>
+<p>Shah Shujah.</p>
+<p>Kelat is taken by storm by General Willshire, and the Khaun killed in the attack.</p>
+<p>The main body of the army under Sir John</p>
+<p>(afterwards Lord) Keane returns to India, Icaving a part for the protection of the Shah. 1839, July. Runjeet Singh, Maharajah of Lahore, a faithful ally of the English, dies in his sixtieth year, and is succeeded by his son Kurruck Singh. 1839, Aden is taken by the English from the Arabs. 1839, The Rajah of Sattara having acted in direct opposition to the British Resident, is dethroned, and his brother proclaimed Rajah. 1839. The Nabob of Kurnoul is attacked and made prisoner by an English force, and the greater part of his troops destroyed, when a great quantity of cannon, powder, and warlike materials are captured. 1840. An expedition sails from India under Commodore</p>
+<p>Sir Gordon Bremer, to attack the Chinese. He blockades Canton and captures Chusan. 1840. The Russians send an army to attack Khiva, but the severity of the weather compels them to return. 1840. Dost Mahomed, having received aid from the Walee of Khooloom, advances with 8000 men, but is defeated by Colonel Dennie, with a small*force, at</p>
+<p>Bamean. 1840. Kelat is reoceupied ,by Nusseer, the son of the late</p>
+<p>Khaun, but on the approach of an English detachment, he abandons the place and plunders</p>
+<p>Gundava. He is defeated, and surrenders, 1810. Aden is repeatedly, but ineffectually, attacked by the</p>
+<p>Arabs. 1840. Sir Robert Sale captures several forts in Kohistan, and Dost Mahomed, having been again defeated at</p>
+<p>Purwan by Sale, surrenders himself to Sir William</p>
+<p>MacNaghten, the envoy at Cabul. 1840, Kurruck Singh, of Lahore, dies and is succeeded by his son, Nao-Nehal Singh, who in returning from his father’s funeral is killed by the fall of a gateway; and Shere Singh, an illegitimate son of Runjeet Singh, is proclaimed as Maharajah. 1841. Canton is captured by the English, and a ransom of</p>
+<p>6,000,000 dollars paid by the Chinese. 1841, October. The English at Cabul having omitted payment for keeping open the Khoord Cabul Pass, the Ghilzies stop the communication with India. Sir R. Sale forces the passes, and after fighting nearly the whole way, arrives at Jellalabad in a month from leaving Cabul. 1841. November. An insurrection takes place ugainst the English at Cabul, in which Sir Alexander Burnes is killed. General Elphinstone is attacked in the cantonments, and a fort containing most of the provisions is taken. The English repel several attacks, but, being in want of provisions, Sir Wm. MacNaghten, the envoy, agrees to terms for evacuating Afghaunistan, December, He is treacherously killed at an interview with Akbar Khaun, son of Dost Mahomed. 1842, January. General Elphinstone agrees to further terms with Akbar Khaun, to give up the treasure and most of the guns on being allowed to proceed to Jellalabad. The troops, amounting to 4500—including one regiment of Europeans, with 12,000 camp followers, besides women and children — commence the march, but are immediately attacked by the Afghauns. They proceed in a disordered state, abandoning the guns, and great numbers perishing in the snow from cold and starvation. The ladies are surrendered to the care of Akbar Khaun. General Elphinstone and Colonel Shelton attempt a parley with Akbar, but, with several other officers, are detained as prisoners, and the remnant of the army is incessantly attacked by the Afghauns until reaching the pass of Jugdulluck, where the slaughter becomes dreadful, and a general dispersion takes place. The greater part perish, a few only being made prisoners. Several officers attempt to escape on horseback, but are attacked by the native tribes, and Doctor Brydon alone reaches Jellalabad, wounded and almost exhausted. 1842. January. General Nott, commanding 10,000 men at</p>
+<p>Candahar, after vainly endeavouring to sexid relief to Cabul, is attacked by the Afghauns, who are joined by Prince Sufter Jung, a son of Shah</p>
+<p>Shujah. Nott marches out and totally defeats his opponents,</p>
+<p>On receiving General Elphinstone’s order to evacuate Afghaunistan, he refuses compliance, and again defeats the Afghauns, pursuing them thirty miles. 1842, February. Lord Ellenborough arrives at Calcutta, as Governor-General. 1842. February and March. Akbar Khaun, with a large force, attacks Jellalabad, which is gallantly defended by Sir R. Sale, who finally captures Akbar’s camp and disperses his troops. 1842, March. Colonel Palmer, with a garrison of 1000</p>
+<p>Indian troops, is compelled to surrender the fortress of Ghuznee to Shums-ood-Deen Khaun. 1842. April. General Pollock forces the Khyber Pass, and arrives with 8000 men at Jellalabad. A division of the Sikh army from Lahore accompanies him, and holds possession of the Khyber.</p>
+<p>April. Shah Shujah, who had maintained himself in the Bala Hissar, at Cabul, having levied fresh troops, issues out of the fort, but is shot dead by a party in ambush. Hisson Futteh Jung is set up as Shah, but Akbar, being subsequently appointed Vizier, obtains possession of the Bala</p>
+<p>Hissar. 1842. August. General Nott, having received supplies sunder General England, evacuates Candahar and marches towards Ghuznee.</p>
+<p>September. Having defeated Shums - ood - Deen</p>
+<p>Khaun and dispersed his army, he recaptures</p>
+<p>Ghuznee, and destroys the fortifications.</p>
+<p>He recovers most of the sepoys captured at</p>
+<p>Ghuznee, and having again defeated Shums-ood-</p>
+<p>Deen Khaun, he finally joins General Pollock at</p>
+<p>Cabul.</p>
+<p>Futtch Jung arrives as a fugitive in the British camp.</p>
+<p>General Pollock defeats Akbar Khaun at Tezeen, and takes possession of Cabul without further opposition.</p>
+<p>The English prisoners of Akbar Khaun, including the ladies, having been sent to Bamean, recover their liberty by promising a reward to + the officer in charge of them, and meet a body of cavalry sent from Cabul to their rescue.</p>
+<p>Istalif, in Kohistan, is taken by storm, by the</p>
+<p>English, and subjected to a general plunder and massacre. 1842. Octaber. The English forces leave Cabul, having previously blown up the Bazaar, and destroyed great part of the city. 1842, November. The fortress of Jellalabad is razed to the ground, and the English troops evacuate Afghaunistan.</p>
+<p>Dost Mahomed and the other Afghaun prisoners are released by Lord Ellenborough. 1842. Peace made with the Chinese, who agreee to pay</p>
+<p>21,000,000 dollars, to cede Hongkong to the English, and to allow trade at five of their ports. 1843. Dost Mahomed Khaun returns to Cabul, and reinstates himself in authority. 1843, The Ameers of Scinde having failed in payment of tribute, and showing hostile designs, a new treaty is proposed to them, which is signed by the Ameers, but in a few days after the British Resident, Major</p>
+<p>Outram, is attacked by their troops. He, however, escapes with his escort of 100 men toa steamer in the Indus. 1848. General Sir Charles Napicr marches from Halla, with 2800 men, towards Hyderabad, and defeats the enemy, amounting to about 30,000, in a pitched battle at Meeanee, capturing their camp, with the artillery, treasure, and stores. Six of the Ameers give themselves up as prisoners, and Hyderabad is surrendered to the English. Shere Mahomed,</p>
+<p>Ameer of Meerpore, having advanced with an army of 20,000 men to Hyderabad, Sir C. Napier, having received reinforcements, attacks him and routs his army at Dubba. Shere Mahomed flies and rallies a portion of his troops, but is again defeated, and his forces are ultimately dispersed, the Ameer, with a few followers, escaping into the desert. 1843. Scinde is declared by the Governor-General to be annexed to the British dominions. 1843. Maharajah Shere Singh of Lahore, and his son</p>
+<p>*Purtaub Singh, are murdered by one of the chiefs, who also shoots Dyaun Singh the minister, and proclaims Dhuleep Singh, another son of Runjeet</p>
+<p>Singh, ten years of age, as Maharajah.</p>
+<p>But Heera Singh, son of Dyaun Singh, takes possession of Lahore, and puts the murderer to death. He acknowledges Dhulecp Singh as Maharajah, and carries on the government of Lahore in his name. 1843. Scindia, Maharajah of Gwalior, having died without issue, a relative is adopted by the Maha Rance his widow, during whose minority a regent is appointed and approved by the British Resident.</p>
+<p>Shortly after the regent is forcibly driven from</p>
+<p>Gwalior by a chief who had obtained the contfidence of the Maha Ranee, and who shows a feeling hostile to the English.</p>
+<p>General Sir Hugh Gough advances from Agra with 14,000 men, and is joined by the Governor-</p>
+<p>General, Lord Ellenborough.</p>
+<p>He attacks the Mahratta army, amounting to</p>
+<p>18,000 men, with 100 guns, at Maharajpoor, and totally defeats them with the loss of 8000 men and the greater part of their guns. The English have</p>
+<p>800 killed and wounded. 1848 . On the same day another victory is gained over a body of the Mahrattas at Punniar, by General</p>
+<p>Grey, who had advanced from Bundelkund.</p>
+<p>The Gwalior authorities submit to the demands of the English. The Mahratta army is disbanded, and a British force is left to be maintained there, at the cost of the Gwalior Government. . Lord Ellenborough is recalled by the Court of Di- 1844 rectors, against the remonstrance of the Queen's</p>
+<p>Ministers. Sir Henry Hardinge is appointed to succeed as Governor-General. On the return of the former to England he is created Earl of Ellenborough, and made a Knight of the Bath. . December. Heera Singh, the Vizier at Lahore, put to 1844 death by the army, instigated by the mother of the young Maharajah Dhuleep Singh and her brother Jowahir Singh, who is appointed Vizier in May following. 1845 . July, Peshawura Singh, another son of Runjeet</p>
+<p>Singh, proclaims himself Maharajah.</p>
+<p>September. He surrenders and is put to death by</p>
+<p>Jowahir Singh. But the army, being displeased at his death, seize the Vizier and shoot him, and after some months’ interval Lal Singh is declared Vizier. 1845 . December. The Sikh army of 40,000 men under Tej</p>
+<p>Singh and Lal Singh cross the Sutlej and threaten</p>
+<p>Ferozepore.</p>
+<p>_ Sir H. Hardinge and Lord Gough hasten to oppose them, and a battle is fought at Moodkee, in which Lal Singh is defeated, with the loss of seventeen guns. 1845. Three days afterwards the entrenched camp of the Sikhs at Ferozeshuhur is attacked and taken on the second day by the English, but with a heavy loss on the part of the victors, The Sikh com- *manders are suspected of treachery. 1846. January. The English wait for a supply of guns and ammunition. Runjoor Singh, with 10,000 Sikhs, threatens Loodiana. Sir Harry Smith, with about 4000 men, engages him at Buddiwal, but is compelled to retreat, and loses great part of his stores and baggage. Sir H. Smith being reinforced marches from Loodiana with 11,000 men, and totally defeats the Sikhs at Aliwal, capturing fifty guns. February. Lord Gough having received a convoy of heavy guns and stores, attacks the Sikhs in their intrenched position at Sobraon on the Sutlej. Tej Singh flies and breaks the bridge over the Sutlej. The Sikhs are defeated with great loss, many being drowned, and all their guns taken. The English cross the Sutlej and march to Lahore, where a treaty is concluded, by which the Sikhs cede the country between the Sutlej and the Beeas, and agree to pay an indemnity of a nullion and a half sterling. 1846, March. Gholaub Singh of Jummoo, having held aloof from the other Sikh forces, the English enter into a treaty with him in consideration of his paying part of the indemnity, by which he is installed as Maharajah of the hill provinces of the</p>
+<p>Punjaub, including Jummoo and Cashmere.</p>
+<p>Lal Singh and the other Sikh chiefs being afraid of the army, request the continuance of an English force at Lahore during the minority of Dhuleep</p>
+<p>Singh. 1847. Lal Singh superseded as Vizier at Lahore, on suspicion of treachery. 1847, Lord Dalhousie succeeds Lord Hardinge as Governor-General of India. 1848. Two English officers (Vans Agnew and Anderson)</p>
+<p>are assassinated at Moultan, and the Governor</p>
+<p>Moolraj commences hostilities.</p>
+<p>Lieutenant Edwardes raises a native force, and with the assistance of the Rajah of Bahawulpore defeats the troops of Moolraj in two battles, and confines them to the city. Forces are sent from</p>
+<p>Lahore under Shere Singh and General Whish to besiege Moultan. Shere Singh with his army deserts, but Moolraj refuses to receive them, and</p>
+<p>Shere Singh marches to join his father, Chutter</p>
+<p>Singh, who had revolted at Peshawur. 1848. General Whish is compelled to raise the siege of</p>
+<p>Moultan,</p>
+<p>The whole Sikh army join in the insurrection against the English. Shere Singh’s force is greatly increased, and he threatens Lahore. 1848. November. Lord Gough advances with a large force from Ferozepore, and the Sikhs retreat to the river Chenab.</p>
+<p>Tn an action at Ramnugger, the English cavalry is worsted and Colonel Cureton killed.</p>
+<p>« Lord Gough having been joined by troops and artillery, endeavours to force the passage of the</p>
+<p>Chenab.</p>
+<p>Sir Joseph Thackwell with a detachment crosses the river at Vuzeerabad, and advances to Sadoolapoor, where he is attacked by Shere Singh, who is repulsed with a heavy loss, and retreats towards the Jhelum. 1848,° December. Lord Gough crosses the Chenab, and pursues the Sikhs. 1849. January. He attacks them ina strong position at</p>
+<p>Chilianwallah, but is repulsed, with the loss of</p>
+<p>2400 men; the 24th English Regiment being almost annihilated. General Pennycuick and many officers killed, and six guns, with a quantity of ammunition, taken by the enemy.</p>
+<p>Chutter Singh joins his son with reinforcements.</p>
+<p>Lord Gough entrenches his camp, and waits the result of the siege of Moultan.</p>
+<p>Moultan being again attacked by General Whish is captured, and Moolraj is made prisoner.</p>
+<p>_ February. Shere Singh evacuates his intrenchments at Russool, and marches towards the</p>
+<p>Chenab.</p>
+<p>Generals Whish and Dundas, with the troops from Moultan, join Lord Gough. 1849. February. Shere Singh, with his Afghan allies under</p>
+<p>Akram Khan, is attacked by Lord Gough at</p>
+<p>Gujerat, and totally defeated with great loss of men, and fifty-three guns captured..</p>
+<p>The English loss is 670 killed and wounded.</p>
+<p>March, Sir Walter Gilbert makes an energetic pursuit, and Chutter Singh and Shere Singh surrender with 16,000 men and 41 guns,</p>
+<p>He follows the retreating Afghauns. The Ameer</p>
+<p>Dost Mahomed evacuates Peshawur, which he had occupied, and escapes through the Khyber Pass.</p>
+<p>March. The government of the Punjaub is assumed by the English, who assign a large pension to Dhuleep Singh. 1850. The 66th Regiment of Bengal Native Infantry mutiny, and are disbanded by Sir Charles Napier, the Commander-in-Chief. 1851. The ex-Peishwa Bajee Rao dies, and his adopted son, Nana Sahib, claims a continuance of his pension, which is refused. 1852. War with the Burmese. Rangoon taken by General Goodwin. The English capture Prome and</p>
+<p>Pegu.</p>
+<p>The Burmese defeated in an attempt to retake</p>
+<p>Pegu, which is annexed to the Government of</p>
+<p>India. 1859. The Rajah of Nagpore dies, and his dominions are taken possession of by the English. 1856, The Marquess Dalhousie deposes the King of Oudeand annexes his territories. He is succeeded as</p>
+<p>Governor-Gencral by Viscount Canning.</p>
+<p>War with Persia; a force from Bombay captures</p>
+<p>Bushire. 1857. Jenuary. Gencral Outram defeats the Persian army at Mohammerah—peace concluded. 1857. May. The Bengal native troops at Meerut and other places, kill their English officers and march to</p>
+<p>Delhi, where they are joined by three other regiments, and proclaim the old King of Delhi as</p>
+<p>Emperor of Hindostan. A massacre of the</p>
+<p>Europeans, including women and children, ensues.</p>
+<p>General Anson arrives before Delhi with a small force of Europeans, but dies of cholera a few days after.</p>
+<p>At Meean Meer near Lahore, four regiments of native troops are disarmed by General Corbett, under the order of the Commissioner, Mr. Montgomery,</p>
+<p>And four other regiments are disarmed at Pcshawur.</p>
+<p>June. The insurrection spreads generally among the Bengal native army.</p>
+<p>Three regiments are disarmed at Moultan by order of Sir John Lawrence. 1857. June. Nana Sahib, the heir of the ex-Peishwa of the Mahrattas, joins the rebels and attacks Sir Hugh Wheeler in his entrenchments at Cawnpore, but is driven back. General Barnard arrives before Delhi with about 4000 troops and entrenches his camp, in which he resists several attacks of the enemy. Sir H. Wheeler is wounded in a saily from Cawnpore, and the English there surender, on condition of being allowed to depart for Allahabad; they embark in boats, but are immediately attacked and most of them killed, the women and children being rescrved as prisoners. July. Sir H. Lawrence is mortally wounded at Lucknow. Major Banks succeeds him as commissioner, but is shortly afterwards killed; and Colonel Inglis takes the command of the troops and maintains his position. General Barnard dies of cholera before Delhi. Gencral Nicholson, on his march from Lahore, defeats the rebels at Sealcote. General Havelock advances with 2000 men to Cawnpore, and defeats Nana Sahib, who, having slaughtered the women and children in his power, blows up the magazine, and retires to Bithoor, where Havelock attacks and defeats him, taking twenty guns, and Bithoor is burnt. The Karl of Elgin orders the troops sent to China from England to go to Calcutta, and sails there from Hong Kong with additional forces. 1857. July. Havelock, with a small body of Kuropeans, repeatedly defeats the insurgents. August. General Wilson having twice defeated the enemy in his advance from Mecrut towards Delhi, succeeds to the command there, and is sjoincd by General Nicholson with a force from Lahore, who defeats a body of the enemy at Nujuffghur. Gholaub Singh dies at Cashmere. September. Delhi is taken by storm after six days’ fighting on the 2ist September, but most of the sepoy rebels escape, and march southwards towards Lucknow. Nicholson is mortally wounded in the attack. The King surrenders to Licutenant Hodson, and two of the princes are shot. Havelock is joined by Sir James Outram, and with 2500 men forces the enemy’s entrenchments at Lucknow, and relieves the Europcans besieged in the Residency, but Lucknow is still surrounded by large bodies of rebels. October. Colonel Greathed marches from Delhi, and defeats the Indore Contingent near Agra. November. Sir Colin Campbell, as Commanderin-Chief, arrives at Cawnpore with reinforcements. He marches to Lucknow, and after two days’ fighting his way through the entrenchments, joins</p>
+<p>Generals Outram and Havelock, but is compelled to evacuate Lucknow. 1857. He carries off the heroic garrison and all the</p>
+<p>Europeans in safety, and leaving Outram at Alumbagh, to watch the enemy, he returns to Cawnpore, where the garrison had been repulsed with severe loss, and driven into the fort, by the Gwalior Contingent troops. e</p>
+<p>He defeats the enemy, taking sixteen guns, and sends General Grant in pursuit, who attacks and routs a body of them on the next day, capturing more guns and stores.</p>
+<p>November. General Havelock dies at Alumbagh. 1858. January. The enemy being concentrated in great force at Lucknow, repeatedly attack Alumbagh, but are repulsed with great loss by Outram.</p>
+<p>Sir C. Campbell disperses a body of the enemy at Futtehghur.</p>
+<p>Saugor relieved by Sir Hugh Rose. 1858. March. Campbell and Outram, with nearly 50,000 men, attack Lucknow. They are joined by a Nepaulese force, under Jung Bahadoor, and capture the city after ten days’ siege; but large bodies of the rebels escape northwards, the want of cavalry preventing any effectual pursuit.</p>
+<p>May. Calpee taken by Sir H. Rose.</p>
+<p>June. Scindiah Maharajah of Gwalior is attacked by the rebels, when most of his troops desert, and he escapes with a small guard to Agra; but Sir H. , Rose soon recaptures Gwalior, and restores Scindiah to power. 1858, August. The Government of India taken from the</p>
+<p>Company by Act of Parliament, and assumed by the Crown.</p>
+<p>Lord Stanley appointed Secretary of State for</p>
+<p>India, with a Council of fifteen members.</p>
+<p>THE END.</p>
+<p>Woodtal! &amp; Kinder, Printers, Anget Court, Skimuer street, London.</p>
+<p>MAPS OF INDIA, CHINA, ETC. ALL FROM THE LATEST SURVEYS, AND DRAWN BY</p>
+<p>JOHN WALKER, Geographer to the E. 1. Company, MAP OF INDIA; Showing the Briush Territories subdivided into Collectoratcs, and the position and boundary of each Native State chiefly compiled fiom ‘Trgonometrical Surveys, evecuted by order of the Honourable Court of Directors of the East India Company. On six sheets—Size, 5 ft Gin. high, 6 ft. &amp; m. wide, 2l., or, on cloth, m a case, 2d. 12s. Gu.; or, with rollers and varnished, 32. 8s A GENERAL MAP OF INDIA; Compiled chiefly from Surveys exceuted by order of the Honourable East Tndia Company. On six sheets—Sizc, 5 ft. 3in, wide, 5 ft. 4m. lugh, 2/.; or, on cloth, in a case, 20. 12s. 6y., or, with rollets and varnished, 3! 33. MAP OF INDIA; From the most 1ecent Authorities. On two sheets—Size, 2 ft. 10 in, wide; 3 ft. 3 in. high. 16s., or, on cloth, ma case, 1/. 1s, MAP OF THE ROUTES IN INDIA; With Tables of Distances between the prmapal Towns and Miltary Stations. On one sheet—Sizc,2{t Sin wide, 21t 9in hich, Ys., or, on cloth, ma case, 12s MAP OF THE WESTERN PROVINCES OF HIN-</p>
+<p>DOOSTAN, The Punjab, Cabool, Sinde, Bhawulpore, &amp;e., including all the States between Caudaliur and Allababad. On four sheets—Size, + ft. 4 in wide, 4 ft. 21m, ngh, 305 , or, on cloth, in a case, 2¢ 5 or, on rollers and varnished, 2/, 10s, MAP OF INDIA AND CHINA, BURMAH, SIAM, the Malay Penmsula, and the Kimpne of Anam. On two sheets—Sice, £ it. 3 an. wide,<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">1</a></sup></p>
+<p>Published four times a month, immediately on arrival of the Marseilles portion of each Over land Despatch from India,.</p>
+<p>Subscription (payable in advance), 24s. a Year, Single Copy, 6d. ALLEN’S INDIAN MAIL</p>
+<p>OFFICIAL GAZETTE</p>
+<p>FROM INDIA, CHINA, AND ALL PARTS OF THE EAST. Autey’s Ixptan Mam contains the fullest and most authentic Reports 4 all important Occurrences in the Countries to which it is devoted, compiled| chiefly from private and exclusive sources, It hag been pronounced by the Press in general to he indispensable to all who have Friends or Relatives i inj the East, as affording the only correct information regarding the Services, ! Movements of Troops, Shipping, and all events of Domestic and individual interest. The subjoincd list of the usual Contents will show the importance and variety of the information concentrated in Auuuy’s Inpran Mat.</p>
+<p>Summary ard Review of Eastern News. Précis of Public Intelhgence. Ter Mayesty’s Forces in the East Selections from the Indian Press, Domestic lutelhyence—Buths, Movements of ‘Troops. Marpages, Government General Orders, Courts Martial, Shipping—Arnival of sug Appowtments, Furloughs, &amp;c. » Passengers wil, ” Departure of Slups</p>
+<p>Military, Vassengers.</p>
+<p>Ecclesiastical, and Cominercial—State of the Markets,</p>
+<p>Marine, » Tndian Securities Under the head of each Presidency » Freights, &amp;e.</p>
+<p>Home Intelligence relating to India, &amp;c. Onginal Articles. Arrivals reported in England. Miscellaneous Information. Departures Appoimtments, Extensions of Furloughs, &amp;c. Shipping—Armval of Ships.</p>
+<p>vale » Passengers.</p>
+<p>Military » Departure of Skips,</p>
+<p>Ecclesiastical, and ” Passengers.</p>
+<p>Manne. » Vessels spoken with, Review of Works on the Last.—And Notices of all Affairs connected with India and the</p>
+<p>Services,</p>
+<p>LONDON:</p>
+<p>Wn. H. ALLEN anv CO., 7, LEADENHALL STREET, To whom all Communications for the Editor and Advertisements, are requested to be addressed.</p>
+<p>954 A)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0097.jpg" alt="Page 97 of the scan: a picture, a plate or a page with little text." loading="lazy" width="446" height="764">
+<figcaption><strong>Scan page 97.</strong> Page 97 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="446" height="764">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0101.jpg" alt="Page 101 of the scan: a picture, a plate or a page with little text." loading="lazy" width="446" height="764">
+<figcaption><strong>Scan page 101.</strong> Page 101 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="446" height="764">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 35–102 of the <a href="https://www.indianculture.gov.in/rare-books/title=Chronological_Account_of_India:_Showing_the_Pri.../nid=3071971">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p98-1">
+<p>ft. din figh, 168.5 or, on cloth, m a case, 11, 5s. MAP OF THE STEAM COMMUNICATION AND</p>
+<p>Overland Routes between Kngland, Lidia, Chua, and Austraha. In a case, l4s., on</p>
+<p>rollers, and varnished, 18s. MAP OF THE PUNJAB AND SIKH TERRITORY.</p>
+<p>On one sheet, 5s.; or, on cloth, ma case, [Skt.] MAP OF [Skt.] AND THE ADJACENT</p>
+<p>[Skt.]</p>
+<p>On one shect—nuze, 2 ft. 3 in, wide, 2 ft. 9 in. high, 9s.; or, on cloth, in a case, 12s, MAP OF CHINA; From the most Authentic Sources of Information. One large shect—Suze, 2 ft, 7 in. wide; 2 ft,2in. Iugh, 6 ; 01, on cloth, ina case, 11s. MAP OF THE [Skt.] EMPIRE,</p>
+<p>Showing the Anneaed Instiict ot Pegu. One sheet, 3s. Gd,; or, on cloth, in a case, 5s. MAP OF ARABIA; From all the most recent authoriqes, by order of the Court of Directors of the East</p>
+<p>India Company. Size, 3 ft. 3.in. ugh, 4/t, 3in. wide. On cloth, m uw case, ll, 58,</p>
+<p>London; Wm, H, ALLEN and Co., 7, Leadenhall Street.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. PART I.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. PART I.
+</div>
+</div>
+</a>
+<a href="../lib-ic-3072371-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

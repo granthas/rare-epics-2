@@ -1,0 +1,861 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2676002-text/contents.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="part-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONTENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The History of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-family-traditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. I.—FAMILY TRADITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="contents_1">CONTENTS<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>Importance of the history of India New phases of civilization Significance of the religions Indicates the past and present condition of a 1 people confided to Great Britain as a trust History of British administration distinct from the history of the Hindts. Difficulties in apprehending the history of the Hundts Personal observation of comparatively small value Imperfect knowledge of Oriental scholars Knowledge of the masses in England of recent growth History of India to be found in the Maha Bhérata and Ramayana . .. Comprehensive character of the two poems Interminable length and confusion of traditions and ideas Familiarity with “the two poems indispensable to a knowledge of the Hindas Vast influence exercised by the two poems upon the masses Their extraordinary popularity. Belief in beneficial results of reading them or hearing them read Long chronological interval between the age in w hich the events took ‘place and the age in which the Mahé Bharata and Ramayana were composed. Events coloured by the ideas of the subsequent age. Changes in religion during the interval. Distinction between the Vedic and the Brahmanic periods The Vedic period coeval with the main events recorded in the two Epics The Brahmanic age coeval with the composition of the two Epics Characteristics of the Vedic period .. Characteristics of the Brahmanic period Patriarchal simplicity of the Vedic period wanting in the later age of Brahmanical ascendancy N ecessity for glancing at the civilization and religion of the</p>
+<p>Vedic age, before commencing the Maha Bharata and</p>
+<p>Raméyana . . : : . The Vedic people. .. The white-complexioned Aryans of the Punjab. The black-complexioned settlers who preceded the Aryans, and who are regarded as aborigines Similarity between the patriarchal life indicated in the Vedic hymns and that indicated in the Mahé Bharata Prayers for rain, abundant harvests, prolific cattle, bodily vigour, long life, numerous progeny, etc.. Vedic deities mere Personifications of the abstract powers of nature. Confusion in the personifications Distinction between Indra, the sovereign god who sent the rain, and Varuna, the god of water, or the ocean Conception of Agni, as the god of light as well as of fire. Separate deification of the Sun and Moon. Distinction between Vayu, the god of wind, and the Maruts, or breezes : Leading Vedic deities Indra Varuna Agni Surya. Soma, or Chandra Vayu Maruts Yama, the god of death, or or judge of the dead Fanciful personifications which appear to have been ‘vegarded as minor deities . . : : Child-like form of worship No idols or temples Presentation of simple articles of food to the different deities through the medium of fire. The gods invested with human wants and “aspirations, and invoked to partake of food Flesh offerings. Religious rites connected with eating and drinking, and performed at every meal . . Connection of cooking with sacrifice. Greatness of the preparations varied with the importance of the occasion : : . : .. Daily meals . . . . . Grand entertainments Exultation of the worshippers i in the gratification of the gods The deities supposed to be attracted by the noise of the mortar and churning sticks Relations between the Vedic Aryans and their deities resembling those between children and a father Necessity for a further development of the characteristics of the leading deities Characteristics of Indra, or the god of the firmament Attributes of a human hero superadded to those of the &gt; god of the firmament. Frequently addressed in familiar terms Partiality for strong drink Hymned as the discoverer of the soma plant Spiritualization of Indra, into a personified idea of the firmament Indra, the hero of the Aryans, and foe of the aborigines Character of the Vedic hymns addressed to Indra Invocations to Indra in his human capacity .. Invocations to Indra as the Supreme Being Characteristics of Agni or Fire. Mysterious attributes of fire Family associations connected with fire in cold climates Reverence excited amongst a primitive people by the presence of fire : .. General utility of fire. Higher manifestations of fire Presence of fire necessary at the marriage ceremony Agni, or Fire, represented i in various forms Agni as an immortal being Agni as a priest and divine messenger Agni as the devouring element Character of the Vedic hymns addressed to Agni Invocations to Agni as a “destroyer. Invocations to Agni in his domestic capacity Invocations to Agni as a deity :. Invocations to Agni as the Supreme Being Language of praise to be distinguished ‘from the expression of thought : :. Indra and Agni, the chief gods of the Rig-V eda Characteristics of Varuna, or Water Mysterious attributes of water . Water a purifier and a household necessity Ideas awakened by the currents of great rivers Springs and rivers generally separated into indiv idual abstractions . . .. Conception of a god of the ocean Distinction between a material conception of a sea monster, and the Aryan conception of a spiritual existence Varuna considered as a deity who rewards goodness and punishes sin . Deep religious feeling in a a hymn addressed to Varuna Characteristics of Surya, or the Sun. Prominence of the Sun in all ancient religions Personification of the Sun one of the earliest efforts of ancient bards : .. The golden chariot and invisible steeds . Attributes of Sirya similar to those of Agni . .. Strya a distinct personification from Agni Surya regarded as the mythical ancestor of the Solar race of Ayodhyd Strya regarded as a divine spirit pervading all things The Gayatri . . .. The twelve Adityas. The god Vishnu originally an “Aditya .. Characteristics of the minor Vedic deities . .. Soma, or Chandra, or the Moon Connected in the Vedas with the soma plant Regarded as the mythical progenitor of the Lunar race of Bharata . . The two Aswins : . Vayu The Maruts. Characteristics of Ushas, « or the dawn Contrast between the conception of Ushas and "that of Indra Poetry of the conception of Ushas .. Associations connected with the dawn in India .. Vedic hymns addressed to Ushas as a maiden Vedic idea of Ushas as a deity .. Minor Vedic deities the mere personifications ‘of poetry Comparison of ancient and modern personifications Vedic conception of one Supreme Being Monotheistic verses Grand monotheistic hymn translated by Professor Max Miller Vedic conception of marriage Subsequent decay of the Vedic religion i in the Brahmanic age Changes in circumstances and geographical position .. Existence of a military class and institution of caste Origin of the caste system in the period between the Vedic and Brahmanic ages”. Question of how far the establishment of the Aryans, as a conquering power, was calculated to lead to the introduction of caste.. Importance of the question from the general tendency of foreign conquest to create a caste feeling Question of how far the elements of an opposition of classes are to be found in the Rig-Veda. Four castes existing in the Brahmanic age Bréhmans. : .. Kshatriyas, or Rajas. Vaisyas .. Sidras . Outcastes and slaves Bréhmans, Kshatriyas, and Vaisyas distinguished from the Stidras by the thread, and the designation of ‘twice born” Hypothesis that the three twice-born castes are descendants of the Aryans of the Rig-Veda, and that the Sfdras are a pre-Aryan people . .. Antiquity of the Pariahs, or outeastes. Three distinct classes of worshippers indicated in the Rig- Veda Ist, A peaceful and religious class, the ancestors of Brahmans 2nd, A military class, the ancestors of the Kshatriyas Marks of difference between the peaceful and the military class. Increased prevalence ‘of animal sacrifices when the Aryans became a conquering power .. 3rd, A mercantile class, the ancestors of the Vaisyas. Origin of the difference between the Bréhmans and the Kshatriyas . . . Characteristics of the Bréhmans Characteristies of the Kshatriyas Extent of the separation between the Brihmans and the Kshatriyas in the Vedic age . .. Rise of Brahmanical ascendancy Traditions and institutions in the Mab4 Bharata and Raméyana, chiefly of Kshatriya origin. Exaggerations and embellishments of the Kshatriya bards Later Brahmanical compilers of the Maha Bharata. Their falsifications and interpolations Data by which the fact of an interpolation can be established Buddhistic element in the Mahé Bharata Form in which the two Epies are exhibited in the present history Neither @ translation nor an analysis, but a condensed paraphrase interspersed with explanation, commentary, and historical inferences Degree of credibility to be attached to the subject matter thus exhibited Exaggerations and embellishments to be treated with leniency. Simple character of ancient Hindé historians Ballad histories Excitement of the audience Circumstances under which portions of the Epics : are chaunted or read.</p>
+<p>PART II.</p>
+<p>CHAPTER I.</p>
+<p>FAMILY TRADITIONS OF THE HOUSE OF BHARATA. Opening scene of the Mahd Bharata at Hastindpur, near the modern Delhi Significance of the site as an outpost of the Aryans Approximate description of Hastindpur The City The Palace. The Council Hall The Raj. The Ra of Bharata, an Aryan empire, established by the hero Bharata amidst an aboriginal population Doubtful extent of the Raj. Name of Bharata applied in modern times to all India Mythical character of the more ancient traditions of the royal house of Bhérata, which precede the main story of the great war Kshatriya myth that the Rajas of Bharata were descended from the Moon. Brahmanical myth that the Moon itself was * begotten by an ancient Rishi Commencement of the main story of the Mah4 Bhdrata with Raja Dhritardshtra Legends of the Rajas of Bhérata from Bhérata to Dhritardshtra Four legends : .. 1st, Legend of Raja Bharata. Amour of Dushyanta and Sakuntala in the jungle Bharata, the son of a Raja by the daughter of a Brahman Curse of Durvasa the sage The lost ring The ring found Raja Dushyanta sees his son Bh4rata_ playing with lions. Dushyanta takes Sakuntal4 to wife, and acknowledges Bharata to be his son. Foundation of the great Raj of Bhérata by Raja Bharata Review of the foregoing story of the birth of Bharata Significance of the tradition rendered perceptible by eliminating the supernatural incident of the curse of Durvdsa. Historical form of the tradition Gandharva marriage, a union without marriage ceremonies. Reluctance of the Kshatriya to acknowledge the daughter of a Bréhman to be his wife. Inferiority of the Bréhman to the Kshatriya ix in the Vedic age. 2nd, Legend of Raja Santanu. Desire of old Raja Santanu for a young wife Vow of his son SAntanava, who was henceforth known as Bhishma, or “the dreadful” . . :. Death of Raja Santann Review of the foregoing legend of Raja Séntanu. Bhishma, a leading character in the Mahé Bharata 3rd, Legend of Raja Vichitra-virya Loyalty of Bhishma towards his two half-brothers Accession of Vichitra-virya Legend of Bhishma carrying away the three daughters of the Raja of Benares to be wives to Vichitra-virya. Bhishma defeats all the Rajas at Benares. The Rani Satyavati resolves to marry the three damsels to her son Vichitra-virya Amba, the eldest, declines to ‘be married, as she is already betrothed : .. Miserable fate of Amb4. Marriage of Vichitra-virya Death of Vichitra-virya without issue. Ancient custom of raising up seed to a deceased kinsman Bhishma’s refusal Vyasa, the sage, requested to interfere Vyasa becomes the father of Dhritarashtra, the blind ; Pindu, the pale; and Vidura, the slave-born Review of the foregoing legend of Raja Vichitra-virya No allusion to Sati in connection with his mother or wives Importance of marriage in Hindu households Suspicious character of the legend, that the wives of Vichitra-virya were the daughters of the Raja of Benares Distance of Benares from Hastinapur Region south and west of Hastindpur, a land of fable in the Vedic period Probability that either the Buddhists or the. Brihmans interpolated the name . : . .. General credibility of the tradition Abduction of women by the Kshatriyas, sanctioned by F Brahmanical law, as RAkshasa marriages. Mythical character of the legend respecting Amba. Ancient custom of begetting sons on the widow of a deceased kinsman Story that Vyisa, the sage, became the progenitor of the Kauravas and Pandavas, proved to be a later myth Traditionary history of Vydsa, the “‘arranger”. Born of a fish-girl, named Matsya, in Eastern Bengal. Identified with the Vyasa who compiled the Maha Bharata Efforts of the Brahmanical compilers to represent the heroes of the Mah4 Bharata as descendants of Brahmans Brahmanical myth that Vydsa was the father of Dhritarashtra,</p>
+<p>Pandu, and Vidura The myth proved to be an interpolation by the supernatural character of its details Tenacity of Hind&amp; belief in Brahmanical fables, “when represented as religious mysteries, which cannot be doubted without impiety Frequent appearances of the mythical Vyasa, in an abrupt or supernatural manner, throughout the Maha Bharata Kshatriya tradition of the custom of raising up heirs to a deceased Raja, compared with the story of Ruth. Significant terror of the widows 4th, Legend of Pandu, and Dhritarashtra Education of the three sons raised up to V. ichitra-virya Pandu installed Raja of Bharata. Pandu marries two wives, Kunti and Madri Reign of Pandu. Pandu devotes himself to hunting i in the Himalayas Five sons of Pandu, known as the Pandavas. Pandu cursed by a sage. Takes the vow of celibacy His death Madri, younger wife of Pandu, burns herself alive with her dead husband. Reign of the blind Dhritaréshtra Marries Gdéndhéri Story of Gandhari blindfolding herself .. Sons of Dhritar4shtra and Gandhéri known as the Kauravas Kunti arrives at Hastindpur with the five sons of Pandu The Pandavas dwelt in the palace with the Kauravas. Review of the foregoing legend of Pandu and Dhritardshtra Paéndu, probably a “leper Suspicious details respecting Pandu’s marriages. Kunti, the daughter of the Raja of the Bhojas i in the Dekhan Myth that Kunti was the daughter of Sura, the grandfather of Krishna . : : . :. Origin of the myth Aim of the Brahmanical “compilers of the Maha Bh&amp;rata to promulgate the worship of Krishna, and to connect the traditions of Krishna with those of the Bharata family Contrast between the historical traditions of Krishna and the mythical fables respecting Vyasa. MaAdri, the sister of a Raja of Madra, on the southern slope of the Himalayas. Barbarous customs of the people of Madra Difficulty as regards the birth both of Kunti and ‘Médti Mythical account of the death of Raja Pandu in the jungle Absurd details beneath criticism . Self-sacrifice of Madri on the funeral pile of her husband Pandu. Original idea of Sati amongst the Scythians .. Thracian custom of choosing the best-beloved wife. Similarity between the Sati of Madri and the Thracian custom Myth that the Pandavas were directly begotten by the gods Palpable contradictions in the mythical portions of the Mahé Bharata Significance of the marriage of Dhritargshtra and Géndhéri The Gandharians a famous people, whose name is still preserved in Kandahar Monogamy of Dhritarashtra as opposed to the poly amy of his predecessors..</p>
+<p>CHAPTER II.</p>
+<p>EARLY FEUDS AT HASTINAPUR. Historical value of the legends referring to the early rivalry between the Kauravas and Pandavas Main incidents Ist, Jealousies between the Kauravas and Pandavas. Attempt of Duryodhana to take the life of Bhima Bhima’s escape to the city of Serpents . Bhima’s great strength . : : - Review of the foregoing legend Mythical character of the ‘story of Bhima’s escape from Duryodhana. 2nd, Education of the Kauravas and Pandavas by Drona. Arrival of Drona at Hastinapur Drona educates the Princes, on condition that they afterwards fight the Raja of Panchala. . .. Marriage of Drona Practice in the use of the spear, club, bow, and sword Taming horses . .. Astronomy : . Duryodhana’s jealousy of Axjuna Review of the foregoing account of the education of the Kauravas and Pandavas Wrestling . . Pugilism Stone throwing Casting the noose. Marking cattle every three years. Practical astronomy Question of whether Drona was a Brahman or a Kshatriya Marriage of Drona to a lady of the family of Bharata Drona’s son, Aswatthima, educated with the Kauravas and Pandavas Efforts of the Brahmanical compilers to represent Drona as a Brahman, who officiated as Purohita, or family priest Distinction between the two classes of Brahmans; viz. (1.) The Purohita, or family priest. (2.) The Guru, or great ecclesiastical head Generally correspond ‘to the Chaplains and Bishops of Christian communities, excepting that the offices are hereditary. Duties of the Purohita, as a priest of the family, an instructor in the S4stras, a confidential adviser, and an envoy The Guru, or great head of the sect. His ecclesiastical visitations. His spiritual powers His temporal powers Question of whether the family priest, or Purohita, existed among the ancient Kshatriyas Question of Gurus amongst the ancient Kshatriyas, disproved by the mythic character of the traditions respecting them. Garbling of the Maha Bharata by the Purohitas and Gurus 3rd, Legend of the son of the Bhil Raja. Illustrative of the supremacy exercised by the Aryan tribes over their aboriginal neighbours Ancient and modern condition of the Bhils The legend Flocking of sons of Rajas to Hastingpur to learn archery from Drona Arrival of the son of the Bhil Raja Drona refuses to teach the Bhil .. Sorrow of the Bhil The Bhil sets up a clay image of Drona, and learns archery by practising before the image. Drona contemplates spoiling ‘the Bhil’s archery, but is restrained by his submission Review of the foregoing tradition Religious worship paid i in modern times to favourite heroes Cause of the alarm of the Kshatriyas Barbarous character of the age Refutation of the alleged custom that the Bhils shoot the bow with the middle fingers only .. 4th, Public exhibition of arms at Hastingpur Resemblance to a tournament Three varieties of public exhibition of arms, Viz.—</p>
+<p>(1.) The exhibition proper</p>
+<p>(2.) The Swayamvara ..</p>
+<p>(3.) Professional pugilism and wrestling .. The narrative Mahéraja Dhritarashtra directs Drona to make ‘preparations for a public exhibition of arms Space set apart in the great Plain . . The galleries : .. Morning of the exhibition Galleries adorned with flags a and garlands The multitude The blind Maharaja. The Chieftains and ladies Drona and his son Aswatthima invoke the gods. The Kauravas and Pandavas enter the area Salute Drona Feats of arms. Archery on foot, horseback, elephants, and chariots Sword-fighting .. Club-fighting .. Combat between Duryodhana and Bhima Interference of Drona. Handsome appearance of Arjuna Marvellous feats of Arjuna in archery, sword playing, whirling the chakra, and throwing the noose Sudden appearance of Karna, the son of a charioteer. Exultation of Duryodhana and mortification of Arjuna Karna challenges Arjuna to single combat. Mutual abuse Drona calls upon Arjuna to fight Karna. Kripa interposes to prevent the battle Karna created a Raja by Duryodhana Appearance of Karna’s aged father. Karna’s filial reverence Bhima’s contemptuous language towards Karna Combat prevented by the approach of night Review of the foregoing tradition of the exhibition of arms Question respecting the birth of Karna Driving chariots a royal amusement. High rank of charioteers in ancient times Reasons why the Brahmanical compilers threw contempt upon the charioteers Confidential position of the charioteer, subsequently ‘held d by the Purohita, or family priest. Historical significance of the change. Karna’s father not a charioteer but a carter Question of Karna being created a Raja; mythical character of the legend 5th, Legend of the birth of Karna Early life of Kunti in the house of the Raja of the Bhojas Visit of Durvisas the sage Kunti appointed to wait “day and ‘night upon Durvasas Kunti’s dutiful service to the Brahman Durvasas offers a boon to Kunti ‘eaches a mantra to Kunti Kunti repeats the mantra, and is visited by the Sun god Birth of Karna. The babe floated in a chest upon ‘the river to the country of Anga .. Review of the foregoing myth. Its incredibility Object of the myth. Association of Karna with the later Rajas of Anga 6th, War against Drupada, Raja of Panchala. Defeat of the Kauravas, and victory of the Pandavas Division of the Raj of Panchala. Significance of the legend of the division of the Raj of Panchala .. Geographical position of the Raj of Panchila 7th, Rivalry between Yudhishthira and Duryodhana, for the post of Yuvaraja Yudhishthira appointed Yuvaraja, or heir-apparent Jealousy of Duryodhana. Conversation between Duryodhana and the Mahéraja Remonstrates at the Kauravas being passed over in favour of the Pandavas’ The Maharaja offers to divide the administration “between Duryodhana and Yudhishthira Duryodhana stipulates for a division of the land, but is refused by the Maharaja The Mahé4raja sends the Pandavas to ‘dwell for a while in the city of Varanavata.</p>
+<p>CHAPTER IIT.</p>
+<p>FIRST EXILE OF THE PANDAYVAS. Authentic tradition of the first exile of the Pandavas lost in a later fiction</p>
+<p>100 Mythical character of all legends referring to localities at a distance from Hastin4pur. Varanavata, the modern All4habdad, 500 miles to the south-east of Hastindpur Legend of the first exile of the Pandavas, some thousand years later than the original tradition. Extraordinary plot of the Kauravas to burn the Pandavas in their house at Varandvata Details of the magnificent reception of the Pindavas at Virandvata. Suspicions of Yudhishthira Digging of a subterranean passage. Bhima anticipates the plot by burning the house of Purochana Kunti gives a feast to the poor. House of the Pandavas catches fire Escape of the Pandavas and Kunti into the jungle Joy of the Kauravas, and sorrow of the elders at the supposed death of the Pandavas. Story of the visit of the Pandavas to Varandvata, to be referred to the later age of Brahmanism. Burning a sleeping enemy totally opposed to Kshatriya ideas Familiar to the age when the Brdhmans Persecuted the Buddhists</p>
+<p>103 Subordinate details to be also ascribed to a later age The fiction inserted to associate the Pandavas with the city of Varanavata Alleged escape of the Pandavas from the city of Varanévata into the great jungle Pandavas to be regarded as the representatives of the Aryan</p>
+<p>104 race Progress of the Aryan invasion from the Punjab to Alléhabéd Later legends of the wars of the Aryans against the aborigines tacked on to the story of the great war Ancient wars to be found amongst the earliest. traditions of every people National traditions preserved when corresponding to the national religion.</p>
+<p>105 Remodelled ‘by changes in the religion Converted into nursery stories when the old religion has been. driven out by a new one Striking similarity between Hindi and European traditions of forgotten wars Characteristics of Hinda fiction Wars of Bhima as the representative of the Aryan settlers against the aborigines. Popularity of the fictions</p>
+<p>106 Historic value of the fictions, as illustrations of the period i in which they were composed, rather than as facts belonging to the period to which they refer. Interest to be divided between the fictions and the audiences to whom they are related Action of the narrator in heightening the interest of the fictions.</p>
+<p>1 07 1st Fiction. Bhima’s encounter with Hidimba, the Asura Bhima carries his mother and three brethren through the great forest Description of the hideous Asura Hidimba, and his beautiful sister Hidimbi Hidimhi’'s proposals to Bhima Battle between Bhima and Hidimba. Horrible death of the Asura Hidimbi entreats Bhima to take her as his wife Marriage rites performed by Yudhishthira Extraordinary honeymoon of Bhima and Hidimbi Review of the first fiction Extreme simplicity of the points of interest Extraordinary mode in which Bhima destroy ed the Asura Improbabilities in the story. Further proofs that the narrative is a fiction, originating in the Buddhist period Qnd Fiction. Dhima’s encounter with Vaka the Asura Life of the Pandavas as mendicant Brahmans in the city of Ekachakra . : . -</p>
+<p>110 Legendary voracity of Bhima. Vaka, the Asura, demands a human victim every day from the city of Ekachakra.</p>
+<p>111 Pathetic description of the family of a ‘Bréhmen, who ‘were required to furnish a human victim Bhima’s serio-comic preparations for doing battle with the Asura. Disappointment and wrath of the Asura</p>
+<p>112 The battle Bhima rends Vaka asunder Submission of the subjects of the Asura. The Pandavas depart out of the city of Ekachakra Review of the second fiction. Painful realism of the narrative Masterly stroke of genius in the introduction of the Brah-</p>
+<p>113 man’s infant son . . .. Hind fondness for children. Intense delight of a Hindt audience at the irritating ‘proceedings of Bhima. Historical significance of the. story, a as illustrating the extension of the Aryan supremacy over the aborigines</p>
+<p>114 Buddhistic character of the story Distinction between the Aryans residing in cities, and the aboriginal people of the jungle Ekachakra, or Arrah, 200 miles to the eastward of Varanavata, or Alldhabad ..</p>
+<p>CHAPTER IV. Narrative reverts from fiction to authentic tradition . Important story of the marriage of the five PAndayas to Draupadi, daughter of Raja Drupada. Extensive modifications of the tradition in order to reconcile the polyandry with modern ideas of morality</p>
+<p>11 6 Polyandry, an institution still existing in Thibet. Three different theories of the origin of the institution</p>
+<p>(1.) Division of land amongst families</p>
+<p>(2.) Absenteeism of some of the brothers on pasturing expeditions</p>
+<p>(3.) Scarcity of women amongst a military class of foreign emigrants . . The Swayamvara ; origin of the institution</p>
+<p>117 “Women regarded as prizes Decay of the two institutions of polyandry and the Swayam-</p>
+<p>118 vara. Tradition of the Swayamvara of Draupadi Beauty of Draupadi : The Pandavas resolve to attend .. Engage Dhaumya to be their family priest, a and leave Kunti _ in his charge . :. The city of Kémpilya The great plain Pavilions for the suitors The golden fish . . .. Rule of the Swayamvara . . .. Morning of the Swayamvara Public rejoicings Exhibitions of dancers, showmen, jugg glers, musicians, actors, athletes, wrestlers, and swordsmen : Catalogue of the Rajas : : : .. Feasting of the Rajas. Draupadi conducted into the area by her brother Dhrishta-dyumna . . Vedic hymns Dhrishta-dyumna proclaims the conditions of the Sway amvara Recites the names and lineage of his sister's suitors The garland .. Reluctance of the Rajas to commence the trial ..</p>
+<p>121 Failure of the suitors to bend the bow Karna enters the list and strings the bow Extraordinary interference of Draupadi, on account of the low birth of Karna .. Karna appeals to the Sun Other Rajas fail to bend the bow Sudden appearance of Arjuna, disguised as a Brahman Real Brilimans dissuade Arjuna, lest the Rajas should be offended Arjuna mentally prays to Drona, and strikes the golden fish</p>
+<p>122 Acclamations of the multitude, and delight of the Brahmans .. Draupadi acknowledges Arjuna as s the victor Wrath and mortification of the Rajas at being beaten by a a Brahman Fierce battle between the Rajas and Pandavas. Mediation of Krishna . Arjuna and his brethren lead away Draupadi The Pandavas inform their mother that they have gained an acquisition ..</p>
+<p>1 23 Kunti desires them to share it. Fears the consequences of her words Conversation of Yudhishthira and Arjuna Postponement of the marriage of Draupadi Draupadi distributes the provisions at supper in ‘the place of Kunti Humiliation of Raja Drupada at his daug ghter being won by a Brahman . . :. Dhrishta-dyumna follows his sister to the house of the Pandavas and discovers that they are Kshatriyas.</p>
+<p>124 Raja Drupada sends his Purohita as Envoy to the Péndavas, and invites them to his palace Grand reception of the Pandavas by Raja Drupada.</p>
+<p>125 The Pandavas make known their birth and lineage Joy of Raja Drupada Yudhishthira, as the eldest brother, requested to settle the marriage Vyasa appears and is ‘received with great reverence</p>
+<p>126 Declares that Draupadi must marry ‘the five brethren Objections of Dhrishta-dyumna. Yudhishthira’s appeal to his conscience Marriage of Draupadi to the five Pandavas Alarm of the Kauravas Return of the Pandavas to Hastingpur and division of the Raj</p>
+<p>127 Review of the foregoing tradition The marriage of Draupadi yeferred to the earliest period in Hindi history. Tradition obscured by mythical additions Probable details of the real incident.. The Raja of Panchala gives a feast, at which he ‘intends marrying his daughter to the best archer .. Rude merriment of the occasion.</p>
+<p>128 Simplicity of the Raja’s daughter in moving amongst her suitors Exercises the right of excluding an "unwelcome suitor from the trial Self-possessed demeanour of Draupadi an indication of polyandry .. Modest appearance of damsels in later Swa ayamvaras Winning of the prize by an apparent Brahman the main incident in the tradition ..</p>
+<p>129 Cause of the ancient disdain in which the Brahmans » were held by the Kshatriyas The priest originally a hireling engaged to act for the patriarch or Chieftain General commotion excited at the success of a mendicant Brahman when the Kshatriyas had all failed . The Swayamvara and polyandry compared</p>
+<p>130 Plain indications of polyandry as an institution in the narrative of events immediately succeeding the Swayamvara Scene on the arrival of the Pandavas and Draupadi at the house of Kunti</p>
+<p>131 Brahmanical perversion of the words of Kunti Proofs of Brahmanical interpolation Natural interpretation that Kunti directed her sons to share Draupadi amongst them. . . :. Nitural interpretation confirmed by the sequel of the tradition.</p>
+<p>132 Acknowledgment of the right of the elder brother to choose a wife for the family Marriage rites deferred until Raja. Drupada could be consulted Draupadi treated during the interval as a damsel betrothed to all five brothers Divides the victuals at supper, in the place of Kunti Arrangements for the night Mythical stories in connection with Vyasa introduced to wipe away the stain of polyandry from the early traditions of the Hindus</p>
+<p>133 Myth of the woman who prayed five times to Siva for a good husband .</p>
+<p>134 Myth that the five Pindavas were five Indras Objection of Dhrishta-dyumna, that the claim of Arjuna as s the winner at the Swayamvara set aside the right of Yudhishthira as eldest brother Significance of the objection Question of whether the Swayamvara did not “belong ‘to a</p>
+<p>135 later period List of the Rajas who attended the Sway? amvara of of Draupadt ; ‘ its mythical character. Mediation of Krishna ; its mythical character No further allusion to the exceptional character of ‘the mar-</p>
+<p>136 riage Significance of the alliance, as promoting the fortunes of the Pandavas. Alarm of the Kauravas at the alliance Primitive character of the ancient Councils of the Kshatriyas</p>
+<p>137 Inferiority of the speeches to those in Homer and Thucy dides Scene in the Council-hall at Hastinaépur Bhishma proposes a division of the Raj between the Kauravas and the Pandavas . Return of the Pandavas to Hastindpur . ..</p>
+<p>CHAPTER V.</p>
+<p>REIGN OF THE PANDAVAS IN KHANDAVA-PRASTHA. True nature of the division of the Raj; not a division of ter-</p>
+<p>138 ritory, but a division of the family Tradition of the migration of the Pandavas to the country of Khandava-prastha. Pandavas found the city of Indra- prastha on the Jumn4</p>
+<p>139 Their famous administration Origin of the confusion between the division of ‘the Raj and the migration of the Pandavas. Omission in the tradition of all reference to the clearing o of the jungle ..</p>
+<p>r40 Memory of the incident preserved in a later myth Myth of the burning of the forest of Khandava Arjuna and Krishna hunt in the forest Mythical appearance of the god Agni (fire), who desires to devour the forest .. Opposition of Indra as the ally of the Nagas, or serpents</p>
+<p>141 Arjuna and Krishna fight against Indra, and Agni devours the forest. Interpretation of the myth ; the burning ‘of the forest opposed by the Scythic Nagas. Progress of two bands of Aryans towards the south- east, one along the valley of the Ganges, and the other along the valley of the Jumné. Remains of the ancient city of Indra a-prastha between Delhi and the Kiitub ss. . .. Legend of the five houses of the Pandavas ..</p>
+<p>142 Matrimonial law. Alleged breach of the law by “Arjuna Arjuna accepts the penalty of twelve years’ exile</p>
+<p>143 Jesuitical remonstrances of Yudhishthira Arjuna goes into exile Dubious authenticity of the matrimonial law.</p>
+<p>144 Proofs that the matrimonial law is a myth Arjuna’s exile; its mythical character Pilgrimages to sacred Brahmanical places accompanied by a crowd of Bréhmans. .. Amours in the remotest quarters of India</p>
+<p>145 Legend of Arjuna’s adventures during his exile Amour with Dlapi Visit to Parasu Rama. Marries the daughter of the Raja of Manipura Proceeds to Prabhdsa, near Dwaraka ..</p>
+<p>146 Review of the legend of Arjuna’s adventures . . - Conversion of Ay una into a Brahman hero. Amours of Arjuna introduced to represent him as the ancestor of the Naga Rajas. Prominent part taken by the Seythic Na digas in the history of ancient India. Confusion between the Nagas as serpents, and the Nagas as Scythians.</p>
+<p>147 Ancient conflict between the Brahmans and the Nagas merged in the later religious wars between the Brahmans and the Buddhists... The Nagas originally distinct from the Aryans, but. are NOW either Buddhists or a lower order of Kshatriyas ..</p>
+<p>148 Existing remains of serpent worship Amour of Arjuna with Ulipi popularly regarded as one with a serpent maiden Significance of the myth of Anjuna’ 8 amour with the daughter of the Raja of Manipura . The modern Munnipurees a genuine relic of the Scythic Nagas</p>
+<p>149 Legend of Arjuna’s marriage with Subhadré, the sister of Krishna Krishna receives Arju una with great rejoicings at Dwéraké</p>
+<p>150 Great feast on the Raivataka mountain Krishna and Arjuna fall in with the assembly of ladies. Arjuna smitten with Subhadré. Krishna promises to give Subhadré in marriage to Arjuna Krishna suggests to Arjuna that he should elope with Subhadra</p>
+<p>151 Arjuna lifts Subhadra into his chariot, and drives away towards Indra-prastha, . . .. News carried to Dwarak&amp; . . .. Wrath of Balarama Remonstrances of Krishna Marriage of Arjuna and Subhadra.</p>
+<p>152 Arjuna. returns to Indra-prastha with his wife Subhadré. Meeting between Arjuna and Draupadi. Draupadi reconciled to Subhadra Legend of Arjuna’s marriage with Subhadré proved to be a mere fiction Myth introduced to cover the tradition of Krishna’ s criminal intimacy with his sister</p>
+<p>153 Period of Arjuna’s exile a plank in the general history of the Kauravas and Pandavas . ..</p>
+<p>CHAPTER VI.</p>
+<p>THE RAJASUYA, OR ROYAL SACRIFICE, OF YUDHISHTHIRA. Flourishing condition of the Raj of the Pandavas</p>
+<p>154 Brahmanical ideal of the paternal rule of Yudhishthira Tranquillity of the Raj enabled the subjects to perform all religious duties. General prosperity insured by the virtues of the Raja. Piety of the people preserved them from all calamity. Yudhishthira respected by all the neighbouring Rajas Brahmanical tone of the foregoing myth.</p>
+<p>155 Raja Yudhishthira resolves to celebrate a Rajasiya, or royal sacrifice Political significance of the Rajastiya, as an assertion of sovereignty at a national banquet, combined with a religious significance as a sacrifice to the gods Conception of sacrifice amongst the Kshatriyas Decline of the political element during the Brahmanical</p>
+<p>157 ascendancy Change in the religious sentiment. Simple idea of propitiating the gods by delicious food, modified by the complex idea that the deity was to be ’ propitiated by blood, and that animals were to be slain as an atonement for sin .« Brahmanical doctrines of sacrifices, penances, and caste, over-</p>
+<p>PAGR</p>
+<p>158 thrown by the reformation of Buddha, 600 z.c. to 800 a.p.</p>
+<p>159 Brahmanical revival 800 a.p. ef seq. Influence of Buddhism throughout the modern : age of Brahmanical revival Animal sacrifices replaced by the “Homa and Péyasa. Review of the subject. Four different conceptions of sacrifice, vin</p>
+<p>1.) The coronation banquets of the Kshatriyas</p>
+<p>(2.) The sacrificial sessions of the Brahmans</p>
+<p>(3.) The flower offerings of the Buddhists</p>
+<p>(4.) The offering of Homa and Palyasa during the Brahmanical revival Absence of allusions to animal sacrifice in the description of the Rajastiya of Yudhishthira although it formed a part of the ancient rite. Division of the legend of the ‘Rajastiya into four sections (1.) Preliminary conquests Limited area of conquest. Idea of the Rajastiya in its original application Idea of the Rajasiya extended to universal conquest Wars of the Pandavas Yudhishthira determines on performing a Rajastya Pays all the debts of his subjects Calls a Council. Sends for Krishna and takes his counsel Mythical conquest of Jarasandha, Raja of Magadha Yudhishthira commands his four brethren to collect tribute from the four quarters of the world. Return of the four brethren Krishna again advises Yudhishthira to celebrate the Rajastya Mythical character of the foregoing narrative. Wars of the four brethren in the four quarters of the ‘earth all mythical. Conquest of J arasandha, Raja of Magadhé, a smyth appertaining to the life of Krishna.</p>
+<p>164 (2.) The sacrifice and feast. Assembling of the Rajas to the Rajastiya</p>
+<p>165 Rajas of the Middle and South Countries Magnificent pavilions appointed for the reception of the Rajas Assembling of all the four castes</p>
+<p>166 Place of sacrifice. Vyasa, the chief of the sacrifice Sasarman, the leader of the choir of Bréhmans Dhaumya and Yajna-walkya, the sacred cooks Choir of young Brahmans. The great feast Distribution of food and gifts Mythical respect shown to the Brahmans Exaggerations in the description of the sacrifice and feast Probable picture of the real scene</p>
+<p>167 Probable character of the sacrificial rites.</p>
+<p>167 The place of sacrifice strewed with Kusa grass The sacrificial fire Presentation of the Homa Invocations to Agni Nature of the sacrifices Invocations to Indra and all the gods to descend and partake of the offerings. Probable character of the Rajas who were present at the Rajasiya :. Topics of conversation</p>
+<p>168 Reasons why the authentic tradition is lost in mythical ¢ exaggerations The Maha Bharata composed i in an age of Brahmanical ascendancy .. Contemporary splendour ‘of the courts of the Rajas. The early tradition remodelled to suit the tastes and ideas of a later period</p>
+<p>169 The Brahmanical compilers tempted by self-interest to exaggerate the respect paid to the ancient sages Significance of the assertion that Krishna washed the feet of ‘the Brahmans (3.) The death of Sisupala an authentic tradition belonging to the Krishna group, but grafted on to the history of the Pandavas. Legend of the presentation of the Argha to the greatest Chief. tain present at a Rajastiya</p>
+<p>170 The Argha given to Krishna. Wrath of Sisupala General uproar Threat of Sisup4la that he would spoil the sacrifice Sisupala beheaded by the chakra of Krishna. Rajastya of Yudhishthira saved by Krishna Point of the foregoing legend ; the presentation 0 of the Argha to Krishna. Nature of the Argha.</p>
+<p>171 Discrepancy between the legend of the Argha and the my thic account of the pavilions. Conformity of the story to the traditions referring to Krishna, but not to the traditions referring to the descendants of Bharata Presentation of the Argha not to be found in the ancient ritual of the Rajastiya The Argha attributed to the Buddhist period. Reason why the Yadava tradition of the death of Sisupéla is is grafted on to the Kshatriya tradition. The legend, a religious myth, representing the opposition of Vishnu to Siva, and enforcing the worship of Krishna as an incarnation of Vishnu. The chakra of Krishna an emblem of the wrath of Vishnu</p>
+<p>172</p>
+<p>172 (4.) Jealous wrath of Duryodhana Duryodhana’s surprise at the marvels at Indra-prastha Mistakes a square of crystal for real water</p>
+<p>173 Mistakes a lake of clear water for one of crystal Excites the mirth of the Pandavas Strikes his head against a false door. The foregoing fiction borrowed from the Koran of the Mussulmans Possibility of the legend originating from an independent source</p>
+<p>174</p>
+<p>CHAPTER VIL</p>
+<p>THE GAMBLING MATCH AT HASTINAPUR. The avenging Nemesis</p>
+<p>175 Duryodhana, jealous of the Rajasiiy. a, plots to dispossess the Pandavas of their new Raj Proposal to invite the Pandavas to a gambling match. Gambling the special vice of the Kshatriyas. Hind&amp; traditions of its disastrous results. Specialities of Hindi dice: skill as well as chance brought into play . .. Ancient game of coupun with cubic dice</p>
+<p>176 Modern game of pasha with oblong dice. Legendary account of the gambling match at Hastinapur Unscrupulous skill of Sakuni, the maternal uncle of Duryodhana. Duryodhana prevails on the Mahéraja to invite the Pandavas to a gambling match Vidura carries the invitation to Indra-prastha Reluctance of Yudhishthira</p>
+<p>177 His obligation to obey the Maharaja and accept a challenge The Pandavas proceed to Hastinapur with Kunti and Draupadi Pay visits of ceremony to Maharaja Dhritarashtra and the Rani Gandhari. Jealousy of the wives s of the ‘Kauravas at the &gt; beauty ‘and elegance of Draupadi.. The Pandavas return to their quarters and receive the visits of their friends Morning of the gambling match</p>
+<p>178 The Pandavas conducted to the pavilion Sakuni challenges Yudhishthira to a game at dice Yudhishthira requires that Sakuni should play fair Taunt of Sakuni . Yudhishthira in his wrath accepts the challenge Duryodhana proposes to lay the stakes whilst Sakuni ‘plays Yudhishthira protests, but plays. Picture of the gambling scene in the pavilion . The succession of games ..</p>
+<p>179 Mythical losses of Yudhishthira.</p>
+<p>179 Loses the whole of his Raj, excepting the jagheers of the Brahmans. Stakes his brothers as slaves, and loses them. Stakes himself, and loses Stakes Draupadi</p>
+<p>180 Agitation of the elder Chieftains and j joy of the Kauravas Yudhishthira loses General consternation Duryodhana sends for Draupadi to sw eep the rooms. Vidura protests, and urges that Draupadi was not lost, as Yudhishthira was a slave when he staked her. Duryodhana sends his servant to bring Draupadi to the pavilion Draupadi refuses to go. Duryodhana sends his servant a second time. The servant refuses to go Duhsasana goes to bring Draupadi Duhsdsana drags Draupadi into the pavilion by her hair. The elder Chieftains paralyzed Draupadi vainly appeals to Bhishma and Drona. The Pandavas forbidden by Yudhishthira to interfere Duhsasana insults Draupadi before all the assembly Draupadi’s solemn appeal to the Chieftains Gross outrages committed by Duhs4sana and Duryodhana Bhima’s fearful vow. Sudden appearance of the Maharaja i in the pavilion. The Maharaja apologizes to Draupadi, and bids her return with her husbands to Indra-prastha. Duryodhana wrathfully remonstrates with the Maharaja Proposes the recall of the Pandavas, a and settlement of the dispute by another game. Return of the Pandavas. The winners to obtain the entire Raj, and the losers to go , into exile for twelve years in a jungle and one year in a city Yudhishthira loses the game «. Joy of Duhsdsana Wrath of Bhima Kunti remains at Hastindpur. Departure of the Pandavas Draupadi’s terrible vow. Affecting character of the foregoing tradition of the gambling match Its truthfulness to human nature as manifested by a primitive but high-spirited race. Wives not unfrequently lost and won at ‘Kshatriya gambling matches Draupadi evidently familiar with the idea. Sensational character of the scene in which the blind Mahsiraja</p>
+<p>185 suddenly appears in the pavilion Unpardonable nature of the affront which had been put upon the Pandavas - 186 Impressive picture of the departure of the Pandavas and Drau-; padi on their exile . . . . . ib.</p>
+<p>CHAPTER VIII.</p>
+<p>SECOND EXILE OF THE PANDAVAS—THE TWELVE YEARS IN THE</p>
+<p>JUNGLE. Tradition of the twelve years of jungle life, to be distinguished from the fiction of the thirteenth year of city life . 187 Theory that the twelve years of exile were originally twelve months, and that the thirteenth year was an intercalary month introduced to complete the solar year. ib. Legend of the twelve years’ exile, partly mythic and partly authentic 188 Legendary sketch of the life of the PAndavas in the jungle . ib. Pilgrimages to holy places F ib. Instructions of Brahman sages . . . - ib. Changes in jungle scenery . . . . 189 Occasional tempests . ib. 1st, Mythical postion of the legend of the twelve years exile. ib. Description of the subject matter . ib. Introduced to confirm the myth that the Pandavas were the sons of the ancient gods of the Hindts . . ib. Samples of the myths. 190 Dialogue between Yudhishthira and his mythical ‘father Dharma, or personified goodness. ib. Interview between Bhima and Hanuman, the monkey hero, who are both the mythical sons of Vayu, or the wind . ib. Hanuman’s supernatural shrinking and swelling ib. Bhima proceeds to the gardens of Kuvera, the god of wealth 191 Famous myths referring to Arjuna. ib. Arjuna practises austerities on the Himilaya mountains to induce the gods to grant him celestial weapons . - ib. Indra refers him to Siva . ib. Arjuna propitiates Siva, who engages him in single combat . ib. Receives a weapon from Siva . ib. The gods of the four quarters of the universe present him with weapons : . . ib. Practises the use of arms in the heaven of Indra . . 192 Mythic wars of Arjuna against the Daityas of the sea. ib. Chariot-horses of the colour of peacocks : - ib. Historical significance of the foregoing myths . ib. Favourite heroes of the Hindis associated with the old national gods in the age of Brahmanical revival against Buddhism 193 ‘Wars of Arjuna against the Daityas typical of the wars of the Brahmans against the Buddhists . ib. 2nd, Authentic portion of the legend of the twelve years’ exile ib. Indications that the PAndavas never wandered at a great distance from their Raj</p>
+<p>193 Life of the Pandavas in the jungle. Four incidents in the jungle life of the Pindavas</p>
+<p>194 1st, The capture of Duryodhana and Karna by the Gandharvas Tradition of the Kauravas going out into the jungle to mark the cattle, but really to spy out the Pandavas. Insolence of Duryodhana to the Gandharvas.</p>
+<p>195 Duryodhana and Karna defeated and taken Prisoners by the Gandharvas The Pandavas come to their rescue Mortification of Duryodhana. His resentment at the public rebuke administered by Bhishma Similarity between the rescue of Duryodhana by the Pandavas and the feast given by Yudhishthira, to the rescue of Lot by Abraham, and the feast of bread and wine : 2nd, The Vaishnava sacrifice performed by Duryodhana.</p>
+<p>196 Jealous desire of Duryodhana to perform a Rajasiya. Disqualified whilst the Maharaja and Yudhishthira are alive Prepares to perform a Vaishnava sacrifice. His brother Duhsasana insultingly 2 invites the P4ndavas to the sacrifice. Mild answer of Yudhishthira —.. Wrathful reply of Bhima Duryodhana performs the Vaishnava ‘sacrifice</p>
+<p>197 Divers opinions of his friends and enemies Returns to his palace in a great procession Congratulations of Karna. Karna’s vow to slay Arjuna Sorrow of Yudhishthira Review of the tradition of the sacrifice of Duryodhana Reasons why Duryodhana could not perform a Rajasttya as Yudhishthira had done</p>
+<p>198 Doubts respecting the Vaishnava sacrifice 3rd, Yudhishthira’s dream Apparently a Buddhistic parable. Legend of the dream The animals of the jungle implore Yudhishthira to leave The Pandavas move to the forest of Kama</p>
+<p>199 4th, The attempt of Jayadratha to carry off Draupadi Jayadratha, Raja of Sindhu, visits Draupadi i in the absence of her husbands : .. Falls in love with Draupadi Sends a Chieftain to inquire her name and lineage Conversation between the Chieftain and Draupadi Draupadi’s proffered hospitalities.</p>
+<p>200 Jayadratha enters the hut His wicked proposals to Draupadi Rage of Draupadi. Her curses and threats Jayadratha carries away Draupadi in his chariot by main force &#36;00 00 Laws of the Kshatriyas concerning the carrying away of The “Pandavas return to their hut and learn what “has occurred 201 women Pursuit of Jayadratha . ib. Jayadratha abandons Draupadi and seeks to escape oe - ib. Yudhishthira’s clemency . . ib. Wrath of Draupadi . . . . ib. Return of Yudhishthira with ‘Draupadi . ib. Bhima drags Jayadratha from his chariot and makes him a slave . . . 202 Humiliating submission of J ayadratha . . .» ib. Draupadi orders his release : ib. Review of the tradition of Jayadratha carrying away Draupadi ib. Jayadratha already married to Duhsala, daughter of Maharaja Dhritarashtra : . ib. Laws of the Kshatriyas respecting the carrying away of women ib.</p>
+<p>CHAPTER IX.</p>
+<p>SECOND EXILE OF THE PANDAVAS—TUE THIRTEENTH YEAR IN</p>
+<p>A CITY. Preparations of the Pandavas for dwelling disguised in a foreign city during the thirteenth year. . 204 Difficulties in reference to the authenticity of the story : ib. Story of the amour between a Commander and a waiting-maid, an authentic tradition . ib. Wide difference between the tradition of the amour and the traditions of the house of Bharata : : . 205 Difference in the conception of Gandharvas ib. Possible separation of the tradition of the amour from, the myth of the adventures of the Pandavas during the thirteenth year . . . - ib. Fiction of the thirteenth year . . . . ib. Stipulation as regards disguise -» ib. The Pandavas determine to go to the city of Raja Virdta 206 Conceal their clothes and weapons on a tree in the place of burning . . . ib. Set up a dead body to guard the tree ib. Pandavas and Draupadi assume new names, and apply for service to Raja Virata . . . ib. Grace and majesty of Yudhishthira . ib. Yudhishthira engaged as a private companion and teacher of dice-playing to Raja Virdta . . . . 207 Bhima engaged as head cook . - ib. Arjuna engaged as a eunuch to teach music and dancing . ib. Nakula engaged as master of the horse . ib. Sahadeva engaged as master of the cattle and caster of nativities . . : . . ib. DYaupadi enters the presence of the Rani . . 207 The Rani objects to Draupadi’s beauty . . . 208 Draupadi’s story of her five Gandharvas . . . ib. Engaged as a maid-servant by the Rani . . . ib. Tranquil life of the Pandavas and Draupadi : . ib. Mode in which the brethren shared their emoluments - Ob. Raja Virdta holds a great festival : . . ib. Assembling of pugilists and wrestlers . 209 Exhibitions of pugilism and wrestling before the Raja F ib. Superiority of Jimuta, a foreigner. ib, Trouble of the Raja that none &gt; of his own wrestlers could overcome Jimita . : . . . ib. The Raja sends for Bhima ib. Bhima enters the presence, but declines to fight ‘Jimtita until he has satisfied his hunger : ib. Bhima devours an enormous quantity of provisions . - Ib. Great battle between Bhima and Jimita . ib. Bhima whirls Jimita round by the legs, and dashes him against the ground. . . ib. Death of Jimita . . 210 Acclamations of the multitude and great joy of the Raja . ib. Bhima richly rewarded by the Raja and his Chieftains . Ib. Great favour shown to Bhima . ib. Bhima’s fights with wild beasts in the women’s apartments . Ib Satisfaction of the Raja in the singing and dancing of his daughter . . : . - 2b, Arjuna rewarded. by the Raja. : ib. Satisfaction of the Raja with N akula and Sahadeva . ib. Commanding influence possessed by Kichaka, the brother of the Rani . ib. Kichaka prevails with the Rani to send Draupadi to his house 211 Draupadi sent by the Rani to bring a cup of wine from the house of Kichaka . ib. Draupadi prays to the Sun for succour . . - ib. Kichaka affronts Draupadi 212 Draupadi escapes from the house and runs to the Council- hall, followed by Kichaka . . ib. Bhima commanded by Yudhishthira not to interfere . - ib. The Raja refuses to interfere : . . ib. Draupadi rebuked by Yudhishthira . . . - ib. Draupadi vainly appeals to the Rani. ib. Draupadi awakens Bhima in the night, and demands revenge 213 Draupadi’s bitter complaints of the insults she has received from the Kauravas, Jayadratha, and Kichaka . ib. Complains of the low occupations of her husbands in the</p>
+<p>Court of Raja Virdta . ib. Complains of her position as the favourite maid-servant of the</p>
+<p>Raja . . : . . . ib. Bhima rebukes her . . . . . 214</p>
+<p>RAGE Explains how Yudhishthira has in every case prohibited his interference.</p>
+<p>214 Engages to punish Kichaka . Delight of Draupadi at the prospect of obtaining revenge Kichaka’s second visit to the Rani. Kichaka threatens to carry away Draupadi Lavish offers of Kichaka to Draupadi Draupadi offers to meet him at midnight in the music and dancing-room</p>
+<p>215 Impatience of Kichaka Kichaka proceeds to the music » and dancing-room, and is seized by Bhima : .. Battle between Kichaka and Bhima. Bhima slays Kichaka and rolls his flesh and bones into a ball Joy of Draupadi.</p>
+<p>216 Draupadi calls in the watchmen, and declares that Kichaka has been slain by the Gandharvas . . .. Great commotion in the city Brothers of Kichaka carry away his dead. body, and prepare to burn Draupadi alive on his funeral pile Screams of Draupadi for succour. Bhima hastens to the rescue of Draupadi Mistaken for the Gandharva. Flight and death of the brethren of Kichaka Draupadi returns to the palace The Chieftains in their alarm complain to the Raja Timid directions of the Raja to the Rani for getting rid of Draupadi. Draupadi enters the music and dancing-room Manifests her anger against Arjuna for not coming to her rescue The damsels lead Draupadi into the presence of ‘the Rani The Rani dismisses Draupadi from her service. Draupadi’s reply .. General fear to offend Draupadi .. Proceedings of the Kauravas during the thirteenth year Fail to discover the Pandavas. : Spies bring the news of the death of Kichaka Susarman, Raja of Trigarta, proposes an invasion of the Raj of Virata, which is approved by the Kauravas Plan of campaign: Susarman to invade the Raj from the north and Duryodhana from the south Invasion of Susarman in the northern quarter The Herdsmen carry the tidings to Raja Virdta The Raja goes out to battle Single combat between Susarman and Virdta Defeat and capture of Virdta. Bhima rescues the Raja, and takes Susarman prisoner Invasion of Duryodhana in the southern country. No warriors left in the city excepting Uttar and Arjuna Yotth and ignorance of Uttar.</p>
+<p>221 The Chief of the herdsmen urges Uttar to ge out against the Kauravas. Uttar pleads that he has no charioteer Boasts before the women Arjuna agrees to go Mirth of the damsels at seeing Arjuna putting on armour The damsels pray Arjuna to bring home plenty of spoil. Cowardly fear of Uttar on beholding the Kauravas Uttar runs away, but is pursued by Arjuna</p>
+<p>222 The Kauravas discover Arjuna, and discuss whether the thirteenth year is really over. Arjuna brings back Uttar, and makes him drive the chariot. Recovers his own weapons and discovers himself to Uttar Arjuna defeats the Kauravas, and recovers the cattle Arjuna and Uttar return to the city.</p>
+<p>223 Arjuna’s forbearance as regards fugitives and captives Arjuna and Uttar halt without the city, but send tidings of the victory to the Raja. Return of Raja Virata after the defeat of Susarman. The Raja hears that Uttar has gone out to battle, but distrusts the bravery of the music and: dancing-master. Yudhishthira praises the valour of the music and dancing-master The Raja orders preparations for receiving his victorious son tbh.</p>
+<p>224 Sits down to play with Yudhishthira Yudhishthira ascribes the victory to the music and “‘dancing-master . . Wrath of the Raja. Yudhishthira repeats his remarks. The Raja dashes the dice at Yudhishthira and makes ‘his nose bleed. Uttar enters the palace and tells the true story</p>
+<p>225 Yudhishthira forgives the Raja Division of the spoil Raja Virdta promises in Council to assist the ‘Pandavas in recovering their Raj. Offers his daughter in marriage to Axjuna Arjuna’s graceful refusal. Marriage of Uttara, daughter of ‘Raja Virdta, to Abhimanyu, son of Arjuna. Review of the foregoing legend of the thirteenth year</p>
+<p>226 Separation of the amour of Kichaka from the © mythical references to the Pandavas. Ist, Tradition of the amour of Kichaka Anterior to Brahmanism and Buddhism Religious ideas connected with ghosts. Pastoral character of the pecple.</p>
+<p>227 Ancient civilization. Palace of the Raja. Women’s apartments. . . :.</p>
+<p>227 Council-hall . . . . . ‘. Kitchen .. Leading characters in the tradition of the amour.. Varied dialogue . : .. The plot. The Rani s jealous fears respecting the waiting-maid allayed by her story of the five Gandharvas .. Difficulty as regards the Gandharvas</p>
+<p>228 Belief in the amours of invisible demons with mortal women The Gandharvas, a Hill tribe, but subsequently converted into celestial beings Possibility of an earlier and a . later legend.</p>
+<p>229 Peculiar status of Kichaka as a brother of the Rani. Character of Kichaka .. Peculiar incidents in Kichaka’s amour : ..</p>
+<p>230 Wine drank by Hindi women Scene between Kichaka and the waiting- “maid i in ‘the Council-hall Dialogue between the waiting- -maid and the Raja. Poetic justice in the slaughter of Kichaka Attempt to burn the waiting-maid alive . Distinction between the Brahmanical idea of sati, and the slaughter of a female favourite ..</p>
+<p>231 Interference in a Brahmanical siti regarded with horror. Obscurity of the authentic details in the later portion of the narrative . . .. Procession of damsels</p>
+<p>232 2nd, Mythical details connecting the tradition of the : amour of Kichaka with the story of the Pandavas. .. Geographical difficulties. City of Virdta identified with the site of the modern Dholka Country of Virdta identified with Dinajpur Dinajpur anciently a land of fable</p>
+<p>233 Authenticity of the campaigns of Duryodhana and Susarman disproved. Long marches of Sesostris, Semiramis, Alexander, and Timour Parthians . . . . .. Mahrattas Contrast between the foregoing “expeditions and the cattle-lifting forays of Duryodhana and Susarman. Futile efforts of the Brahmanical compilers to associate the P4ndavas with remote quarters of India</p>
+<p>234 Mythical character of the scene in which the Pandavas first _ presented themselves to Raja Virata . .. Yudhishthira and Bhima provoke discovery . :. Modern tone of Yudhishthira’s language .. His artificial reference to his own losses . .. Asserts himself to be a Brahman and a dice-player Mythical disguises of Bhima and Arjuna . ..</p>
+<p>235 Bhima serving as cook ..</p>
+<p>235 Supernatural character of Axjuna’ 8 disguise as a eunuch Mythical character of Draupadt’s personation of a maid-servant Extraordinary arrangement of her hair in consequence of her Questionable beauty . . ..</p>
+<p>236 Alleged refinement of Draupad?’ s manners - Myth met the Sun god preserved her from the indignity ‘of a ick . . Mythical details respecting the Pandavas..</p>
+<p>237 Declaration of Arjuna as regards fugitives and captives, intended as a moral rule. Ridiculous dispute between Yudhishthira and Raja Virdta Marriage of Abhimanyu and Uttara treated as a myth</p>
+<p>238 ‘After the marriage Virdta disappears and Drupada takes the lead :</p>
+<p>239 Subsequent negotiations and preparations carried on in 1 the city of Raja Drupada Ridicule thrown by the story upon the religious belief of the aborigines as regards ghosts and demons.</p>
+<p>CHAPTER X.</p>
+<p>NEGOTIATIONS FOR THE RESTORATION OF THE PANDAVAS. Questionable character of KKrishna’s subsequent association with the Pandavas.</p>
+<p>241 History of the negotiations "which preceded the great war treated under four heads 1st, Great Council of the PAndavas and their allies at the marriage feast of Abhimanyu and Uttara. Traditional account of the Great Council</p>
+<p>242 Speech of Krishna :—“ The Pandavas have now fulfilled their period of exile and desire the restoration of their rights; but before going to war, an ambassador might be sent to the Kauravas ” Speech of Balarama —«T agree with Krishna, ‘especially as Yudhishthira by persisting in the game at dice is really the author of his own misfortunes ”</p>
+<p>243 Speech of Sdtyaki:—“&lt;I do not agree with ‘Balartma, and I propose war: The game was altogether a cheat, but still the Pandavas have fulfilled their engagement, and no Kshatriya should beg for that which is his right: Moreover, the Kauravas are as badly disposed towards them as ever’ Speech of Raja Drupada :—“ I agree with Sityaki : The influence of Duryodhana is paramount at Hastin4pur, and the more submissive we are, the more arrogant he will become: Let us summon our allies, and be beforehand with the Kau-</p>
+<p>244</p>
+<p>PGE</p>
+<p>“T agree with Drurpada, but wish to be neutral.” “ If ¥ war is inevitable, let the messengers</p>
+<p>245 come to me last” Breaking up of the Council. Review of the foregoing tradition of the Great Council Mythical character of the details which associate Krishna with the Pandavas.</p>
+<p>246 Mythical efforts of Duryodhana and Axjuna to win over Krishna to their respective sides. Arrogance of Duryodhana in the palace of Krishna Humility and reverence exhibited by Arjuna. Duryodhana remonstrates with Krishna for speaking to Anjuna first. Krishna’s excuses Offer of Krishna Arjuna decides to take Krishna singly Duryodhana elects to have Krishna’s army Balarama refuses to take any part in the war Krishna promises to drive the chariot of Arjuna in the forthcoming war Improbability of the legend, but religious significance of the myth Story of Salya, Raja of Madra, deserting the Paéndav aS, but engaging to drive the chariot of Karna in his combat with Arjuna 2nd, Embassy of the family priest of Drupada to “Hastindpur</p>
+<p>249 Illustrative of the patriarchal period prior to the age of writing Tradition of the embassy sent to the Kauravas Council summoned to receive the Brahman Preliminary courtesies. The Brahman requests permission to “repeat the words of the Pandavas. The message sent by the Pandavas Demand for the restoration of the half of the Raj</p>
+<p>250 Reply of Bhishma Karna’s wrathful remonstrances with Bhishma for praising Arjuna “The PAndavas have only themselves to blame for their losses by gambling” Karna’s message to the Pandavas :-—“ The Pandavas were discovered before the thirteenth year was over, and must go again into exile”. Bhishma threatens that Arjuna will conquer Karna</p>
+<p>251 The Mahdraja tries to appease Bhishma and Karna, and declares in favour of peace The Maharaja sends an embassy to the Pandavas. Review of the foregoing tradition of the embassy of the family priest of Drupada to the Kauravas . .. 3rd, Embassy of Sanjaya to the Pandavas</p>
+<p>252 Traditional account of the embassy Diplomatic qualifications of Sanjaya . . .</p>
+<p>252 Message of the Maharaja to the Pandavas</p>
+<p>253 Sanjaya reaches the camp of the Pandavas, and is 5 surprised at the greatness of their preparations for war. The Pandavas receive the ambassador in Council. Sanjaya delivers his message Reply of Yudhishthira :—‘“ We are anxious to avoid a war, but the Mahdraja is trying to entrap us to Hastinapur with mere offers of protection, without promising to restore our share of the Raj”</p>
+<p>254 Reply of Krishna - _ The PAndavas have been “put to “such expenses in preparing for this war, that they have no alternative but to demand their half share of the Raj” Yudhishthira sends public messages by Sanjaya to the elders at Hastinapur</p>
+<p>255 Yudhishthira’s secret message to Duryodhana -—“ We will resign our claim to the half share if you will restore us our five villages in Khandava-prastha” —. Sanjaya delivers his messages to the Maharaja</p>
+<p>256 Anxious conversation throughout the night between the Maharaja and Vidura The Kauravas summoned to a Council, ‘at which Sanj jaya a delivers his messages. Agreement impossible 4th, Mission of Krishna to the Kauravas Legend of the mission</p>
+<p>25 5 7 Yudhishthira applies to Krishna for counsel — Krishna offers to go as ambassador to Hastinapur Yudhishthira’s desire for peace Remonstrances of Draupadi. Krishna comforts Draupadi Krishna proceeds to Hastinapur Sends on messengers to announce his arrival —</p>
+<p>258 Vidura counsels — Duryodhana to give Krishna a grand reception Great preparations commenced by Duryodhana. Vidura urges that the reception is useless unless Duryodhana is prepared to restore the five villages to the Pandavas Duryodhana abandons his preparations and proposes putting Krishna into custody . : :.</p>
+<p>259 Remonstrances of the Mahéraja . . . Wrath of Bhishma. Krishna enters the city, and is received by all the Kauravas excepting Duryodhana. Haughtiness of Duryodhana towards Krishna Krishna resides in the house of Vidura, where Kunti is dwelling . : : Affecting interview with Kunti Krishna comforts Kunti with the assurance that her sons will</p>
+<p>260 conquer. : .</p>
+<p>RAGE Krishna’s visit to Duryodhana.</p>
+<p>260 Refuses to partake of the entertainment prepared by Durodhana Declares that there can be no friendship between them unless</p>
+<p>Duryodhana comes to terms with the Pandavas Returns to the house of Vidura, and declines all other invitations</p>
+<p>261 Vidura’s objections to Krishna's visit to Hastindpur. Krishna’s explanations Reverence paid to Krishna by the people of Hastindpur Krishna proceeds to the great Council of the Kauravas</p>
+<p>262 His reception by the Maharaja and Bhishma Narada and the Rishis appear in the sky and are provided with seats in the Council Speech of Krishna to the Mahéraja :—I have come to reconcile the Pandavas with the Kauravas.—The house of Bharata have been just hitherto, but the Kauravas have committed great wickedness.—A terrible war is inevitable unless you prevent it.—A reconciliation would give you the support of the Pandavas and render you invincible.-— A war would prove most destructive to all parties.—Let the Kauravas cast aside their enmity and celebrate a great feast in honour of their reconciliation. Krishna addresses the Maharaja as the mouth-piece of the Pandavas, who pray for a restoration of their share of the Raj.</p>
+<p>264 Speech of Krishna to the Council generally : :—“A Minister is responsible for the acts of the Maharaja, and counsellors are bound to prevent the Maharaja from doing wrong” Krishna’s final request to the Maharaja. Reply of the Maharaja that Krishna had better counsel Duryodhana ..</p>
+<p>265 Advice of Krishna to Duryodhana Strong remonstrances of Bhishma Exasperation of Duryodhana Remonstrances of Drona Remonstrances of Vidura</p>
+<p>266 Powerful speech of Bhishma. Duryodhana’s indignant speech to Krishna</p>
+<p>267 Krishna rebukes Duryodhana. Duhsdsana warns Duryodhana that unless he submits to the Pandavas, the elders will deliver him up to Yudhishthira.</p>
+<p>268 Duryodhana abruptly leaves the assembly. Krishna advises the Mabéraja to arrest ‘Duryodhana and his three allies The Mahdéraja summons the Rani Géndhéri into the Council. The RAni sends for Duryodhana and remonstrates-with him in the presence of the Council Duryodhana, Sakuni, Duhsdsana, and Karna leave the Council and plot to seize Krishna :.</p>
+<p>269 Krishna reveals himself as the Supreme Being. Krishna reassumes his humanity, and takes his leave. Krishna returns to the house of Vidura, and takes leave of unti . Spirited message of Kunti to her sons.</p>
+<p>270 Krishna invites Karna to join the Pandavas Karna refuses to desert Duryodhana, or to take a position where Arjuna would appear as his superior Parting of Krishna and Karna Krishna returns to the Pandavas and desires them to prepare for war upon the plain of Kurukshetra Foregoing legend of the embassy of Krishna to be treated as a myt : :. Evidently an episode of modern origin Marked difference between Krishna as a hero and as an incarnation of the Supreme Being Suspicious character of the legend as a representation of the actual relations between the Kauravas and Pandavas Proceedings of the alleged embassy irreconcilable with the myth that Krishna made over his army to Duryodhana Turbulent character of the Council at Hastindpur, indicative that the myth belongs to the Krishna group of legends</p>
+<p>CHAPTER XI. Four important events between the alleged embassy of Krishna and the commencement of the great war Ist, March of the Kauravas and Pandavas to the plain of Kurukshetra Duryodhana holds a Council at Hastinapur</p>
+<p>275 Solemn covenant of the Chieftains on the side of the Kauravas. Duryodhana entrenches all his forces on the plain of Kurukshetra . : : Pots of snakes and scorpions. Duryodhana proposes that Bhishma should be Generalissimo</p>
+<p>276 Bhishma agrees, on conditions. Karna absents himself so long as Bhishma is alive. Bhishma solemnly inaugurated as Commander-in-Chief of the Kauravas. Pandavas marshal their forces, and appoint Dhrishta-dyumna to be Generalissimo Pandavas march to the plain ‘of Kurukshetra.</p>
+<p>277 Lake in the centre of the plain ; the Pandavas encamp on one side of the lake, and the Kauravas on the other.</p>
+<p>‘S17 Appointment of signs and watchwords : . Pandavas enthrone Dhrishta-dyumna =. Balarima visits the camp of the Pandavas, but refuses to engage in the war. Generally authentic character of the foregoing narrative of the entrenchment of the rival camps and the inauguration of</p>
+<p>Generalissimos . . Dubious incidents</p>
+<p>278 2nd, Legend of the humiliation of Rukmin. Rukmin, Raja of Vidarbha, joins the army of the Pindavas, but is dismissed for his extravagant pretensions Rukmin goes over to the Kauravas, but is dismissed by Dur-</p>
+<p>279 yodhana for the same reason. Returns to his own country. Mythical character of the foregoing legend ‘indicated by its apparent want of purpose. Connection of the myth with the legendary history of Krishna 3rd, Interchange of challenges between the Kauravas and PAndavas. Custom of warriors to abuse each other prior to fighting</p>
+<p>280 Abusive character of the present challenges Duryodhana sends a kinsman with a challenge to the Pandavas Language of the challenge</p>
+<p>281 Extreme wrath of the Pandavas. Bhima’s reference to Krishna Mythical reply sent by Krishna to the Kauravas Arjuna’s reply to the challenge</p>
+<p>282 Replies of Krishna and Arjuna carried to the Kauravas. Foregoing legend rendered dubious by the references to Krishna . .. Message of Krishna palpably mythical Message of Arjuna probably the only one sent to the challenge of Duryodhana. 4th, Rules agreed to on both sides for ameliorating the horrors of the coming war.</p>
+<p>283 Circumstances which preceded the promulgation of the rules Rules framed by Bhishma and Drona, and agreed to by Yudahishthira</p>
+<p>(1.) No stratagem or treachery</p>
+<p>(2.) Perfect truce between the combats.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">1</a></sup> Brahmanical origin of the rules . ..</p>
+<p>284 Confusion between stratagem and treachery. Impracticability of the constantly recurring truces</p>
+<p>285 Rational rule as regards non-combatants Absurdity of the rule that cavalry should only fight with cavalry, &amp;c. Possible antiquity of the 5th, 6th, and 7th rules Natural law against fighting "during the preliminary abuse, or without warning, or for a third warrior to interfere between two combatants Non-observance of the law by the ancient heroes</p>
+<p>286</p>
+<p>CHAPTER XII.</p>
+<p>THE EIGHTEEN DAYS OF THE GREAT WAR. Eve of the great war of Bharata . : :</p>
+<p>287 Mean character of the war Form in which the history of the war has been preserved</p>
+<p>288 Extraordinary extent to which the original Kshatriya tradition has been enlarged and interpolated by the Brahmanical compilers Necessity for eliminating a large portion of the matter in order to render the narrative available for historical purposes</p>
+<p>289 Diffuse dialogues Wearisome descriptions of combats and charges all resembling each other . : :. Brahmanical discourses. General description of the excluded matter Mythical references to the vast armies engaged on either side Mythical details of the battles.</p>
+<p>290 Superhuman strength and skill of the warriors engaged Employment of magical weapons Supernatural exploits . . Co Extraordinary omens . .. Exaggerated pomp and circumstance . . :</p>
+<p>291 Exaggerated slaughter Real character of the contest : a war to the knife between two branches of the same family for the Possession of a landed inheritance .. Probable numbers engaged ..</p>
+<p>292 2 Barbarous single combats with clubs and knives . Free practice of treachery, deceit, and foul play. Irrelevant introduction of Brahmanical disquisitions .. Sanjaya’s discourse on geography to the blind Maharaja.</p>
+<p>293 Dialogue between Krishna and Arjuna on the field of battle, known as the Bhagavat-Gita, or “ Divine Song” Bhishma’s discourse on the duties of Rajas, whilst tying mortally wounded on a couch of arrow-heads. Final combat between Duryodhana and Bhima prefaced by a sermon on the efficacy of places of pilgrimage.</p>
+<p>293 Narrative of the eighteen days of the war divided into “four periods, corresponding to the four commands of the four successive Generalissimos of the Kauravas, viz. Bhishma, Drona, Karna, and Salya</p>
+<p>296 Ist, Bhishma’s command—ten days. Mythical story of Yudhishthira’s respect for his elders and preceptors, and Yuyutsu’s desertion to the Pandavas</p>
+<p>297 Morning of the first day Yudhishthira proceeds on foot to the army of the Kauravas Asks the permission of Bhishma and Drona to fight against the Kauravas. Bhishma and Drona excuse themselves from fighting for the Pandavas Yuyutsu, half brother of Duryodhana, goes over to the Pandavas. Joy of the Pandavas Mythical character of the foregoing incidents. The story of Yudhishthira’s requests referable to the later Brahmanical period Improbability of Bhishma and Drona’s professed partiality for the Pandavas. Introduced to harmonize with the speeches they are © said to have delivered at Krishna’s embassy</p>
+<p>299 Dubious authenticity of the desertion of Yuy utsa First day of the war Battle between Bhishma and Bhima, and their respective armies</p>
+<p>300 Character of the battle Single combats. Disregard of the rules of fighting Combat between the youthful Abhimanyu and the patriarch Bhishma Praises bestowed by Bhishma upon the prowess, of Abhimanyu ..</p>
+<p>301 Combat between Uttar and Sélya Combat between Bhishma and Arjuna Mythical dialogue between Yudhishthira and Krishna. Yudhishthira complains of the havoc committed by Bhishma, and proposes retiring. Consoled by the remonstrances of Krishna, who dwells on the prowess of Arjuna and Dhrishta-dyumna</p>
+<p>302 Narrative of the war from the second to the tenth day Second day of the war. The Pandavas repulsed by Bhishma, but rallied by Axjuna Bhishma reluctantly engages with Arjuna Bhima attacked by the Raja of Magadha and his army.</p>
+<p>303 Slays a son of the Raja of Magadhé. Vaults on an elephant and slays a second son Slays the Raja and his elephant at a single blow</p>
+<p>303 Abhimanyu slays a son of Duryodhana Attacked by Duryodhana, and rescued by Arjuna Flight of all the Rajas at the sound of Arjuna’s chariot Alarm of Bhishma at the havoc created by Arjuna</p>
+<p>304 Successes of the Pandavas Third day of the war Tremendous charge of the Pandavas in the form of a half. moon Terrible slaughter Cries of the wounded. Dead men rise without heads and fight each other The warriors fight with their fists, feet, teeth, and nails.</p>
+<p>305 Repulse of the Kauravas. Duryodhana complains of the indifference of Bhishma Bhishma renews the battle, but the Kauravas are driven back by Arjuna. The war rages from the fourth to the ninth day. Kauravas disheartened at not conquering the Pandavas Duryodhana complains to his Chieftains of his want of success Karna engages to slay the Pandavas if Bhishma will retire from the command.</p>
+<p>306 Duryodhana proposes to Bhishma that he should retire Bhishma’s wrath Bhishma engages to defeat the Pandavas on the tenth day or perish upon the field .. Tenth day of the war Terrible conflict between Bhishma and a Arjuna Bhishma mortally wounded. Review of the first ten days of the war Interest centres in the single combat between Bhishma and</p>
+<p>307 Arjuna Singular effort to “Brahmanize the character of Bhishma Mythical story that Bhishma lay for many days upon a couch formed of arrow-heads, and then delivered some moral and religious discourses 2nd, Drona’s command—five days Prominence of single combats. Three important incidents in the history of Drona’s command Election of Drona Eleventh day of the war and first of Drona’s command Efforts of Drona to take Yudhishthira prisoner . Frustrated by Krishna and Arjuna Susarman and his four brethren send a challenge to Arjuna + Arjuna accepts the challenge, contrary to the advice of Yudhishthira Twelfth day of the war and second of Drona’s command — Arjuna defeats Susarman and his brethren Yudhishthira narrowly escapes being taken prisoner by Drona</p>
+<p>‘310 Thirteenth day of the war and third of Drona’s command Arjuna fights Susarman a second time Drona draws up the Kauravas in the form of a * spider's 8 web. Pandavas unable to oppose the spider’s web</p>
+<p>311 Yudhishthira commands Abhimanyu to charge the spider's web. Abhimanyu drives his chariot into the enemies’ ranks, and performs prodigies of valour Pandavas prevented by J ayadratha from rescuing Abhimanyu</p>
+<p>312 Abhimanyu overpowered by six warriors and slain. Extreme beauty and prowess of Abhimanyu. Profound grief of Yudhishthira General outcry against the cowardly Chieftains who slew Abhimanyu Arjuna’s overpowering grief at hearing of the death of Abhimanyu. Vows to slay Jayadratha ‘before sunset on the morrow</p>
+<p>313 Krishna consoles Arjuna Comforts Subhadré and Uttara, the mother and widow of Abhimanyu His touching attendance upon Arj una throughout the night Orders his chariot at early morn to drive Arjuna against Jayadratha Cowardly attempt of Rr ayadratha to withdraw Fourteenth day of the war and fourth of Drona’s com-</p>
+<p>314 mand. Fierce struggle of Arjuna, Sdtyaki, and Bhima to reach Jayadratha .- Combat between Satyaki ‘and Bhurisrava Bhurisrava conquers ‘Sdtyaki and prepares to cut off his head. Krishna requests Arjuna to interfere .. Arjuna cuts off the arms of Bhurisrava Bhurisrava abuses Arjuna for interfering Arjuna’s defence All the Kauravas reproach Arjuna Arjuna’s retort respecting the cowardly murder of his own</p>
+<p>315 son. S4tyaki beheads Bhurisrava. Desperate conflict between Arjuna and J ayadratha Arjuna beheads Jayadratha just before sunset Exultation of the Pandavas and grief of the Kauravas Battle continued throughout the night Frightful confusion in the darkness .. Plain of Kurukshetra lit up by torches ..</p>
+<p>316 Battle scenes by torchlight . .. Short interval of slumber at midnight Renewal of the battle by moonlight The battle goes against the Pandavas Vow of Dhrishta-dyumna to slay Drona. Bitima fights Drond until sunrise</p>
+<p>316 Fifteenth day of the war and fifth of Drona’s ‘command</p>
+<p>317 Dhrishta-dyumna fights Drona . : :. Drona overcome by means of a lie . . Dhrishta-dyumna beheads Drona . . .. Rejoicings of the Pandavas .. Deep regret of the Kauravas at the death of Drona. Vow of Aswatth4ma to revenge the death of Drona Review of the foregoing account of the five days of Drona’s command . . .. Yudhishthira represented as a coward .. Brahmanical reasons assigned for his cowardice Touching character of the story of Abhimanyu Savage character of the combat between Bhurisrava and Sty. aki. . . . ‘ Review of the death of Drona. - Mythical details recorded in the Mah4 Bharata Extraordinary account of a lie inadvertently told by Yudhishthira . . Krishna suggests the lie Krishna suggests a prey arication. Manner in which Yudhishthira is said to have told a lie. Drona dies in the character of a Brahman Yogi Escape of his soul through his skull. 3rd, Karna’s command—two days Three important combats. Election of Karna to- be Generalissimo of the Kauravas Sixteenth day of the war, and first of Karna’s command Indecisive struggle Karna engages to slay Arjuna. Seventeenth day of the war and second of Karna’s command Karna desires that Salya would drive his chariot : Duryodhana makes the request to Sdlya. Sdlya’s indignation He sneers at the birth of Karna as the son of a charioteer Duryodhana assures Sdlya of his respect, and ranks him with Krishna . : Salya drives Karna against Anjuna . . :. Evil omens. Contention between Karna and Sélya respecting the prowess of Arjuna Karna retorts by a reference to the depraved customs of Salya’s subjects . . . Karna charges the PAndayas .. Karna attacks Yudhishthira in the absence of Arjuna.</p>
+<p>326 Reproaches Yudhishthira for the cowardice he had imbibed from Brahmans. Wrath of Yudhishthira at being left without protection Anger of Yudhishthira with Arjuna for fighting Susarman when he should have been fighting Karna.</p>
+<p>826 Arjuna taunted by Yudhishthira Draws his sword, and threatens to kill Yudhishthira. Reconciled to Yudhishthira by Krishna ..</p>
+<p>327 Bhima attacked by Duhs4sana. Deadly conflict between Bhima and Duhsisana . ‘ Bhima’s address to the Kauravas :. Fulfils his vow by drinking the blood of Duhsdsana Arjuna goes forth to a final battle with Karna</p>
+<p>328 The armies stop fighting, and the gods descend from heaven Arjuna and Karna address their respective charioteers The battle. ‘A wheel of Karna’s chariot sinks into the earth Arjuna stays from fighting. Krishna reminds Axjuna of the insults to Draupadi and murder of Abhimanyu</p>
+<p>329 Arjuna slays Karna with a crescent-shaped arrow Triumph of the P4ndavas and consternation of the Kauravas Flight of the Kauravas. Kripa advises Duryodhana to conclude a ‘treaty Refusal of Duryodhana. The Kauravas resolve to renew the battle on the morrow Review of the foregoing narrative of Karna’s command</p>
+<p>330 4th, Salya’s command—one day Election of Salya to be Generalissimo of the Kauravas</p>
+<p>331 Eighteenth and last day of the war Kauravas abstain from single combats SAalya slain by Yudhishthira. Utter defeat of the Kauravas. Duryodhana conceals himself in the lake’ Three survivors . :. General search for Duryodhana. The three Kaurava warriors discover Duryodhana, dnd pray him to renew the battle ..</p>
+<p>332 Duryodhana declines, and recommends concealment Aswatthima vainly remonstrates Failure of the Pandavas to discover Duryodhana Bhima’s servants discover him. The Pandavas proceed to the lake Yudhishthira calls upon Duryodhana to leave the lake</p>
+<p>333 Duryodhana prays for rest before renewing the combat Yudhishthira remonstrates. Duryodhana prays the Pandavas to take the Raj, and let him retire to the desert. Yudhishthira refuses to take the Raj except by conquest Duryodhana offers to fight the Pandavas one at a ‘time, if they will fight fairly</p>
+<p>334 Yudhishthira accepts the ‘conditions. Duryodhana stipulates to fight with the mace only Yudhishthira agrees. Duryodhana still remains in the lake</p>
+<p>335 Krishna advises Bhima to provoke Duryodhana to leave the water . *</p>
+<p>335 Bhima’s irritating address to Duryodhana . : Duryodhana offers to fight on the morrow Bhima threatens to drag Duryodhana out of the lake Duryodhana leaves the lake.</p>
+<p>336 Laughter of the followers of the Péindavas His ghastly appearance .. Yudhishthira offers him arms and armour. . Question of who should fight Duryodhana Krishna suggests Bhima. Bhima gladly assents Bhima and Duryodhana reproach each other.</p>
+<p>337 Balarama, brother of Krishna, appears upon the plain Advises the combatants to 0 fight i in the middle of the Plain The battle Desperate struggle.. Krishna advises Bhima to commit foul play</p>
+<p>338 Arjuna gives the hint to Bhima. Bhima nearly killed . . . Smashes the thigh of Duryodhana . : :. Bhima kicks Duryodhana on the head</p>
+<p>339 Wrath of Yudhishthira Yudhishthira strikes Bhima in the face Addresses Duryodhana. Balarama’s indignation at Bhima’s foul play. Balarama prepares to slay the Pandavas, but is prevented by Krishna :.</p>
+<p>340 Krishna defends Bhima Balarama denounces Bhima .. Krishna excuses Bhima : :, Bhima forgiven by Yudhishthira The Pandavas go with Krishna to see Duryodhana Recriminations between Duryodhana and Krishna Manifestations of the divine approval of Duryodhana</p>
+<p>341 Krishna consoles the Pandavas, and proclaims Yudhishthira as Raja. The Pandavas proceed to the camp of the Kauravas and obtain great spoil. Yudhishthira requests Krishna to proceed to Hastindpur, and excuse the proceedings of himself and brethren to the Maharaja. Krishna reaches Hastinapur on the first quarter of the night.</p>
+<p>342 .Interview between Krishna and the Maharaja. Affecting interview between Krishna and the Rani G&amp;ndhari Krishna consoles Gandhari by engaging that the Pandavas</p>
+<p>343 should prove more dutiful than the Kauravas . Gandhari’s reply to Krishna . : .</p>
+<p>344 Krishna renews his promises . . : . *</p>
+<p>P4GE Returns to the quarters of the Pandavas in the camp of the</p>
+<p>344 Kaurayas. Review of the foregoing narrative of the last day of the great ‘war. Mythical references to Krishna. Extraordinary counsel of Krishna that Bhima should strike a foul blow. Deaths of the three heroes of the Kauravas ascribed to the immoral interference of Krishna ..</p>
+<p>345 Krishna reproached by Duryodhana. Origin of the myth. Krishna appears in his mission to Hastindpur i in the character of aconsoler.</p>
+<p>CHAPTER XIII.</p>
+<p>THE REVENGE OF ASWATTHAMA. Termination of the war and triumph of the Pandavas</p>
+<p>346 Three warriors alone remaining of all the forces of the Kauravas Vow of Aswatth4ma, son of Drona, to be revenged for the death of his father</p>
+<p>34 7 Night of the eighteenth day of the war. Duryodhana wounded and alone upon the plain The three surviving warriors of his army visit him Their great grief Aswatth4ma offers to slay the Pandavas that night Duryodhana appoints Aswatthima Chief in command, and directs him to bring the head of Bhima The three warriors leave Duryodhana upon the plain</p>
+<p>348 Aswatthd4ma sees an owl kill the sleeping crows. Resolves to fall upon the Pandavas in like manner Kripa remonstrates Aswatthama persists in revenging the slaughter of Drona Kripa proposes to wait till morning, and then to fight the Pandavas fairly</p>
+<p>349 Aswatthama refuses Aswatthama, followed by, Kripa and Kritavarman, proceeds to the camp of the Pandavas Absence of the Pandavas in the camp of the Kauravas The single gateway Aswatthdma leaves his two friends to guard the gate whilst he enters the camp :. Surprises Dhrishta-dyumna and slaughters him . ‘ Screaming of the women, and general confusion.</p>
+<p>350 The five sons of the Pandavas rush out and are slain by Aswatthama. Fearful slaughter amongst the followers and servants of the Pandavas. Aswatthdma escapes with the heads of the five sons of the Pandavas.</p>
+<p>350 The three warriors return to Duryodhana. Aswatthima passes off the heads of the sons for the heads of the fathers . . . .. Exultation of Duryodhana Duryodhana takes the head of Bhima’s son and discovers the imposture by crushing the skull Reproaches Aswatthdma for the murder of the innocent sons</p>
+<p>352 Death of Duryodhana Flight of the three warriors .. Yudhishthira falls down in a swoon His lamentations Krishna consoles him. Yudhishthira sends for Draupadi. Draupadi decries the idea of her husbands ruling as Reajas Consoled by Yudhishthira and Krishna Prays for revenge upon Aswatthima =. Yudhishthira represents that Aswatth4ma is the son “of a Brahman, and that revenge must be left to Vishnu Draupadi persists in having an amulet belonging to Aswatthdma Arjuna deprives Aswatthama of the amulet, and gives it to Bhima.</p>
+<p>354 Bhima consoles Draupadi, and gives her the amulet Draupadi transfers the amulet to Yudhishthira Procession of the blind Maharaja, with all the women of his household, to the plain of Kurukshetra Their interview with the three surviving warriors s of the Kaurava armies The Kauravas said to have ascended to the heaven of Indra, because they had died fighting bravely</p>
+<p>355 Review of the foregoing story of the “Revenge of Aswatthama” Appearance of the plain of Kurukshetra on the ev ening of the last day of the war Passionate desire for revenge exhibited by the surviving Kauravas. Comparison between the massacre by Aswatthama and the most barbarous incidents in the war</p>
+<p>356 Effect of the appearance of the owl devouring the birds upon the mind of Aswatthama. Pleasure of gratified revenge as displayed i in the dying hour of Duryodhana.</p>
+<p>357 Mythical character of the fable of Aswatth4ma’s amulet.</p>
+<p>CHAPTER XIV. THE RECONCILIATION OF THE LIVING AND BURIAL OF THE DEAD. Attempts to reconcile the Maharaja with the Pandavas</p>
+<p>359 Mythical efforts of Krishna and Vydsa Impossibility of a real reconciliation between parents and the murderers of their sons Want of family sympathy on the part ‘of the Brubinanical compilers</p>
+<p>360 Interview between the Pandavas and the Maharaja on the day after the war. Necessity for a feigned reconciliation. Real feelings of the Maharaja and Rani. Narrative of the reconciliation The Pandavas, accompanied by Krishna, go out and meet the Maharaja . Prostrate themselves at the feet of the Maharaja</p>
+<p>361 The Maharaja calls for Bhime, and receives his image in his stead. Crushes the i image to pieces in his wrath against the murderer of his sons Repents the deed, and weeps Undeceived by Sanjaya Embraces the five Pandavas in turn. The reconciliation Affecting scene between the Pandavas and the Rani Gandhari</p>
+<p>362 Yudhishthira’s excuses . . . .. Géndhari’s resignation She reproaches Bhima for having drank the blood of Duhsasana Bhima’s denial Yudhishthira takes all the blame upon himself. Gaéndhari sends the Pandavas to their mother Kunti Joy of Kunti . . Her five sons lay their heads at her feet</p>
+<p>863 Affecting meeting of Draupadi and Kunti Gandhari piously consoles Draupadi Review of the foregoing narrative Narrative of the funeral ceremonies on the field of battle Difficulty as regards the war lasting eighteen days. Sad procession of the women to the plain of Kurukshetra</p>
+<p>364 The women sit by the dead bodies of their husbands Lamentations of Gandhari over her son Duryodhana. Lamentations of the widows . .. Performance of the funeral rites for the slain .. Collection of materials for the burning. Dead bodies of the Rajas recognized by their charioteers.</p>
+<p>365 Burning of the Rajas of the first rank. Burning of the remaining bodies.</p>
+<p>365 Bathing in the Ganges, and sprinkling of water. Sorrow of Yudhishthira and Arjuna for the death of Karna. Kindness of Yudhishthira to all the e widows, children, and dependents of Karna. Death of the chief wife of Karna</p>
+<p>366 Review of the foregoing narrative of the burning ‘of the alain Refers to an anti-Brahmanic period No reference to Sati nor satisfactory allusion to the Brahmans Account of the liberality and kindness displayed by Yudhishthiratowardsthe family of Karna ascribed to a mythical origin</p>
+<p>367</p>
+<p>CHAPTER XV.</p>
+<p>THE INSTALLATION OF RAJA YUDHISHTHIRA. Narrative of the installation of Yudhishthira as Raja under the nominal sovereignty of Maharaja Dhritarashtra Disinclination of Yudhishthira to be appointed Raja Triumphant procession from the plain of Kurukshetra Grand entry into the city of Hastinapur Yudhishthira arrives at the palace Worships the family gods.. Distributes gifts amongst Brahmans Reviled by Charvaka, a Rakshasa disguised as a Brahman Rage of the real Brahmans, who declare their allegiance to Yudhishthira. Charvaka burnt to death by the angry eyes of the Brahmans Gratification of Yudhishthira at the acquiescence of the Brahmans in his inauguration. Enthroned facing the East Presence of his relations and friends at his inauguration Ceremony of inauguration performed by Dhaumya the Brahman . : . Symbolical rites. Pots of water from the sacred rivers</p>
+<p>371 High place prepared for sacrifice. Yudhishthira and Draupadi seated upon the tiger s skin. Offering of the homa The five purifying articles poured upon Yudhishthira and Draupadi Pots of sacred water poured over Yudhishthira and Draupadi Music sounded Bards and eulogists chaunt the praises of Yudhishthira. Perfect equanimity of Yudhishthira. His patience during the ceremonies. Distributes large gifts to the Brahmans. Yudhishthira’s address to the Brahmans. Entreats the Brahmans to © accept the rule of Mahéraja I Dhritarashtra . . Review of the foregoing narrative . . ..</p>
+<p>372 Two events distinct from each other .. First, the triumphant procession of the Pandavas Description of the umbrella and ch4mara as emblems of sovereignty . . Picture of an ancient Hindi procession Story of Charvaka a later interpolation intended as a side blow against the sect of Charvakas . ..</p>
+<p>373 Secondly, the installation of Yudhishthira ..</p>
+<p>374 Doubtful authenticity of the details :. Apparent origin of the various ceremonies. ..</p>
+<p>CHAPTER XVI.</p>
+<p>THE HORSE SACRIFICE OF RAJA YUDHISHTHIRA. Performance of an Aswamedha contemplated by Yudhishthira</p>
+<p>377 The Aswamedha a more important rite than the Rajastiya</p>
+<p>378 Idea involved in the Aswamedha. Loosening of a horse, and wars against the Rajas whose territory he might enter Failure of an Aswamedcha if the horse was not recovered. Grand sacrifice and feast at the close of a successful Aswamedha . Renown of every Raja who performed an " Aswamedha Great attractions of the Aswamedha</p>
+<p>379 Combination of war and gambling General excitement Memory of Aswamedhas preserved i in local tradition. Sacrifice of the horse at the close of an Aswamedha associated with the worship of the Sun :</p>
+<p>380 Greek conception of the Sun god Horse sacrifice of the Massagetze .. Disappearance of the Aswamedha in India Brahmanical interpretations of the ceremonial</p>
+<p>381 Brahmanical interpolations in the tradition of the Aswamedha of Yudhishthira Objections against eliminating the interpolations Three stages in the performance of an Aswamedha</p>
+<p>382 1st, Narrative of the capture of the horse Melancholy of Yudhishthira. Krishna advises him to perform sacrifices Vyasa counsels an Aswamedha for the atonement of his sins. Yudhishthira’s objections to taking a treasure belonging to the Brahmans . . . .. Rule of the Aswamedha . . : ..</p>
+<p>383 Colour of the horse . . . .. Night of the loosening. . . . Gold plate with inscription . . . .. Necessity for the Raja to control his passions for an entire</p>
+<p>383 year Bhima offers to go to the city of Badravati to bring away a a horse for the Aswamedha Krishna’s sudden appearance at the gate of the palace at Hastinapur Krishna brought into the palace by Yudhishthira and his brethren Krishna jealous that Bhima should be sent to fetch the horse instead of Arjuna</p>
+<ol>
+<li>Krishna’s objections to Bhima on the score of his fondness for eating, and his marriage to an Asura wife Bhima retorts that Krishna’s stomach contains the universe. Refers to Krishna’s marriage to the daughter of a Bear. Mollifies Krishna Bhima proceeds to Badravati ‘to bring away the horse. Obstinate refusal of the old mother of the Raja to leave the</li>
+</ol>
+<p>385 palace .. Old lady carried away by, force Krishna returns to Dwarak4é until the night ‘of the loosening of the horse . .. Trick played by Krishna upon Bhima Feast spread out for Krishna’s meal</p>
+<p>386 Tantalizing of Bhima. Krishna sets out for Hastinapur Krishna’s motley camp Merriment of the crowd. Declaration of a gay woman, that by beholding Krishna her sins were forgiven her . Application of a flower-girl to Krishna</p>
+<p>387 Krishna’s benevolent reply. Application of a milk-woman to Krishna Bhima complains to Krishna of the troublesome conduct of the women. Krishna appoints Bhima ‘to be General Superintendent of the women Jesting conversation between Bhima and ‘Krishna Bhima’s address to the women Vasudeva and Balarama return to Dwaraka accompanied by</p>
+<p>388 the multitude . .. Krishna and his party approach Mathura. People of Mathur&amp; come out and meet Krishna with presents Both men and women remind him of his boylood amongst the cattle at Vrindavana . . Krishna’s presents to the women : . .. Krishna encamps on the bank of the Jumna . ‘ Krishna proceeds in advance to Hastinapur . - A Brahman proclaims the merit of beholding Krishna. The Br4hmans beseech Krishna to forgive their sins ..</p>
+<p>389 Krishna’s reply . . . : . Krishna praised by a eulogist</p>
+<p>389 Brahmans pray to him Dancing-girls perform before Krishna Pious speeches and wonderful performances of a dancing- girl Krishna praises the dancing-girl .. Krishna enters the city of Hastinépur Visits the Mahdraja and Rant Ladies of the Pandavas receive the ladies of Krishna</p>
+<p>390 Conversation between Draupadi and the wives of Krishna on polygamy and polyandry raupadi’s acknowledgment of the miraculous interference of Krishna in the gambling pavilion Review of the foregoing narrative of the capturt of the horse Mythical character of the details Later Brahmanical idea of conquest of the passions, atonement for sin, and acquisition of religious merit .</p>
+<p>39 1 Low marriage, etc., a disqualification for an Aswamedha Fable of the treasure. Large interpolations referring to Krishna. Contradictory features in the nature of Krishna as a man of pleasure and as an incarnation of the Supreme being Absurd attempts to harmonize the two opposite conceptions</p>
+<p>392 Krishna’s practical jest with Bhima in the dining hall Mixture of jesting and piety. Bantering of the men and women at Mathur Natural incident of the old lady who refused to leave her household goods to bathe in the Ganges Narrative of the loosening of the horse</p>
+<p>394 Limited area of the real adventures extended by “Brahmanical exaggeration over all the known world. Value of the fictions connected with the horse Twelve legends connected with the horse Night of the loosening on the full moon of the month Choitro</p>
+<p>396 Wanderings of the horse followed by Arjuna. Twelve adventures of the horse First adventure of the horse. Carried away by the son of the Raja by the counsel of one of his thousand wives Restored through the mediation of # Agni, who had married the Raja’s daughter ..</p>
+<p>397 Second adventure of the horse Legend of the disobedient wife, who was transformed into a rock. Married to a Rishi, but refuses to fulfil her duties. Plagues her husband</p>
+<p>398 The husband tells her not to do whatever he wishes her to do Success of the experiment. : : -. Final wickedness of the woman. The Rishi curses her that she shall be a rock until il Anjuna re-</p>
+<p>399 leases her The horse fastened to the rock Arjuna releases both the horse and the woman Third adventure of the horse. Legend of the Raja and the cauldron of boiling oil Sadnova, son of the Raja, takes leave of his mother Takes leave of his sister. Delays a little with his wife. Thrown into the cauldron, but preserved by prayer Recovery of the horse by Arjuna Fourth adventure of the horse. Changed into a mare, and a lion, and then restored Fifth adventure of the horse Enters the country of the Amazons Marriage customs Arjuna’s difficulty in fighting against women Extreme beauty of the “Amazons : They carry away the horse to their Rani Paramita Go out to meet Arjuna on elephants and horses. Laugh at the chariots of Arjuna and his warriors Proposals of the Rani rejected by Arjuna Arjuna defeated, engages to marry the Rani. Superabundance of men at Hastinapur Amazons restore the horse Paramita proceeds to Hastindpur Sixth adventure of the horse Enter a country where men, women, ‘and animals grow upon trees Men with blanket ears Monsters .. Terrible aspect of the ‘Bréhman Minister of the Raja The Brahman advises the Raja to seize Arjuna and his People, and perform a Naramedha sacrifice Merit of the sacrifice. Brahmans and Saniases who are cannibals and wine-drinkers The sacrifice performed by Ravana The Raja defeated by Arjuna, and his people escape to the islands of the sea</p>
+<p>404 Plunder of the city of the Daityas by Arjuna Arjuna burns all the houses and families of the Daityas Seventh adventure of the horse Enters the country of Manipura Mythical description of Raja Babhru-vahana Sanskrit spoken by the people</p>
+<p>405 City and palace .. Waggons and fire weapons .. Exhaustless revenues :. Wealth and virtues of the Raja.</p>
+<p>406 Talents and bravery of the Minister : . Babhru-vaéhana seizes the horse . . . Magnificent Council hall : ..</p>
+<p>PALE Perfumes distributed by beautiful girls . : . 407 Horse taken into the Council hall . : . ib. The Raja discovers that Arjuna is his father . ib. Resolves on restoring the horse, and offering the Raj to Axjuna ib. Splendid procession . . . - ib. Advance of the Brahmans and maidens . . . 408 Babhru-vahana offered his Raj to his father . : - ib. Places his head under Arjuna’s foot . . ib. Arjuna strikes Babhru-vahana and discovers him. . 409 Calls him the son of a herdsman and a jackal. . ib. Babhru-véhana remonstrates and prepares for battle . - Ib. Defeat of Arjuna . : ib. Entertainment of the prisoners by Chitringnd : - Ib. Arjuna sees evil omens . . . 410 Beheaded by a crescent-shaped arrow . : - Ib. Wonderful light issuing from his body : . . ib. Rejoicings of the Raja’s army . : - ib. Musicians and eulagists . . : ib. Procession of maidens, with jewels and flowers . - Ib. Rejoicings in the city. ib. Horror of Chitrangadd on hearing that Babhru-vahana had slain his father ib. Ulipi, daughter of the serpent Raja, sends to the under-world for a life-restoring jewel : : : . 411 Magnificent city of Serpents . : . - id Beautiful wives of the &gt; Serpents . : . . ib. Jewels . : : . - ib. Lake . ib. Sesha-naga advises sending the jewel to win the favour of Krishna . . - . . ib. Refusal of the Serpents ib. Raja Babhru-véhana descends to the under-world, and defeats the Serpents . ib. The Serpents tender their submission ‘and give large presents 412 The life-restoring jewel delivered up . ib. Krishna, Bhima, and Kunti arrive at Manipura riding upon Garura . . . - ib. Arjuna restored to life by the jewel . . : ib. Reconciliation - ib. Eighth adventure of the horse in the city of Ratnapura . ib. Ninth adventure of the horse in the Raj of Chandra-hasa - 413 Tenth adventure of the horse in the sea beyond the northern mountain . ib. Story of the old Rishi who had lived during many Brahmas on an island in the sea ib. The Rishi proceeds to attend the “Aswamedha » ib, Eleventh adventure of the horse in the city of Jayadratha 414 Story of Duhsalé . - ib. The dead son of Duhsalé and J Jayadratha miraculously restored to life by Krishna . . . - ib, Krishna returns to Hastindpur.</p>
+<p>415 Finds Yudhishthira sitting by the Ganges in a deer’s skin, and holding a deer’s horn . . .. Relates the victories of Arjuna . . . - Consoles his sister Subhadra : : . Questioned by his wives . .. Advises Yudhishthira respecting the Aswamedha.</p>
+<p>416 Twelfth adventure of the horse . Triumphant return of Arjuna to Hastindpur - Marshalling of the army . : . : Rejoicings of people . .. Garlands thrown from the verandahs</p>
+<p>A417 Interview between Arjuna and his elder brother Yudhishthira . : Introduction of Babhru-véhana. Joy of the Rajas at their reception by Yudhishthira. Review of the twelve adventures of the horse. Oriental idea of happiness.. Moral lesson involved in the fable of ‘the disobedient wife</p>
+<p>418 Hindi conception of a bad wife. Crowning sin of giving the remains of consecrated victuals to the hogs Custom of Hindi warriors taking leave of female relatives be-</p>
+<p>419 fore going to battle . : . : A mother . : . .. A sister. Resemblance between the Hind and Greek ‘traditions of the Amazons . . .. Identification of their country with Malabar ..</p>
+<p>420 Privileges of the Nair women Curious allusion to human sacrifices and cannibal orgies.</p>
+<p>421 Possible identification of the Daityas with the Buddhists Brahmanizing of the national epics illustrated by Arjuna’s mythical adventures in Munnipore Modarn conversion of the Munnipores from serpent-worship to Hindtism. Late origin of the conversion proved by the evidence of language . . Brahmanical description of Munnipore : :.</p>
+<p>423 The Raja. . . The Minister. . . . :. The people . . . . . . * Palace and city . : . .. Reference to artillery : Poetical imagination manifested in the descriptions.</p>
+<p>423 Wonderful description of the Council hall Entrance of the horse. : . . Surprise of the Raja The grand procession of the Raja and his Ministers, accompanied by soldiers, Brahmans, maidens, and dancing-girls. Extraordinary meeting between the Raja and Axjuna</p>
+<p>423 Death of Arjuna.</p>
+<p>424 Sensational descent into the city of Serpents Hind&amp; worship of the Serpent as a guardian deity Exaggerated ideas of a city of cobras Adaptation of the mythic details to the Munniporees</p>
+<p>425 Locale of the adventures of the horse still pointed out by the</p>
+<p>Munniporees Later adventures of the horse connected with Krishna Dubious character of the miracle of Krishna’s restoring a dead man. to life</p>
+<p>426 Triumphant return of Arjuna with the sacrificial horse, an illustration of Hind4&amp; rejoicings Gracious character of Yudhishthira’s reception of ‘the Rajas 3rd, Narrative of the sacrifice of the horse combined with the _ offering of homa The offering of the homa introduced as a Brahmanical sacrifice Seventeen stages in the performance of an Aswamedha Description of the Aswamedha Preparations The thrones of gold and sandal-wood Assembly of the ladies. Ploughing and sowing the land. Prayers of the Brahmans and ladies The pavement of gold bricks The eight pillars, pits, and ladles The vegetables and medicinal herbs. Vyasa president. Sixty-four pots of water brought in procession from the Ganges :. Distribution of dresses Performance of the homa Ganges water poured over the head of the Raja and the head of the horse . . .. Speech of the herse .. Purity of the horse ascertained by Dhaumya Bhima slaughters the horse .. The horse’s head mounts to the sky. Offering of the flesh of the horse to Indra and the © gods Krishna congratulates Yudhishthira.</p>
+<p>432 Distribution of the merits of the Aswamedha General rejoicings Yudhishthira’s apologies to Vyasa the sage. Assigns estates to Vyasa, who transfers them to the Bréhmans Proportions of gifts to the Brahmans . Yudhishthira’s apologies to the Rajas</p>
+<p>433 Distribution of gifts. Double gifts to Krishna’s family. Bhima feasts the Brahmans. Departure of the Rajas . : 433 Review of the foregoing description of the Aswamedha . ib. Ploughing the place of sacrifice a Seythian or Buddhist custom . ib. Scythian tradition of a golden plough . ib. Description in the Mahawanso of the ploughing o of consecrated ground by a Buddhist sovereign . 434 The Buddhist procession . . . . ib. Description of the offering of the homa . : ib. Vegetables and medicinal herbs thrown into the homa . 435 Distribution of the religious merit acquired by the homa ib. Brahmans alone engaged - ib. Description of the sacrifice of the horse. . ib. Golden bricks or plates employed in ancient times. - ib. The victims tied to pillars . : ib. Rite performed by Nékula and Sahadleva. : : . ib. Speech of the horse a Brahmanical interpolation . . 436 Unmeaning introduction of the Brahman Dhaumya . . ib. Conversion of the horsefiesh into camphor and homa : ib. Vedic idea of the ascent of the horse’s head . ib. Sacrifice of the horse to Indra, instead of to the Sun, indicative of an ancient change in the ‘national religion . . 437</p>
+<p>CHAPTER XVII. Duration of the Raj of the Pandavas for thirty-six years . 438 Three incidents during the period : ib. Ist. The exile and death of Maharaja Dhritarashtra . - Ib. Peace and prosperity . . 439 Bitter disputes between Bhima and the Maharaja . ib. The Maharaja departs with Gandhdri and Kunti to the be jungle on the Ganges ib. Visit of the Pandavas to the Maharaja . . : ib. Death of Vidura . ib. The sage Vyasa promises to assemble the ghosts of all who were slain in the great war of Maha Bharata. . ib. The widows of the slain bathe and pray in the Ganges . 440 Vy4sa summons the ghosts. : - ib. The armies reappear in all their pomp as when alive . ib. Perfect friendship between the Kauravas and Pandavas . ib. Joy of the living in the company of the dead__. . ib. Disappearance of the dead at the dawn . 441 The widows drown themselves in the Ganges and rejoin their husbands . ib. Terrible death of the Maharaja and all his household in a; jungle fire - Ib. Fearful omens at Hastingpur. . . . ib. Review of the foregoing narrative. Grandeur of the picture of the resurrection of the dead who had fallen in the great war : . . Compared with the last day. Perfect bliss involved in the description i in the Maha Bharata Affecting proceedings of the women . .. Hindi character of the scene . . Horrible character of the jungle fire . .. 2nd, The destruction of Dwarakaé Wickedness and profanity of the people of Dwaraké The three great Rishis visit the city. Trick played by the young men upon the Rishis _ Threats of the Rishis .. Their departure : . .. Krishna issues a proclamation against wine. Fearful apparition Great wind Portentous increase of rats and owls Evil omens and general depravity Proclamation of Krishna that the people ‘should - go and worship at Prabhasa . . Apparition of a black woman Jewels and weapons carried off by evil spirits Chakra of Krishna ascends to heaven. His chariot and horses disappear in the sea Disappearance of the ensigns of Balarama and Krishna</p>
+<p>446 Warning of the Apsaras. The people permitted to drink wine at the festival at Prabhasa : . . :. Insult offered to the Bréhmans : . .. General conviviality . :. The Chieftains drink wine in parties Satyaki insults Kritavarman for aiding in " the revenge of Aswatthama Encouraged by Krishna . . . ..</p>
+<p>447 Satyaki slays Kritavarman . . . .. General tumult . . .. Sudden murders. Horrible confusion and bloodshed Slaughter of all the Yadavas Krishna goes out to Balarama.</p>
+<p>448 Sends his charioteer to Hastin4pur Sends a Chieftain to Dwaraka, who is slain by a fisherman Krishna proceeds to Dwaraka . Returns to Balarama and finds him dead ..</p>
+<p>449 Krishna slain by a hunter.. Krishna’s charioteer carries the tidings to the Péindavas. Axjuna proceeds to Dwaéraké . .. Terrible lamentations of the widows. Arjuna directs all the residue of the people to leave the city</p>
+<p>450 Déath of Vasudeva * . 450 Burning of Vasudeva with four of his widows . . ib. Funeral ceremonies of the slain at Prabh4sa . . - ib. Residue of the people depart with Arjuna . : 451 The city of Dwarakaé overwhelmed by a cyclone . - ib. Caravan with Arjuna attacked and despoiled by robbers . ib. Five of Krishna’s widows burn themselves. - ib. Review of the foregoing narrative of the destruction of Dwaraké . : . . ib. Story of the three Rishis purely mythical . . 452 Natural effects of the prohibition to drink wine . .. ib. Nature of the inundation which overwhelmed Dwaraka . 453 3rd, The exile and death of the Pandavas. - ib. Arjuna advised by Vy4sa to abandon worldly concerns . ib. Yudhishthira gives the Raj of Hastinapur to Parikshit, and the Raj of Indra-prastha to Yuyutsu ib The five Pandavas and their wife Draupadi assume the garb of devotees : . 454 Die on the Himalaya mountains. ib. Review of the foregoing narrative of the close of the history ib. Mythical details . : . - ib. Conclusion of the Maha Bharata ib. Modern Hind belief in the virtues of the Mahé Bharata . 455 Reason for its being called the Maha Bhdrata ib.</p>
+<p>PART IIL</p>
+<p>EPISODES IN THE MAHA BHARATA.</p>
+<p>CHAPTER L General character of the episodes in the Maha Bharata . 457 Absence of historical value : : 458 Importance of the legends referring to Krishna : - ib. Their significance, historical and religious ib. Three other important legends f beside those connected. ‘with. Krishna . ib. Historical character of Krishnaas aero. : - ib. The Yidavas. : ib. Their encampment in the neighbourhood "of Mathura . 459 Migration of the Y4davas from Mathuri to Dwdraké</p>
+<p>459 Improbability of intimate relations between the Yadavas of Dwaraka and the Pandavas of Hastingpur. Personal character of Krishna A cowherd famous for his pranks and amours.</p>
+<p>460 Takes a part in a popular movement against Raja Kansa and slays the tyrant. Subsequent efforts to ennoble the birth of Krishna Religious character of Krishna Implied opposition of Krishna both to Siva and Indra Connection of Krishna with Fetische worship and Buddhism Seven legends connected with the early life of Krishna</p>
+<p>461 Yadava tribe dwelling at Vrindavana and Gokula Sura and Vasudeva Ugrasena, Raja of Mathura, deposed by his son Kansa Persecution of the worshippers of Vishnu by the worshippers of Siva Marriage of Devaki to Vasudeva</p>
+<p>462 Kansa threatens to slay Devaki on her wedding day Vasudeva engages to deliver up his children by Devakt to Raja Kansa Birth of Balarama, who is brought up in Gokula as the son of Rohini. . .. Conception of Krishna Kansa’s efforts to secure the infant</p>
+<p>46 3 Birth of Krishna Vasudeva carries the babe across the Jumnd in a basket _ Miraculous lowering of the waters The great snake Sesha-naga protects the infant Krishna Krishna changed for the infant daughter of Nanda and Yasoda Kansa seizes the supposed daughter of Dev aki, who escapes to heaven. Slaughter of the worshippers of Vishnu and the male children Nanda and the cowherd pay tribute to Raja Kansa</p>
+<p>464 Demons sent by Kansa to slay Krishna. Infancy of Krishna and Balarama Childish gambols of Krishna and Balarama Yasoda about to whip Krishna, when she sees the three worlds in his mouth. Churning day in the house of Nanda and Yasoddé Petulance of Krishna at not getting his breakfast</p>
+<p>465 Krishna’s pranks with his mother’s churn. .. Pulls down two trees. . The Yadavas of Gokula migrate to Vrind4vana Krishna steals butter .. Kills many demons. War between the Raja of the Rain and the Hot Season. Assembling of the clouds in battle-array ..</p>
+<p>466 Flight of the Hot Season.</p>
+<p>466 Joy of the Earth ., Festivities of the cowherds and cowherdesses .. Krishna plays the flute in the pastures . . - Confusion of the damsels of Vrind4vana. Krishna hides the clothes of the damsels who are bathing in the Jumna Great feast at Vrinddvana in honour of Indra Krishna counsels the YAdavas to transfer their worship ‘from Indra to the Govarddhana mountain The Yadavas worship the mountain. Krishna appears in a second form as the genius of the mountain . - Offering of cakes and ‘sweetmeats to the mountain Sports of the cowherds Wrath of Indra. He sends down rain to wash : away the country of Vrindavana Krishna renders the mountain fiery hot, and raises it over the people like an umbrella. Indra worships Krishna as the Supreme Lord. Krishna dances with all the women of Vrindévana on the night of the full moon . .. Disappears with his favourite Radhika Sorrow of the women Finding of the mirror Sinful elation of Radhika Krishna abandons Radhika. The women find Radhika, and return. with her to the Jumné Krishna returns to the women Multiples himself into as many ‘Krishnas as there are women The circular dance. Sporting in the river Jumna. Raja Kansa performs a sacrifice to the god Siva in the e city of Mathura. Krishna and Balardma go to the city ‘of Mathurd Adventure with the washerman of the Raja .. Amusing mistakes in putting on the clean clothes Krishna forgives the sins of the tailor : F Pious address of Kubja to Krishna Krishna straightens the humpback and renders her young and beautiful .. Kubja offers herself to Krishna and is accepted</p>
+<p>471 Krishna breaks the bow of Siva . Krishna slays the warders of the bow Raja Kansa orders the death of Krishna and Balarama Krishna and Balarama slaughter the fighting men of Kansa Krishna warned by Nanda.</p>
+<p>472 Restlessness of Kansa . . . .</p>
+<p>472 Portentous dreams of Kansa Kansa orders his Ministers to prepare an arena for the exhibition of wrestlers :. Assembly of the Raja and the people Krishna and Balar4ma approach the arena disguised as jugglers. Adventures of Balardma and Krishna with the great elephant of Raja Kansa ..</p>
+<p>473 Krishna kills the elephant and its driver Different ideas of the people and the gods respecting</p>
+<p>Krishna Kansa orders the expulsion of Krishna and Balardma The wrestlers challenge Krishna and Balarama Krishna’s reply. Krishna and Balarama slay the wrestlers</p>
+<p>474 Joy of the people and the gods. Kansa orders the slaughter of Krishna and Balarama, and the arrest of Ugrasena, Vasudeva, and Devaki Krishna rises up and fights Kansa Death of Kansa. Rejoicings of the gods The Ranis perform the funeral rites for Kansa Krishna releases Vasudeva and Devaki, and restores Usgrasena</p>
+<p>475 to the throne. Ji arasandha, Raja of Magadhé, makes war against Mathurd, and is defeated by Krishna .. Marches an army of barbarians against Mathura. Krishna and the Yadavas retire to the city of Dwaraké. Marriage of Balarama with Revati Krishna carries off Rukmini, the daughter of the Raja of ° Vidarbha. Satrajit intrusts a precious gem to his brother Prasena, who is slain by a lion. Krishna suspected of stealing the gem, and recovers it from Jambavat . . ..</p>
+<p>476 Krishna marries Jambavati Marries Satyabhamé, the daughter of Satnjit Murder of Satrajit Krishna revenges his death Krishna’s love of women, and Balardma’ 8 love of wine Review of the foregoing legends respecting Krishna.</p>
+<p>ATT Difference in the character of the separate traditions of the early life of Krishna, and of those which are interwoven with the story of the great war .. Question of his deification to be discussed hereafter..</p>
+<p>CHAPTER IT. Three Hindi traditions referring to three different epochs. “Nala and Damayanti ” to be referred to the Vedic period Proofs that the ‘story belongs to a late. stage in the Vedic period. Advance of the Aryans into the Dekhan Degeneration of the Vedic deities. Supernatural details. Wide interval between the age when the events occurred and the age when the poem was composed Main incidents of the story . ..</p>
+<p>480 Story of Nala and Damayanti. Nala, Raja of Nishadha, or the Bhil country Damayanti, the beautiful daughter of Bhima, Raja of Vidarbha or Berar, in the Dekhan Mutual love of Nala and Damayanti. The swan with golden wings promises to induce Damay: anti to think of no one but Nala. The swan performs its mission Melancholy of Damayanti Raja Bhima proclaims a Swayamvara Assembling of the Rajas at Vidarbha. Narada, the sage, carries the news of the Swayamvara to Indra Indra, Agni, Varuna, and Yama set off for the Swayamvara The gods prevail on Nala to ask Damayanti to choose one of them for her husband. Indra renders Nala invisible. Damayanti refuses to choose any one ‘put Nala Nala remonstrates Fidelity of Damayanti The day of the Swayamvara. Assembly of the Rajas in the Hall of State Damayanti enters the Hall. Each of the four gods assumes the form of Nala ..</p>
+<p>484 Perplexity of Damayanti . . :. Her prayer The gods grant her prayer and reveal themselves in their true forms . Damayanti discovers N ala and gives him the garland Nala’s vow to Damayanti. Divine gifts of the gods to Nala ..</p>
+<p>485 Marriage of Nala and Damayanti : . Damayanti bears a son and a daughter vic Wrath of Kali at finding that Nala was chosen by Damayanti ..</p>
+<p>485 Mirth of Indra Kali’s threat The four gods remonstrate with Kali Kali plots with Dwapara for the destruction of Nala.</p>
+<p>486 Twelve years of happiness Nala prays to the gods with unwashen feet, and Kali takes possession of him Kali brings about a gambling match between Nala and his prother Pushkara. Nala’s losses. Nala’s friends vainly remonstrate The chief men of the Raj interpose in vain Interference of the Council Damayanti retires from the Hall</p>
+<p>487 Damayanti summons the charioteer Varshneya, and sends her children to her father’s house at Vidarbha. Varshneya takes service under Rituparna Raja of Ayodhyé Nala loses his Raj, but refuses to stake his wife Damayanti Departure of Nala and Damayanti for the &gt; Jungle Cruel proclamation of Pushkara .. The birds fly away with Nala’s only covering Mock Nala</p>
+<p>488 Nala entreats Damayanti to go to her father’s house Damayanti refuses unless Nala will accompany her Nala refuses to take refuge with his wife’s father Wanderings of Nala and Damayanti. The two fishes. Dire extremity .. Nala tempted by Kali to abandon his wife i in the &gt; Jungle Severs his wife’s garment.</p>
+<p>489 His irresolution His flight Damayanti’s anguish The great serpent The huntsman Damayanti joins a caravan</p>
+<p>490 Pleasant encampment Terrible night attack of wild elephants Alarm of the merchants . . Escape of Damayanti. Pitiful appearance of Damayantt i in the city of Chedi Damayanti invited into the palace by the mother of the Raja Takes service under conditions.</p>
+<p>491 Becomes companion to the Princess Sunandé Nala rescues a serpent from a circle of fire. Nala’s form changed by the serpent . .. Ni rata takes service with Rituparna, Raja of Ayodhys, under the name of Vahuka</p>
+<p>491 Meets his old charioteer Vérshneya</p>
+<p>492 Nala’s evening song Nala’s explanation Raja Bhima sends Brahmans i in search of Damayanti Damayanti discovered by Sudeva the Brahman Identified by a mole as the niece of the mother of the Raja of edi.</p>
+<p>493 Damayanti returns to her father’s house at Vidarbha. Her joy at seeing her children Her anxiety for Nala Br4hmans sent to search for Nala Damayanti’s directions to the Brahmans Groaning of Nala on hearing the proclamation of the Brébmans . Response of Nala to the proclamation</p>
+<p>494 Damayanti suspects that she has found Nala. Sudeva directed to inform Rituparna that Damay anti was about to celebrate a second Swayamvara. Desire of Raja Rituparna to be present at the second Swayamvara . : :. Rituparna consults Nala.</p>
+<p>495 Anguish of Nala Nala engages to drive from Ayodhyé to Vidarbha in a single day Choice of horses. The chariot and horses set out for Ayodhy Marvellous driving of Nala Speed of the horses.</p>
+<p>496 The Raja’s mantle Skill of the Raja in the calculation of numbers Nala counts the leaves and berries on a tree. The Raja teaches Nala the secrets of dice in return for the secrets of horsemanship .. Nala freed from Kali. Approach to the city of Vidarbha Damayanti recognizes the driving Damayanti fails to recognize him as V: Sbuka.</p>
+<p>497 Sends her maid Kesini to Vahuka First interview between Kesini and Nala Kesini’s questions and Nala’s replies. Kesini questions Nala respecting the reply he had Biven to the Brahman.</p>
+<p>498 Anguish of Nala . : . Nala repeats his reply . . .. Kesin{ returns to Damayanti . .. Damayanti sends Kesini to watch N. ala . :. Kesini perceives the divine powers of Nala. .</p>
+<p>¥AGE Damayanti sends for a portion of the meat which Nala had</p>
+<p>498 cooked .. Damayanti sends her children to Nala</p>
+<p>499 Emotion of Nala Damayanti permitted to receive the charioteer in her own room Damayanti receives Nala in the garb of a widow Her question : .. Nala’s reply</p>
+<p>500 Damayanti’s appeal to the three gods, Vayu, Sinya, and Soma Voice of Vayu. The reconciliation Rejoicings in Vidarbha. Nala recovers his Raj from Pushkara</p>
+<p>501 Happy reign of Nala Review of the foregoing tradition of Nala and Damayanti</p>
+<p>502 Conflict of ideas indicative of two different eras Opposition of heroic and religious ideas in the character of Nala Freedom of intercourse which prevailed i in the Vedic period veiled by the introduction of supernatural details</p>
+<p>503 Incident of Nala making his way to the inner apartments disguised by the incident of the spell The second Swayamvara opposed to Brahmanical ideas</p>
+<p>504 Conception of an avenging Nemesis Gambling not regarded as a vice Graphic pictures in the story</p>
+<p>505 Damayanti and her maidens. The Swayamvara of Damayanti compared with that of Dranpadi The gambling match of Nala compared with that of Yudhishthira The wife’s devotion</p>
+<p>506 Episode of the birds. Episode of the fishes Scene in the hut. Night scene of the horde of wild elephants trampling down the caravan .. Palace life. Exquisite description of the interview. between Nala and Damayanti. . : .</p>
+<p>507</p>
+<p>CHAPTER III.</p>
+<p>LEGENDS OF DEvayAnl. Character of Devay4ni, a contrast to that of Damayanti ~.</p>
+<p>508 Devayani’s father a type of the modern Brihman preceptor The story to be referred to the Brahmanic age.</p>
+<p>509 The Brahmans a professional class officiating fur both Aryans and aborigines . . . . : . 509 Sukra, priest of the Daityas . . : . 510 Vrihaspati, priest of the Devatas . ib. Love passages between Kanju, the pupil of Sukra, and Devayani, the daughter of Sukra - ib. Sukra delivers his pupil from the w rath of the Daitya as. ib. Kanju prepares to return to his father’s house . . ib, Devayani proposes marriage : . . . 511 Kanju declines . . . . . - ib. Devaydni remonstrates . . . . . ib. Kanju persists . . . . . . ib. Devay4ni curses Kanju . . . : . ib. Kanju curses Devayani ib. Devayani, the daughter of the p iest, and Sarmishth4, the daughter of the Raja, take their pleasure in the jungle . 512 Quarrel of Devayani and Sarmishtha about the rank of their respective fathers . . . . - ib. Devayani pushed into the we M. . ib. Devayanti delivered from the well by Raja Yay ati. . ib. Devayani refuses to return to the city of the Daityas . ib. Anger of Sukra with the Raja’s daughter . . . O13 Devayani refuses to be comforted . ih. Sukra threatens to abandon the Raja of the Daity as. . ib, Alarm of the Raja . 514 Hunniliation of the Raja and all his Council before the Brah- The taja promises that Sarmishtha shall be servant to Devayani. . . . : : ib. Sarmishthé obeys. ib. Devayani goes with Sarmishthé and her maidens to the Ww ell 515 Approach of R taja Yayati . ib. Yayati inquires how Sarmishtha has become the servant of Devayani . . : - ib. Devayani requests Yay ati to espouse her . . 516 Yayati excuses himself . ib. Devayaéni urges that he espoused her when he delivered her from the well . . . . . - ib YayAati’s reply. : . . . ib, YayAti’s interview with Sukra . . . . dh Marriage of Yayati and Devayani ib. Yayati « departs with Devayéni and Sarmishthi to his own L city 517 Love passage between Yayati and Sarmishtha —. . ib. Sarmishtha gives birth to a son . . . » ib. Wrath of Devayani . . . . . ib. Sarmishtha’s excuse . 518 Devayani discovers that Yay iti is the father of 8 Sarmishthi’s children. : . . . . ob. Sarmishthé’s defence. . . . ib. Devay4ni returns to her father’s house . . - ib,</p>
+<p>TAGE Review of the foregoing legends of Devayani . 519 Opposition between the Devatas, or Aryans, and the Daityas or aborigines. ib. Expression of the opposition in the Rig-Veda ib. Subsequent conversion of the traditionary wars of Devatés and Daityas into mythical wars of gods and demons. ib. Confusion in the application of the terms Devatés and Daityas ib. Friendship between the Brihman preceptors of tribes who were at enmity 520 Mythical detail representing the Yadavas as descendants of Yayati and Devayani . ib. Significant expression in the story of Sarmishthé of the privileges claimed by certain Brahmans . . 521</p>
+<p>CHAPTER IV.</p>
+<p>CHANDRAFHASA AND BIKYA. Romantic character of the story . . . » 622 Scene laid in the Dekhan . : . : ib. Allusions to temples . : ib. Education of young ladies in reading ‘and writing ib. Belief in the influence of the stars both upon the fortune and the physiognomy . . : . : ib. The story. . . . . . 523 Birth of Chandrahasa . . . : ib. Preserved alive by his nurse . : . . . ib. Destitution of the child . ib. The Rishis predict his future erreatncss to the Minister of the Raja of Kutuwal . : . : : ib. Jealousy of the Minister : . . . 524 Resolves on the death of Chandrahasa . ib. The assassins relent and leave the child alive in the jungle - ib. Chandrahasa brought up by a Zemindar . . . ib. Prosperity of the Zemindar . . . - 525 Conquests of Chandrahasa . ib, Achievements of Chandrahasa made known to the Raja and his Minister . ib. Wealth of the Zemindar excites the jealousy of the Minister. ib. The Minister leaves his office in charge of his son and visits the Zemindar . . §26 Request of Bikya, the daughter of the Minister . ib. The Minister arrives at the house of the Zemindar and discovers Chandrahasa . ib. The Minister in jealousy resolves on the destruction of Chandrahasa . . . . 527 Letter of the Minister to his son Madan . . . ib. Chandrahasa carries the letter. . : . ib. Goes to sleep beside a garden oo. . . . ib. Sports of the daughter of the Minister, and daughter of the Raja, in the garden Bikya discovers Chandrahasa Alteration of the letter. Chandrahasa delivers the letter to the Minister’s son Preparations for the marriage of Chandrahasa and 1 Bikya The marriage. The presents. Proceedings of the Minister towards the Zemindar Return of the Minister to his own house His surprise 4 The Minister thunderstruck at the marriage of Chandrahasa and Bikya The Minister sees his own nletter « Plot of the Minister to slay Chandrahasa in the temple of Dured. Sudden abdication of the Raja i in favour of Chandrahasa. The Minister’s son proceeds to the temple of Durga. His death Chandrahasa crowned Raja and married to the Raja’ 8 daughter Chandrahasa pays a visit to the Minister Tragic end of the Minister. Review of the foregoing story of Chandrahasa and Bikya Proceedings of Bikya in accordance with Hind ideas Illustration of Hindu life in the historical period</p>
+<p>HISTORY OF INDIA.</p>
+<p>PART L.</p>
+<p>TuE history of India is of universal interest from HIsToRY oF the light which it throws upon the annals of the hu- Pant I</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="873">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–79 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_History_of_India_:_From_the_Earliest_Ages_V.../nid=2676002">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p47-1">
+<p>{3 .) Fugitives, suppliants, drummers, and chariot-drivers, to be treated as non-combatants (4.) A superior arm to fight only its equal.</p>
+<p>284 (5.) No combat to take place during the preliminary abuse tr. ) No third warrior to interfere between two combatants 6.) No combat to take place without warning Foregoing rules apparently of modern date .. Disregarded in the war of the Mahé Bharata&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="part-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART I.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART I.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

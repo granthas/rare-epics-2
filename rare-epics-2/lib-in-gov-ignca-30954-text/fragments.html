@@ -1,0 +1,619 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-30954-text/fragments.html">
+<link rel="prev" href="from-the-mahabharata.html">
+<link rel="next" href="../lib-in-gov-ignca-5997-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. FRAGMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-fragments" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. FRAGMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Idylls from the Sanskrit (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="idylls-from-the-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+IDYLLS FROM THE SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-the-raghuvansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FROM THE RAGHUVANSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FROM THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. FRAGMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fragments.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. FRAGMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-fragments" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 FRAGMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-fragments" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 FRAGMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-fragments">Chapter 3: FRAGMENTS<a class="headerlink" href="#chapter-3-fragments" title="Permanent link">&para;</a></h1>
+<h2 id="31-fragments">3.1 FRAGMENTS<a class="headerlink" href="#31-fragments" title="Permanent link">&para;</a></h2>
+<p>FRAGMENTS 4.» sie</p>
+<p>THE RAINS! Who is this that driveth near, Heralded by sounds of fear ? Red his flag, the lightning’s glare Plashing through the murky air Pealing thunder for his drums, Royally the monarch comes. See, he rides, amid the crowd, On his elephant of cloud, Marshalling his kingly train; Welcome, O thou Lord of Rain! Gathered clouds as black as night Hide the face of heaven from sight, Sailing on their airy road, Sinking with their watery load, Pouring down a flood of tears; Pleasant music to our ears. Woe to him whose love’s away He must mourn, while all are gay. Every cooling drop that flows Swells the torrent of his woes. If he raise his tearful eye, Indra’s Bow, that spans the sky,<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">1</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">2</a></sup> 132 THE RAINS. F Strung with lightning, hurls a dart Piercing through his lonely heart For the clouds, in fancy’s dream, Belted with the lightning’s gleam, Conjure up the flashing zone Of the maid he calls his own; And the lines of glory there Match the gems she loves to wear. Earth, what dame has gems like thine, When thy golden fire-flies shine ? When thy buds of emerald green Deck the bosom of their Queen ? Look upon the woods, and see Bursting with new life each tree. Look upon the river side, Where the fawns in lilies hide. See the peacocks hail the rain, Spreading wide their jewelled train: ‘They will revel, dance, and play In their wildest joy to-day. What delight our bosom fills, As we gaze upon the hills, ‘Where those happy peacocks dance, And the silver streamlets glance, And the clouds, enamoured, rest, Like a crown, upon the crest Of that hill that fainting lay ’Neath the burning summer ray, While the freshening streams they shed Glorify his woody head,</p>
+<p>THE RAINS. 133 Bees, that round the lily throng, Soothe us with their drowsy song: Towards the lotus-bed they fly; But the peacock, dancing by, Spreads abroad his train so fair, That they cling, deluded, there.</p>
+<p>Oh, that breeze! his breath how cool ! He has fanned the shady pool: He has danced with bending flowers, And kissed them in the jasmine bowers Every sweetest plant has lent All the riches of its scent And the cloud who loves him flings Cooling drops upon his wings. et ee Welcome, Autumn, lovely bride, Full of beauty, full of pride! Hear her anklets’ silver ring "T is the swans that round her sing. 1 Mark the glory of her face ’T is the lotus lends it grace. See the garb around her thrown; Look and wonder at her zone. Robes of maize her limbs enfold, Girt with rice like shining gold. Streams are white with silver wings Of the swans that Autumn brings : j Lakes are sweet with opening flowers,; Gardens, gay with jasmine bowers; While the woods, to charm the sight,</p>
+<p>2 a tenn Show their bloom of purest white. Vainly might the fairest try With the charms around to vie. How can India’s graceful daughter Match that Swan upon the water ? Pair her arching brow above Swimming eyes that melt with love: But that charming brow can never Beat that ripple on the river;</p>
+<p>See the footnote on page 181.</p>
+<p>135 And those eyes must still confess Lilies’ rarer loveliness. Perfect are those rounded arms, Aided by the bracelets’ charms: Fairer still those branches are, And those creepers, better far, Ring them round with many a fold, Lovelier than gems and gold. Look upon that beauteous girl, Coral-lipped, and toothed with pearl See the lily and the rose: Teeth and lips must yield to those.</p>
+<p>Now no more doth Indra’s Bow In the evening sun-light glow, Nor his flag, the lightning’s glare, Flash across the murky air; Nor the cranes in armies fly, ‘Steering through the cloudy sky; Nor the peacocks lift the head Love and joy for them are fled. Love from them is fied, and they ‘Care no more to dance and play: Love has sought the swans, who glide Sweetly singing down the tide. Beauty too has left the trees Which but now were wont to please “Other darlings claim her care; And she pours her blossoms there.</p>
+<p>Now beneath the moonlight sweet Many troops of maidens meet Many a pleasant tale they tell Of the youths that love them well; Of the word, the flush, the glance, ° The sigh, the kiss, the dalliance.</p>
+<p>Ah! for him whom cruel fate Keeps afar, disconsolate! Nature’s very loveliness But embitters his distress. Hapless youth, each fairest scene Bids him think on what has been. Lotus-blossoms cause a sigh, Like, too like her beaming eye; And the tear of anguish flows, As he gazes on the rose, Pining for remembered bliss, And the lips he loved to kiss. Hark ! the swan’s wild music swells But, to him, the tinkling bells Of the zone she used to wear Ring in mockery through the air.</p>
+<p>Not a youth can wonder, when Jasmine blossoms scent the glen, While the notes of many a bird From the garden shades are heard, ~ And the lotus-eyes of deer Mildly through the covert peer, But his melting soul must feel Sweetest longing o’er it steal. Not a maid can brush away Morning dew-drops from the spray,</p>
+<p>137 But she feels a sweet unrest Wooingly disturb her breast, As the breezes, fresh and cool, Prom the lilies on the pool, Sweet with all the fragrance there, Play, like lovers, with her hair.</p>
+<p>FEED THE POOR If thou would win the dear reward T</p>
+<p>Which only virtue earns, Waste not thy wealth upon the lord</p>
+<p>Who gift for gift returns, Not with the rich thy treasures share; Give aid to those who need; And, with the gold thy wants can spare, The poor and hungry feed. Be sure that those who would receive Deserve and crave thy care; And ponder, ere thy hands relieve, : 7 The how, and when, and where,</p>
+<p>—Hitopadesa</p>
+<p>THE WISE SCHOLAR I hold that scholar truly wise Who schools his heart and lips and eyes: Who can as worthless clay behold The treasures of another's gold: Who looks upon his neighbour's wife As upon her who gave him life: Who feels as for himself for all That live on earth, both great and small.</p>
+<p>—Hitopadesa,</p>
+<p>CATALOGUE OF</p>
+<p>4 of the P</p>
+<p>“cations Qny..</p>
+<p>got “ny 0, = (¢" BAHADURGANI, ALLAHABAD, “€e |=</p>
+<p>|| WHICH Alm AT || a © “To conserve the ancient learning” Ee, =) of India.—King-Emperor George V's reply |i preaet 2 to the Address of the Calcutta University, ae January 6th, 19/2. ae ee I.</p>
+<p>OPINIONS OF THE PRESS</p>
+<p>The LEADER of Allahabad writes :—</p>
+<p>In his memorandum on the training of Pandits and Maulvis, submitted to the Conference of Orientalists held at Simla in July last year and published in the official re-port (recently printed by the Government of India), Rai Sarat Chandra Das Bahadur, O.1.1., the well-known Tibetan scholar and explorer, wrote :—</p>
+<p>‘It was the administration of Law to Hindus according to their customs and usages which made the judicial oflicers of the Rust India Company study Sanskrit. A few works on Hindu Law, ry., Manu, a portion of the Mitakshara and some others were therefore translated into English. But there are many Hindu law books which are not translated into Eaglish and so their contents are not known to those who are not acquainted with Sanskrit. I suggest that the translations of Hindu law books should be undertaken under the supervision of the Hindu Judges of the High Courts in India, Properly qualified European Judges may also help in this work.</p>
+<p>‘For higher studies in Law where a student takes up Hindu or Mahomedan Law, he should be required to study it from original sources in Sanskrit or Arabic as the case may be, I also suggest that a Chair be established in every Central Law College of a province to teach Hindu and Mahomedan Law, The professors should be scholars of Sanskrit and Arabic, They should be also required to edit and translate law books existing in those languages,’</p>
+<p>Sanskrit is a dead language and there are very few scholars in this country or outside it who possess necessary qualifications to undertake the task of critically translating Hindu Law texts. A very:thorough knowledge of Sanskrit Grammar is needed for the study of any higher branch of Hindu learning and specially a technical subject like that of Law. We do not know of any one who is better qualified for such a task than Rai Sris Ohandra Basu Bahadur * * * He has ‘studied Sanskrit at Benares and produced works which have been spoken of very highly by competent Sanskrit scholars all over the world. * : *</p>
+<p>Such a Sanskrit scholar who is as well a trained ], and judicial officer is best qualified for the work suggested</p>
+<p>’ [Continued ‘on page iti. of the cover] PANINI OFFICE, BHUVANESWARI ASRAM,</p>
+<p>ALLAHABAD. BAHADURGANS, ASTADHYAYI OF PANINI</p>
+<p>Complete in 1,682 pages, Royal Octavo. Containing Sanskrit Sutras and Vrittis with notes and explanations in English, based on the celebrated Commentary called the Kasika,</p>
+<p>PRICE FOR THE COMPLETE WORK. Indian ss. oe “ a “ -. Re. 456 00 Foreign ... wee oo oe we .- £2800</p>
+<p>The Right Hon'ble F. Max Miiller, Oxford, 9th February 1892.— «* * * From what I have scon of if it will boa very useful work. What should Ihave given for such a work forty years ago when I puzzled my head over Panini’'s Sutras and the Commentaries, * * Lhope you may succeed in finishing your work,”"</p>
+<p>The Right Hon'ble F. Max Miiller, Oxford 80th April 1890.—"* * Allow me to congratulate yon on your successful termination of Panini’s Grammar. It was. great undertaking, and you have done your part of the work most admirably. I say once more what should I have given for such an edition of Panini when I was young, and how much time would it have saved me and others. Whatever people may say, no one knows Sanskrit, who does not know Panini.”</p>
+<p>Professor T, Jolly, Ph. D., Wurzburg (Germany), 28rd April 1898.— «“* * Nothing could have been more gratifying to me, no doubt, than to get hold of a trustworthy-translation of Panini's Axhtadhyayi, the standard work of Sanskrit literature, and I shall gladly do my best to make this valuable work known to lovers and students of the immortal literature of ancient India in this country.”</p>
+<p>Professor W. D. Whitney, Newo Haven, U.S. A., 7th June 1898.— “* *% The work seems to me to be very well planned and executed, doing credit. to the translator and publisher. It is also, in my opinion, a very valuable undertaking as itdoes give the European student of the native grammar more help than he can find anywhere else. It ought to have a good sale in Europe (and. correspondingly in America).”</p>
+<p>Professor Dr. R. Pischel, Hlale (Saale), 27th May 1898.—“* * I have gone through it and find it an extremely valuable and useful beok, all..the more so: as there: are very few Sanskrit. scholars. in Europe who understand Panini.</p>
+<p>‘A portion of this work has been prescribed in the M, A. Bxamina- '. tion in Sanskrit in the University of London, This is so far the only instance of an Indian author's work finding a place in the curriculum = studies of the highest degree examination of an European University. ~ ‘ PANINI OFFICE, BHUVANESWARI ASRAMA. BAHADURGUNJ,</p>
+<p>WORKS BY RAI BAHADUR SRIS CHANDRA VASU.</p>
+<p>IN THE PRESS</p>
+<p>FOLK-TALES OF HINDUSTAN</p>
+<p>SHAIKH CHILLI.</p>
+<p>A new illustrated edition dedicated by permission to His</p>
+<p>Honour Sir JAMES SCORGIE MESTON, K.C.S.L, &amp;c.,</p>
+<p>Lieutenant-Governor of the United</p>
+<p>Provinces of Agra and Oudh, west rere</p>
+<p>Cloth, gilt letters. Price Rs, 2 only.</p>
+<p>The REVIEW OF REVIEWS of London writes:—“Stories of * type that recall the delightfnl romances of the Arabian Nights.”</p>
+<p>FOLKLORE of London for June 80th, 1909, in review of this work from the pen of Mr, M, Longworth Dames, 1.0.8, (Retd.), writes :—</p>
+<p>“The stories are told in good English. *** The stories are excellent examples of the tales of wonder, adventure, and enchantment that circulate throughout the Mohammedan world ***, That town of Janjal Nagari in the Land of Darkness is a sort of Gotham with features suggesting Laputa, and the continuation of extreme folly with philosophical disputation is very effective. The more elaborate stories are all good of their class, and ‘The Seven Princes,’ ‘ Vikram and the Faqir,’ and ‘ Prince Mahbub’ are well worthy of association with our old favourites from Alif Laila..</p>
+<p>“1 is to be hoped that Shaikh Chilli will continue his collections, and make known to the world some more gems from his treasure-house.”</p>
+<p>The PIONEER of 22ud December 1912, in the course of a biographical sketch of the author wrote regarding these stories :—</p>
+<p>“ Serious scholars are generally known to be devoid of what is called “ wit and humour,” But his “ Folk-Tales of Hindusthan” shows how cleverly he can wield his pen for writing stories interesting and entertaining to the old and the young alike. * * * We may safely predict that like the Arabian Nights Entertainments, _ these stories will be eagerly read in ages to come by all classes of “people, These have already been translated into Bengali and their Feanslations in some other vernaculars are in course of preparation,”</p>
+<p>This work has been recommended by the Directors of Public Instruction, United Provinces of Agra and Oudh, Punjab and Central Provinces, as a book suitable for the Libraries of Colleges and High Schools. The Educational Department of Bengal as well as of the yite Baroda State has purchased copies of this work for the use ofithe Sehools in those territories. omnia PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGUNJ,</p>
+<p>The Sacred Books of the Hindus, Vol. I, Isa, wens, Katha, Prasna, Mundaka and Manduka Upanisads, translated into English with Madhva’s commentary and copious explanatory and critical notes. Cloth, Silver letters, Price Rs. 5.</p>
+<p>Dr, J. Joliy, Professor of Sanskrit, University of Wurzburg, Bavaria, “* * the translation * * does its author every credit.”</p>
+<p>The Indian Mirror, the well-known. oldest daily of Calcutta, in its issue of Saturday, the 18th September, 1909, writes :—</p>
+<p>“The Panini Office, Allahabad, is to be congratulated on the production of this sumptuous volume of the six well-known Upanishads which have been published with the original text, Sanskrit-English vocabulary of all the words in the text in their Pada form, English translation of the text and Madhva’s Commentary, together with copious explanatory notes by the translator, Babu Sris Chandra Vasu, the well-known Sanskrit scholar of European and American reputation. Madhva was the founder of the Dvaita School of the Vedanta philosophy, and it is for the first time that his interpretation of the Upanishads has been made known to the English-reading public. The translation has been excellently made, It is readable and not woodcn-legged which pahappily is often the case with translation by European Sanskrit scholars who, moreover, do not thoroughly understand the meaning of Sanskrit phrases. * * * We recommend this new undertaking of the Panini Office to our educated countrymen for patronage, for it is an attempt to make the treasures of Hindu thooght buried in Sanskrit, accessible to English-knowing public ; and hence it deserves every possible encouragement,”</p>
+<p>The Sacred Books of the Hindus, Vol, II, Parti, Yajnavalkya Smriti, with the Commentary, Mitaksara and notes from the gloss Balambhatti; translated into English. Price Re. 1,8 As. ‘</p>
+<p>The Allahabad Law Journal, for December 8rd, 1909, writes :— “lé is clear that the work of translation could not have been placed in more capable hands and judging from the first instalment © which has been published, we have no hesitation in saying that the work has been very well done, The first part deals with the sources of Hindu Law and the duties of a religious student, The lawyer will find much that is interesting in the first chapter on the sources of ~ law, There is much interesting -matter and much food for thought in Mr, Vasu's book and as the translator has taken good care to print the original text (with annotations) of Yajnavalkya’s Smriti and Vijfianesvara’s commentary, a student of Sanskrit can easily test the accuracy of the translation, It goes without saying that no serious PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGUNJ,</p>
+<p>WORKS BY RAI BAHADUR SRIS CHANDRA VASU. student*of Hindu Law can afford to overlook Mr. Vasu's valuable contribution to the legal literature of the country,”</p>
+<p>The Hou'ble Justice Sir N. G, Chandavarkar, late Vice-Chancellor of the University of Bombay writes:—“The translation of the Mitdksara is quite faithful to the original and excellent,”</p>
+<p>The Sacred Books of the Hindus, Vol. III, The Chhandogya Upanisad, translated into English with Madhva's commentary and copious explanatory and critical notes. Cloth, gilt letters, Price Rs. 12.</p>
+<p>The Sacred Books of the Hindus, Vol. V, The Vedanta Sutras of Badarayana, translated into E£nglish with Govinda Bhisya of Baladeva and copious explanatory and critical notes, Cloth, gilt letters, Price Rs. 16.</p>
+<p>The Modern Review for September 1912, writes :—‘“An excellent edition of the philosophy,"</p>
+<p>Siva Sanhita, translated into English. Price 8 As.</p>
+<p>An easy Introduction to Yoga Philosophy, Price § as.</p>
+<p>“Tg an earnest endeavour to bring the truths of Yoga Philosophy within reach of the general reader ; while serving as a convenient hand-book for ready reference for learners and teachers alike," The Centrul Hindu College Magazine, June 1904.</p>
+<p>Student’s Edition of the Katha Upanisad. Price 8 as. ‘</p>
+<p>The Three Truths of Theosophy. Price 1 anna.</p>
+<p>“Is a very ably written pamphlet by Babu Sris Chandra Vasu, B,A, It is very useful for propaganda work, especially for Benga] and North-Western Provinces, As the price is only one anna, or Rs, 5 per one hundred copies, intending propagandists will do well to distribute this among their friends and respective communities,”—The Theosophy in India,</p>
+<p>The right of Wahabis to pray in the same mosque with the Sunnis. An important judgment ona very disputed question * of Muhammadan Law. Price Rs. 2. The Compass of Truth, being the English translation of Risala-i-Haq-numa, by Prince Muhammad Dara Shikob. Price 8 annas.</p>
+<p>[Ready for the Press,]</p>
+<p>Catechism of Hinduism.</p>
+<p>2nd Edition, Revised and Enlarged, nie PANINI OFFICE, BEOV ARES WAR ASRAMA, BAHADURGUNY, ENGLISH WORKS OF RAJA RAM MOHAN ROY With an English translation of Tuhfutul Mutwahhddin (His Arabic- Persian pampihtet.)</p>
+<p>This edition also contains some additional letters, an Introduction and 4 illustrations. Cr. 8vo., pages 1008, Price Rs. 2-8, Postage extra.</p>
+<p>. CONTENTS</p>
+<p>Biographical Sketch of the Author. Introduction. Translation of an abridgment of the Vedanta, Translation of the Mundakopanishad, Translation of the Kathopanishad. Translation of the lsopanishad. Divine Worship by means of the Gayatri. A Defence of Hinda Theism, A Second Defence of the Monotheistical System of the Vedas, An apology for the Pursuit of Final Beatitude. Religious instructions founded pn sacred authorities. The Brahmanical Magazine. Answer of a Hindu, &amp;c. Translation of a Sanskrit Tract on Different Modes of Worship. Humble Suggestions, &amp;c. The Trustdeed of the Brahmo Samaj, Autobiographical Sketch. Introduction, &amp;c. Preliminary Remarks—Brief Sketch of the Ancient and Modern Boundaries and History of India. Questions and Angwers on the Judicial System of India. Questions and Answers on the Revenue System of India. A paper on the Revenue System of India, Additional Queries, respecting the condition of India. Appendix. Remarks. on Settlement in India by EBaropeans. Translation of a conference between an Advocate for, and an Opponent of, the practice of Barning Widows Alive; from the original Bengali. A second conference between an Advocate for, and an Opponent of, the practice of Burning Widows Alive. Abstract of the Arguments regarding the Burning of Widows, considered as a Religious Rite. Brief Remarks regarding: Modern Encroachments on the Ancient Rights of Females, according to the Hindoo Law of Inheritance. Essay on the Rights of Hindus over Ancestral Property according to the Law of Bengal: Appendix: Hindoo Law of Inheritance, Petition against the Press Regulations: (1) to the Supreme Court, and (2) to the King in Council. A letter to Lord Amherst on English Education, Address to Lord William Bentinck. Anti-Suttee Petition to the House of Commons, The Precepts of Jesus, the Guide to Peace and Happiness. An Appeal to the Christian Public in Defence of the Precepts of Jesus. Final Appeal to the Christian Public in Defence of the Precepts of Jesus. Second Appeal to the Christian Public in Defence ofthe Precepts of Jesus. A letter on the Prospects of Christianity. The Common Basis of Hindooism and Ohristianity. A Dialogue between a Missionary, and Three Chinese Converts. Speeches and Letters. Petition to Government against the Resumption of Lakheraj Land. A Present to the Believd@rs in one God, Index, PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGUNJ,</p>
+<p>PRIVATE JOURNAL or THE MARQUESS OF HASTINGS</p>
+<p>A VERY INTERESTING WORK</p>
+<p>Cloth, Gilt letters, Rs. 3, Postage extra.</p>
+<p>OPINIONS</p>
+<p>Prof. Jadunath Sarkar, M.A., Premchand Royechand Scholar, writes in the Modern Review :—The Panini Office deserves the thanks of the public for placing before them a — of this very interesting work at about a quarter of the price of the original. The paper is fairly thick, The misprints are remarkably few. This candid picture of India ninety-four years ago, has interest not only for the student of history and of manners, but also for the traveller, the shikari, and the natural historian, Lord Hastings’s notes on animals being of no small value. A very pleasing light is thrown on the great pro-consul's character when we see him strictly enjoining that no harm should be done by his campfollowers to the villagers on the way, almost weeping to see that banana trees had been uprooted and nsed in lining his route, being visibly touched at the silent but respectful welcome of the crowds of Indians on his return to Calcutta, or breaking down at the inevitable parting from the dear ones who must be sent Home to escape the heat of the land of exile. We see in his dealings with native princes that he was a gentleman above everything else ; we wonder that it was left for him to discover that in ruling subject races sympathy is the best policy, Comic touches are not wanting.</p>
+<p>The Indian Review.—A great deal of valuable information is to be found in this Journal. * * * In all his political dealings in India, His Lordship was actuated by a high sense of duty and morality.</p>
+<p>This work has been recommended by the Directors of Publie Instruction, Bengal, Eastern Bengal and Assam, United Provinees of Agra and Oudh, and Bombay, for the Libraries of Colleges and Schools, The Director of Public Instruction, Bombay, has been pleased to publish the following notification in “Indian Education” :—" The, Private Journal of the Marquess of Hastings, reprinted by the<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">3</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">4</a></sup></p>
+<p>Translated by various Sanskrit Scholars.</p>
+<p>Edited by Masor B. D. Basu, I.M.S. (retired)</p>
+<p>Professor Max Muller rendered an important service to the cause of comparative theology by the publication of the “Sacred, Books of the East.” The 49 volumes in that series represent the most important scriptures of the principal nations of Asia, Of these, 21 are translations of Sanskrit works. But still some of the most important sacred hooks ofthe Hindus have not been published in that series,</p>
+<p>It is the duty of every faithful and true votary of Hinduism to do all that lies in ‘his power to make known the contents of his sacred books to the world at large and to his fellow brethren in faith in India, Itis not too much to say that a very Jarge namber of English educated Hindus, unacquainted with Sanskrit, possess very little knowledge of their sacred scriptures. So, while the Christian and the Mohammadan are well acquainted with their religious scriptures, the Hinda alone is ignorant of his sacred books,</p>
+<p>To remove this want, the Panini Office has been publishing in monthly parts, since July 1909, the original texts of the sacred books together with their English translations,</p>
+<p>ORDER FORM.</p>
+<p>The MANAGER,</p>
+<p>P&amp;uini Office, Bhuvaneswari Asram, on Bahadurganj, Allahabad.</p>
+<p>Please enlist my vame as a subseriber to the Sacred Books of the Hindus for one year, and realise the annual subscription of Rs. 12-12-0 (inclusive of postage), by sending me all the numbers published since Juiy, 1912, per V. P. P. Wes ; Yours faithfully,</p>
+<p>Name wewwees Hees e+ +. ee eet Please write very _., legibly Address</p>
+<p>ALREADY PUBLISHED</p>
+<p>Vol I.—Upanisads—The Isa, Kena, Katha, Prasna, Mundaka, and Mandokya Upanisads with Madhva's commentary, translated into English, with copious explanatory notes by Rai Bahadur Srisa Chandra Vasu. Cloth boand, silver letters. Second Edition, Price Rs. 5.</p>
+<p>Vol. IL.—Yajnavalkya Smriti with the commentary Mitaksara and notes from the gloss of Balambhatti, translated into English with copious explanatory notes by Rai Bahadur Srisa Chandra Vasu. This work is indispensable to all Indian Jawyers.</p>
+<p>Part L—Mitaksara with Balambhatti, two chapters.</p>
+<p>Price—One Rupee and sight annas, Ditto, Sanskrit Text, Rs, 2.</p>
+<p>Vol. IL—The Chhandogya Upanisad with Madhva's Bhasya, translated into English with copious explanatory notes by Rai Bahadar Srisa Chandra Vasu. Cloth bound, gilt letters, Price Rs, 12.</p>
+<p>Vol. LV.—Aphorisms of Yoga by Patanjali, with the commentary of Vyasa and the gloss of Vachaspati Misra: by Rama Prasada, M.A., cloth bound, silver letters, Rs. 5.</p>
+<p>Vol. V.—The Vedanta Sutras with Baladeva's Commentary translated into English with copious explanatory notes by Rai Bahadur Srisa Chandra Vasu. Cloth, gilt letters. Price Rs. 16.</p>
+<p>Vol. Vi.—The Vaisesika Sutras of Kanada with the Commentary of Sankara Misra and extracts from the gloss of Jayanarayana. Translated by Nanda Lal Sinha, M.A,, B.L, Cloth, silver letters. Price Rs. 7. °</p>
+<p>Vol. VII.—The Bhakti Sastra, containing Sutras of Narada and Sandilya, and Bhaktiratnavali of Vigna Pari, Translated into English by Nanda Lal Sinha, M.A, BL, Manmatha Nath Pal, B.A., B.L., - a ie Professor of Sanskrit respectively, Cloth, gilt letters. tice Rs, 7.</p>
+<p>Vol. VIIL-—The Nyaya Sutras of Gotama, translated into English with an original Commentary by Mahamahopadhyaya Dr. Satis Chandra Vidyabhusan, M.A., Ph.D, Principal, Sanskrit College, Calcutta. Part L. Price 1 Re. 8 as. Vol. [X.—The Garuda Parana translated into Buglish by Earnest Wood, Cloth, gilt letters. Price Rs. 8-8,</p>
+<p>Vol. X.—The Mimamsa Sutras of Jaimini, translated into Hoglish with an original commentary, by Mahamahopadhyaya Dr. Ganga _Nath Jha, M.A. D, Litt, Parts 1,2and8. Price Rs. 4-8. Vol, XI.—The Samkhya Pravachana Sutra with the Vritti of Aniraddha, and the Bhasya of Vijnana Bhiksa and extracts from the Vritti-Sara of Mahadeva Vedantin, translated by Nandalal Sinha,” M.A., B.L,, Deputy Magistrate, Bihar, Part I, Price Re. 1,8as, &gt;&gt; PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGUNGJ.</p>
+<p>Vol. X11—The Brihajjatakam of Varaha Mihira, with illustrations, translated into Eaglish by Swami Vijnananand (Hari Prasanna Chatterjee, B.A., L.C.B.) cloth ; gilt letters. Price Rs. 7.</p>
+<p>Vol. XUII—Sukra-Niti, translated by Prof.B.K.Sarkar M.A. Parts: 1 and 2, Price Rs. 8,</p>
+<p>Vol. XIV, The Brihadfranyaka Upanisad, with Madhva’s commentary translated into English, by Rai Bahadur Srisa Chandra Vasu.</p>
+<p>{In preparation.]</p>
+<p>Extra Volume,—The Adhyatma Ramayana, translated into English by Rai Bahadur Lala Baij Nath. Price Rs. 8,,</p>
+<p>Dr. J. Jolly, Ph. D., Hon. Litt. D., Oxford,” Professor of Sanskrit, University of Wurzburg, Bavaria, writes:—“I take a special interest in this new series of the Sacred Books of the Hiudus, trusting that it will be a success such as Max Muller's series of the Sacred Books of the East has been. Yours, I gather, is an essentially patriotic undertaking, It will help to promote the interest in things Indian, in Indian learning: and Indian religion, both in your country and in Europe,”</p>
+<p>OUR PATRONS.</p>
+<p>The following Governments and Native States have encouraged thepublication of the Sacred Books of the Hindus by subscribing to it :—</p>
+<p>(1) The Secretary of State for India,</p>
+<p>(2) The Government of India,.</p>
+<p>(8) The Government of Bengal,</p>
+<p>(4) The Government of Madras.</p>
+<p>(6) The Government of the United Provinces of Agra and Oudh..</p>
+<p>(6) H.H, the Maharaja of Travancore.</p>
+<p>(7) H.H. the Maharaja of Mysore.</p>
+<p>(8) H. H. the Maharaja of Indore.</p>
+<p>(9) H. H, the Maharaja Gaekwar of Barods. (10) H.H. the Maharaja of Kolhapur, (11) H. HL the Maharaja of Jodhpur. (12) HH. H. the Maharaja of Rewah. (18) H.H. the Maharaja of Benares. (14) The University of Calcatta. (15) The University of Madras.</p>
+<p>ete, etc. etc. “PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGUNJ, RALPH T. H. GRIFFITH, M.A., C.1LE.</p>
+<p>LATE PRINCIPAL, QUEEN’S COLLEGE, BENARES.</p>
+<p>IDYLLS FROM THE SANSKRIT</p>
+<p>With his portrait and biographical sketch,</p>
+<p>MAHAMAHOPADHYAYA</p>
+<p>PANDIT ADITYARAM BHATTACHARYA, M.A.</p>
+<p>(CLOTH, GILT LETTERS.)</p>
+<p>Price—Two Kupees only.</p>
+<p>SCENES FROM THE RAMAYANA</p>
+<p>+ (CLOTH, GILT LETTERS.) Price—One Rupee and Hight Annus only.</p>
+<p>The Theosophist for March 1913, writes :—</p>
+<p>“In Scenes from the Rimdya the well-known author endeavours to give to the public something like a connected story of the hero's adventures, from his birth to the loss of Sjt". The result is highly satisfactory ; the life of Rim is rendered in simple yet melodious metre, and we rise from the perusal of the Réimdiyuya “witha loftier idea of all the virtues that can adorn man—of truth, of filial piety, of paternal love, of female chastity and devotion, of a usband’s faithfulness and love,-of fraternal affection, of meekness, of forgiveness, of fortitude, of universal benevolence.”</p>
+<p>“The Idylls are beautiful, poetical translations of the bestspecir. mens of Sanskrit: poems, sacred and profane, epic and lyrical. To rer) PANINI OFFICE, BRUVANESWARI ASRAMA, BAHADURGUNJ,~ read a nation's literature and, above all, its poetry and folk-lore, im which is enshrined that which moves and inspires its heart and soul, with sympathy and an honest endeavour to understand and appreciate, inevitably brings men into closer relation with that nation’s life and spirit and so helps to promote Brotherhood. This, one ventures to think, may have been one of the motives which prompted Mr. Griffith to devote so much of his valuable time to these translations—not the least of many services he rendered to India, causing friends and pupils to hold his memory in grateful veneration.”</p>
+<p>The Modern Review for February 1913, writes :—</p>
+<p>Time was when Sanskrit was not regarded as fit to be compared with Greek and Latin in regard to literary excellence and its philo- Ipgical aspect was alone considered as deserving of study. This was the view placed before the Pablic Service Commission of 1888 by many eultured Anglo-Indian witnesses who wanted to justify the difference observed by the Indian Civil Service Commissioners in marking the classical languages of the East and the West. No one with any pretensions to cniture would, we trust, hold by the same principlenow. Notayear passes by but important discoveries are made of works in the Sanskrit language covering the entire domain of human knowledge. Even the oft quoted anonymous verses~the number of which is legion—which fly about from mouth to month are found to contain the very quintessence of wisdom, crystalising as they do the generalised experience of an ancient race which has thought leeply on all varieties of subjects affecting human life and conduct. The two neatly got-up volumes before us should serve to dispel the illusion that Sanskrit cannot contribute munch to literary culture. Mr. Griflith was himself a poet of no mean order, and he combined with his poetic gift a deep knowledge of, and an abiding love for Sanskrit literature. His free metrical renderings of selected passages have caught the fine spirit of the original ina higher degree than many laboured literary translations. By readers unacquainted’ with the rich storehouse of Sanskrit literature, or even those who. are on the threshold of it, these volumes will be highly appreciated. The publishers have rendered a patriotic service by making available the treasures of Sanskrit literature to foreign readers in theirpresent attractive poetic garb,<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">5</a></sup> MAX MULLER’S HISTORY OF ANCIENT ‘</p>
+<p>SANSKRIT LITERATURE</p>
+<p>Cheap reprint of this valuable work—long out of print—has been published by the Panini office.</p>
+<p>eee</p>
+<p>PRICE SIX RUPEES ONLY</p>
+<p>“ Too well-known to require any introduction. Every public library and every Sanskritist and historian ought to have a copy.”—(The “‘ Modern Review” for May 1912).</p>
+<p>“¢Pae Panrt Orriog,’ Allahabad, deserve praise for their enterprise in publishing an accurate and neat reprint of the late Professor Max Muller’s classical work—A History of Ancient Sanskrit Literature, first published in 1859. Though it is now fifty-three years Pa since it saw the light, it has defied the course of time i .and is even to-day acknowledged as a standard work * on Vedic literature. For many years it has been out of print and has fetched fabulous prices. We, therefore, welcome the new edition and commend it to the students of the subject.” —(The “ Hindustan Review’ "for = - May-June 1912.) PANINI OFFICE, BHUVANESWARI ASRAMA, BAHADURGES</p>
+<p>Prof. BENOY KUMAR SARKAR, M.A.</p>
+<p>I. Published by Messrs. Longmans, Green &amp; Co. in London.—The Science of History and the Hope of Mankind.</p>
+<p>ll. TRANSLATION OF PROF. SARKAR'S Works :—</p>
+<p>1. English (In the Pressin Bngland)—(i) Introduction to the Science of Education. (ii) Lessons on Sanskrit.</p>
+<p>2. Hindi—(i) National Education in Ancient Greece {In the Press). (ii) The Man of Letters (Sahitya-Sevi). 4iii) The Study of Language (In the Press). (iv) Lessons on Sanskrit (In the Press). (v) Introduction to the ‘Science of Hducation. (vi) The Propagation of Hindu Literature.</p>
+<p>lll. IN THE PRESS ;:—1}. Sukraniti—Sukracharyya’s System of Morals (Social, Economic and Politicaijwendered into English with Introduction and Notes for the Sacred Buoks of the Hindus Series published by the Panini Office, Allahabad. 2. Raj Tarangini—The ‘Annals of Kashmir by the poet-historian Kalhan, rendered into Bengali. 3. A Socio-Religious Institution of Bengal—a contribution to the study of Hindu Sociology.</p>
+<p>Iv. IN BENGALI :—(i) Historical Essays. (ii) Mis- «eellaneous Bssays. (iii) Problems in Modern Bducation. 4iv) Siksha Vijnan or The Science of Education and the Inductive Method of Teaching Series—1l volumes already published, others in prepara tion.</p>
+<p>Vv. IN ENGLISH:—(A) Already Published (a) Aids to ‘General Culture Series :—1. Economics. 2. Consti tutions. 3. Ancient Hurope. 4. Medizeval Burope. 5. English Literature. (b) The Man of Letters. (c) The Hindu University —what it means. (d) The Pedagogy of the Hindus.</p>
+<p>(B) IN PREPARATION :—1. Lectures on the Science of ‘ History—An investigation of general principles underlying the course of universal history. 2.. An “Introduction to the History of Indian Civilisa- \:tion—An attempt to elucidate the working of the forces, both national and international as well.as.politi- -cal and non-political, that have moulded the history of the Indian people—based on a study and interpretation of available materials from Biological standpoint. 3. Studies in Sanskrit Literature—Literary and \:Sociological..</p>
+<p>IN THE PRESS THE INDIAN MEDICINAL PLANTS CONTAINING THE BOTANICAL DESCRIPTIONS, PROPERTIES AND USES</p>
+<p>OF ABOVE 1300 INDIAN PLANTS USED IN MEDICINE’BY</p>
+<p>THE AYURVEDIC, YUNAN] AND EUROPEAN</p>
+<p>MEDICAL PRACTITIONERS.</p>
+<p>This work is useful to botanists, medical men, Forest officers and’all those interested in the development of economic resources of India.</p>
+<p>It contains illustrations of above 1,300 medicinal plants, on about 1,100 Royal 4to sized lithographic plates,;</p>
+<p>Some of the plants have been for the first time drawn from nature. Lieut.-Col. K. 2. KIRTIMAR, F.L.S., LM.S., (Retd.)</p>
+<p>AND</p>
+<p>Professor BHIM CHANDRA CHATTERJEE,</p>
+<p>“B.A,, B.Sc., Etc.</p>
+<p>The Honourable Maharaja Bahadur Manindpa Chandra Nandy of Cossimbazar' has contributed the princely donation of ten thousand Rupees towards ‘the’ publication. ‘of. this useful work. x "PANINI OFFICE, Ca es ASRAMA, RG ierhhei: PAs by Rai Sarat Chandra Das Bahadur in the memorandum from which extracts have already been given above.</p>
+<p>We are glad, therefore, that the Panini Office has undertaken to publish the Sacred Laws of the Aryas. * * *</p>
+<p>For the greater portion of India, Hindu Law is administered according to the Mitakshara School. It is a matter of great regret, that the whole of this authoritative work on Hindu Law has not been translated into Hnglish. Since the days of Colebrooke, Indian Lawyers ,have laid stress on Vyavahira Adhydya only. But surely Achira and Prayaschitta Adhyfyas are as important in deciding questions of Hindu Law as the Vyavahira Adhyaya.</p>
+<p>We wish every success to this new venture of the Panini Office and trust that our readers in general and practising lawyers in particular will give every suppért in their power to this undertaking.</p>
+<p>The MODERN REVIEW writes :—</p>
+<p>The British law-courts in India administer to Hindus their own laws, as laid down in their ancient law-books, in all matters of inheritance and religious and social customs and usage. But many works on Hindu law still remain to be published with translations, after proper editing and collation of readings Itis, therefore, of the highest importance, alike to the Government, the Hindu public and the lawyers, that those Sanskrit legal works which are still unpublished and untranslated should be made available tor study and reference. In the interests, too, of what may be termed comparative jurisprudence, these laws of the Hindus should be published with translations.</p>
+<p>We are glad to find, therefore, that the Panini Office of Allahabad has undertaken to publish “The Sacred Laws of the Aryans.” * * * This publishing house has justly acquired fame by its edition of the Ashtadhyayi of Panini, of the Siddhanta-Kaumudi, of many philosophical works and of the well-known series of the Sacred Books of the Hindus. * * *</p>
+<p>As Mr. Basu is well-known both as a sound Sanskrit scholar and a very able judicial officer, possessed of great legal erudition, the- work is sure to be done in an eminently satisfactory manner,, lee ws "PANINI OFFICE, BHUVANESWARI ASRAM, BAHADURGANJ.</p>
+<p>Laws of the Hryas by Rai Bahadur Srisa Chandra Vasu.</p>
+<p>Professor Jolly in his Tagore Law Lectures says :—</p>
+<p>“In modern times, after the establishment of the British rule in * India, the hold of the early native institutions over the Indian mind —; was found to have remained so firm, that it was considered expedignt to retain the old national system and adoption amidst the mest sweeping changes which had been introduced in the administration of the country and in judicial procedare, It was the desire’to ascertain the authentic opinions of the early native legislators in regard to these subjects which led to the discovery of the Sanskrit litera-</p>
+<p>— eee ture. European Sanskrit philology may be said then to owe a debt of gratitude to the memory of the ancient Sanskrit Lawyers of India.”</p>
+<p>Sir Henry Sumuer Maine says that India</p>
+<p>“ May yet give us a new science not less valuable than the science of langaage and folklore. I hesitate to call it comparative jurisprudence, because if it ever exists, its area will be so much wider than the field of law. for India not only contains (or to speak more. accurately, did contain) an Aryan language older than any other descendant of the common mother tongue and a variety of names of natural objects less perfectly crystallised than elsewhere into fabulous personages, but it includes a whole world of Aryan institutions, Aryan customs, Aryan laws, Aryan ideas ina farearlier stage of growth and development than any which survive beyond its border.”</p>
+<p>What Maine hesitated to call comparative jurisprudence cannot be brought into existence unless the legal lore o ancient India is properly studied.. _ The fact cannot be denied that the contents of the law books of the Hindus are not so well known to Indian legal practitioners unacquainted with Sanskrit as they deserve to be.</p>
+<p>To remove this want, the Panini office has undertaken ~~ to publish English translaticns of the Law Books of the# it Hindus together with their authoritative commentaries.</p>
+<p>. JUST READY.</p>
+<p>YAjiiavalkya Smriti with the commentary Mit&amp;ksara, .’. Priyaschitta Adbydya translated into Hnglish with copious, explanatory notes. Price Ten (10) Rupees. Pe a<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">6</a></sup> *? Seibee ce.” in th c RU Tr yom.</p>
+<p>Central Archaeolegical Library,</p>
+<p>NEW DELHh</p>
+<p>“095Y call No. SA% K/ Gini</p>
+<p>Author— Gufith ROTH, Sch yous thy</p>
+<p>Borrower No. Date of lasue Date ot 0</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0154.jpg" alt="Page 154 of the scan: a picture, a plate or a page with little text." loading="lazy" width="474" height="739">
+<figcaption><strong>Scan page 154.</strong> Page 154 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0155.jpg" alt="Page 155 of the scan: a picture, a plate or a page with little text." loading="lazy" width="470" height="739">
+<figcaption><strong>Scan page 155.</strong> Page 155 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0165.jpg" alt="Page 165 of the scan: a picture, a plate or a page with little text." loading="lazy" width="475" height="739">
+<figcaption><strong>Scan page 165.</strong> Page 165 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0184.jpg" alt="Page 184 of the scan: a picture, a plate or a page with little text." loading="lazy" width="460" height="737">
+<figcaption><strong>Scan page 184.</strong> Page 184 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0185.jpg" alt="Page 185 of the scan: a picture, a plate or a page with little text." loading="lazy" width="474" height="737">
+<figcaption><strong>Scan page 185.</strong> Page 185 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0186.jpg" alt="Page 186 of the scan: a picture, a plate or a page with little text." loading="lazy" width="483" height="737">
+<figcaption><strong>Scan page 186.</strong> Page 186 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 154–186 of the <a href="https://archive.org/details/in.gov.ignca.30954">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p156-1">
+<p>Freely translated from the Ritu-Samhdéra, or The Seasons, a&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>pretty little poem ascribed to Kélidéga.&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>Panini Office’, ANahabad, Price Rs. 8 per copy, is recommended as a book suitable for the Libraries of Colleges and High Schools in this Presidency." gia</p>
+<p>(Sa.) W. H. SHARP,&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>Director of Public Instruction. [Skt.] OFFICE, [Skt.] </p>
+<p>ALLAHABAD.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>The Hindusthan Review for December 1912, writes :—</p>
+<p>The Panini Office (Allahabad) deserve well of admirers of Sanskrit ., literature by their reprints of the Jate Mr. Ralph Grifith’s Scenes from the Ramayana and Idylls from the Sanskrit. The latter now _ Includes all Mr. Grifith's fugitive translations from Sanskrit and its value is enhanced by a sketch of the author from the pen’ of Mahamahopadhyaya Pandit Adityaraty Bhattacharya, M.a., as also, bya halftone photo of his. ‘ ‘ i) ee</p>
+<p>OFFICE. [Skt.] — ALLAHABAD.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>[Skt.] OFFICE, [Skt.] BA mn</p>
+<p>ee [Skt.] i, - inl ‘ f</p>
+<p>f Priated by Apurva Krishna Bose at the Indian Preas, Allahabad. re&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="from-the-mahabharata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. FROM THE MAHABHARATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. FROM THE MAHABHARATA
+</div>
+</div>
+</a>
+<a href="../lib-in-gov-ignca-5997-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

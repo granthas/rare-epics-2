@@ -1,0 +1,472 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-3070578-text/the-dice-match.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="the-birth-of-sakuntala.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE DICE MATCH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-dice-match" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE DICE MATCH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales from the Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-from-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+TALES FROM THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE DICE MATCH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-dice-match.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE DICE MATCH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-dice-match" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE DICE MATCH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-birth-of-sakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE BIRTH OF SAKUNTALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-bhisma.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE DEATH OF BHISMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-the-flood.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE LEGEND OF THE FLOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-savitri.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE STORY OF SAVITRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-the-dead.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VISION OF THE DEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-descent-into-hell.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DESCENT INTO HELL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-dice-match" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE DICE MATCH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-dice-match">Chapter 1: THE DICE MATCH<a class="headerlink" href="#chapter-1-the-dice-match" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-dice-match">1.1 THE DICE MATCH<a class="headerlink" href="#11-the-dice-match" title="Permanent link">&para;</a></h2>
+<p>Ran like a fire through him and his eyes Blazed with a flame of anger, cried aloud, “ Sir, you have won unfairly ; we will play, And play, and play again till all be lost Or won, for I will wager land and slaves, Elephants and horses, all the boundless wealth Of the kingdom, nay, the kingdom’s very self, Ere I will yield the victory.” And he: “Tis well,” and once again the dice were cast, Again and yet again, and at each throw Came the triumphant answer, “ I have won.” But anxious Vidura, whose unwilling hands Had borne the message to the Pandavas, For that he saw that ruin swift would come Upon the Kurus for this happening And fell destruction upon all the realm Descend, implored the blind and aged King: “Hear me, O King, be well advised ; for now Thy reckless son, the Prince Duryodhana, Will urge us on to ruin. For as men Who gather honey on a dizzy height And, wholly bent upon their quest perceive not The imminent danger, till at last they fall And perish, even so the Kauravas Will fall into the dim abyss of death</p>
+<p>And perish utterly. I see, I see, estruction come upon thee and thy house,</p>
+<p>Horror of darkness and the wrath of God,</p>
+<p>Weeping and grief and lamentation sore.</p>
+<p>Remember, Prince, how when Duryodhana</p>
+<p>Was born, a jackal screamed within the halls;</p>
+<p>He is the jackal whom thou cherishest.</p>
+<p>Wilt thou give tigers for a jackal, or Peacocks for crows ? for so these Pandavas Transcend in glory all the Kuru lords, Send not thy princes to the dark abodes Of Yama: Stay thine hand ; for even the high Gods cannot strive against these Pandavas. Let them depart, let them depart in peace And let this shameful play at dice be done.” But Dritirashtra answered not a word.</p>
+<p>But now the King, being stript of all his wealth And beggared by the wiles of Sakhuni, tied in ungovernable tage, “ Base wretch, Unfairly hast thou won, and by thy guile Stolen our wealth 3 yet is the Victory Half won, for we are Iasters of our souls We brethren : yet will I adventure this, And on the cast I stake our liberties,”</p>
+<p>So once again the dice were thrown, and still The same triumphant answer, “T have won.” Then spake in humbler mood Yudishtira;<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup> Our wife, our Queen, our fairest Draupadi. Loth though I be to offer her as pledge, Yet will I not abjure my kingly oath And will maintain this contest to the end. Play on, Sir King! and for this once forswear Thy guile; in fairness let the dice be cast.” So for the last time fell the fatal dice And still the answer came, ‘* Lo! I have won.”</p>
+<p>Up sprang in triumph Lord Duryodhana; ** Now have we all, wealth, jewels, kingdom, slaves,— Nay, the Kings’ very selves for bondmen—Go ! Fetch hither Draupadi,” and willing men Ran to obey and haled the unwitting Queen Before that high assembly of the Kings.</p>
+<p>As when a flower of the woods has grown In some cool glade beside a quiet stream Quite overhung with ferns and creeping plants And feels itself secure—anon a child, Passing that way in innocent wantonness, Pushes aside the friendly leaves and plucks The modest flower, from its secret nest; Too soon it droops and all its loveliness Is quenched and withered by the pitiless sun,— So drooped before the Kings Queen Draupadi.</p>
+<p>Loud laughed the insolent Duryodhana; “ Girl, you are now our prize; the inconstant dice Your wanton husband, Lord Yudishtira, Have robbed of all his wealth—arms, jewels, lands, His very kingdom—and now, last of all,</p>
+<p>You, the one Priceless jewel in his crown,</p>
+<p>His wife. Til] late you were a princess, now slave; your place is with the humblest drudge</p>
+<p>Of all our servin § wenches, and your task</p>
+<p>Henceforth shall be the meanest of them all.” Decked in her royal robes her due obeisance Should render ? Will ye thus dishonour me ? I tell you, lords, ye know Not what ye do, For if the high gods should descend from heaven To help you, nay, if Indra’s very self. Come to your aid, the wrath of these my lords The Pandavas shall fall Upon you, shall Destroy you utterly, and on the earth Your name shall be forgotten, Deep and Wise, Although to Mortal men inscrutable, Are all the ways of Dharma!; though we see<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">2</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">3</a></sup> Yet is our vision blinded by the light Of his transcendent glory. Yet I find not Wherein to blame my Lord Yudishtira, Whose virtue ever seemeth in my eyes To shine unspotted. Shame, ye Kuru lords! Where is the ancient Kshatriya chivalry ? Where is the boast of Bharata, that thus Ye silent sit and mock a hapless Queen? Tell me, I pray you (for Yudishtira Hath staked my person, being himself a slave) What power have slaves to do this thing, when all Their goods are forfeit ? tell me then, I pray you, Whether I be your lawful prize or no.”</p>
+<p>Thus ended she; and, lifting up her eyes Towards her husbands, shot one burning glance That like a clear flame scorched their inmost hearts. Not all the loss of their most cherished wealth, Their kingdom, power, liberty itself, Had pierced them like that glance; in impotent rage They watched what should befall, while Sakhuni, Dushashana and Karna, Kunti’s son, Taunted the helpless Queen and called her slave. And Bhima, seeing her most piteous case, Rolling his eyes for anger cried aloud ** This is thy doing, Lord Yudishtira. Methinks these gamblers have within their halls Slave girls and serving maids and courtesans In plenty, yet they stake not woman’s honour Upon the fickle dice; ’tis thou alone</p>
+<p>Who having lost thy kngdom, brothers, wealth,</p>
+<p>Yea, thine own self, hast dared at last to stake Our peerless wife, our Queen, our Draupadi. Shame on thee, lord and brother; for her sake Anger consumes me quite. Had I but fire I would destroy thee now with these my hands ! ”</p>
+<p>But Arjuna because he saw that now ney were delivered helpless to their foes ind that hot rage betwixt them could avail Nothing, besought his brother soothingly * Nay; brother mine, such words do not beseem Us, seeing we are made a mockery Of these our foes. I pray you let us not Besmirch our lofty souls with bickerings. Por King Yudishtira remembering His knightly courtesy, could not refuse A friendly challenge offered in good faith. To cutward seeming, though his mind misgave him. Forget not in blind anger the respect Due to an elder brother and a king.” Meanwhile in the assembly strife arose ‘And young Vikarna spake: “ The question, lords, I ind net easy of a quick reply. Thus stands the matter. Lord Yudishtira Has staked his wealth, his brothers and himself, And lest them all &gt; SO are they now become<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">4</a></sup> Dispose of them? For to the feet of kings The gods have set four snares, the love of wine, Hunting and gambling, and the lust of women, And in the third of these this Pandava Is taken ; yet he staked not Draupadi Till he himself had lost his liberty. Such stake I count not lawful, nor the Queen Lawfully won. And thus I give my vote.” And at his words a loud uproar arose In the assembly ; some swore that he spake Sooth, others that his words were foolishness; But springing up amongst them Karna blazed In wrath: “* Boy, beardless brother of Duryodhana, Child, that art fitter for the nursery, who Art thou to teach thine elders ? Draupadi Was won by fair decision of the dice, The freewill offering of her husband here, Who staked his wife upon the cast and lost And yet thou say’st she was not fairly won. She is the wife of these five Pandu lords, A thing abhorrent to the laws of God; For can a woman being virtuous wed More than one husband? Surely such a one Lives in unchastity ; it matters not If such be brought before the assembled Kings Naked or clad. She is our lawful prize, And yet thou say’st she is not fairly won ! Thy words are folly. Strip these Pandavas,</p>
+<p>Strip them, I say, the woman and the men</p>
+<p>And we shall see then who is master here.”</p>
+<p>And at his words the Pandu princes, where</p>
+<p>They sat in deep dejection, laid aside</p>
+<p>Their upper garments, but Dushashana</p>
+<p>In all unknightly fashion laid rude hands</p>
+<p>Upon the shrinking Queen, to tear away The one frail covering of her modesty. But she in her most dire extremity Thought upon Hari! the divine, and prayed “O save me, save me, Hari, from these men 3 Have mercy on my weakness ; for my soul Is struggling in the waves of misery, And the deep waters have gone over me. Come, Krishna, come, for darkness overtakes me. Tfail; I faint.” And at her cry the god In pity left his throne above and strode Unseen to that assembly hall and so Stood by the cowering Queen.</p>
+<p>Meanwhile the Kurus Dragged at her cloth, when lo! a miracle; For when her single robe was torn from her Another veiled her form, till Spite itself Tew weary of the unavailing task, And at the last the sullen Kaurayas Gave up the unequal contest, and the floor Was strewn with garments many-hued.</p>
+<p>Yet still The question was unanswered ; Vidura, Skilled in religious doctrines and in all The wisdom of the sages, rose and spake Upbraiding them: “‘ O Kings, it is not meet The question being asked, that we should sit Silent, for unto learned men the Gods Have given this gift, that in their hands they bear The scales of justice and with certain voice Pronounce the right ; for if ye silent sit Knowing the justice of this cause, and still Refrain from speech, the anger of the gods Will fall upon you, being taken in sin. The young Vikarna here hath given his vote According to his judgment, right or wrong, But ye say nothing. Sirs, it is not just Let us decide and quickly make an end.” Yet even so unbroken silence still Held sway amongst these lords, nor any dared To give swift judgment on the question asked. But Karna cried again: ‘‘ Dushashana, Take thou this Draupadi, this serving wench, This slave, and thrust her in among the maids To do her tasks.”?, And nothing loth the Prince Laid violent hands upon her; but the Queen Once more addressed her foes with trembling speech ** Sirs, I have come before you in distress. I pray you now forgive me if in aught</p>
+<p>I have forgot my duty; well I know</p>
+<p>That in the company of learned men</p>
+<p>A woman should salute them, as is meet.</p>
+<p>This now I do and due obeisance make,</p>
+<p>Sirs, does it seem to you a little thing</p>
+<p>That I who only once before appeared</p>
+<p>In sight of men when as a modest maid I chose my prince at my swayamvaram,} Should now be dragged before the assembled Kings? This is not justice; these my noble lords Suffered not sun nor wind to sully me, And tell me if T be a slave or no.’ And in the assembly once again arose A hot debate ; some said Yudishtira Must needs decide the fateful question, some<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup> Of asses braying and the fearsome cries Of wailing birds. A sudden terror fell On all the learned sages, for they knew The meaning of the portent, and they prayed The King to save the race from endless woes, ~ And to avert the wrath of the high gods. So at the last King Dritirashtra spake, Wishing to save his friends from uttermost Destruction, and the rending of the realm ‘© O Queen, I praise not Prince Duryodhana And those that follow him, for thou art chaste As snow, and thine inviolate constancy Hath won our royal favour. ‘Thou art free; Ask what thou wilt ; it will not be denied.” And Draupadi: “ I thank thee, royal sir, That Lam free; this favour will I ask— Set free my dearest Lord Yudishtira. Let not my son, my Prativindya, Be counted as the offspring of a slave; His blood is royal as thine own, but men Will point and mock at him with cruel words, ‘See there the mighty prince born to a slave,’ And so despise him.” But the King replied “ Thou askest but a little thing ; thy boon I grant. Howbeit it shall not suffice, For I do find it in my heart to grant A second boon: thou shalt not ask in vain.” Then cried the Queen: ‘ Release from slavery The twins and Arjuna and Bhimasena And give them back their weapons and their cars.” “Tis done,” the King replied, “ yet ask again; Such constancy as thine merits a third Gift, speak thy mind and it is given.” But she: “* Nay, my good lord, for I have heard it said That unto Vaisya men one boon is given And unto Kshatriya women only two. Therefore I ask no more, for these my lords, Having obtained their freedom by this grace Can carve their fortunes with their own right hands And with their upright hearts; for not to power Alone do the high gods grant empery But unto justice, faith, and righteousness, And thus to righteous men they grant a sword To smite the wicked, and a flame of fire To purify the world of tyranny.” And Dritirashtra answered, “ Go in peace.”</p>
+<p>THE BIRTH OF SAKUNTALA [= ways of God are dark and to their ken</p>
+<p>T is well seen that unto mortal men</p>
+<p>His paths mysterious ; He can bring to naught A man of virtue, who by taking thought Deemeth that he by manifold penance Can take the kingdom of heaven by violence.</p>
+<p><em>Scan pages 21–32 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_from_the_Mahabharata/nid=3070578">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>Sir, we are now your slaves ; yet is there one, And that the choicest jewel of them all,&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Clear-sighted the affairs of men on earth,&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>God of Justice,&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Gar slaves to do with them as we desire. Can then a slave deprived of all his goods&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>The ceremon t which : -,. her bridegroom, 7 &amp; which in ancient times a girl publicly chose&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="the-birth-of-sakuntala.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE BIRTH OF SAKUNTALA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE BIRTH OF SAKUNTALA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

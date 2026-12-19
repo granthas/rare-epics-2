@@ -1,0 +1,551 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-specimensofoldin00grifuoft-text/the-mahabharata.html">
+<link rel="prev" href="the-ramayana.html">
+<link rel="next" href="the-churning-of-the-ocean.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. The Mahabharata - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-the-mahabharata" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. The Mahabharata
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Specimens of Old Indian poetry (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="specimens-of-old-indian-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+SPECIMENS OF OLD INDIAN POETRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Veda Hymns
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-book-of-the-raw-of-mann.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Book of the Raw of Mann
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Ramayana
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. The Mahabharata
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-mahabharata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. The Mahabharata
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-mahabharata" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 The Mahabharata
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CHURNING OF THE OCEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakontala.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SAKONTALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. NALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lord-s-song.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE LORD'S SONG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cloud-messenger.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Cloud Messenger
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakontala-a-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SAKONTALA, A DRAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summer.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SUMMER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nalovaye.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Nalovaye
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gita-govinda.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Gita Govinda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-figures-of-poetical-rhetoric.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE FIGURES OF POETICAL RHETORIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-mahabharata" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 The Mahabharata
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-the-mahabharata">Chapter 4: The Mahabharata<a class="headerlink" href="#chapter-4-the-mahabharata" title="Permanent link">&para;</a></h1>
+<h2 id="41-the-mahabharata">4.1 The Mahabharata<a class="headerlink" href="#41-the-mahabharata" title="Permanent link">&para;</a></h2>
+<p>Fasting, praying aye for offspring in devout Austerity; Twice nine years he lived in Penance, praying to the Gods in Heaven, And at length they sent a daughter, to his long entreaties given; The young child was called Savitri—beautiful exceedingly Grew the happy Monarch’s darling, lovely as Incarnate Sri.* © Bright in her surpassing beauty, seem’d she to men’s wondering eyes Like a child of the Immortals new-descended from the skies. But at the fair maiden’s glory, blazing in her youthful pride, Every prince around was dazzled, and none sought her for a bride. When the King beheld his daughter ripening in her virgin bloom, Still unwoo’d by princely suitor, care came o’er his soul, and gloom.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">1</a></sup></p>
+<p>THE KING. “ Choose thyself a bridegroom,* Lady! for none asketh thee of me, Choose, and let me hear, my daughter, the young prince that pleaseth thee. For ’tis said in Holy Scripture (thus have I from Bréhmans heard, And I will repeat it to thee—listen to thy father’s word) —‘ Whoso giveth not in marriage—whoso seeketh not a wife \~ +-Doeth wrong; and whoso guardeth not his widow’d mother’s life.’ Thou hast heard this text, my dearest—now obey thy father’s voice, That I be not found a sinner, quickly go and make thy choice.” Meekly bow’d the modest maiden, with her eyes upon the ground, And departed, as he bade her, with attendants troop’d around; Many a Hermitage she traversed, riding in a gold-bright car, Many a wilderness and forest, holy places near and far; Honouring the mighty Sages, duly paying reverence meet, And where’er the Lady journey’d, laying treasures at their feet. Meanwhile to the Madras’ Monarch, lo! a Saint of mighty fame, Niarad, holiest of the holy, full of truth and wisdom, came; She had traversed all the dwellings of the Hermits with her train, And the Lady now returnéd to her father’s house again. When within the palace saw she holy Narad with the King, Lowly bent the modest maiden, Saint and father reverencing.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">2</a></sup></p>
+<p>NARAD, “ Whither has thy daughter travell’d? Why unwedded is her life ? Wherefore dost thou not bestow her, young and fair, to be a wife?”</p>
+<p>THE KING. «Twas for this I sent my daughter forth to every Hermitage, Hear what husband she hath chosen from herself, O holy Sage ! Tell at length thy tale, my daughter—say what bridegroom thou wilt take.” As a God’s she heard his bidding, and ’twas thus the maiden spake “ Lived a Monarch of the Salwas, mighty warrior, just of mind, Dyumatsena—thus his name was—but, alas! the King grew blind; Sightless he—his son an infant—in this dire extremity Fell his kingdom to a kinsman, to a ruthless enemy; And he fled with Balavatsa, his belovéd faithful wife, To a Hermit-grove in sorrow—there in Penance pass’d his life; His brave son to manhood’s glory rear’d within the holy grove, Satyavan my heart has chosen—Satyavan has all my love.”</p>
+<p>NARAD, “ Hapless is her choice, O Monarch! little does the maiden know, How with Satyavan she chooses care and misery and wo.”</p>
+<p>THE KING. “ Tell me, is he apt for glory, gifted with a noble mind ? Tell me, is the Prince heroic, is he patient, firm, resign’d ?”</p>
+<p>NARAD. “ Learnéd as the Gods’ own Teacher, glorious as the Sun is he; With the Earth’s untiring patience, and great Indra’s bravery.”</p>
+<p>THE KING. “ Ts the youth a bounteous giver, pious, true, and dutiful ? Is he of a noble spirit, fair of form, and beautiful ?”</p>
+<p>NARAD. ‘“‘ Noble is the prince and lovely, pious, true, and great of soul, Bouutiful is he and modest—every sense does he control; Gentle, brave, all creatures love him—keeping in the righteous way, Number’d with the holy Hermits, pure and virtuous as they.”</p>
+<p>THE KING. “ Say’st thou she hath err’d in choosing, if thus glorious is he ? Let me know the fault that stains him—if in such a fault can be.”</p>
+<p>NARAD. “ Yea, one cloud upon his virtues makes them profitless, O King! "Tis a fault he ne’er can master by severe endeavouring; Subject to one shade, O Monarch—only one—his virtues lie, In a year from this day counting, Satyavan shall surely die.”</p>
+<p>THE KING. ‘Go, my dearest child, Savitri, go, my daughter, choose again, This one fault is overwhelming, and his virtues are in vain.”</p>
+<p>SAVITRI. “ Be he virtuous or worthless—many be his days, or few, Once for all I choose my husband—to that choice will I be true.”</p>
+<p>NARAD. “ Firm is her fix’d heart, O Monarch! and her purpose changeless still, And thou must not force her from it, but perform thy daughter's will; And ‘tis good to give her to him, for there liveth not a man Gifted with the noble virtues of her chosen Satyavan.”</p>
+<p>Ill. Priests and Brahmans were assembled ; lucky was the day and good, When the King with his fair daughter journey’d to the holy wood; To the Hermit-King advanced he, and due salutation made, Kindly was the royal stranger welcomed, and ’twas thus he said See this maiden, my Savitri, good and lovely standing here, Give her to thy son, great Hermit! take her for thy daughter dear.”</p>
+<p>DYUMATSENA. “ Nay, but we are sad Ascetics—all unking’d, unfortunate, *Tis no life for this young Princess, one so fair and delicate.”</p>
+<p>THE KING “ Well we know (and our firm purpose is not changed at all by this) What is lowliness and splendour, what is misery and bliss; Frustrate not my hopes, O Hermit—I have come in love to thee, Send us not away despiséd—take her to thy family ! As is thy heart so my heart is, fitly shall we be allied, Let the maiden be thy daughter—Satyavan’s beloved bride.” Gladly then the Hermit summon’d all the Brahmans of the grove, And the Princes gave Savitri duly wedded to her love. With his wife of rarest virtues, oh! how did the youth rejoice ! Oh! how happy was the Lady with the husband of her choice ! All the gems that deck’d her beauty she put off in lowliness, And her gentle limbs she cover’d with a hard rough Hermit dress; By her meekness and affection, by her ministering care, Did the sweet contented Lady win the heart of each one there. Thus within the Hermit-dwelling with her love continued she, Passing all the time in Penance, and devout Austerity. Sadly, sadly as she counted, day by day flew swiftly by, And the fated time came nearer when her Satyavan must die. Yet three days, and he must perish—sadly thought the loving wife, And she vow'd to fast unresting for his last three days of life. When they told him of her purpose, vexéd was the Hermit-King, Thus unto his high-soul’d daughter spake he deeply sorrowing :— “ Over-hard for thee the trial—O my Princess, how canst thou, For three nights in Penance standing, execute thy fearful vow ?”</p>
+<p>SAVITRI. “ Grieve not, dearest father, think not I shall sink beneath its length, Firm resolve has made me vow it—firm resolve will give mestrength.”</p>
+<p>DYUMATSENA. “ And to break thy vow, my daughter, never will I counsel thee :— Go, perform it—is the counsel that should come from one like me.” Thus he spake, and left the votaress to perform her purposed will, Like a fair and stately column, standing motionless and still. Sadly o’er the grieving Lady went the last unhappy night, For her Satyavan must leave her—perish in the morrow’s light. *Twas the day—the Fire of Worship at the rising of the sun By the votaress was kindled, and the morning rites were done. All the holy agéd Br&amp;éhmans in due form saluted she, And her husband’s honour’d parents, as a suppliant, reverently; Graciously the pious dwellers in the holy Hermit-grove Spake in kindness to the Lady words of blessing and of love; But the prophecy of Naérad ever weigh’d upon her heart, As approach’d the dreaded moment when her love and she must part. Came her loving parents near her, and besought her where she stood, Now her weary vow was over, to refresh her soul with food; “ Nay, uo bread for me, dear parents, till the sun has sunk to rest,* Still is my resolve unchanging—firm the purpose of my breast.” When her husband heard Savitri thus her stern intention say, With his axe upon his shoulder to the wood he took his way; But she stay’d him, “Nay, dear husband, but thou must not go alone; Oh! I cannot bear to leave thee, I will go with thee, mine own.”</p>
+<p>SATYAVAN, “ All unknown to thee the forest—rough the path and weary thou, How then will thy feet support thee, fainting from thy fasting vow?”</p>
+<p>SAVITRI. “ Nay, I sink not from my fasting, and no weakness feel to-day, I have set my heart on going—oh ! forbid me not, I pray.”</p>
+<p>SATYAVAN. “ Tf it be thy earnest longing, I will do what pleaseth thee, Ask my father, ask my mother, that no blame may fall on me.” Gladly went she, and entreating thus before the parents stood, “ Satyavan, my Lord, is going to fetch wild-fruits from the wood; I would go and tend my husband, if ye will not say me nay, For the thought of absence from him seems unbearable to-day. Nigh a year within the garden of the Hermitage I’ve stay’d, Fain Id see the glorious forest with its flowers and its shade.” Readily her boon was granted, and Savitri, Lady fair, Went out with her husband smiling, but her heart was sad with care. Lovely woods and stately peacocks met the broad-eyed Lady’s view, “See!” he cried, the charming forest, see the flowers of brilliant hue.”<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">3</a></sup> But she look’d upon him only, mourn’d him even as the dead, As the word the Sage had utter’d she again rememberéd. Delicately walking onwards after her dear Lord she went, And expecting, fearing ever, her sad heart in twain was rent. She, their parching lips to moisten, cooling fruits and berries found, Satyavan with ringing hatchet made the silent woods resound; On his brow the heat-drops thicken’d, as with might and main toil’d he, Sudden through his burning temples shot a thrill of agony. “ Dearest!” cried he to Savitri, “racking pains have seized my head, Aching is my heart within me, and my limbs are weariéd; I must rest awhile, my darling! pierced with arrows seems my brain, Dearest ! I can stand no longer—rest and sleep will soothe my pain.” Down upon the ground she sate her—laid his head upon her breast, And the loving, grieving lady lull’d her Satyavan to rest. Sudden, lo! before Savitri stood a great and awful One, Red as blood was his apparel, bright and glowing as the Sun; In his hand a noose was hanging ; he to Satyavan stood nigh, And upon the weary sleeper fix’d his fearful glittering eye. Up she rose in shuddering terror, on the ground she laid his head, And in suppliant posture, grieving, thus with beating heart she said :— “ Sure thou art a God, for mortals never thus in form appear, Tell me, mighty being ! tell me who thou art, and wherefore here?”</p>
+<p>YAMA. “ Good and pious art thou, Lady! and a faithful loving wife, Therefore will I speak unto thee—I am Yama, End of life; Short-lived is thy noble husband, and his time is come to die, I must bind and take his spirit ; Lady! for this cause came I.”</p>
+<p>SAVITRI. “ But ’tis said thy rapid angels carry men away to death, Wherefore then in person hast thou come to rob my Lord of breath To the King of the Departed thus the gentle Lady spake; And he told her all his purpose, for her love and virtue’s sake : — “ Angels may not bind thy husband, one of goodness so austere, One so pure from sin’s defilement, therefore I myself am here.” Out then from the sleeper’s body forcéd he, and bound with strength, In his cord, the vital being, as it were a finger’s length. In an instant from the features all the grace and beauty fled, When the lively breath had left him lying motionless and dead; Having bound the captive spirit, towards the South then went the King, And Savitri follow’d closely, for her husband sorrowing.</p>
+<p>YAMA. “ Nay, but go thou back, Savitri, and his funeral rites prepare, Far as faithful wife should follow, thou hast follow’d, Lady fair.”</p>
+<p>SAVITRI. “ Wheresoe’er my husband goeth, in the way where he is led, There Savitri, faithful ever, still unfalteringly will tread; For my Penance’ sake, and duty to my elders that I show— Wifely love, and thine own favour, oh! forbid me not to go! Him that goes seven paces with thee truthful Sages call a friend, Thus I claim thy friendship, Yama !—I will speak, do thou attend! Men, induced by various motives, in the wood their dwelling make, Some go there for holiest Duty, some for home and shelter’s sake; Duty leads the Righteous thither, and as holy men account, Duty is the noblest motive—Duty aye is paramount. One man’s pure Devotion leads us in the forest to remain, Much availeth high Devotion—let the Good ne’er ask in vain.” *</p>
+<p>YAMA. “Thy sweet speech has charm’d me, Lady! and a boon to thee I give; I will grant whate’er thou askest, saving that thy Lord may live.”</p>
+<p>SAVITRI. “In the Hermit-grove, neglected, reft of kingdom, reft of sight, Let my husband’s sire recover vision and his royal right.”</p>
+<p>YAMA. “ Yea, this boon I grant thee, fairest—it shall be as thou dost pray, But return thou home, Savitri, lest thou faint upon the way.”</p>
+<p>SAVITRI. “Can I faint when near my husband? where he goes my path shall be, I will follow where thou leadest—listen once again to me: He that to all living creatures nought but loving-kindness shows, Has the truest, best Religion t—good men pity e’en their foes.”<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">4</a></sup></p>
+<p>YAMA. “ Sweet as water to the thirsty, Lady! are thy words to me, Ask again—his life excepted—gladly will I grant it thee.”</p>
+<p>SAVITRI. “ Heirless is the King, my father—let a hundred sons of fame, Duly born unto the Monarch, spread the glories of his name.”</p>
+<p>YAMA. “ Lady! it shall be unto him even as thy wishes are, But return—thy prayer is granted ; Princess, thou hast travell’d far.”</p>
+<p>SAVITRI. “Tis not far, for he is near me—further, further speeds my mind; Onwards! I will speak, O Yama! let my words a hearing find :— Resteth more upon the Righteous than on self Man’s confidence, Therefore seeketh each the Worthy’s friendship and benevolence; Gladly to the Good and Holy all their trusting love they give, Boundless is the good man’s kindness, for he loveth all that live.”</p>
+<p>YAMA. “ Thou hast spoken well and wisely—never yet spake woman so; To my soul thy words are pleasant—ask another boon, and go!”</p>
+<p>SAVITRI. “ Grant that many a prince, O Yama! I to Satyavan may bear, To uphold his house for ever, mighty, virtuous, and fair.”</p>
+<p>YAMA. “ Many a son, fair, good, and mighty, Lady! shall of thee be born, But return, thy home is distant—faint art thou, and travel-worn.”</p>
+<p>SAVITRI. “ Nay, the Good ne’er cease well-doing, and they know not weariness; Never is their meeting fearful, never is it profitless; Great are they—the Sun in heaven y oa they by their Truth and Worth, And bear up by their Devotion, this vast dwelling-place the Earth; Never, when the Good are near them, do the Good faint wearily, For the Good uphold for ever all that has been and shall be.” *</p>
+<p>YAMA. “ Just and sweet thy words are, true one,—ask, and I will not refuse (So my soul is pleaséd with thee,) any boon that thou shalt choose.”</p>
+<p>SAVITRI. “ Nought hast thou excepted, Monarch ! in this choice that thou dost give Tam dead without Ais presence—let my dearest husband live ! I would spurn all earthly pleasures, spurn all blissin Heaven above, Earth canhaveno raptures for me,—Heaven no joy without my love!” Said the King of the Departed, “ O Savitri, faithful wife ! It shall be as thou entreatest—I restore thy husband's life; Centuries shall he live with thee ; o’er his father’s kingdom reign, And by Sacrifice and Justice, highest fame and glory gain.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">5</a></sup> Thou shaltsee thy loved ones happy—very blessed shalt thou be, For of all the gifts I promised, none shall fail to come to thee ” Thus the King of Justice ended, and then quickly went his way, And the eager Lady hasten’d where her husband’s body lay. Still upon the ground she found him, by his side she gently bent, And upon her faithful bosom, tenderly his head she leant. Spake he then to his Savitri, waking up to sense and life, Like one who has long been absent, looking fondly on his wife :— “Wherefore didst not thou arouse me? long have I been sleeping here; Where is he, that swarthy being, who in awful form stood near?”</p>
+<p>SAVITRI, “Thou hast slumber’d long, my dearest! resting on my lap thy head, And that mighty God has left us,—Yama, Monarch of the Dead. Tell me, has thy sleep refresh’d thee? rise, I pray thee, from the ground, See! the night is thickening o’er us, and dark shadesare closinground.” Up he rose, by slumber strengthen’d, and now conscious fix’d his eye On the forest’s distant boundaries, and the quarters of the sky.</p>
+<p>SATYAVAN, “ O Savitri, dainty-waisted ! from our home I came with thee, Here with fruit we fill’d our basket, here, my love, I fell’d the tree; Faint with toil and sudden anguish, sank I sleeping on thy breast, But so far do I remember—tell me, if thou canst, the rest; For a man exceeding glorious saw I then, or seem’d to see, Say, Savitri, was I dreaming, or was all reality?” She made answer to her husband, “ Night’s dark shadows round us fall, When the morrow’s light returneth, dearest ! I will tell thee all; Up then and away, I pray thee—come unto thy parents, love ! See! the sun has long time vanish’d, and the night grows black above; Ravening beasts that roam the forest, for their midnight booty prowl, Listen! they are roaming near us—listen to their angry howl !”</p>
+<p>SATYAVAN, “ All the wood is full of terrors, black with night’s thick shades around, How shall the long way be traversed, and our homeward path be found ?”</p>
+<p>SAVITRI. “ In the wood a tree stood burning, as to-day we hither came, Even now the wind hath fann’d it, and I see the flickering flame; Quickly will I bring a firebrand, and a blaze will kindle here, See! this wood is lying ready—grieve no more, my husband dear ! Weak art thou and worn with suffering, we will rest us here to-night, And return, if thou be willing, with the morning’s earliest light.”</p>
+<p>SATYAVAN. « All the pain has left me, dearest ! and my limbs again are strong, Let us hasten to my parents—we have loiter’d here too long. Never from the Hermit-cottage have I stay’d so long away, Sure my woful mother mourns me—mourn’d me ere the close of day. With the early morn I left them ; now their hearts are sad with care, And my father seeks me sorrowing with the Hermits everywhere. Often have they fondly chid me, ‘ Why so late, belovéd one !’ Oh, how great will be their anguish, weeping for their absent son ! Often have they said unto me, ‘ Child, on thee our lives depend, Tis by thee we have our being—without thee our lives must end. Staff of thy blind agéd parents! all our hoping rests on thee, Rests on thee for after-glory, funeral rites, and family. Now, e’en now my father questions every dweller in the grove, Now he asks of my fond mother, feebly following her love; I must cheer their fainting spirits, and put gladness in their heart, Let us haste away, Savitri! come, my dearest, and depart.”</p>
+<p>Quickly at her husband’s bidding then arose that Lady fair, He threw off the dust that stain’d him, and she bound her flowing hair; Gently by the hand she took him, aiding Satyavan to rise, Saying, as she saw him sadly on the burden fix his eyes; “ Thou shalt fetch the fruit to-morrow—let the basket be thy care, And the axe (for thou art weary) on my shoulder will I bear.” The other arm she threw around him, fondly on her neck he leant, And supporting thus her husband joyfully the Lady went. Now the holy Hermit-Monarch had received again his sight,* But he wept because his darling came not with the coming night; Absent from their well-belovéd, father—mother—could not rest, Through the grove, along the streamlet, sought they weary and distrest.; Did they hear a rustling near them, eagerly the mourners cried :— “ Hark! our Satyavan is coming, and Savitri by his side ;” Heedless of the tangled bushes onwards still their way they sped, With their tender feet all wounded, and their minds bewilderéd. But the gentle Hermits found them, and led home the weeping pair, And with hopeful words of comfort tenderly relieved their care; There within the cottage sate they, while their spirits were consoled By the tales of byegone heroes, and great warrior-kings of old; But again they wept remembering the brave deeds their boy had done, “Where art thou, wife ever faithful? where art thou, my son,myson?”<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">6</a></sup> “ Still he lives,” cried all the Bréhmans—*“ let not your sad hearts despair.” Oh! what joy came o’er their spirits! Satyavan and she stood there</p>
+<p>VII. Heralds brought next morn the tidings that the king his foe was slain; “ Now again let Dyumatsena o’er his faithful subjects reign; Come, great Prince! thy praise is sounded through our town in every street, Come, and sit for years unnumber’d on thy father’s fathers’ seat.” Honour’d by the holy Braéhmans, honour meet to them he paid, And departed for his city, as his loving subjects pray’d; Carried in a fair soft litter ’mid the people’s welcoming, Came the Queen and good Savitri to the City of the King; Gladly did the Priests anoint him Sovereign of that kingdom fair, * And had Satyavan proclaiméd Royal Prince and Ruling Heir. t Time flew by—from fair Savitri, as the mighty God had sworn, Many a prince, fair, good and mighty, spreading far her fame, was born; And she had a hundred brothers, of great majesty and fame, Given to the Madras’ monarch, to uphold his royal name; Thus herself, her father, mother, from distress and wo saved she, Saved her husband, and his parents, and his coming family. Whoso hears this best of stories of Savitri, Faithful Wife, May his every wish be granted! happiness be his for life!​<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">7</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">8</a></sup> Tux following wild tale, extracted also from the Mahabharata, that inexhaustible storehouse of mythological and historical legends, relates the recovery of the Amrit, or Drink of Immortality, which had been lost, together with other treasures, in the waters of the Deluge, of which the Hindis have preserved a tradition, resembling in several remarkable instances the Hebrew account of that event.</p>
+<p><em>Scan pages 39–54 of the <a href="https://archive.org/details/specimensofoldin00grifuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p39-1">
+<p>The wife of the God Vishnu, and the Venus of the Indian poets.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Manu. iv. 90. “Three years let a damsel wait, though she be marriageable, but after that term let her choose for herself a bridegroom of equal rank.” The Swayamvara, or public choice of a husband by a princess, from a number of suitors assembled for the purpose, is frequently mentioned and described in the ancient Epic poems of India.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>2 Samuel xii. 22. “ While the child was yet alive I fasted and wept; for I said, Who cau tell whether God will be gracious to me, that the child may live? But now he is dead wherefore should I fast? Can I bring him back again?”&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>The whole of this passage is excessively obscure ; Savitri appears to found a hope of a favourable hearing upon the merits of the royal anchorite, her father-in-law, and to claim a blessing for the whole family on account of the Penance and Devotion of its head. t “ He prayeth well who loveth well</p>
+<p>Both man and bird and beast;</p>
+<p>He prayeth best who loveth best</p>
+<p>All things both great and small,</p>
+<p>For the dear God who loveth us—</p>
+<p>Fle made and loveth all.”—Ancient Mariner.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>« Think ye the spires that glow so bright</p>
+<p>In front of yonder setting sun, Stand by their own unshaken might ?</p>
+<p>No—where the upholding grace is won We dare not ask, nor heaven would tell; But sure from many a hidden dell, From many a rural nook unthought of there, Rises for that proud world the saints’ prevailing prayer.”"—KEBLE.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>As Yama had promised at Savitri’s prayer.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Thus David was anointed a second time, as King of Israel; and Coeur de Lion, on his return from the Holy Land, caused himself to be crowned anew,— as if he intended,” says Hume, “ by that ceremony, to reinstate himself in his throne, and to wipe off the ignominy of his captivity.”&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Yuva-rdja—literally, young king—the Heir Apparent associated to the throne, like the Casars of the later Roman Empire.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ramayana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. The Ramayana">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. The Ramayana
+</div>
+</div>
+</a>
+<a href="the-churning-of-the-ocean.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. THE CHURNING OF THE OCEAN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. THE CHURNING OF THE OCEAN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

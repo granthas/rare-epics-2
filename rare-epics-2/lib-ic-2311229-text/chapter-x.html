@@ -1,0 +1,596 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2311229-text/chapter-x.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. CHAPTER X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-chapter-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Through Town and Jungle (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="through-town-and-jungle-an-and-jungle-fourteen-thousand.html" class="md-nav__link">
+<span class="md-ellipsis">
+THROUGH TOWN AND JUNGLE: AN AND JUNGLE Fourteen Thousand Miles Awheel Among the Temples and People of the Indian Plain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+Dedication
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Illustrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-chapter-x">Chapter 10: CHAPTER X<a class="headerlink" href="#chapter-10-chapter-x" title="Permanent link">&para;</a></h1>
+<h2 id="101-chapter-x">10.1 CHAPTER X<a class="headerlink" href="#101-chapter-x" title="Permanent link">&para;</a></h2>
+<p>Fatehpur-Sikri—Temple of Gobind Deva at Bindrabun and its Monkeys—Deeg and its Double Corniced Palace—Dust Storms—The Hodal Bungalow and _ the</p>
+<p>Municipal Officer—Old Dethi—The Grand Trunk Road—The Golden Temple at Amritzar—The Ekka.</p>
+<p>HERE are deserted cities in India such as Amber, Chitor, and</p>
+<p>Mandu, whose palaces, temples, and towers of victory, still stand as memorials of the culture and power of some ruler or dynasty. The builders have passed away, and left no apparent influence on the world of to-day, but enter one of these cities where seldom a footfall echoes, walk through its deserted palaces and pleasure-pavilions, and you feel the presence and the spirit of former times to a degree, that is not possible when studying a single building of the past surrounded by the accessories of the active life of to-day.</p>
+<p>Such a city is Fatehpur-Sikri, twenty-two miles from Agra, where every arch and pillar of the red mosques and palaces breathe forth in impressive phases the architectural spirit of the great Akbar. Here may be seen several gems of Mohammedan building skill, the red sandstone walls and ceilings of which are covered with scroll and flower carvings of the best type.</p>
+<p>One of the most beautiful, and perhaps least visited buildings in Northern India is the temple of Gobind Deva at Bindrabun, built about 1590 by Man Singh of Amber. The sikra is gone and the temple, as now seen, consists of a cruciform porch. This has for a roof a real vault of almost Gothic style, with radiating arches, which is exceptional in a Hindu temple.</p>
+<p>The combination of horizontal with vertical lines is well seen in the exterior decoration, which is wrought out with rather simple but elegant moulding. The openings and windows are artistically spaced, and the front is ornamented with triple rows of beautiful balconies. The temple is built of the same red sandstone as was used at Fatehpur- Sikri, and while combining the radiating arch with the best Hindu work of that time, it has a certain cachet of its own, which would mark it as a grand building in any era.</p>
+<p>The living as well as the stone monkey plays an important role in many Hindu temples, but rarely are so many of the former seen as at Bindrabun. The priests were feeding them at the time of our visit, and they were present in scores, young and old, capering about and perching themselves on the balconies and entrances. There is a temple called “The Monkey Temple” at Benares, much visited by tourists, where the attendants demand a round sum for showing a few measly monkeys. At Bindrabun ten times as many may be seen without an anna being paid for the privilege.</p>
+<p>From Muttra we cycled to Deeg, and spent a day under the shadow of the unique double cornices, and behind the purdahed windows of this most charming of late date Indian palaces. Both here and at the tombs of the Rajas at Godvadhan there is the same fine pietra dura work as at the Taj. Bloodstone, jasper, and agate, figure freely in the floral decorations of pilasters and doorways.</p>
+<p>The palace at Deeg, like others of its kind, is surrounded by a labyrinth of terraces, courts containing tanks, pavilions, and gardens, so that on first approach one is puzzled as to which way to turn. We asked of one of the turbaned figures always standing about a building in India, if there was anyone who would take us over the palace.</p>
+<p>An intelligent looking Punjabi, hearing our request, disappeared at once into an adjoining villa, from which he soon returned followed by a light-complexioned Indian gentleman. From his rich turban, half English costume, and gold-embroidered slippers, we saw he was a high caste native. He greeted us in excellent English, saying he was a a friend of the Raja of Bhartpur, and was passing a few days at the palace, which it would give him pleasure to show us.</p>
+<p>We accepted his offer, and in the course of conversation, learned that he was a Punjab Nawab travelling with his servants by carriage. He was entertaining, and his opinions on Indian questions had an interestingly original flavour. We soon became well acquainted, and we breakfasted with him in the large dining hall of the palace. Later, in the same place, we had a convivial tiffin of curries, and various other Indian dishes, including sweets, while the Raja’s servants kept a long line of punkahs swinging for our comfort.</p>
+<p>Afterwards the Nawab’s butler, who had been ordered to have a nautch as accompaniment to the café noir, produced the best .Deeg THE TEMPLE OF GOBIND DEVA, BINDRABUN, danseuse in her finest apparel. A small town orchestra furnished the music, and she did her best to amuse us, although her talents and her beauty were not of the highest order. This little incident was one of many similar ones we met with during our Indian travel. Here it was a native, there an Englishman, but numerous were the types encountered, and pleasant the acquaintances made away from the common high road of travel.</p>
+<p>After leaving Muttra we began'to meet with the spring dust storms, that presage hot weather, and are produced by the west winds. These are to be expected in the Punjab during the month of April. The wind rises about nine o’clock, and increases in severity till noon, when one can scarcely stand against it. Clouds of dust are whirled high in the air, and the sun is obscured. By ten or eleven o'clock the air was so filled with dust that the sky appeared to be of a dull copper colour, the whole landscape was veiled in a brown film, and the hot dust blasts in - our faces were sickening. Cases are mentioned where the dust causes such darkness that one cannot see an object ten feet away. The storms sometimes last three days, and there is reason to believe the fine dust is carried into the air to a height of several thousand feet. Two or three days are required for the dust to settle so that the air, becomes clear again. The temperature falls after a dust storm.</p>
+<p>Still we preferred to take our chances on the road to going by rail, and started before daylight, indeed about three o’clock in the morning, when there was a moon, so as to get in as much work as possible before the wind rose.</p>
+<p>We were several times driven into bungalows the latter part of the forenoon, where we remained till three or four p.m., when the wind usually abated. It did not always, however, and on one occasion we were obliged to spend the night in a most dismal bungalow at the small village of Hodal, fifty miles south of Delhi, when we had intended to reach a place thirty miles further on.</p>
+<p>There was only a chaukidar in charge, but he boiled water for tea, with which and a small tin of meat we managed for tiffin. At three o'clock the wind instead of abating became stronger, threatening to burst in the rickety windows and doors, through the cracks of which clouds of dust were driven in, that covered us and the scanty furniture with a brown mantle. However unpleasant the prospect of spending the night in such a dust-hole without dinner or breakfast, it was evident that we could not get away till the next morning.</p>
+<p>We accordingly sent a chit to the postmaster explaining our predicament, and asking him if possible to send some one to us who could WATER PALACE, DEEG. provide us with a simple meal. In about an hour a young rais, who said he was the municipal officer, came in with his brother. “They spoke some English, and after the usual polite questioning twice over as to who we were, where we were stationed, what service we belonged to, and our past, present, and future intentions, they promised to send in something for dinner if they could find any one to cook it. Those who are acquainted with the slender resources of an Indian village will not wonder at the condition appended to the promise.</p>
+<p>We offered them money with which to buy provisions, but they scorned the idea of accepting it, and said they would attend to that. After their departure, in order to help pass away the dreary afternoon hours, we had recourse to the record book of the bungalow, which we read from beginning to end. In it we found the last visitor was the executive engineer, who had occupied it for a night on his tour of inspection some five weeks previous to our visit. He entered on the record, that he had found the building in good repair, except a few broken hinges on the doors, which he had ordered renewed. Evidently his orders had not been carried out, for the doors had an uncomfortable way of falling into the room with every heavy gust of wind. We had to barricade them with furniture to keep them in position, but nothing could keep out the dust.</p>
+<p>As evening approached, we managed to convey to the chaukidar’s mind the idea that a lantern would be desirable, and he in turn conveyed to ours by words and signs the fact, that the bungalow did not possess such an article. We only had one short candle with us, which had to be used with care in the emergency. So we sat in the twilight, hoping our Indian benefactors, when they sent the dinner, would add a decoration in the way of a light.</p>
+<p>Twilight deepened into darkness, but there was no sign of dinner. We began to fear that no cook had been found, so we sent the chaukidar to inquire. He returned after a time with the information that the meal was in process of preparation in the bazaar. Encouraged by this news we concluded to light our candle. The chaukidar now brought out a piece of dry slate-coloured bread, as hard asa stone, which he laid on the table. This was probably left behind by the engineer on the occasion of his visit. We made no attempt to investigate its secrets, but in our turn left it to our successors at the bungalow.</p>
+<p>The evening was far advanced when our good friends returned, accompanied by two younger brothers and two servants with the dinner consisting of a roasted chicken with rice, potatoes, and prunes. With good sense they retired to the verandah while we were eating. When this ceremony was concluded the four brothers returned, and seated themselves in a row on one side of the table.</p>
+<p>After we had thanked them for providing so well for us the “municipal officer” said the village was so small, that it was difficult to get even a chicken cooked in six hours, but if they had had a longer notice we might have had a better meal. We assured them it could not have been better. They then invited us to remain another day, when they would show us the objects of interest in the neighbourhood, which appeared to consist mainly of the remnants of an old palace.</p>
+<p>ACROSS THE CHAMBAL RIVER ON BRIDGE OF BOATS.</p>
+<p>After this conversation naturally flagged somewhat, as there was not much in common to discuss, and we were too tired from the events of the day to exert ourselves. This did not disconcert our visitors, who, as seems to be the Indian custom, sat calmly without moving for an hour and a half, at the end of which time the eldest produced a series of written testimonials relating to his grandfather, father, and himself, and asked us to give him one also. If a testimonial from entire strangers<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">1</a></sup> could be of any service to him he was entirely welcome to what we could say in his favour, and we certainly appreciated his naif kindness to us and have not forgotten it..</p>
+<p>As we cycled out of this village of five hundred: souls in the early moonlit morning, we looked in vain among the mud huts for the gates or walls of a palace. Yet very likely they existed, for in this wonderland of architecture, the mud huts of a village often cluster about a temple or palace worthy of more than a passing glance.</p>
+<p>Without further adventure we arrived at Delhi, the classic city of the Punjab, whose tower of victory, the Kutb Minar, like the Giralda of Seville, has no compeer. Like the Giralda, it has its later-time disfigurement in the ill-conceived cupola. But its four lower stories ornamented in fluted sandstone with beautiful corbelled balconies compensate amply for the presence of the somewhat discordant top. The detailed description of Delhi can be left to the handbooks which deal with the subject lavishly, even to advice given to visitors to turn a Cea ear to touts. - where while one cannot fail to be deeply impressed with the con-</p>
+<p>Ve spent some days amid the charms and splendours of Old Delhi, structive genius of the Moguls, one must still feel, that Hindu and Jain played an important part in making Delhi the artistic centre it became. Take for instance, the pride of Old Delhi, the Kutbul Islam Mosque. What would it be with all its huge arches without its courtyards composed, as the Arabic inscription boastfully says, of the spoils of twenty-seven idolatrous temples, and what temples must they have been to furnish a clear thousand Jain and Hindu columns such as are here represented ?</p>
+<p>And so also in other things, in much of the work which is purely Mohammedan in design, in scroll and flower tracery there is the turn or curve that denotes the presence of the Hindu artist, though working under the direction of the Mogul ruler. When reading the history of Old Delhi one can but regret, that the Mogul conquerors allowed so much that was rare and beautiful in Indian art to be destroyed in the seven old Hindu cities, of which to-day so few vestiges remain,</p>
+<p>From Delhi we travelled over the Grand Trunk Road via Umballa, Ludhiana, Amritsar, Lahore, Wazirabad, and Gujrat, to Rawal Pindi, a distance of over five hundred miles. The next season we continued our journey on it from Cuttack in Orissa to Calcutta and thence to Cawnpore, a thousand miles more, and later from Rawal Pindi to Peshawar, two hundred miles, covering the whole distance from Cuttack to Peshawar, excepting the stretch from Cawnpore to Delhi, in all seventeen hundred miles.</p>
+<p>Since the introduction of the cycle florid eulogies of the Grand Trunk Road have from ‘time to time appeared in print, emanating mostly from cyclists, who have ridden over portions of it, which have happened to be in a good condition. In the exuberance of their enthusiasm these persons have, apparently, not only allowed their imagination rather than accurate observation to influence their estimate of the excellence of the road, but have erroneously assumed that all parts of it are as good as those with which they were so much pleased.</p>
+<p>They speak of it as “the finest cycling track in the world,” as “a beautiful shaded avenue leading straight across India, level as a board and bordered by magnificent scenery.” We, having travelled more than seventeen hundred miles on it, certainly had a fair chance to judge of it, and we did not find it quite such a cyclists’ paradise as it is represented to be. Let us briefly consider the facts.</p>
+<p>The so-called Grand Trunk Road, which would more properly be called the Grand Trunk system, starting at Peshawar at the north-west angle of India runs through Rawal Pindi, Lahore, Delhi, Cawnpore, Allahabad and Benares to Calcutta, thence on through Orissa to Cuttack and along the eastern coast to Madras. A line of road also runs south from Madras over Madura to Cape Comorin, but whether the name Grand Trunk is applicable to this we have not been able to learn.</p>
+<p>This is the longest road in the world to which one name is applied. It might however as well be called by fifty names, for it really consists of many sections, the continuity of which is interrupted by large unbridged rivers, cities, and by long intervals of sand, so that it is after all a huge amalgamation of roads not at all points coterminous.</p>
+<p>The roadway is amply wide for the requirements of any road, but the track along the middle designed for wheel traffic is only eight to twelve feet wide, too narrow to permit of large loaded waggons passing One another. The sides of the roadway are left soft. Some portions of the central track are or have been metalled with stone or calcareous concretions, called kunker, but only to a depth of eight to twelve inches, not a sufficient depth to withstand for long the pounding of the narrow tyres on the wheels of heavy carts; other portions are treated with a crumbling laterite, which makes a smooth excellent surface to ride on in the dry season ; whilst still others are made of clay and loam, neither of which are suitable for the construction of a good road.</p>
+<p>In the old staging days before railways were built, the road was undoubtedly looked after more closely and better kept up than at present, when its importance has greatly diminished. Its condition in the different provinces and districts, through which it passes, depends on the amount of attention and care bestowed upon it by the local authorities of those districts, which varies greatly.</p>
+<p>As a consequence some parts of it are well kept, smooth, and hard, and merit in the main the praise which has been given to the road asa whole ; others, which have been neglected and allowed to get out of repair, can only be classed as fair; while in certain districts nothing has apparently been done to the road for years, and in these, when we passed over it, it was in a disgraceful condition, entirely worn out, rutty, covered deeply with dust or mud, and strewn with loose stones, so that it was unfit for wheeled traffic.</p>
+<p>To particularise, starting westward from Calcutta it was mainly: good with some lumpy places for thirty-four miles. Thence to the fifty-first milestone it was in the horrible condition last mentioned. Then came an excellent stretch of laterite surface, one of the finest in its whole length, to the one hundred and twenty-seventh milestone.</p>
+<p>Here the road entered the rolling country of Western Bengal, and for the next hundred and seventy-five miles it was mostly rough, dusty; and worn out. In many places it seemed doubtful whether it had ever been metalled. Thence to Benares with some good stretches of a few. miles each it could scarcely be called good, being worn into two ruts with surface considerably broken. Where repaired it was imperfectly rolled and lumpy.</p>
+<p>From the termination of the laterite portion at the one hundred and twenty-seventh milestone to Benares, about three hundred miles, the sides of the road and often the centre had been covered toa depth of several inches with clay loam, the effect of which upon travel as dust when dry and a sea of mud after a rain need not be described. We were obliged to ride for miles at a time in the track made by the animals between the two side ruts.</p>
+<p>From Benares to Cawnpore the road was better, with a fairly even mostly clay surface scarred often with wheel tracks made during recent rains, unpleasantly suggestive of what it might offer for mud should rain supervene. Nowhere in these six hundred and fifty miles did it fulfil the conditions of a first-class road, which demand, among other things, that it should not only be smooth and hard in fair weather but equally so in foul. In fact it must be classed as a fair-weather road and cannot be compared with the first-class roads of Europe.</p>
+<p>North of Delhi the Grand Trunk was as a whole more ‘thoroughly metalled, harder, and less dusty, with many fine reaches though with some lumpy ones where insufficiently rolled. In Orissa, where the road is largely made of laterite, it is in the main smooth and good, but it is so cut up by wide bridgeless rivers and sand-beds that cycling over it cannot be called an unhampered pleasure.</p>
+<p>As regards its being “a beautiful shaded avenue,” here and there for a few miles it is well shaded especially in Bengal and Orissa, but by far the greater portion is destitute of trees, and one may ride a score of miles at certain parts without meeting any vegetation large enough to cast a shadow.</p>
+<p>While for the most part the surface is practically level or of easy gradient, it is far from being as “level as a board,” and in the rolling country of Western Bengal and north of Gujrat where the foot-hills of the Himalayas begin, the gradient is often too steep for comfortable riding.</p>
+<p>When a person characterises the scenery along the course of the Grand Trunk as “magnificent” he raises a question at once as to his point of view and as to the extent of his experience in travel. The Grand Trunk lies throughout its whole length in the plain, the scenery of which can nowhere be called magnificent, though it has many attractive features, especially during the rains, when the country is clothed with green, or at points where it is set off by a picturesque fortress or a chance Mogul remnant.</p>
+<p>North of Jhelum it passes through some regions that are desert and colourless, consisting of expanses of sand or clay hills destitute of vegetation, washed by monsoon rains into a thousand fantastic shapes, and scarred as if riven by lightning or earthquake. While these are interesting as showing the effects of the operation of natural forces, they are not attractive to look upon and certainly cannot be called magnificent.</p>
+<p>In the parlance of the region these are classed as jungle, though they can scarcely boast of a tree, and have not the slightest resemblance to the impenetrable, tree-packed, creeper-covered, scarlet and green jungle of the South, which in the highest degree represents the classic idea of a jungle.</p>
+<p>We left Delhi on April 13th. Between Delhi and Lahore the country was better cultivated than any we had passed over since leaving Gwalior. Large fields of grain on both sides of the road were ripe for the harvest. Green grass seen for the first time in India appeared on the roadside. The cities of Amritsar and Jellunder were remarkably neat and well cared for with wide streets and a modern aspect. Their suburbs contained many handsome villas with gardens filled with a profusion of flowers, especially roses. These cities were veritable oases.</p>
+<p>We encountered strong winds and dust storms almost daily, and were several times driven into bungalows during the early afternoon hours. A few miles beyond Ludhiana we were detained two hours on the bank of the Sutlej] river with a deep stream about five hundred feet wide, which we finally crossed in a boat engaged in transporting camels. After this came three-quarters of a mile of wading and pushing cycles through deep sand.</p>
+<p>Twenty-six miles before Amritsar we were again stopped by the broad stream of the Bias river unbridged and without boats. Here we were obliged to retrace our course to a railway station and take a train over. Beyond Wazirabad the road was again interrupted by the mile and a half wide Chenab river without a bridge. Fortunately the railway bridge was not far from the road, so making our way through the sand to this we walked over it in safety.</p>
+<p>At Amritsar we visited the Golden Temple, and watched the proceedings, which seem to a stranger to have a monetary rather than a religious significance. These consist chiefly in the throwing of copper coins at the feet of the priests by the votaries, who throng in a continuous stream around the pavilion where the former are stationed, and in the dealing out by the priests and their assistants of rose leaves, jessamine garlands, and brown sugar, in return for the money contributions. Although the ceremony seemed to have but little meaning, it was at least more agreeable to witness than the bloody sacrifices practised by some Hindu sects.</p>
+<p>Here was a rather striking example of what is going on in all parts of the world. Whatever may be the teachings of the founders of different religions or the moral views held by their most enlightened exponents, in the multiplicity of meaningless forms and ceremonials, considered by the priesthood necessary to impress the minds of the masses and whip up their waning enthusiasm, religion becomes hopelessly degraded and vulgarised, and the giving of money is made a condition of the soul’s salvation.</p>
+<p>The Golden Temple itself, though lavishly decorated, is one of those nineteenth-century Indian creations, which cannot stand comparison with older examples either in form or ornamentation. The variety and picturesqueness of the costumes at Amritsar is interesting.</p>
+<p>We reached Rawal Pindi on 22nd April with a feeling of relief, that the long and fatiguing journey of more than four thousand miles through the plain from the extreme south of India was ended. During CAMELS ON THE GRAND TRUNK ROAD, this we had experienced many hardships and suffered much from thirst and heat, which latter for the previous six weeks had ranged daily between go° and 100° Fahr. in the shade and between 150° and 170° in the sun, This was only a small part of our Indian travel but it was typical of much that came after it.</p>
+<p>The ekka is a two-wheeled vehicle with a narrow, upright, two storied body, from which project two clumsy diverging shafts, which at the ends reach out widely from and stand considerably above the shoulders of the diminutive specimen of horse-flesh, that usually labours between and beneath them. The upper story of the ekka is formed by four upright posts with a curved cover, from which in the most luxurious specimens curtains fall to protect the occupant. It is only large enough to hold one European in a cramped position, but six to eight natives easily manage to roost in and upon it, three of them at least projecting from its sides like fungi from a forest tree-trunk.</p>
+<p>Although the wheels are large, and the line of draft is so high as to bid defiance to accepted rules of physics, connoisseurs of the ekka assert, that it is the most economical vehicle known in which to carry heavy loads. Be that as it may the ekka is dangerous on narrow roads, for the divergent shafts act as battering rams on opposing objects, which in the careless steering of the drivers they are liable to come in contact with. On one occasion one of our steel boxes attached to the outside of a tonga was smashed in this manner, and on another a trunk was knocked clean off the tonga.</p>
+<p>The ekka is only adapted to carry merchandise or articles protected by strong coverings. Asa vehicle for transporting travellers’ luggage it is entirely unsuitable. Its projecting posts, iron knuckles, and braces, are certain to rub holes in trunks and boxes, if the journey be a long one and the road bad as in case of that from Rawal Pindi to Srinagar. Many a visitor of Kashmir has rued the day when he entrusted his baggage to an ekka, as he has contemplated the condition in which it was delivered to him at his journey’s end.</p>
+<p>From Rawal Pindi we cycled in four and a half days to Srinagar a journey of two hundred miles with an aggregate rise of some nine thousand feet. We have performed the same journey both ways several times since. Thence up the Vale of Kashmir on what was then a footpath, since widened into a road, to Islamabad and up the Lidar Valley to Pailgam the most northern point to which cycles had been ridden. Besides other temples we visited those at Avantipore, Payech, and Martand, interesting chiefly on account of the Greek influence evident in their architecture.</p>
+<p>It seems remarkable that, with the possibilities offered by Kashmir in trade and agriculture, modern enterprise has not connected its capital with India by railway, thus affording a respectable means of access to the visitor and of outlet for its products. Under present conditions the one avenue of approach, the wretchedly kept carriage road, is so clogged with traffic that the visitor has to undergo a purgatory of discomfort in the primitive means of transport provided.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0201.jpg" alt="Page 201 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 201.</strong> Page 201 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0203.jpg" alt="Page 203 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 203.</strong> Page 203 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0211.jpg" alt="Page 211 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 211.</strong> Page 211 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 199–213 of the <a href="https://www.indianculture.gov.in/rare-books/title=Through_Town_and_Jungle:_Fourteen_Thousand_Mile.../nid=2311229">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p205-1">
+<p>Indian etiquette demands that the visitor shall remain until dismissed by his host, which fact we did not at this time know.&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. CHAPTER XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

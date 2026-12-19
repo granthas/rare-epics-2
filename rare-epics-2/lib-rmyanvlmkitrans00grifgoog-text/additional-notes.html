@@ -1,0 +1,753 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-rmyanvlmkitrans00grifgoog-text/additional-notes.html">
+<link rel="prev" href="appendix.html">
+<link rel="next" href="index-of-principal-names.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADDITIONAL NOTES. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#additional-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADDITIONAL NOTES.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Rámáyan of Válmíki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK VI:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADDITIONAL NOTES.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="additional-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADDITIONAL NOTES.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONAL NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-of-principal-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PRINCIPAL NAMES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONAL NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="additional-notes">ADDITIONAL NOTES.<a class="headerlink" href="#additional-notes" title="Permanent link">&para;</a></h1>
+<h2 id="additional-notes_1">ADDITIONAL NOTES.<a class="headerlink" href="#additional-notes_1" title="Permanent link">&para;</a></h2>
+<p>Trust to these mighty Vdnars. The corresponding passage in the Bengal recension has “these silvans in the forms of monkeys, vinaréh kapirupinah.” “ Here it manifestly appears,” says Gorresio, “that these hosts of combatants whom Rama led to the conquest of Lank&amp;é (Ceylon) the kingdom and seat of the Hamitic race, and whom the poem calls monkeys, were in fact as I have elsewhere observed, inbabitants of the mountainous and southern regions of India, who were wild-looking and not altogether unlike monkeys. They were perhaps the remote ancestors of the Malay races.”</p>
+<p>Pace 18.</p>
+<p>“ Art thou not he who slew of old</p>
+<p>The Serpent-Gods, and stormed their hold”</p>
+<p>All these exploits of Ravan are detailed in the Uttarakdnda, and epitomized in the Appendix.</p>
+<p>PaGE 27.</p>
+<p>Within the consecrated hall.</p>
+<p>The Brahman householder ought to maintain three sacred fires, the Gérhapatya, the Ahavantya and the Dakshina. These three fires were made use of in many Brahmanical solemnities, for example in funeral rites when the three fires were arranged in prescribed order.</p>
+<p>Pace 36.</p>
+<p>Fair Punjikasthald I met.</p>
+<p>“T have not noticed in the Uttara Kanda any story about the daughter of Varuna, but the-commentator-on the text (v1. 60, 11) explains the. allusion. to. her thus “The daughter of Varuna was Punjikasthali: On heraccount, a curse of Brahmé, involving the penalty of death, [was pronounced] on. the rape of women.” MUIR, Sanskrit Texts, Part 1v: Appendix.</p>
+<p>Pace 99.</p>
+<p>Shalt no funereal honours. grace:</p>
+<p>The parted lord of Raghu’s race ?”” “ Here are indicated those admirable rites. and’ tliosefuneral prayers which Professor Miiller has described im his excellent work, Die Todtenbestattung bei den Brahmanen. Sité laments that the body of R&amp;éma will not be honoured with those rites and prayers, nor will the Brahman priest while laying the ashes from the pile in the bosom of the earth, pronounce over thém those solemn and magnificent words : “Go unto the earth, thy mother, the ample, wide, and blessed earth....... And do thou, O Earth, open and receive him as a friend with sweet greeting: enfold him in thy bosom as a mother wraps her child in her robes.” GoRRESIO.</p>
+<p>Pace 144.</p>
+<p>Each glorious. sign</p>
+<p>That stamps the future queen is mine. We read in Josephus that Czsar was so well versed in chiromancy that when one day a soi-disant son of ' Herod had audience of him, he at once detected the impostor because his hand was destitute of all marks of © royalty.</p>
+<p>PAGE 159.</p>
+<p>In battle’s wild Gandharva dance. “Here the commentator explains: the battle resem. ‘bled the dance of the Gandharvas,’ in accordance with the notion of the Gandharvas entertained in his day. ‘They were regarded as celestial musicians enlivening ‘with their melodies Indra’s heaven and the banquets of ‘the Gods. But the Gandharvas before becoming celestial musicians in popular tradition, were in the primi- ‘five and true signification of the name heroes, spirited and ardent warriors, followers of Indra, and combined the heroical character with their atmospherical deity. Under this aspect the dance of the Gandharvas may be a very different thing from what the commentator means, and may signify the horrid dance of war.” GoR- RESSIO.</p>
+<p>The Homeric expression is similar, “to dance a wardance before Ares.”</p>
+<p>Pace 176.</p>
+<p>By Anaranyu’s lips of old.</p>
+<p>“The story of Anaranya is told in the Uttara Kanda of the Ramayana...Anaranya a descendant of Ixvaku and King of Ayodhya, when called upon to fight with Ravana or acknowledge himself conquered, perfers the former alternative; but his army is overcome, and he himself is thrown from his chariot. When Ravana triumphs over his prostrate foe, the latter says that he has been vanquished not by him but by fate, and that Ravana is only the instrument of his overthrow; and he predicts that Ravana shall one day be slain by his descendant Rama.” Sanskrit Teats, IV., Appendix.</p>
+<p>Pace 280,</p>
+<p>“With regard to the magic image of Sité made by Indrajit, we may observe that this thoroughly oriental idea is also found in Greece in Homer’s Iliad, where Apollo forms an image of Aineas to save that hero beloved by the Gods; it occurs too in the Mneid of Virgil _where Juno forms a fictitious Aineas to save Turnus Tum dea nube cava tenuem sine viribus umbram In faciem nee (visu mirabile monstrum) Dardaniis ornat tells ; clipeumque jubasque Divini assimulat capitis; dat inania verba; Dat sine mente sonum, gressusque effingit euntis.</p>
+<p>(4ineidos, lib. X.)”</p>
+<p>GORRESIO.</p>
+<p>Pace 245.</p>
+<p>“To Raghw’s son my chariot lend, “ Analogous to this passage of the Ramayana, where Indra sends to Rama his own chariot, his own charioteer, and his own arms, is the passage in the Aineid where Venus descending from heaven brings celestial arms to her son Aineas when he is about to enter the battle At Venus zthereos inter dea candida nimbos Dona ferens aderat ;............scecsccscscscssescsceccsceerseeeee eee cee r erase reece rer seer reese essere essere seseeeseseeeeeneensere® Arma sub adversa posuit radiantia quercu. Ille, dez donis et tanto letus honore, Expleri nequit, atque oculos per singula volvit, Miraturque, interque manus et brachia versat Terribilem cristis galeam flammasque vomentem, Fatiferumque ensem, loricam ex ere rigentem.</p>
+<p>(dineidos, lib, VIIL)”</p>
+<p>GORRESIO.</p>
+<p>PAGE 248,</p>
+<p>Agastya came and gently spake. “The Muni or saint Agastya, author of several Vedic hymns was celebrated in Indo-Sanskrit tradition for having directed the first brahmanical settlements in the southern regions of India; and the Mahabharata gives him the credit of having subjected those countries, expelled the Rakshases, and given security to the solitary ascetics, who were settled there. Hence Agastya was regarded in ancient legend as the conqueror and ruler of the southern country. This tradition refers to the earliest migrations made by the Sanskrit Indians towards the south of India, To Agastya are attributed many marvellous mythic deeds which adumbrate and veil ancient events ; some of which are alluded to here and there in the Réméyana.” GoRRESIO.</p>
+<p>The following is the literal translation of the Canto, text and commentary, from the Calcutta edition</p>
+<p>Having found R4&amp;ma weary with fighting and buried in deep thought, and Rfvan standing before him ready to engage in battle, the holy Agastya, who had come to see the battle, approached Réma and spoke to him thus:. “O mighty Rama, listen to the old mystery by which thou wilt conquer all thy foes in the battle. Having daily repeated the Adityahridaya (the delighter of the mind of the Sun) the holy prayer which destroys all enemies, (of him who repeats it) gives victory, removes all sins, sorrows and distress, increases life, and which is the blessing of all blessings, worship the rising and splendid sun who is respected by beth the Gods and demons, who gives light to all bodies and who is the rich lord of all the worlds. (To the question why this prayer claims so great reverence ; the sage answers) Since yonder' sun is full of glory and all gods reside in him (he being their material cause) and bestows being and the<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">1</a></sup> active principle on all creatures by his rays; and since he protects all deities, demons and men with his rays. He is Brahm4,’ Vishnu? Siva? Skanda, Prajépati,5 Mahendra Dhanada’? Kala, Yama’ Soma,” Apim Pati 4 e The lord of waters, Pitris,"' Vasus," Sfdhyas," A§vins,* Maruts,* Manu,'s Vayu,” Vahni,” Prajé," Prana,” Ritukart4," Prabhakara,* (Thou**? art Aditya,“ Savité,* Surya,’*<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">2</a></sup><sup id="fnref:p351-2"><a class="footnote-ref" href="#fn:p351-2">3</a></sup><sup id="fnref:p351-3"><a class="footnote-ref" href="#fn:p351-3">4</a></sup><sup id="fnref:p351-4"><a class="footnote-ref" href="#fn:p351-4">5</a></sup><sup id="fnref:p351-5"><a class="footnote-ref" href="#fn:p351-5">6</a></sup><sup id="fnref:p351-6"><a class="footnote-ref" href="#fn:p351-6">7</a></sup><sup id="fnref:p351-7"><a class="footnote-ref" href="#fn:p351-7">8</a></sup><sup id="fnref:p351-8"><a class="footnote-ref" href="#fn:p351-8">9</a></sup><sup id="fnref:p351-9"><a class="footnote-ref" href="#fn:p351-9">10</a></sup><sup id="fnref:p351-10"><a class="footnote-ref" href="#fn:p351-10">11</a></sup><sup id="fnref:p351-11"><a class="footnote-ref" href="#fn:p351-11">12</a></sup><sup id="fnref:p351-12"><a class="footnote-ref" href="#fn:p351-12">13</a></sup><sup id="fnref:p351-13"><a class="footnote-ref" href="#fn:p351-13">14</a></sup><sup id="fnref:p351-14"><a class="footnote-ref" href="#fn:p351-14">15</a></sup><sup id="fnref:p351-15"><a class="footnote-ref" href="#fn:p351-15">16</a></sup><sup id="fnref:p351-16"><a class="footnote-ref" href="#fn:p351-16">17</a></sup><sup id="fnref:p351-17"><a class="footnote-ref" href="#fn:p351-17">18</a></sup><sup id="fnref:p351-18"><a class="footnote-ref" href="#fn:p351-18">19</a></sup><sup id="fnref:p351-19"><a class="footnote-ref" href="#fn:p351-19">20</a></sup><sup id="fnref:p351-20"><a class="footnote-ref" href="#fn:p351-20">21</a></sup><sup id="fnref:p351-21"><a class="footnote-ref" href="#fn:p351-21">22</a></sup><sup id="fnref:p351-22"><a class="footnote-ref" href="#fn:p351-22">23</a></sup><sup id="fnref:p351-23"><a class="footnote-ref" href="#fn:p351-23">24</a></sup><sup id="fnref:p351-24"><a class="footnote-ref" href="#fn:p351-24">25</a></sup> Khaga,' Pishan* Gabhastimén," Suvarnasadriéa,‘ Bhénu,’ Hiranyaretas‘ Divdkara,’ Haridaéva,’ Sahasrérchish, Saptasapti,"° Marichim4n," Timironmathana,” Sambhu,” Twashté,"' Mértanda,'* Anéumén,"* Hiranyagarbha,” Sifira,* Tapana,” Ahaskara,° Ravi," Agnigarbha,” Aditiputra,” Sankha,” Sisiranééana,* Vyom-<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">26</a></sup><sup id="fnref:p352-2"><a class="footnote-ref" href="#fn:p352-2">27</a></sup><sup id="fnref:p352-3"><a class="footnote-ref" href="#fn:p352-3">28</a></sup><sup id="fnref:p352-4"><a class="footnote-ref" href="#fn:p352-4">29</a></sup><sup id="fnref:p352-5"><a class="footnote-ref" href="#fn:p352-5">30</a></sup><sup id="fnref:p352-6"><a class="footnote-ref" href="#fn:p352-6">31</a></sup><sup id="fnref:p352-7"><a class="footnote-ref" href="#fn:p352-7">32</a></sup><sup id="fnref:p352-8"><a class="footnote-ref" href="#fn:p352-8">33</a></sup><sup id="fnref:p352-9"><a class="footnote-ref" href="#fn:p352-9">34</a></sup><sup id="fnref:p352-10"><a class="footnote-ref" href="#fn:p352-10">35</a></sup><sup id="fnref:p352-11"><a class="footnote-ref" href="#fn:p352-11">36</a></sup><sup id="fnref:p352-12"><a class="footnote-ref" href="#fn:p352-12">37</a></sup><sup id="fnref:p352-13"><a class="footnote-ref" href="#fn:p352-13">38</a></sup><sup id="fnref:p352-14"><a class="footnote-ref" href="#fn:p352-14">39</a></sup><sup id="fnref:p352-15"><a class="footnote-ref" href="#fn:p352-15">40</a></sup><sup id="fnref:p352-16"><a class="footnote-ref" href="#fn:p352-16">41</a></sup><sup id="fnref:p352-17"><a class="footnote-ref" href="#fn:p352-17">42</a></sup><sup id="fnref:p352-18"><a class="footnote-ref" href="#fn:p352-18">43</a></sup><sup id="fnref:p352-19"><a class="footnote-ref" href="#fn:p352-19">44</a></sup><sup id="fnref:p352-20"><a class="footnote-ref" href="#fn:p352-20">45</a></sup><sup id="fnref:p352-21"><a class="footnote-ref" href="#fn:p352-21">46</a></sup> anatha,' Tamobhedi,’ Rigyajussimap&amp;raga? Ghana. vrishti, Apém-Mitra? Vindhyavithiplavangama’ Atapi/ Mandali* Mrityu (death), Pingala® Sarvatépana,'* Kavi," Viéva,'"* Mahiftejas,* Rakta,"* Sarvabhavodbhava." The Lord of stars, planets, and other luminous bodies, Vi§vabh4vana,"* Tejasviném-Tejasvi,” Dwada- S4tman:"* I salute thee. I salute thee who art the eastern.mountain. I salute thee who art the western mountain. I salute thee who art the Lord of all the luminous bodies. I salute thee who art the Lord of days. I respectfully salute thee who art Jaya,” Jayabhadra,* Haryafva." © Thou who hast a thousand rays, I repeatedly salute thee. I repeatedly and respectfully salute thee who art Aditya, I repeatedly salute thee<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">47</a></sup><sup id="fnref:p353-2"><a class="footnote-ref" href="#fn:p353-2">48</a></sup><sup id="fnref:p353-3"><a class="footnote-ref" href="#fn:p353-3">49</a></sup><sup id="fnref:p353-4"><a class="footnote-ref" href="#fn:p353-4">50</a></sup><sup id="fnref:p353-5"><a class="footnote-ref" href="#fn:p353-5">51</a></sup><sup id="fnref:p353-6"><a class="footnote-ref" href="#fn:p353-6">52</a></sup><sup id="fnref:p353-7"><a class="footnote-ref" href="#fn:p353-7">53</a></sup><sup id="fnref:p353-8"><a class="footnote-ref" href="#fn:p353-8">54</a></sup><sup id="fnref:p353-9"><a class="footnote-ref" href="#fn:p353-9">55</a></sup><sup id="fnref:p353-10"><a class="footnote-ref" href="#fn:p353-10">56</a></sup><sup id="fnref:p353-11"><a class="footnote-ref" href="#fn:p353-11">57</a></sup><sup id="fnref:p353-12"><a class="footnote-ref" href="#fn:p353-12">58</a></sup><sup id="fnref:p353-13"><a class="footnote-ref" href="#fn:p353-13">59</a></sup><sup id="fnref:p353-14"><a class="footnote-ref" href="#fn:p353-14">60</a></sup><sup id="fnref:p353-15"><a class="footnote-ref" href="#fn:p353-15">61</a></sup><sup id="fnref:p353-16"><a class="footnote-ref" href="#fn:p353-16">62</a></sup> who art Ugra,' Vira, and Séranga.’ I salute thee who openest the lotuses (or the lotus of the heart). I salute thee who art furious. I salute thee who art the Lord of Brahmé, Siva and Vishnu. I salute thee who art the sun, Adityavarchas,‘ splendid, Sarvabhaksha,' and Raudravapush.‘ I salute thee who destroyest darkness, cold and enemies ; whose form is boundless; who art the destroyer of the ungrateful ; who art Deva;’? who art the Lord of the luminous bodies, and who appearest like the heated gold. I salute thee who art Hari, Viévakarman,’ the destroyer of darkness, and who art splendid and Lokasdkshin.'"° Yonder sun destroys the whole of the material world and also creates it. Yonder sun dries (all earthly things), destroys them and causes rain with his rays. He wakes when our senses are asleep; and resides within all beings. Yonder sun is Agnihotra" and also the fruit obtained by the performer of Agnihotra. He is identified with the gods, sacrifices, and the fruit of the sacrifices. He is the Lord of all the duties known to the world, If any man, O R&amp;éghava, in calamities, miseries, forests and dangers, prays to yonder sun, he is never overwhelmed by distress.<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">63</a></sup><sup id="fnref:p354-2"><a class="footnote-ref" href="#fn:p354-2">64</a></sup><sup id="fnref:p354-3"><a class="footnote-ref" href="#fn:p354-3">65</a></sup><sup id="fnref:p354-4"><a class="footnote-ref" href="#fn:p354-4">66</a></sup><sup id="fnref:p354-5"><a class="footnote-ref" href="#fn:p354-5">67</a></sup><sup id="fnref:p354-6"><a class="footnote-ref" href="#fn:p354-6">68</a></sup><sup id="fnref:p354-7"><a class="footnote-ref" href="#fn:p354-7">69</a></sup><sup id="fnref:p354-8"><a class="footnote-ref" href="#fn:p354-8">70</a></sup><sup id="fnref:p354-9"><a class="footnote-ref" href="#fn:p354-9">71</a></sup><sup id="fnref:p354-10"><a class="footnote-ref" href="#fn:p354-10">72</a></sup><sup id="fnref:p354-11"><a class="footnote-ref" href="#fn:p354-11">73</a></sup> Worship, with close attention Him the God of gods and the Lord of the world; and recite these verses thrice, whereby thou wilt be victorious in the battle. O brave one, thou wilt kill Ravana this very instant.” ‘ Thereupon Agastya having said this went away as he came. The glorious Rama having heard this became free from sorrow. R4&amp;ghava whose senses were under control, being pleased, committed the hymn to memory, recited it facing the sun, and obtained great delight. The brave Rama having sipped water thrice and become pure took his bow, and seeing Ravana, was delighted, and meditated on the sun.</p>
+<p>PaGE 250.</p>
+<p>His horees poured their burning tears. I have omitted the Canto from which this line is taken because it describes signs and portents similar to those which have occurred in preceding books. But the weeping of the horses is new and is too Homeric to be passed by unnoticed. I borrow the following extract from De Quincey: “The old Homeric superstition which connects horses by the closest sympathy, and even by prescience, with their masters—that superstition which Virgil has borrowed from Homer in his beautiful episode of Mezentins (Rhaebe diu, res si qua diu mortalibus ulla est, Viximus)—still lingers unbroken in Crete. Horses foresee the fates of riders who are doomed, and express their prescience by weeping in a human fashion. The horses of Achilles weep in “Tliad” xvii, on seeing Automedon their beloved driver prostrate on the ground. With this view of the horse’s capacity, it is singular, that in Crete this animal by preference should be called ro aAoyoy, the brute, or irrational creature. But the word irxoc has, by some accident, been lost in the modern Greek. As an instance both of the disparaging name, and of the ennobling superstition, take the following stanza from a Cretan ballad of 1825, written in the modern Greek :—</p>
+<p>“Qvrev exaBadXexeve,</p>
+<p>' ExAate 7’ adoyo Tov.</p>
+<p>Kat roreca ro eyvwpice</p>
+<p>Twe evat 6 Ouvaroc rov” “Upon which he mounted, and his horse wept ; and then he saw clearly how this should bode his death.” Under the same old Cretan faith, Homer in “ Iliad” Xvi, 487, says :—</p>
+<p>“Adxpua 8é ope Ocpua xara BAEpapwv xapmacdic ple pupopévorty ‘Huidxoro 708y’. “Tears, scalding tears, trickled to the ground from the eyelids of them (the horses), fretting through grief for the loss of their charioteer.”</p>
+<p>De Quincey. Homer and the Homeride.</p>
+<p>Pace 263.</p>
+<p>RAvan’s FUNERAL. “In the funeral ceremonies of India the fire was placed on three sides of the pyre; the Dakshina on the south, the Gérhapatya on the west, and the Lhavaniya on the east. The funeral rites are not described in detail here, and it is therefore difficult to elucidate and explain them. The poem assigns the funeral ceremonies of Aryan Brahmans to the Rakshases, a race different from them in origin and religion, in the same way as Homer sometimes introduces into Troy the rites of the Grecian cult.” GORRESIO.</p>
+<p>Mr. Muir translates the description of the funeral from the Calcutta edition, as follows: “They formed, with Vedic rites, a funeral pile of faggots of sandal-— wood, with padmaka wood, uéira grass, and sandal, and covered with a quilt of deer’s hair. They then performed an unrivalled obsequial ceremony for the Raxasa prince, placing the sacrificial ground to the S. E. and the fire in the proper situation. They cast the ladle filled with curds and ghee on the shoulder’ of the deceased; he(?) placed the car on the feet, and the mortar between the thighs. Having deposited, all the wooden vessels, the [upper] and lower firewood, and the other pestle, in their proper places, they departed. The Raxasas having then slain a victim to their prince in the manner prescribed in the Sastras, and enjoined by great rishis, cast [into the fire] the coverlet of the king saturated witk ghee. They then, Vibhishana included, with afflicted hearts, adorned Ravana with perfumes and garlands, and with various vestments, and besprinkled him with fried grain. Vibhishana having bathed, and having, with his clothes wet, scattered in proper form tila seeds mixed with darbha grass, and © moistened with water, applied the fire [to the pile].”</p>
+<p>Pace 278. The following is a literal translation of Brahmé’s address to Réma according to the Calcutta edition, text and commentary “© Réma, how dost thou, being the creator of all the world, best of all those who have profound knowledge of the Upanishads and all-powerful as thou art, suffer Sité to fall in the fire? How dost thou not know thyself<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">74</a></sup> -as the best of the gods? Thou art one of the primeval Vasus,'’ and also their lord and creator. Thou art thy- " self the lord and first creator of the three worlds. Thou art the eighth (that is Mahadeva) of the Rudras ;* and also the fifth® of the Sadhyas.‘ (The poet describes Rama as made of the following gods) The Agvinikuméras ' (the twin divine physicians of the gods) are thy ears; the sun and the moon are they eyes; and thou hast been seen in the beginning and.at the end of creation. How dost thou neglect the daughter of Videha (Janaka) like a man whose actions are directed by the dictates of nature?” Thus addressed by Indra, Brahmé and the other gods, Rima the descendant of Raghu, lord of the world and the best of the virtuous, spoke to the chief of the gods. “As I take myself to be a man of the name of Réma and son of DaSaratha, therefore, sir, please tell me who I am and whence have I come.” “O thou whose might is never failing,” said Brahmé to Kékutstha the foremost of those who thoroughly know Brahmé, “Thou art Narfyana,&gt; almighty, possessed of fortune, and armed with the discus. “Thou art the boar* with one tusk; the conqueror of thy past and future foes. Thou art Brahmé true and eternal or undecaying. Thou art ViSvaksena,’? having four arms; Thou art Hrishikeéa,t whose bow is made of horn; Thou art Purusha,’ the best of all beings ; Thou art one who is never defeated by any body; Thou art the holder of the sword<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">75</a></sup><sup id="fnref:p358-2"><a class="footnote-ref" href="#fn:p358-2">76</a></sup><sup id="fnref:p358-3"><a class="footnote-ref" href="#fn:p358-3">77</a></sup><sup id="fnref:p358-4"><a class="footnote-ref" href="#fn:p358-4">78</a></sup><sup id="fnref:p358-5"><a class="footnote-ref" href="#fn:p358-5">79</a></sup><sup id="fnref:p358-6"><a class="footnote-ref" href="#fn:p358-6">80</a></sup><sup id="fnref:p358-7"><a class="footnote-ref" href="#fn:p358-7">81</a></sup><sup id="fnref:p358-8"><a class="footnote-ref" href="#fn:p358-8">82</a></sup><sup id="fnref:p358-9"><a class="footnote-ref" href="#fn:p358-9">83</a></sup> (named Nandaka). Thou art Vishnu (the pervader of all) ; blue in colour: of great might ; the commander of armies; and lord of villages. Thou art truth. Thou art embodied intelligence, forgivness, control over the senses, creation, and destruction. Thou art Upendra’ and Madhusidana’ Thou art the creator of Indra, the ruler over all the world, Padmanfbha,’? and destroyer of enemies in the battle. The divine Rishis call thee shelter of refugees, as well as the giver of shelter. Thou hast a thousand horns,‘ a hundred heads* Thou art respected of the respected ; and the lord and first creator of the three worlds. Thou art the forefather and shelter of Siddhas* and S&amp;dbyas’ Thou art sacrifices; Vashatkéra, Omkéra.” Thou art beyond those who are beyond our senses. There is none who knows who thou art and who knows thy beginning and end. Thou art seen in all material objects, in Bréhmans, in cows, and also in all the quarters, sky and streams. Thou hast a thousand feet, a hundred heads, and a thousand eyes. Thou hast borne the material objects and the earth with the mountains; and at the bottom of the ocean thou art seen the great serpent. O R&amp;ma, Thou hast borne the three worlds, gods, Gandharvas,"* and demons. I am, O Rama, thy heart; the goddess of<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">84</a></sup><sup id="fnref:p359-2"><a class="footnote-ref" href="#fn:p359-2">85</a></sup><sup id="fnref:p359-3"><a class="footnote-ref" href="#fn:p359-3">86</a></sup><sup id="fnref:p359-4"><a class="footnote-ref" href="#fn:p359-4">87</a></sup><sup id="fnref:p359-5"><a class="footnote-ref" href="#fn:p359-5">88</a></sup><sup id="fnref:p359-6"><a class="footnote-ref" href="#fn:p359-6">89</a></sup><sup id="fnref:p359-7"><a class="footnote-ref" href="#fn:p359-7">90</a></sup><sup id="fnref:p359-8"><a class="footnote-ref" href="#fn:p359-8">91</a></sup><sup id="fnref:p359-9"><a class="footnote-ref" href="#fn:p359-9">92</a></sup><sup id="fnref:p359-10"><a class="footnote-ref" href="#fn:p359-10">93</a></sup> learning is thy tongue; the gods are the hairs of thy body ; the closing of thy eyelids is called the night; and their opening is called the day. The Vedas are thy Sanskaras.' -Nothing can exist without thee. The whole world is thy body ; the surface of the earth is thy stability. O Srivatsalakshana, fire is thy anger, and the moon is thy favour. In the time of thy incarnation named Vémana, thou didst pervade the three worlds with thy three steps; and Mahendra was made the king of paradise by thee having confined the fearful Bali.’ Sita (thy wife) is Lakshmi; and thou art the God Vishnu, Krishna, and Prajapati. To kill Ravan thou hast assumed the form of a man; therefore, O best of the virtuous, thou hast completed this task imposed by us (gods). O Réma, R&amp;vana has been killed by thee; now being joyful (e. i. having for some time reigned in the kingdom of Ayodhy4,) go to paradise. O glorious Rama, thy power and thy valour are never failing. The visit to thee and the prayers made to thee are never fruitless. Thy devotees will never be unsuccessful. Thy devotees who obtain thee (thy favour) who art first and best of mankind, shall obtain their desires in this world as well’ ’ agin the next. They who recite this prayer, founded on the Vedas (or first uttered by the sages), and the old and divine account of (Réma) shall never suffer defeat.”</p>
+<p>PaGE 303.</p>
+<p>* THE MEETING.</p>
+<p>The Bharat-Mildép or meeting with Bharat, is the closing scene of the dramatic representation of Rama’s great victory and triumphant return which takes place<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">94</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">95</a></sup><sup id="fnref:p360-3"><a class="footnote-ref" href="#fn:p360-3">96</a></sup><sup id="fnref:p360-4"><a class="footnote-ref" href="#fn:p360-4">97</a></sup> annually in October in many of the cities of Northern India. The R4m-Lila or Play of Rama, as the great draina is called, is performed in the open air and lasts with one day’s break through fifteen successive days. At Benares there are three nearly simultaneous performances, one provided by H. H. the Maharajah of Benares near his palace at Ramnaggur, one by H. H. the Maharajah of Vizianagram near the Missionary settlement at Sighra and at other places in the city, and one by the leading gentry of the city at Chowkhé Ghat nearthe College. The scene especially on the great day when the brothers meet is most interesting the procession of elephants with their gorgeous, howdahs of silver and gold and their magnificently dressed riders with priceless jewels sparkling in their turbans, the enthusiasm of the thousands of spectators who fill the streets and squares, the balconies and the housetops, the flowers that are rained down upon the advancing car, the wild music, the shouting and the joy, make an impression that is not easily forgotten.</p>
+<p>Pace 304.</p>
+<p>Still on his head, well trained im lore</p>
+<p>Of duty, Rdéma’s shoes he bore. Raéma’s shoes are here regarded as the emblems of royalty or possession. We may compare the Hebrew “Over Edom will I cast forth my shoe.” A curiously similar passage occurs in LYSCHANDER’s Chronicon Greenlandie Rhythmicon</p>
+<p>“Han sendte til Irland sin skiden skoe,</p>
+<p>Og bod den Konge, som der monne boe,</p>
+<p>Han skulde dem hederlig here</p>
+<p>Pan Juuledag i sin kongelig Pragt,</p>
+<p>Og kjende han havde sit Rige og Magt</p>
+<p>Af Norges og Quernes Herre.” He sent to Ireland his dirty shoes, And commanded the king who lived there To wear them with honour On Christmas Day in his royal state, And to own that he had his kingdom and power From the Lord of Norway and the Isles.</p>
+<p>Notes &amp; Queries, March 30, 1872.</p>
+<p>Tend these notes with an extract which I translate from Signor Gorresio’s Preface to the tenth volume of his R&amp;émfyan, and I take this opportunity of again thankfully acknowledging my great obligations to this eminent Sanskritist from whom I have so frequently borrowed. As Mr. Muir has observed, the Bengal recension which Signor Gorresio has most ably edited is throughout an admirable commentary on the genuine Réméyan of northern India, and I have made constant reference to the faithful and elegant translation which accompanies the text for assistance and confirmation in difficulties “Towards the southern extremity and in the island of Lanké (Ceylon) there existed undoubtedly a black and ferocious race, averse to the Aryans and hostile to their mode of worship: their ramifications extended through the islands of the Archipelago, and some traces © of them remain in Java to this day. ‘The Sanskrit-Indians, applying to this race a name expressive of hatred which occurs in the Vedas as the name of hostile, savage and detested beings, called it the Raékshas race: it is against these Rakshases that the expedition of Rima which the Réméyan celebrates is directed. The Sanskrit-Indians certainly altered in their traditions the real character of this race: they attributed to it physical and moral qualities not found in human nature; they transformed it into a race of giants; they represented it as monstrous, hideous, truculent, changing forms at will, blood-thirsty and ravenous, just as the Semites represented the races that opposed them as impious, horrible and of monstrous size. But notwithstanding these mythical exaggerations, which are partly due to the genius of the Aryansso prone to magnify everything without measure, the R&amp;méyan in the course of its epic narration has still preserved and noted here and there some traits and peculiarities of the race which reveal its true character. It re-presents the Rékshases as black of hue, and compares them with black clouds and masses of black collyrium; it attributes to them curly woolly hair and thick lips, it depicts them as loaded with chains, collars and girdles of gold, and the other bright ornaments which their race has always loved, and in which the kindred races of the Soudan still delight. It describes them as worshippers of matter and force. They are hostile to the religion of the Aryans whose rites and sacrifices they disturb and ruin...Such is the Rakshas race as represented in the Rémfyan; and the war of the Aryan Réma forms the subject of the epic, a subject certainly real and historical as far as regards its substance, but greatly exaggerated by the ancient myth. In Sanskrit- Indian tradition are found traces of another struggle of the Aryans with the Rakshas races, which preceded the war of Rima. According to some pauranic legends, K4rttavirya a descendant of the royal tribe of the Y4davas, contemporary with Parasuréma and a little anterior to Rama, attacked Lank4&amp; and took R4van prisoner. This well shows how ancient and how deeply rooted in the Aryan race is the thought of this war which the Raméfyan celebrates. “But,” says an eminent Indianist' whose learning I highly appreciate, “the Rémayan is an allegorical epic, and no precise and historical value can be assigned to it. Sité signifies the furrow made by the plough, and under this symbolical aspect has already appeared honoured with worship in the hymns of the Rig-yeda; Rama is the bearer of the plough (this assertion is entirely gratuitous); these two allegorical personages represented agriculture introduced to the southern regions of India by the race of the Kosalas from whom R&amp;ma was descended; the Raékshases on whom he makes war are races of demons and giants who have little or nothing human about them ; allegory therefore predominates in the poem, and the exact reality of an historical event must not be looked for in it.” Such is Professor Weber's opinion. If he means to say that mythical fictions are mingled with real events,</p>
+<p>Forsan in alcun vero suo arco percuote, as Dante says, and I fully concede the point. The interweaving of the myth with the historical truth belongs to the essence, so to speak, of the primitive epopeia. If Sité is born, as the Ramayan feigns, from the furrow which King Janak opened when he ploughed the earth, not a whit more real is the origin of Helen and Afneas as related in Homer and Virgil, and if the characters in the Ramayan exceed human nature, and in a greater degree perhaps than is the case in analogous epics, this springs in part from the nature © of the subject and still more from the symbol-loving genius of the orient. Still the characters of the Réméyan, although they exceed more or less the limits of human nature, act notwithstanding in the course of the poem, speak, feel, rejoice and grieve according to<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">98</a></sup> the natural impulse of human passions. But if by saying that the R&amp;mayan is an allegorical epic, it is meant that its fundamental subject is nothing but allegory, that the war of the Aryan Réma against the Rékshas race is an allegory, that the conquest of the southern region and of the island of Lanké is an allegory, I do not hesitate to answer that such a presumption cannot be admitted and that the thing is in my opinion impossible. Father Paolino da 8. Bartolommeo,' had already, together with other strange opinions of his own on Indian matters, brought forward a similar idea, that is to say that the exploit of Rama which is the subject of the Ramfyan was a symbol and represented the course of the sun: thus he imagined that Brahma was the earth, Vishnu the water, and that his avatirs were the blessings brought by the fertilizing waters, etc. But such ideas, born at a time when Indo-sanskrit antiquities were enveloped in darkness, have been dissipated by the light of new studies. How could an epic so dear in India to the memory of the people, so deeply rooted for many centuries in the minds of all, so propagated and diffused through all the dialects and languages of those regions, which had become the source of many dramas which are still represented in India, which is itself represented every year with such magnificence and to such crowds of people in the neighbourhood of Ayodhyé, a poem welcomed at its very birth with such favour, as the legend relates, that the recitation of it by the first wandering Rhapsodists has consecrated and made famous all the places celebrated by them, and where Rima made a shorter or longer stay, how, I ask, could such an epic have been purely allegorical? How, upon a pure invention,<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">99</a></sup> upon a simple allegory, could a poem have been composed of about fifty thousand verses, relating with such force and power the events, and giving details with such exactness? On a theme purely allegorical there may easily be composed a short mythical poem, as for example a poem on Proserpine or Psyche: but never an epic so full of traditions and historical memories, so intimately connected with the life of the people, as the Rémfyan.' Excessive readiness to find allegory whenever some traces of symbolism occur, where the myth partly veils the historical reality, may lead and often has led to error. What poetical work of mythical times could stand this mode of trial? could there not be made, or rather has there not been made a work altogether allegorical, out of the Homeric poems ? We have all heard of the ingenious idea of the anonymous ' writer, who in order to prove how easily we may pass beyond the truth in our wish to seek and find allegory everywhere, undertook with keen subtlety to prove that the great personality of Napoleon I. was altogether allegorical and represented the sun. N apoleon was born in an island, his course was from west to east, his twelve marshals were the twelve signs of the zodiac, etc.</p>
+<p>I conclude then, that the fundamental theme of the Réméyan, that is to say the war of the Aryan Rama against the Rakshases, an Hamitic race settled in the south, ought to be regarded as real and historical as far as regards its substance, although the mythic element intermingled with the true sometimes alters its natural and genuine aspect.<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">100</a></sup> How then did the Indo-Sanskrit epopeia form and complete itself? What elements did it interweave in its progress ? How did it embody, how did it clothe the naked and simple primitive datum? We must first of all remember that the Indo-European races possessed the epic genius in the highest degree, and that they alone in the different regions they occupied produced epic poetry... But other causes and particular influences combined to nourish and develop the epic germ of the Sanskrit-Indians. Already in the Rig-veda are found hymns in which the Aryan genius preluded, so to speak, to the future epopeia, in songs that celebrated the heroic deeds of Indra, the combats and the victories of the tutelary Gods of the Aryan races over enemies secret or open, human or superhuman, the exploits and the memories of ancient heroes. “More recently, at certain solemn occasions, as the very learned A. Weber remarks, at the solemnity, for example of the Afévamedha or sacrifice of the horse, the praises of the king who ordained the great rite were sung by bards and minstrels in songs composed for the purpose, the memories of past times were recalled and honourable mention was made of the just and pious kings of old. In the Brdédhmanas, a sort of prose commentaries annexed to the Vedas, are found recorded stories and legends which allude to historical events of the past ages, to ancient memories, and to mythical events. Such popular legends which the Bréhmanas undoubtedly gathered from tradition admirably suited the epic tissue with which they were interwoven by successive hands......Many and various mythico-historical traditions, suitable for epic development, were diffused among the Aryan races, those for example which are related in the four chapters containing the description of the earth, the Descent of the Ganges, etc. The epic genius however sometimes created beings of its own and gave body and life to.ideal conceptions. Some of the persons in the Ramayan must be, in my opinion, either personifications of the forces of nature like those which are described with such vigour in the Shdhndmah, or if not exactly created, exaggerated beyond human proportions; others, vedic personages much more ancient than Rama, were introduced into the epic and woven into its narrations, to bring together men who lived in different and distant ages, as has been the case in times nearer to our own, in the epics, I mean, of the middle ages. In the introduction to my first volume, I have discussed the antiquity of the Ramayan ; and by means of those critical and inductive proofs which are all that an antiquity without precise historical dates can furnish I have endeavoured to establish with all the certainty that the subject admitted, that the original composition of the Réméyan is to be assigned to about the twelfth century before the Christian era. Not that I believe that the epic then sprang to life in the form in which we now possess it; I think, and I have elsewhere expressed the opinion, that the poem during the course of its rhapsodical and oral propagation appropriated by way of episodes traditions, legends and ancient myths......But as far as regards the epic poem properly so called which celebrates the expedition of Rama against the Rékshases I think that I have sufficiently shown that its origin and first appearance should be placed about the twelfth century B. C.; nor have I hitherto met with anything to oppose this chronological result, or to oblige me to rectify or reject it....But an eminent philologist already quoted, deeply versed in these studies, A, Weber,</p>
+<p>WwW has expressed in some of his writings a totally different opinion ; and the authority of his name, if not the number and cogency of his arguments, compels me to say something on the subject. From the fact or rather the assumption that Megasthenes' who lived some time in India has made no mention either of the Mahabh4rat or the R&amp;mfyan Professor Weber argues that neither of these poems could have existed at that time; as regards the Rémfyan, the unity of its composition, the chain that binds together its different parts, and its allegorical character, show it, says Professor Weber, to be much more recent than the age to which I have assigned it, near to our own era, and according to him, later than the Mah&amp;bhérat. As for Megasthenes it should be observed, that he did not write a history of India, much less a literary history or anything at all resembling one, but a simple description, in great part physical, of India: whence, from his silence on literary matters to draw inferences regarding the history of Sanskrit literature would be the same thing as from the silence of 2 geologist with respect to the literature of a country whose valleys, mountains, and internal structure he is exploring, to conjecture that such and such a poem or history not mentioned by him did not exist at his time. We have only to look at the fragments of Megasthenes collected and published by Schwanbeck to see what was the nature and scope of his Indica............ But only a few fragments of Megasthenes are extant; and to pretend that they should be argument and proof enough to judge the antiquity of a poem is to press the laws of criticism too far. To Professor Weber's argument as to the more or less recent age of the Ramayan from the unity of its composition, I will make one sole reply, which is that if<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">101</a></sup> unity of composition were really a proof of a more recent age, it would be necessary to reduce by a thousand years at least the age of Homer and bring bim down to the age of Augustus and Virgil ; for certainly there is much more unity of composition, a greater accord and harmony of parts in the {liad and the Odyssey than in the Ramdyan. But in the fine arts perfection is no proof of a recent age: while the experience and the continuous labour of successive ages are necessary to extend and perfect the physical or natural sciences, art which is spontaneous in its nature can produce and has produced in remote times works of such perfection as later ages have not been able to equal.”</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0371.jpg" alt="Page 371 of the scan: a picture, a plate or a page with little text." loading="lazy" width="535" height="891">
+<figcaption><strong>Scan page 371.</strong> Page 371 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 346–371 of the <a href="https://archive.org/details/rmyanvlmkitrans00grifgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p350-1">
+<p>From the word yonder it would appear that the prayer is to be repeated at the rising of the Sun.&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>The creator of the world and the first of the Hindu triad.&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-2">
+<p>He who pervades all beings ; or the second of the Hindu triad who preserves the world..&#160;<a class="footnote-backref" href="#fnref:p351-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-3">
+<p>The bestower of blessings; the third of the Hindu triad and the destroyer of the world.&#160;<a class="footnote-backref" href="#fnref:p351-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-4">
+<p>A name of the War-God; also one who urges the senses to action.&#160;<a class="footnote-backref" href="#fnref:p351-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-5">
+<p>The lord of creatures ; or the God of sacrifices.&#160;<a class="footnote-backref" href="#fnref:p351-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-6">
+<p>A name of the King of Gods; also all-powerful.&#160;<a class="footnote-backref" href="#fnref:p351-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-7">
+<p>The giver of wealth. A name of the God of riches.&#160;<a class="footnote-backref" href="#fnref:p351-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-8">
+<p>One who directly urges the mental faculties to action.&#160;<a class="footnote-backref" href="#fnref:p351-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-9">
+<p>One who moderates the senses; also the God of the regions of the dead.&#160;<a class="footnote-backref" href="#fnref:p351-9" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-10">
+<p>One who produces nectar (amrita) or one who is always possessed. of light; or one together with Uma (Ardhandrigyara.) [Skt.] The manes or spirits of departed ancestors.&#160;<a class="footnote-backref" href="#fnref:p351-10" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-11">
+<p>Name of a class of eight Gods ; also wealthy.&#160;<a class="footnote-backref" href="#fnref:p351-11" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-12">
+<p>They who are to be served by Yogis; or a class of Gods named Sadhyas.&#160;<a class="footnote-backref" href="#fnref:p351-12" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-13">
+<p>The two physicians of the Gods ; or they who pervade all beings.&#160;<a class="footnote-backref" href="#fnref:p351-13" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-14">
+<p>They who are immortal ; or a class of Gods forty-nine in number.&#160;<a class="footnote-backref" href="#fnref:p351-14" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-15">
+<p>Omniscient; or the first king of the world.&#160;<a class="footnote-backref" href="#fnref:p351-15" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-16">
+<p>He that moves; life; or the God of wind.&#160;<a class="footnote-backref" href="#fnref:p351-16" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-17">
+<p>The God of fire.&#160;<a class="footnote-backref" href="#fnref:p351-17" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-18">
+<p>Lord of creatures.&#160;<a class="footnote-backref" href="#fnref:p351-18" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-19">
+<p>One who prolongs our lives.&#160;<a class="footnote-backref" href="#fnref:p351-19" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-20">
+<p>The material cause of knowledge and of the seasons.&#160;<a class="footnote-backref" href="#fnref:p351-20" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-21">
+<p>One who shines. The giver of light.&#160;<a class="footnote-backref" href="#fnref:p351-21" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-22">
+<p>The hymn entitled the Adityahridaya begins from this verse and the words, thou art, are understood in the beginning of this verse.&#160;<a class="footnote-backref" href="#fnref:p351-22" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-23">
+<p>One who enjoys all (pleasurable) objects; The son of Aditi, the lord of the solar disk. [Skt.] One who creates the world i. e. endows beings with life or soul, and by his rays causes rain and thereby produces corn.&#160;<a class="footnote-backref" href="#fnref:p351-23" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-24">
+<p>One who urges the world to action or puts the world in motion, who is omnipresent,&#160;<a class="footnote-backref" href="#fnref:p351-24" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>One who walks through the sky; or pervades the soul.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-2">
+<p>One who nourishes the world i. e. is the supporter.&#160;<a class="footnote-backref" href="#fnref:p352-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-3">
+<p>One having rays (Gabhasti) or he who is possessed of the all-pervading goddess Lakshmi.&#160;<a class="footnote-backref" href="#fnref:p352-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-4">
+<p>One resembling gold.&#160;<a class="footnote-backref" href="#fnref:p352-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-5">
+<p>One who is resplendent or who gives light to other objects.&#160;<a class="footnote-backref" href="#fnref:p352-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-6">
+<p>One whose seed (Retas) is gold; or quicksilver, the material cause of gold.&#160;<a class="footnote-backref" href="#fnref:p352-6" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-7">
+<p>One who is the cause of day.&#160;<a class="footnote-backref" href="#fnref:p352-7" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-8">
+<p>One whose horses are of tawny colour; or one who pervades the whole space or quarters.&#160;<a class="footnote-backref" href="#fnref:p352-8" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-9">
+<p>One whose knowledge is boundless or who has a thousand rays.&#160;<a class="footnote-backref" href="#fnref:p352-9" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-10">
+<p>One who urges the seven (Pranas) thatis the two eyes, the two ears, the nostrils, and the organ of speech, or whose chariot i is drawn by seven horses. N Vide Gabhastimdn.&#160;<a class="footnote-backref" href="#fnref:p352-10" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-11">
+<p>One who destroys darkness, or ignorance;&#160;<a class="footnote-backref" href="#fnref:p352-11" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-12">
+<p>One from whom our blessings or the enjoyments of Paradise come. The architect of the gods; or one who lessens the miseries of ‘our birth and death.&#160;<a class="footnote-backref" href="#fnref:p352-12" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-13">
+<p>One who gives life to the lifeless world.&#160;<a class="footnote-backref" href="#fnref:p352-13" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-14">
+<p>One who pervades the internal and external worlds; or one who is resplendent.&#160;<a class="footnote-backref" href="#fnref:p352-14" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-15">
+<p>He whe is identified with the Hindu triad, i.e. the creator(Brahm4) the supporter (Vishnu) and the destroyer (Siva).&#160;<a class="footnote-backref" href="#fnref:p352-15" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-16">
+<p>Cold or good natured. He is so called because he allays the three sorts of pain.&#160;<a class="footnote-backref" href="#fnref:p352-16" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-17">
+<p>One who is the lord of all.&#160;<a class="footnote-backref" href="#fnref:p352-17" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-18">
+<p>Vide Divdkara,&#160;<a class="footnote-backref" href="#fnref:p352-18" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-19">
+<p>One who teaches Brahma and others the Vedas.&#160;<a class="footnote-backref" href="#fnref:p352-19" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-20">
+<p>One from whom Rudra the destroyer or the third of the Hindu triad springs. [Skt.] One who is knowable through Aditi i. e. the eternal Brabinavidyé.&#160;<a class="footnote-backref" href="#fnref:p352-20" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-21">
+<p>Great happinese or the sky. [Skt.] The destroyer of cold or stupidity.&#160;<a class="footnote-backref" href="#fnref:p352-21" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>The Lord of the sky.&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-2">
+<p>Vide Timironmathana.&#160;<a class="footnote-backref" href="#fnref:p353-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-3">
+<p>One who is known through the Upanishads,&#160;<a class="footnote-backref" href="#fnref:p353-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-4">
+<p>He who is the cause of heavy rain. [Skt.] He who is a friend to the good, or who in the cause of water.&#160;<a class="footnote-backref" href="#fnref:p353-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-5">
+<p>One who moves in the solar orbit.&#160;<a class="footnote-backref" href="#fnref:p353-5" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-6">
+<p>One who determines the creation of the world : or who is possessed of heat. [Skt.] One who has a mass of rays; or who has Kaustubha and other precious stones as his ornaments.&#160;<a class="footnote-backref" href="#fnref:p353-6" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-7">
+<p>He who urges all to action ; or who is yellow in colaur.&#160;<a class="footnote-backref" href="#fnref:p353-7" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-8">
+<p>One who is the destroyer of all.&#160;<a class="footnote-backref" href="#fnref:p353-8" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-9">
+<p>One who is omniscient; or a poet. [Skt.] One who is identified with the whole world.&#160;<a class="footnote-backref" href="#fnref:p353-9" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-10">
+<p>One who is of huge form.&#160;<a class="footnote-backref" href="#fnref:p353-10" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-11">
+<p>One who pleasesall by giving nourishment ; or who is red in colour,&#160;<a class="footnote-backref" href="#fnref:p353-11" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-12">
+<p>One who is the cause of the whole world. [Skt.] One who protects the whole world.&#160;<a class="footnote-backref" href="#fnref:p353-12" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-13">
+<p>The moet glorious of all that are glorious.&#160;<a class="footnote-backref" href="#fnref:p353-13" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-14">
+<p>One who is identical with the twelve months,&#160;<a class="footnote-backref" href="#fnref:p353-14" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-15">
+<p>One who gives victory over all the worlds to those who are faithfully devoted to him ; or the porter of Brahms, named Jaya. [Skt.] One who is identical with the blessing which can be obtained by con. quering all the worlds ; or with the porter of Brahmd named J ayabhadra,&#160;<a class="footnote-backref" href="#fnref:p353-15" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-16">
+<p>One who has Hanumén as his conveyance,&#160;<a class="footnote-backref" href="#fnref:p353-16" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>One who controls the senses ; or is furious with those who are not his devotees.&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-2">
+<p>He who is free in moving the senses ; or urges all beings to action.&#160;<a class="footnote-backref" href="#fnref:p354-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-3">
+<p>He who can be known through the Pranava (the mystical Om-kara.&#160;<a class="footnote-backref" href="#fnref:p354-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-4">
+<p>One who is the knowledge of Brahmd.&#160;<a class="footnote-backref" href="#fnref:p354-4" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-5">
+<p>One who devours all things.&#160;<a class="footnote-backref" href="#fnref:p354-5" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-6">
+<p>He who is the destroyer of all pains; and of love, and hate, the causes of pain ; and ignorance which is the cause of love and hate,&#160;<a class="footnote-backref" href="#fnref:p354-6" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-7">
+<p>One who is bliss; or the mover.&#160;<a class="footnote-backref" href="#fnref:p354-7" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-8">
+<p>One who destroys ignorance and its effects,&#160;<a class="footnote-backref" href="#fnref:p354-8" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-9">
+<p>The doer of all actions.&#160;<a class="footnote-backref" href="#fnref:p354-9" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-10">
+<p>One who beholds the universe; who is a witness of good and bad actions.&#160;<a class="footnote-backref" href="#fnref:p354-10" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-11">
+<p>Sacrifice of the five sensual fires,&#160;<a class="footnote-backref" href="#fnref:p354-11" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>&amp; According to Apastamba (says the commentator) it should have been placed on the nose: this must therefore have been done in conformity with some other Sttras.”&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-1">
+<p>A class of eight gods.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-2">
+<p>A class of eleven gods called Rudras.&#160;<a class="footnote-backref" href="#fnref:p358-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-3">
+<p>Named Viryavan.&#160;<a class="footnote-backref" href="#fnref:p358-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-4">
+<p>A claas of divine devotees named Sédbyas.&#160;<a class="footnote-backref" href="#fnref:p358-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-5">
+<p>One who resides in the waters.&#160;<a class="footnote-backref" href="#fnref:p358-5" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-6">
+<p>The third incarnation of Vishnu, that bore the earth on his tusk,&#160;<a class="footnote-backref" href="#fnref:p358-6" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-7">
+<p>One whose armies are everywhere.&#160;<a class="footnote-backref" href="#fnref:p358-7" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-8">
+<p>One who controls the senses.&#160;<a class="footnote-backref" href="#fnref:p358-8" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-9">
+<p>He who resides in the heart, or who is full, or all-pervading,&#160;<a class="footnote-backref" href="#fnref:p358-9" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-1">
+<p>Vamana, or the Dwarf incarnation of Vishnu.&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-2">
+<p>The killer of Madhu, a demon.&#160;<a class="footnote-backref" href="#fnref:p359-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-3">
+<p>He from whoee navel, the lotus.from which Brahmé was born, springs,&#160;<a class="footnote-backref" href="#fnref:p359-3" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-4">
+<p>He who has a thousand horns. The horns are here the Sdkhds of the Sdmaveda.&#160;<a class="footnote-backref" href="#fnref:p359-4" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-5">
+<p>One who has a hundred heads. The heads are here meant to devote a hundred commandments of the Vedas.&#160;<a class="footnote-backref" href="#fnref:p359-5" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-6">
+<p>Siddhas are those who have already gained the summit of their desires.&#160;<a class="footnote-backref" href="#fnref:p359-6" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-7">
+<p>Sadhyas are those that are still trying to gain the summit.&#160;<a class="footnote-backref" href="#fnref:p359-7" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-8">
+<p>A mystic syllable uttered in Mantras.&#160;<a class="footnote-backref" href="#fnref:p359-8" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-9">
+<p>A mystic syllable made of the letters 4, J, [Skt.] which respectively denote Brahma, Vishnu, and Siva.&#160;<a class="footnote-backref" href="#fnref:p359-9" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-10">
+<p>A class of divine gods,&#160;<a class="footnote-backref" href="#fnref:p359-10" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>Sénskaras are those sacred writtings through which the divine commands and prohibitions are known.&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>Bali, a demon whom Vémana confined in Patdla.&#160;<a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-3">
+<p>Vishnu, the second of the Hindu triad.&#160;<a class="footnote-backref" href="#fnref:p360-3" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-4">
+<p>Krishna, (black coloured) one of the ten incarnations of Vishnu.&#160;<a class="footnote-backref" href="#fnref:p360-4" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>A. Weber, Akademische Vorlesungen, p. 181.&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>Systema brahmanicum, liturgicum, mythologicum, civile, ex monumentis Indicis, etc,&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>Not only have the races of India translated or epitomized it, but foreign nations have appropriated it wholly or in part, Persia, Java, and Japan itself,&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>Jn the third century B, C.&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX.
+</div>
+</div>
+</a>
+<a href="index-of-principal-names.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX OF PRINCIPAL NAMES.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX OF PRINCIPAL NAMES.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

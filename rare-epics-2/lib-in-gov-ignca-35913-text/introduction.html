@@ -1,0 +1,1314 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-35913-text/introduction.html">
+<link rel="prev" href="abbreviations.html">
+<link rel="next" href="the-silappadikaram.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Silappadikaram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="silappadikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+Silappadikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+Errata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Abbreviations
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-silappadikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Silappadikaram
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-1-mangalavalttuppadal.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Canto 1 / Mangalavalttuppadal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ii-manaiyarampatuttakadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Canto II / Manaiyarampatuttakadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iii-arangerrukadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Canto III / Arangerrukadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iv-antimalaissirappucceykadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Canto IV / Antimalaissirappucceykadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-v-indiravilavureduttakadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Canto V / Indiravilavureduttakadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vi-kadaladukadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Canto VI / Kadaladukadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vii-kanalvari.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Canto VII / Kanalvari
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-viii-venirkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Canto VIII / Venirkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ix-kanattiramuraittakadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Canto IX / Kanattiramuraittakadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-x-nadukankadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Canto X / Nadukankadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xi-kadukankadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Canto XI / Kadukankadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xii-vettuvavari.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Canto XII / Vettuvavari
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiii-puranceriiruttakadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Canto XIII / Puranceriiruttakadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiv-urkankadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Canto XIV / Urkankadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xv-adaikkalakkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Canto XV / Adaikkalakkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvi-kolaikkalakkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Canto XVI / Kolaikkalakkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvii-acciyarkuravai.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Canto XVII / Acciyarkuravai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xviii-tunbamalai.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Canto XVIII / Tunbamalai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xix-ursulvari.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Canto XIX / Ursulvari
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xx-valakkuraikadat.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Canto XX / Valakkuraikadat
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxi-vanjinamalai.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Canto XXI / Vanjinamalai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxii-alarpatukadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Canto XXII / Alarpatukadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxiii-katturaikadali.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Canto XXIII / Katturaikadali
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxiv-kunrakkuravai.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Canto XXIV / Kunrakkuravai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxv-katcikkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Canto XXV / Katcikkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxvi-kalkotkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Canto XXVI / Kalkotkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxvii-nirppataikkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Canto XXVII / Nirppataikkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxviii-nadukarkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Canto XXVIII / Nadukarkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxix-valttukkadai.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Canto XXIX / Valttukkadai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxx-varantarukadali.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Canto XXX / Varantarukadali
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendixes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendixes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i-use-of-sanskrit-words-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix I / Use of Sanskrit Words and
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii-astronomical-data-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix II / Astronomical Data and
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii-music-in-the-silappadikaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix III / Music in the Silappadikaram'
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv-the-pattini-cult-through-the-ages.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix IV / The Pattini Cult Through the Ages
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Tue term Silappadikiram is made up of two words, Silambu and adikaram. Literally the title means ‘the story that centres around a Silambu or anklet’. The hero and the heroine of the story, Kovalan and Kanpaki, set out for Madura to dispose of a Silambu and thereby raise the capital needed to pursue a trade. In the bazaar street of Madura Kavalan meets the state goldsmith. The state goldsmith who has stolen the queen's anklet (similar to that in Kovalan’s hand) reports to the king that he has found the thief. The king blindly believes the goldsmith and has poor Kavalan executed. The heroine proves to the king her husband's innocence by breaking open her other anklet and showing that the contents of her anklets are different from those of the queen. The Pandyan king dies of grief on realizing his blunder in having ordered the execution of Kovalan without proper investigation. Kanpaki destroys the city of Madura by fire to avenge the execution of her husband, and is finally proclaimed the goddess of chastity. As the story thus centres round the &#36;ilambu, it can appropriately be named the Epic of the Anklet.</p>
+<p>One among the five perumkappiyams (imchakavyas of Sanskrit literature), the Silappadikaram may come under the category of totarnilaicceyyul and in it we find yal, fai, and natakam as its chief characteristics. Iyal, idai,f and natakam mean, respectively, Literary Tamil, Music; and the Drama. There will be no two opinions about the excellence of the literary Tamil of the epic; and as regards the other two characteristics, #ai and natakam, the work may be described as a model of ancient Tamil musical and dramatic composition. A wealth of material is found scattered throughout the work. One is struck with wonder at the #faippatin or the lyric songs in which the author not infrequently indulges. The songs of Kovalan and Madavi on the seaside (kanalvari) are full of lyric charm. Lqually charming are the songs sung in honour of the deity at the Alyyailkottam, the songs of the ayceiyar (cowherdesses) in their kuravaikkitiv, and the songs of the hill-women in honour of Murugan (Subrahmanya).</p>
+<p>Though éyal and Sai are prominent in the pages of the work, the epic contains positive elements which go to make up a dramatic composition, with the result that it can also be styled, appropriately, a natakakkappiyam. Adopting the modern terminology for the classification of dramatic literature, we may say that this epic is a tragicomedy. The tragic elements preponderate in the story. The separation of Kannaki from her husband, her ominous dream, the equally fearful dream of Kovalan, the journey of the couple through wild forests, the unjust execution of Kovalan, and Kapnaki's inconsolable istress, the Panclyan’s great grief at the injustice perpetrated by him, the plucking out by Kannaki of one of her breasts, the burning of the city, the death of the Pindyan king and queen, are all tragic elements in the story. Notwithstanding these tragic elements which evoke the reader’s sympathy and tears, the ending is happy. Both the wronged persons attain Heaven in a celestial car surrounded and celebrated by gods.</p>
+<p>THE FORM</p>
+<p>The form adopted is that of the kavya or kappiyam of Tamil literature. There are excellent descriptions of rivers like the Vaigai and the Kavéri, of cities like Puhir and Madura, of forms of dancing like the kuravaikkiiliu, of gods like Visnu, of wild forests, of the celebration of marriages, etc., all affording data for reconstructing the ancient Tamil social life. llangd-Acligal himself calls the work in his preface (padikam) patiudaicceyyul or uraiyidaiyitta pattudaicceyyul. This Tamil phrase is a free rendering of the Sanskrit term campu. Compositions like this contain at frequent intervals wraippatfe (rhetorical prose). A good example of campu literature in Tamil is the Biralwm of Perumdévanar.</p>
+<p>THE STORY</p>
+<p>In the fifties of the second century A.n. there lived in the city of Puhar, which was the capital city of the great Karikalaceolan, two merchant princes who had respectively a son and a daughter. The son went by the name of Kavalan, and the daughter by that of Kannpaki. At their respective ages of sixteen and twelve, their parents had them married according to the fire-rites prescribed in Vedic literature. Soon a separate establishment was set up for them and the young couple spent some time together happily. One day when Kbavalan was passing through the busy streets of Puhdar, he happened to cast his eyes upon Madavi, a charming courtesan of the city, who had just won her laurels from the king of the land. Kavalan having fallen in love with her, left his home and lived with the courtesan until he had wasted upon her the whole of his wealth. There then came the festival sacred to Indra, the God of Heaven. All Puhir celebrated it with pomp and splendour. The lovers spent their evenings in the park on the seashore entertaining themselves with music. A song of Madavi made Kovalan suspect that she had thoughts of another lover. This caused a change in his feelings towards her. With wounded pride he left her, as he intended, for good. He came home and opened his heart to his sorrow-stricken wife. He explained the circumstances he was in, and told her of his resolution to leave the city for Madura to earn his livelihood. Kannaki who was a strict observer of the rules laid down for chaste wives, and who practised them to their very letter, welcomed the suggestion, and sought permission to follow him wherever he might go. He spoke to her of the difficulties of traversing on foot [forest belts and mountain-tracts full of wild animals and haunted by evil spirits bent on mischief. All this could not persuade her to stay at home. Ier only desire was to share his weal and woe, and he finally assented to her carriest wish. With Kapnaki, whose only remaining jewels were the pair of anklets, he set out for Madura early before daybreak so that no one might come to know of their whereabouts. His idea was to dispose of a &#36;ilambu in the bazaar at Madura, and with the capital raised thereby to set up some business. Kovalan and Kannaki passed along the northern bank of the Kivéri towards the west and reached a grove. Here they met Kavundi, the celebrated woman ascetic doing penance, and bowed to her, She offered to accompany them and show them the right path to Madura and they gladly accepted her kind offer. All the three crossed over to the southern bank of the Kaveri by boat and reached Uraiyiir, the other capital of the Cala kingdom.</p>
+<p>Having stayed a day there, the three proceeded towards Madura. On the way Kavalan met a certain Kau- &#36;ikan who was bringing a message of regret from Madavi to Kovalan. Kauéikan communicated to Kovalan Midavi's protestations of her love for him. But Kévalan sent the messenger to his own parents and asked him to deliver the same letter to them so that they might be relieved of their poignant distress at his secret departure. Passing on, the couple and Kavundi reached the river Vaigai and crossing it by boat, they reached the outskirts of the city of Madura. Here they came upon Madari, a cowherdess of the city, to whom Kavundi introduced Kavalan and Kanpaki. She was requested to accommodate them until Kévalan was able to stand on his own legs. To this Midari agreed, and the couple repaired to her cottage. Kavundi chose to stay outside the city discussing questions of religion and philosophy with sages residing there,</p>
+<p>Midari left Kanpnaki in the company of her daughter Aiyai. Helped by Aiyai, Kannaki prepared dinner for herself and her husband of which the couple partook. Kévalan then took one of her anklets and went towards the bazaar to sell it. It was an inauspicious hour when he started, but of this he was not aware. In the bazaar he met the state goldsmith to whom he showed the anklet and offered to sell it for a fair price.</p>
+<p>This goldsmith, who had stolen the queen's anklet sometime before, thought it a good opportunity to accuse Kavalan of the theft of the queen’s jewel and proclaim himself innocent. He therefore readily consented to Kavalan's proposal, and leaving him in his cottage, went post-haste to the palace, informed the king that he had found out the thief who had stolen the queen’s anklet, and handed it over to the king. Without bestowing a moment’s thought on the matter, the king ordered his executioners to behead the thief. Followed by the goldsmith, the executioners came to the cottage where Kovalan was. Moved by his innocent looks they hesitated at first to carry out the king's order, until the goldsmith treated them to a lecture on the theory and practice of thieving. Thereupon one among the party of executioners, more cruel than his companions, beheaded Kavalan.</p>
+<p>In the meantime Madari, who noticed evil omens portending danger, arranged for a kuravatkkiittu in honour of Visnu and Pinpai. The kiittu being over, Madari went to the river for her bath. There she heard people talking about the slaughter of the innocent Kovalan. She shook with fear, ran home and informed her kith and kin. Noticing the sorrow-stricken faces, and hence feeling uneasy, Kannaki asked them to give her news of her husband. Though none of them had the heart to break the shocking news, her persistence made one of them yield to her repeated entreaties. The rude shock, and the agony which she could hardly endure distracted her. She raved like a mac woman, fell down on the earth, rose up and sobbed aloud in anguish. Though it was late in the night she went to the bazaar to have a look at her husband. She found him in a pool of blood gushing out of his wounds. Her grief knew no bounds. She cried till she seemed to see Kdvalan rise up to go to Heaven saying to her ‘Stay here’.</p>
+<p>She could no longer endure the wrong done to her innocent husband. All her grief was now turned into anger against the king. She went to the palace and demanded proper justice at his hands. She narrated her case, proved by her other anklet how the one supposed to have been stolen by Kovalan was hers and not the queen's, and showed how the goldsmith had deceived him. At this the just and repentant king fell into a swoon which ended in his death. It was no consolation to poor Kannaki whose innocent husband had been irretrievably wronged. She plucked out her left breast and threw it over the city cursing that the city be consumed by flames. The god of fire brought destruction to all except the Brahman sages, cows, chaste women, children and the aged. The guardian deity of Madura at this time presented herself before Kannaki and narrated to her how in his previous birth Kévalan was Baratan, in the service of Vasu, king of Singapura, who had killed an innocent merchant, Sangaman by name, suspecting him to be a spy, and that was why he now had this fate. Asked as to Kannaki’s future, the deity replied that on the fourteenth day from that hour she would go to Heaven invited by her husband in a celestial car.</p>
+<p>Kannaki thereupon left Madura and proceeding west to the Malainiu reached Murugavél-kupgam (the hill sacred to Muruga) which she ascended. There she stood under the shade of a véngai tree to the wonder of the people of the place, most of whom were Kugavas. When every one of them was looking at her, Kanpnaki left the place in the celestial car for Heaven. This they reported to Senguttuvan, their king. The poet Sattanar, who was there, narrated the events that had happened in Madura. The queen desired that a temple should be set up in honour of Kannaki. Senguttuvan who had been thinking for a long time of leading a military expedition to the north to subclue the refractory chieftains there, resolved to secure a block of stone from the Himalayas to carve out an image of the Pattinikkaclavul as they called her. So he started on his northern expedition through the Nilgiris.</p>
+<p>In the meantime there was a famine in the Pandyan kingdom due to continuous drought. Ilamjeliyan, the Piandyan at Korkai, offered a sacrifice of 1,000 goldsmiths to the Pattinikkadavul, and the country had plentiful showers of rain, Hearing this, the kings of Kongumandalam, of Ceylon, and of Uraiytr dedicated temples to Kannaki and instituted daily worship and festivals. At this time, it may be noted, Gajabahu was the king of Ceylon and Perunarkilli was the Cola king at Uraiyir.</p>
+<p>After defeating the northern kings Kanaka and Vijaya, Senguttuvan brought a stone from the Himalayas and after bathing it in the Ganges returned home. A temple was consecrated to the Pattinikkadavul and was endowed for daily worship. The consecration ceremony was attended by eminent kings including those of Malva and Ceylon. After this, on the advice of the Brahman Maidalan, the king engaged himself in the performance of Yajiias or Vedic sacrifices and spent the evening of his life in peace and prayer.</p>
+<p>ITI</p>
+<p>I'S PLACE IN THE SANGAM WORKS</p>
+<p>To find a way out of the tangled forest of South Indian chronology is a very intricate task. This is especially true of the Sangam works. The question of the dates of the Sangam works has been discussed.’ Roughly speaking the Sangam epoch may be assigned to a period commencing with the fifth century n.c. and ending with the fourth century A.n. The Silappadikaram belongs to this epoch and is an accredited Sangam work, as is also the other work of that class, the Manimékalai. Both these belong to the category of the great Epics (mahakavyas) of which five are distinguished. These twin epics, the Silappadikaram and the Manimékalai, can be likened in certain respects to the Ramayana and the Mahabharata, and are invaluable sources for re-contructing the history of the ancient Tamil land.</p>
+<p>The date of the classic deserves an independent examination. This epic, which is very ancient in age, is quoted as an authority even by ancient commentators like the commentator of the Iraiyandar Ahapporu] and Uraiya- §iriyar (Ilamptiranar). In the use of choice words and ia terseness of expression the book is unrivalled “2Yetg style is simple though polished. Ornate in expresso, it has also grace and simplicity. It has already been mentioned that this epic is a treatise on the threefold classification of the Tamil language — Literary Tamil, Music and the Drama. Beginning with the drama, we have wraippattu or rhetorical prose compositions. The -varied forms of musical composition such as kanalvari (sea-song), véltuvavari (hill-song), apruvari (river-song),<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">1</a></sup> wfalvari (song to accompany swinging), and kandukavari (song sung by girls while playing with balls) are worthy of note in the pages of the work. The distinguishing traits of the literary Tamil—venba and ahavarpa or ahaval —are prominently seen. OF all the metres used in the poem, ahavarpi or blank verse is the metrical form most frequently usel.' Thus the Siluppadikiaram is an excellent example of dakkiyam or Tamil poetry. It may be noted in this connexion that the early works on music and drama have been lost beyond recovery. The Silappadikaram may, however, he said to represent in a way the earlier musical and dramatic pieces. It thus takes a legitimate place among the extant Sangam works and is very valuable to the historian of South India. But the most conclusive argument in respect of the epic’s place in the Sangam category is that the friend and companion of the author of the Siappadikaram, Kilaviipikan Sittalai Sattandr, is a Sangam celebrity. And this Sittanar is the reputed author of the Manimékalai, which is a continuation of the theme contained in the Silappadikaram. A futile attempt has recently been made to prove that these epics were post-Sangam works.” But this militates against the fact that the author of the Mapimékalai belonged to the same age as poets like gt Baranar’. and Kapilar. We know that these two are ng the most distinguished names mentioned in connexion with the traditional third Sangam. This, above all, assigns to the Silappadikaram a rank among the Sangam works. = One conclusive evidence for the second century A.D.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">3</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">4</a></sup> as the date of the Silappadikaram is the complete silence of the epic with regard to the DPallavas of Kafici. This epic as well as the Manimékalai speaks of Kafici in more than one place, but does not mention anywhere the Pallavas themselves or any of their kings. The earliest of the Pallava charters—the records in Prikrit—are three in number: the Mayidavolu plate, the Hirahadagalli plates, and the British Museum plates. These have been published in the volumes of the Epigraphia Indica, and range over a period circa A.D. 200-350. This means that we have inscriptional evidence of the early Pallavas and the earliest of them could be dated from a.p. 200." The evidence of Sangam literature shows that, up to the occupation of the city by the Pallavas, Kaci was one of the northern outposts of the Cédla kingdom, and was the capital of the Cola Viceroy. In the age of the Silappadikaram the Cola Viceroy was Tondamin Ilam-Tiraiyan celebrated in the Perumpanapruppadui by Uruttiran Kannandr. Ilam-Tiraiyan was a chief of the Tiraiyar who preceded the Pallavas at Kafici, and who were subordinate to the Colas in the second century A.n. Thus the Siappadikaram which actually refers to Kiifiei, does not mention the Pallavas even indirectly, while subsequent literature represented by the Tévaram and the Divyaprabandham often makes references to the Pallava kings. The inference is therefore conclusive that the Pallava kings came to reign at Kafici after the composition of the Silappadikiaram. Otherwise it is difficult to understand the silence of the epic and other Sangam works on the Pallavas or any member of that dynasty.”<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">5</a></sup></p>
+<p>THE DATE OF CERAN SENGUTTUVAN</p>
+<p>A stanza in the Puyananiru' and a few in the Ahanawipe compared with a reference in the Silappadikaram® show that the early history of the Céras can be carried back to an epoch before the Mabh@bhirata war. For we hear of one Udiyane@ral, a Céra king who acted as the host to the combatants of that war. An analytical study of the Padippuppaitu, so far as the political data contained in it are concerned, furnishes us with ample material to reconstruct the chronology of the three ancient South Indian dynasties, and particularly that of the early Céras. OF the ten Tens (Padipruppattu), the first and the last have not been traced, and we must congratulate the talented editor, Dr. V. Swaminatha Aiyar, for presenting us with the available eight Tens, all very important as preserving in a nutshell an account of the ancestry of the Cera kings, to whom these poems have been dedicated. The following is the list of kings as they occur in the Padirruppattu.</p>
+<p>1. Imayavaramban (also Kudavar Koman and</p>
+<p>Kudakkd) Nedumcéralatan</p>
+<p>Palyénaic-celkelu-kuttuvan</p>
+<p>Nona won</p>
+<p>Kalangiykkanni Narmudiccéralitan</p>
+<p>Kadalpirakkattiya Senguttuvan</p>
+<p>Adukatpattuccéralitan</p>
+<p>Selvakkaclungd-Viliyatan</p>
+<p>Perumcéral-Irumporai</p>
+<p>Ilamc@ral-Trumporai</p>
+<p>As regards their relationship the following information is available from the epilogue attached to each of the respective eight Tens. Imayavaramban Nedumcéralatan is the son of Udiyancéral and Veliyan-Vénmal Nallini.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">6</a></sup> of Imayavaramban. Narmudliccéralatan is the son of Céralatan and Vélavikkoman Padumandévi. Senguttuvan is said to be the son of Kudavarkémin-Necumecéralitan and Nareonai, daughter of Calan’ Manakkilli. Adukdtpittuccéralitan is the son of Kudakkd-Nedumcéralitan and Velivikkomindévi. Selvakkacdungd is said to be the son of Anduvan and Poraiyanperumdévi, that is, the daughter of Orutandai or Oriutandi. Perumcéral is the son of Selvakkaclungd and Veélivikkomin Padumandévi. Tlamcéral is said to be the son of Kuttuvan (Perumcéral) Trumporai’ and Vépmal-Anduvan Cellai, the daughter of Maiyiirkilin, perhaps the minister of Ilamcéral.”</p>
+<p>The genealogy as mentioned in these padikams has made Professor S. S. Bharati draw the conclusion that Marumakkattiyam was an ancient practice of the old Céra monarchs, and the present practice is only a relic of the ancient custom.”</p>
+<p>As against this inference, Pandit M. Raghava Aiyangar has made out a strong case and proved how the interpretation does not admit of Marumakkattiyam but only of Makkattiyam, of son succeeding father, as in the other parts of the country. The Silappadikaram® mentions Vénmail as the wife of the Céra king Senguttuvan, and the full name seems to be Ilangé-vénmal. According to a note to the padikam of the fifth Ten, Senguttuvan had a son by name Kuttuvancéral who was given to Paranar, the noted Sangam celebrity, as a gift, in addition to other<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">7</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">8</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">9</a></sup> presents. Collating all these available materials we can arrive at a tentative genealogy of the early Céras, and the following table is drawn up for purposes of ready and easy reference.</p>
+<p>Paternal line of Sengulluvan</p>
+<p>Imayavaramban Nedumeeralitop I.</p>
+<p>+aNareopal (daughter of Cola king</p>
+<p>Manaklki]|i)</p>
+<p>Sengutiuvag = 1ango-veqmil</p>
+<p>Kuftuvapcéral</p>
+<p>Maternal line of Senguttuwvan</p>
+<p>Magakkilli (Cola)</p>
+<p>Narconai (daughter)</p>
+<p>= Imayavaramban Nedumceralitun Senguljuvap Hango-Adigal Kuftuvancéral</p>
+<p>Maternal line of other Céras</p>
+<p>Vilavikkomip daughter (No. 1) daughter (No. 2) =Imayavarambag Nedumcéralitun = Selvakkadungo-Valiyatup ho re Narmudiccral Ajukaoipittuc- Perumcéral-lrumpogai ciralitun (or Kuttuvan-Irumpogai)</p>
+<p>=Veépmil-Anduvan Cellai</p>
+<p>Tumeéral-Irumpogai</p>
+<p>Proceeding to find a solution for fixing the date of Senguttuvan, we find that Perumcéralatan (probably Imayavaramban Nedumcéralatan) was defeated and wounded in the chest at Venni, otherwise Vennil,' by Karikala.”<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">10</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">11</a></sup></p>
+<p>The defeat was so crushing that the Céra king abdicated his throne.' The reference in the Ahananiyu is positive evidence for establishing the contemporaneity of Karikila and Imayavaramban, and Karikila could not therefore have been the contemporary of Senguttuvan. In other words, the theory that Karikila and Senguttuvan were contemporaries has little to support it. Imayavaramban must have died in the carly half of the second century A.D. We know from the Padippuppatie that Imayavaramban and Senguttuvan reigned for fifty-eight and fifty years respectively. It would appear that Imayavaramban had two queens and four sons, and one of them, Senguttuvan, was his successor. His brother Ilango-Adligal became an ascetic. Of the other two, Narmudiccéralitan seems to have been in charge of the northern part of the Kongu kingdom, the region where was the hill Nangi,® while Adukatpattuccéralitan was in charge of the Kuttandiu. The last two were princes ruling under the suzerainty of the emperor reigning from Vaijikkaruvir.</p>
+<p>For purposes of fixing the date of the epic a beginning must be made from the year a.p. 172 or 173 which is the probable year of the foundation of the Pattini temple at the Céra capital ; for Gajabahu, the king of Ceylon, who attended the consecration ceremony of the temple, came to the throne only in A.D. 171, and we have to assume that he must have visited India after he became king. The question of the Gajabahu synchronism has not found acceptance with the learned author of the History of the Tamils.” One argument is that the alternative reading for the word Kayavagu is Kaval, and if the latter reading were adopted, the edifice based on the Gajabahu synchronism would fall to the ground. We must emphasize the word if.</p>
+<p>The editor, who has consulted no fewer than eleven<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">12</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">13</a></sup> manuscripts of the text and fourteen manuscript copies of the commentary, and whose scientific precision and punctillious care in collating’ the manuscripts cannot be questioned, has not only adopted Kayavigu as the correct reading, but has also shown how there are two Gajabdhus mentoned in the Mahavamsa differing in age by a thousand years, and how Gajabihu 1 must be the king of Ceylon mentioned in the Varanlarumkadai as having been present at the festivities held in honour of Pattinikkadavul by Senguttuvan.</p>
+<p>The Mahavamsa® says : ‘After Vankanasikatissa's death, his son Gajabahukagimani reigned twenty-two years.’ He founded a number of wiharas and stipas. Dr. Wilhelm Geiger, the learned translator of the Mahavamsa’ has furnished in his introduction a list of the ancient kings of Ceylon with the length of their respective reigns both in the Buddhist era and the Christian era. In this list Gajabahukagfimani figures as the forty-sixth king, ruling from A.p, 171-193." This must have been the Gajabiihu who is celebrated in the Silappadikaram. It is asked” how a devout follower of the Buddha could embrace a new cult like the Pattini cult. The answer is simple. In those days the religion followed by monarchs was cosmopolitan in character. There was not much of sectarian rancour. To the people then, God was one and<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">14</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">15</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">16</a></sup><sup id="fnref:p38-4"><a class="footnote-ref" href="#fn:p38-4">17</a></sup> might be worshipped in any shape or form. In the epoch when there was no nice distinction between the established religion of the land and the dissenting sects like the Jains and the Buddhists, it is no wonder that Gajabihu built a temple in honour of the Pattinikkadaval. Among the popular deities in Ceylon, Pattipi Devi figures as the guardian of female chastity. ‘“T'wo wooden images of her and her husband in a cave at the Nikawaewa monastery are supposed to date from the eleventh century’! The most notable of the images of the goddess Pattini Dévi is an image in bronze, 4 feet 94 inches in height, discovered in Ceylon and presented to the British Museum in 1830. To deny totally a tradition which receives corroboration from an unexpected quarter, like the Pali literature of Ceylon, and thus to shake the corner-stone of carly South Indian chronology, would be a breach of the historical and critical method. For various reasons into which we need not enter here, the reference in the Silappadikaram cannot be to Gajabihu Il who figures in the history of Ceylon nearly ten centuries after the time of Gajubahu I. Thus the Gajabahu synchronism is explained, and the date of the composition of the Silappadikiram settled once for all. It was in the second half of the second century after Christ.</p>
+<p>At that time (circa A.D. 172) Senguttuvan was fifty years of age." Therefore, when he started for the north he was forty-seven, as he had spent three years there. In the light of the statement in the Padirpuppatin that he ruled for fifty years, it may be taken roughly that he ascended the throne when he was twenty years of age and must have died about A.D. 192. Senguttuvan must, therefore, have led the northern expedition about A.p.168, though these estimates cannot be accepted rigidly.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">18</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">19</a></sup></p>
+<p>That Senguttuvan took nearly three years for his North Indian expedition is evident from the following. While he was still in the north a certain Brahman, Madalan by name, sought the audience of His Majesty, and after his conversation with him, the royal astrologer informed him that it was thirty-two months since the latter left his capital.' Again two years before Sengugtuvan left for the north, Manimékalai was in Pubdr, and when she returned to Vaiiji after a five years’ tour, it is said that it was three years since Senguttuvan had left for the north. * Without going into further details, we may conclude that Imayavaramban ruled from circa A.D. 80-140 and Senguttuvan from circa A.D. 140-192.</p>
+<p>SENGUTTUVAN'S ACHIEVEMENTS</p>
+<p>The fifth Ten of the Padipruppatin is sung in praise of Céran Senguttuvan by the poet Paranar. Senguttuvan became the greatest of the C&amp;ra monarchs. From the padikam can be gathered some knowledge as to his achievements. These can be categorically mentioned here.</p>
+<p>(1) The success over the northern kings in his campaign to the Himalayas to get a stone thereof to carve out an image of the Pattinikkadavul,</p>
+<p>(2) The lifting of cattle from the Idumbil forest tracts. It is said that on his return from the northern expedition the king spent some time on the outskirts of this forest.”</p>
+<p>(3) The defeat of Nannan Vénman or simply</p>
+<p>Nannan, the chieftain of the Vélir, and the occupation of his capital Viyalir.”<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">20</a></sup> (¢) The overthrow of a confederacy of nine Colas at Neérivayil' which was near the southern gateway of the ancient Ugaiydr.” (5) The overthrow of seven kings and the wearing of their respective seven garlands in his crown in commemoration of his heroic deed.” (6) His success over the Kongar' who can be identified with the Gangas, also called</p>
+<p>Kongudegarijakkal. During this encounter</p>
+<p>Koguhtr was completely devastated as the</p>
+<p>Padiypuppatte has ic." There is a Koduhimédlu today in the division of Punnidu of the Mysore state." (7) His successful naval engagements and specially the battle of Mahi" where the vémbu® or margosa tree of Palaiyan was destroyed.</p>
+<p>It may be noted in passing that his naval engagements were so striking and decisive that he earned the title of Kaglalpirakkottiya</p>
+<p>Vélkelukuttuvan.” This can appropriately be compared with the statement’ made at different places in the Siappadikaram. Most of these are corroborated by the Silappadikaram which gives a detailed account of his expedition to the<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">21</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">22</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">23</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">24</a></sup><sup id="fnref:p41-5"><a class="footnote-ref" href="#fn:p41-5">25</a></sup><sup id="fnref:p41-6"><a class="footnote-ref" href="#fn:p41-6">26</a></sup><sup id="fnref:p41-7"><a class="footnote-ref" href="#fn:p41-7">27</a></sup><sup id="fnref:p41-8"><a class="footnote-ref" href="#fn:p41-8">28</a></sup><sup id="fnref:p41-9"><a class="footnote-ref" href="#fn:p41-9">29</a></sup> north to secure a block of stone to make the image of the Goddess of Chastity, and if we are to believe the account in the epic, this was the last of his achievements; for Magdlalan has drawn attention' to all the six achievements mentioned above.</p>
+<p>The poet Paranar refers to five of these seven achievements. The two, which arc not mentioned by him, are his northern expedition to get a stone for the Pattini, and his success at the battle of Nérivayil. If we place his achievements in chronological order these two were his last, and the northern expedition was the last of all. It would be appropriate to say that when Parapar sang of this Céra, he had not undertaken these things. These deeds were done after Paranar sang the Padipruppatiu. From the absence of any mention by Paranar of these last two of his achievements, an endeavour has been made to distinguish - Vélkelukuttuvan from Senguttuvan.* And in this the correspondence of the five incidents, which marked the earlier activities of the king, has been ignored, with what valid reasons we cannot see. In the writer's opinion, Vélkelukuttuvan is another name for Senguttuvan.</p>
+<p>AN ESTIMATE OF HIS CHARACTER</p>
+<p>Bold and powerful, Senguttuvan was able to bring under his control not only his own neighbours, the Pandya and the Cola, but also to carry his conquest so far north as to earn the title of Imayavaramban (literally ‘one, the territorial limits of whose empire extended to the Himalayas’). We know his father had carried his arms up to the distant Himalayas and hence came to be distinguished as Imayavaramban Nedumcéralatan. Already mention has been made of the achievements which<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">30</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">31</a></sup> Senguttuvan had to his credit, and which entitle him to be ranked with the great emperors of Ancient India. We shall here call attention to a few outstanding traits of his character. The rather horrid detail of his having made the womenfolk of Palaiyan drag the margosa tree with a rope made of their twisted hair’ may be dismissed as a poetic exaggeration, though there may be truth in the statement that he made the northern kings carry the stone [or the Pattipi on their heads. These details and especially the fact of his making prisoners of the vanquished and the retreating foes, which evoked scathing comments from the Pandya and the Cala sovereigns of his time, go to prove that Senguttuvan was too severe an avenger of wrongs. The above incidents smack of the aswra form of warfare so eloquently described in the Kaunlaliyae Arthasastra.* Notwithstanding these incidents we find the king to be God-fearing and possessing a religious bent of mind. He was superstitious and had faith in astrology and astronomy. This is borne out by the fact that he set out on his northern expedition at an auspicious hour. That he was religious is seen [rom his prayers in the temples of Siva and Vispu on the eve of his historic march to the north.”</p>
+<p>Besides, he was a patron of arts and letters. He spent his time in amusements which consisted of dancing and singing. It is said that a number of these dancers went along with him to the north. That this was an ancient war-practice is seen from the Ramayana, where it is said that actors and dancing-masters followed the army of Satrughna." He rewarded learned men with presents, some of which were invaluable. The gifts received by Paranar and Madalan may be quoted as instances in point. Senguttuvan had a fine artistic mind as is seen from the<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">32</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">33</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">34</a></sup> fact that he went all the way to the Himalayas in order to fetch a good stone to carve out an image of Kannaki.' That he was a follower of the established religion of the land and that he was a Ksatriya by caste are evident from the fact that he engaged himself in the performance of Védic sacrifices, after the temple was constructed and conscerated to Kanpaki. From this time until his death it appears that he took to a life of ease and peace, penance and prayer, his mind being centred on the study and practice of dharma.®</p>
+<p>He was a great soldier and a bold warrior. The prowess of his arms was felt throughout the Tamil land, the Cola and Pandya being his tributary allies, He carried his sword as far as the Ganges, and brought the whole of India under his suzerainty. According to the Flarihara Caluranga, a manuscript on War written by the minister of Pratiparudra, the Kabanda engages in a dance, usually known as the devil dance, whenever a thousand §iiras fall dead on the field of battle, or when a §ira kills one thousand able heroes in a battle. Viewed in this light, and from the fact that the Kabanda danced his dance in glee, blessing Senguttuvan for the sumptuous food for him and his companions, it transpires that Senguttuvan was a §ira and a vira. With unlimited power at his disposal and being a vigorous ruler, Senguttuvan was able to keep peace in his vast and diversified empire for a full half-century. This would in itself be ample proof of his greatness. No doubt he is the most memorable figure in the history of ancient Tamil India.</p>
+<p>VII</p>
+<p>KARIKALA IN THE &#36;11.4 PPADIKARAM</p>
+<p>Another king much celebrated by Ilango-Adigal next only to Senguttuvan, is the Cola king Karikala. If we<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">35</a></sup> are to believe the account in the Porunararruppadai’ Karikdla was a posthumous child and son of Uruvappahrér-Ilanjétcenni. He began to reign when he was a mere child. It is said that in the battle of Venni, Tmayavaramban was wounded and the victory was won by the boy Karikila.* His was a benevolent form of administration.” His interest in irrigation and consequently in agriculture is seen from his construction of embankments for the Kivéri as testified to by the Leyden grant.! For this work, it is said that thousands of Ceylonese lnbourers were employed.</p>
+<p>The text of the Silappadikdram contains three references to Karikiila.” The first reference is to his military prowess. Here he is called Tirumavalavan, which term, it is worthy of note, occurs in the Pattinappalai (1. 299) of Kadiyalir Uruttirapkannanir who was the recipient of 1,600,000 gold pieces at the hands of Karikila (Il. 19-21). This internal evidence establishes beyond doubt the contemporaneity of the poet and the king, a chief plank in determining the date of Karikila, The second reference gives him the full name of Karikilvalavan by which term the Puyandwiizu 66 mentions him. In the third reference in the text referred to above, we have the story of Karikala’s daughter who, finding her husband, the ruler of Vafiji, being washed away by the floods, plunged courageously into the waters and rescued him by the power of her chastity. It is unfortunate that we have no more details about this incident, not even the names of that daughter and her husband.</p>
+<p>An instance of his military prowess can be said to be the carving of the bow emblem on the Himalayas and the consequent overthrowing of the Arya monarchs of the<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">36</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">37</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">38</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">39</a></sup> north. This march was prompted by the fact of the intrusion of the northern kings into South India. As if to corroborate this statement the Silappadikiram elsewhere evidences the fact that Senguttuvan was an ally of Avanti (Ujjain in Milva), and of the kings of Vajra and Magadha. We have records, literary and epigraphical, which testify to such invasions during the epoch of the Nandas and the Mauryas, There was a reaction. Powerful southern kings like Karikila, Imayavaramban Nedumctralitan and Senguttuvan led expeditions to the north and their unqualified victories stemmed the tide of political invasions from the north for the time being; for we know Samudragupta carried his victorious arms to the very south, The extant commentaries on the epic regard Karikila as the contemporary of Senguttuvan, the hero of the Vaiijikkdindam of the epic. The commentators say that the Cola king under reference in the Puharkandam and even later was Karikilacelan.! But this militates against the indications furnished by the text of the Silappadikaram. That a certain king by name Karikala lived, and that he was an ancient monarch is testified to us by the anthologies of the Purananiizu and the Ahananityn, besides other Sangam works. Here are celebrated the achievements of the Cola Karikala, and if we compare these achievements with those referred to in the Silappadikaram, it is just possible that the Cala under reference is no other than Karikila.</p>
+<p>In describing the two achievements of Karikala—the march to the Himalayas, and the festival of bathing in the first freshes® of the Kaveri, the poet refers to them as past incidents by the significant expression annal, making us infer that Karikila lived a little before the epic was composed, and not very far removed from the date of its composition. The next question arises as to who this<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">40</a></sup> Karikila was, and what was his relationship to Céran Senguttuvan. In the padikwm, the prologue to the poem, Senguttuvan's mother is said to be a daughter of the Cola king, and her name was Nageonai. According to the Padirruppatin (the fourth Ten) there was one Cola Manakkilli, His daughter must be the mother of Senguttuvan and her name was Nageonai, Mapakkilli in his turn must have been the son of Karikila. In the light of this relationship, Karikila must have been the maternal great-grandfather of Senguttuvan and not his grandfather as some scholars would have it, If the latter relationship can be accepted, Manakkilli would stand by himself, and it would be difficult to find for him a proper place in the genealogical list. IHence it stands to reason that Karikila must have lived a generation before the age of Senguttuvan, and could not therefore have been his contemporary.</p>
+<p>Incidentally we may remark that the Karikila of the Silappadikaram or of the Sangam works has nothing to co with the Karikala represented to be a contemporary of Trilocana Pallava and Cilukya Vijayaditya of the early fifth century a.p.* It is still a moot question who this Trilocana was and when he lived." Even if his date anc identity were established, and there is no reliable testimony to establish it, there is nothing to prevent another Karikala having flourished in Puhdr a few centuries later. If the reference in the Ahananiyu® has any significance at all, it shows, as has already been said, the contemporaneity of Imayavaramban Nedumcéralatan and Karikila. Though<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">41</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">42</a></sup> we cannot definitely mark out the chronological limits of Karikila’s career, it is reasonable to assume that he lived at the commencement of the second century a.pn. It seems to be certain that at the accession of Senguttuvan to the Cara throne (circa A.D. 140) Karikila was dead, and Manakkilli was reigning. For, according to the account preserved in the Siappadikaram, Sengutiuvan had to interfere in the disputed election to the throne of the Colas," and it needs no stretch of the imagination to deduce that this was the consequence of the death of Manakkilli’s son. The conclusion is irresistible that the duration of the reigns of Karikila and Manakkilli was comparatively short. According to the evidence cited by the Uraipeyukatturai it was Perumkilli or Perunarkilli that succeeded Manakkilli, or probably his son Nedumkilli, and was reigning at Uraiylr at the time of the consecration of the Pattini temple. From this foregoing evidence the following genealogical list of the early Colas of the first and second centuries A.D. can be drawn.</p>
+<p>Tanjéfcrnni</p>
+<p>Karikila</p>
+<p>Peruvigarki]li Manaklkilli (died on the battle-field with</p>
+<p>Nedumcéraliitan) i</p>
+<p>(Nedumbkilli) Nageonai ieee da = Nedumcéralitan</p>
+<p>Perumki|li alias Nalamki]li Killivalavan Perunagkilli Sengut{uvan</p>
+<p>VIII</p>
+<p>THE POLITICAL CONDITION OF NORTH INDIA</p>
+<p>The Silappadikiram also gives an insight into the political condition of North India in the first three centuries of the Christian era. This was the dark period of<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">43</a></sup> Indian History so far as North India was concerned. But the recent researches of Dr, K. P. Jayaswal in his History of India, A.D). 150-350, have shed much light and lifted up the veil of gloom. It was only under the Guptas that North India regained its old position of prestige and pre-eminence. During that period, which extended for more than two centuries, there wis no towering personality of prowess and valour to meet a strong foe like Senguttuvan. The whole region was divided into a number of petty principalities over each of which was a chieftain. It is said that there were as many as one thousand chieftains whom Senguttuvan had to encounter single-handed.' Though this number is an exaggeration, it demonstrates that there were a good number of small and independent states. Apparently, these different chiefs were enjoying autonomy. The principal kingdoms mentioned in the epic were Avanti, Vajra, Magadha and Malva.? We know by their gifts of choice presents that the first three acknowledged the overlordship of Karikala. The king of Malva was an ally of Senguttuvan. Some of them became jealous of the arms of the neighbouring monarchs. Hearing that a south Indian king like the powerful Senguttuvan was acvancing towards their kingdoms, some of the prominent minor rulers, Uttiran, Vieittiran, Uruttiran, Bairavan, Cittiran, Singan, Tanuttiran, and Sivétan, joined together under the common leadership of Kanaka and Vijaya, and went to meet Senguttuvan encamped far from the north of the Ganges.’ The scene of action mentioned is Kuyildluvam.</p>
+<p>The political situation in the north was quite favourable to the south Indian conqueror. The Andhras were in the position of allies. Kaniska, the other powerful king, was already dead. The smaller chieftains were not strong enough to offer a bold front to the strong arms of</p>
+<p>* Canto xxv, Il. 160-6, 2 Canto v, Il gq fT,</p>
+<p>A Canlo xxvi, Il. 180-6, a conquering monarch like Senguttuvan, The result was a crushing defeat for the northerners. Excepting those who had been slain and who had fled from the field ot battle in fear and in different disguises, other important leaders were captured as prisoners of war, taken to the distant south as a mark of humiliation, and thrown into prison after being shown to Senguttuvap’s brothermonarchs, the Pandya and the Cola. Vr It wouldl not be out of place to refer here to the Yavana-nilu and the Malva region which find mention in the Silappadikdram. According to the padikam of the second Ten of the Padigruppatin, Imayavaramban put the Yavamas to disgrace by pouring ghee over their heads. The Yavanas are mentioned frequently in Tamil literature including the Silappadikiaram.' These were originally foreign traders with whom the Tamils had commercial transactions. But by the time of Senguttuvan they had settled in India and, according to the Silappadikaram, had their own flourishing and independent nade, probably the Indus region. They seem to have been very wealthy for diamonds formed part of the tribute paid by them. It appears that they acknowledged the overlordship of Senguttuvan by paying tribute to him.</p>
+<p>Mention is again made of the aid given by Nirruvar- Kannar. The late Mr. Kanakasabhai identified them with the Satakarni.® According to the version in the epic these were apparently a class of people having their residence in the Ganges tracts. It is said that they helped Senguttuvan with boats to cross the Ganges.” The context does not warrant it to be the action of a particular indivi-<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">44</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">45</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">46</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">47</a></sup><sup id="fnref:p50-5"><a class="footnote-ref" href="#fn:p50-5">48</a></sup> Satakarni' it must be Siva Sri Pulumiyi (A.p. 163-170). In fact the neutrality or rather the alliance of the Andhras was a preliminary condition for the success of the northern expedition of the Céra monarch. That the Andhras conquered Magadha and established an All-India empire cannot be gainsaid. Light comes from an unexpected quarter which helps us to identify Balakumira and Vijaya. In this connexion Ptolemy’s reference to Balcokourous is of capital importance. Baleokourous is perhaps a corrupt form of Bilakumira, Him Ptolemy refers to as a contemporary ruling prince about A.n. 160. From the fact that Bilakumira belonged to a collateral line of the Andhras it can be inferred that he was an ally of Senguttuvan. A certain Sitakarni was the imperial ruler at this time. He was perhaps Yajinéri Sitakarni or Pulumdyi. According to the account of the Matsya Purana, Yajfiaéri was succeeded by Vijaya, a usurper. If we are to believe the epic account, this Vijaya was the son of Bilakumira, What is remarkable is the coincidence of cates, which fixes Senguttuvan in the latter half of the second century A.p.”</p>
+<p>Before we close this section attention may be drawn to the futile attempt made by some scholars to identify Kanaka and Vijaya with Kaniska and Vijayakirti of Khotan. According to Tibetan sources, shortly after A.D. 120, an expedition against India was undertaken by Kanika in connexion with Vijayakirti king of Khotan and the king of Guzan. This Kanika is identified with Kaniska ; but as Prof. F. W. Thomas points out’ this is in conflict with Taranitha’s statement. According to the Professor, Kaniska lived in the Mauryan epoch. Tf on<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">49</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">50</a></sup> the other hand, Kaniska is identified with king Kanika, then Kanika ‘must have started on his career from the Khotan country’. The evidence of the Kalpanamanditika and of the Maharijukanikalékha points in the same direction. It is also to be noted that at the time of the expedition of Vijuyakirti to India, the ruling prince in Khotan was Vijayasimha. Last but not least is the tradition that Kanigka left India after his conquest and went back to Khotan. Lxcepting the accidental identity of the names Kanaka and Vijaya, other events connected with them have no bearing on the historical data furnished by the Silappadikaram.' Vasiska had succeeded® Kaniska in A.p. 152, If Chinese historical sources which mention the history of western countries down to A.D. 125 are to be believed, we have to take it that Kaniska rose to power after A.n. 125; [or he is not mentioned in the Chinese books. It is impossible by any stretch of imagination for a Khotan prince to invade, conquer India up to the Cuanges—for according to the Silappadikiram the battle was fought on the banks of the Ganges—and to found an empire. It could not stop with this. Having firmly established himself, he heard of the distant Tamil kings and spoke slightingly of their prowess. All this in the course of less than twenty-five years is an impossibility. Hence this identification cannot stand a critical examination.</p>
+<p>THE POLITICAL CONDITION OF SOUTH INDIA</p>
+<p>From the foregoing account we have a rough estimate of the political condition of the Tamil land at the beginning of the Christian era. The three powerful kings were the Céra, the Cala, and the Pandya. The Pallavas of<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">51</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">52</a></sup> Kaiici were yet to come. Wars among these states were frequent. Often two kingdoms joined together against the third.</p>
+<p>THE CERA KINGDOM</p>
+<p>In the section on geographical data an attempt has been made to locate the nadus of the ancient Céra kingdom. These were broadly classified into the maluinddu and the kadalmalainadu, The malainidu (literally, mountainous country) was the Kongunadu, a part of which comprised the territory now occupied by the Salem and Coimbatore districts. Here was the famous capital city Vaifijikkaruviir. Here the Kollis and the Anamalai range are the chief hills, and it may be remarked in passing that the Anamalais are said to contain lofty peaks. The districts of Malayila (the territory covering modern Malabar) were known as kadalmalaingdu (region of seas and mountains). Here the chief divisions were Kuttanidu,’ Kudanadu and the Palinadu. The term kutla means lowlands and apparently the reference is to the backwaters of the Malabar region. Probably it extended from Cranganore to modern Trivandrum. The Kudanddu covered the territory from opposite the Palghat gap to South Kanara and Coorg. The region of the Poraiyan, (literally, small hilly tracts), extended from Palghat to the Kongunaclu proper.</p>
+<p>The Céra king was known generally as Kudavarkdman or the lord of the western region. His other titles were Kuttuvan, Kongan, Piliyan, Poraiyan, etc. This extensive Céra kingdom, infested here and there by lofty hills, could not have been ruled directly by the central authority. If we analyse the available data, the inference forces itself on us that these different nadus were the various divisions of the empire, each division under the charge of a governor or viceroy who was appointed by and t Pudirg., glossary, p. 168. who owed allegiance to the Céra king reigning at Vaijikkaruvar. From the nature of the materials before us, it is not possible to say when these nddus were conquered and by whom. But at the time when the Silappadikaram was composed, or even long before it, these nadus formed part and parcel of the Céra kingdom. By extending their mighty empire, the Céras occasionally earned the titles of Puhar-Selva and Imayavaramba. The Cera state had international relations, or more appropriately inter-state relations, not only with its immediate neighbours, but also with distant rulers. The enemy kings were conquered, and often their states were annexed. Sometimes the defeated monarchs were reinstated under certain conditions. At the time of which we are speaking, the Céra kingdom was the most powerful and the most wealthy of the Tamil kingdoms.</p>
+<p>THE COLA KINGDOM</p>
+<p>At the commencement of the story in the Silappadikaram, the ruler of the Cola kingdom was Kunavarkoman, and the kingdom had two capitals Uraiyir and Puhar. The ruler of Uraiyir was Manpakkilli or more probably his son Nedumkilli. According to the Manimékalai, Mavanpkilli or Killivalavan was the ruler of Puhar. His younger brother was Ilamkilli (also Nalamkill). There was a civil war between the Uraiyir and Puhar Kills. The most important battle was fought at Kariyaru where Nedumkilli was slain by Iambkilli. Nedumkilli, it may be remembered, was the uncle of Senguttuvan, and he had a son Perumkilli or Perunarkilli. The succession was disputed, and Senguttuvan had to interfere. In this connexion he had to overthrow a confederacy of nine Calas, and ultimately he succeeded in enthroning his uncle’s son Perumkilli, From this it is reasonable to assume that, besides the two capitals, there were other small semi-independent states within the Céla kingdom where minor chieftains reigned, but all of whom acknowledged the overlordship of the Cala at the capital. It is worthy of note that the Colamandalam extended as far as Kiiici, which belonged to Karikila as provided by independent testimony.</p>
+<p>The importance of Pubir was not long-lived. Anticipating the forthcoming devastation of the city, the Bita at the Bitacatukkam, which was brought from Indra’s abode by Mucukunda, was removed to Vaiji by the Céra king.* The destruction of Puhdr by the erosion of the sea was effected during the period between the time when Manimékalai left Puhdar on a tour to Manipallavam and other places, and her return after nearly five years. This was probably in the year A.p. 170. Notwithstanding the ruin of the city, Puhdr continued to be the capital, though diminished in importance. Once more Uraiyiir rose to prominence as the chief seat of the Cola monarchs. At the time of the establishment of the Kanpnaki temple at Vaiiji, the Cala ruler was Perunarkilli (also Perumbkilli)” who also had a temple built for her at Uraiyfir, his capital.</p>
+<p>THE PANDYAN KINGDOM</p>
+<p>Proceeding to speak about the Pandyan kingdom, Madura was flourishing as the capital of Ariyappadaitanda Nedufijeliyan.! It was a busy centre of trade and commerce and attracted even people like Kovalan and Kannaki. But the city was not to flourish long. Neduiijeliyan ordered the unjust execution of the innocent Kovalan and this cost the king's life and the destruction of the city. The ancient Pandyan kingdom had another capital at Korkai. From the Uraiperukatturai it is seen that at Korkai, was reigning Vepriverceliyan (also Tlamjeliyan) at the time when Senguttuvan was in the north.<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">53</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">54</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">55</a></sup> Ilamjeliyan was the younger brother of Ariyappadaitanda Nedluiijeliyan or simply Nedufijeliyan. The latter was a man of letters," and was a patron of literature. During his reign Korkai was the seat of the Yuvarija who was the king's own brother. The latter was crowned king while Senguttuvan was absent in the north.* Finding his country suffering from a disastrous famine, he ordered the sacrifice of a thousand goldsmiths as an offering in honour of the Goddess of Chastity installed in his capital. He was also known as Verrivérceliyan.,” It is believed that after he became king he took the title of Nanmaran. Nanmigun had a son Nedufijeliyan of Talaiyalangdnam fame and a grandson of Ukkirapperuvaludi.® This Peruvajudi with the attribute Kanappértanda was a friend and contemporary of Perunarkilli (Rajastiyamvétta) and the Céra Marivenka.”</p>
+<p>OTHER KINGDOMS</p>
+<p>In the above outline of the political condition of South India mention has been made of the three chief Tamil kingdoms. But a study of the Sangam works, especially the Puyananiiyn and the Ahananiipu, points to a number of petty kingdoms ruled by chieftains of minor importance besides these three major kingdoms. There is not enough material to deal in detail with these chiefs. But a reference has to be made to the Kongilamkdéar, or simply the Kaéar, whose country went by the name of Tulunadu;® and these Koéar can be identified with the Satyaputras of the Aédkan inscriptions.” According to<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">56</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">57</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">58</a></sup><sup id="fnref:p56-4"><a class="footnote-ref" href="#fn:p56-4">59</a></sup><sup id="fnref:p56-5"><a class="footnote-ref" href="#fn:p56-5">60</a></sup><sup id="fnref:p56-6"><a class="footnote-ref" href="#fn:p56-6">61</a></sup> the testimony of literature, there was one Kongunidu which seems to have been comprised of the Céra kingdom, the Tuluniglu, and the country of Gangar and Kattiyar.</p>
+<p>Our investigation would be incomplete if we did not mention other countries and peoples, mostly of South India, which were antagonistic to Senguttuvan. These are the Kalingar, the Karundtar, the Bangalar, the Gangar, and the Kattiyar.'</p>
+<p>The Kalingar were the people of Kalinga, whose history can be traced back by independent testimony to the later Vedic and epic periods. It continued to be a powerful kingdom during the time of the Nandas and the Mauryas. We get a glimpse of the ancient history of Kalinga in the Silappadikaram. There were two famous cities, Singapura’ and Kapilapura, ruled over respectively by Vasu and Kumara, of cognate relationship. Civil wars between them were common.’</p>
+<p>The Karunatar, on the other hand, were the Kanpaca people who are described as being hard-hearted and fierce. Karunigu means elevated country. Possibly the reference is to the people who occupied the plateau which was above sea-level. It may possibly refer to the region now occupied by the Mysore country." The Sangam literature knows again of a people called Vadukar who are also partly identified with the Kanarese people and partly with the Telugus. The term simply means ‘people of the north’ and hence must be the north of Tamilagam. Who the Bangalar were it is difficult to say; but it may be that they were the people of Bengal. We know from the<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">62</a></sup> Buddhist legends that there was intercourse by sea between Bengal and Ceylon at least from the fifth century 3.c. when Vijaya is said to have landed here. It is reasonable to suppose that the route lay through the Coromandel coast. No doubt its effects were felt by the Tamil countries as well. The Gangar can be said to be the people of Gangaviili whose capital was Talakad. The Kattiyar are often mentioned in the Sangam works," and they seem to have occupied the territory lying to the south of the Vadukarbiimi. Apparently these were small chieftains who enjoyed independent rule. During the days of the Vijayanagar empire their descendants were ruling over the territory now occupied by the Salem district.*</p>
+<p>CEYLON</p>
+<p>The mention of Gajabahu, the king of Ceylon, as having been present at the installation ceremony of the Goddess of Chastity is significant from more than one standpoint. It shows the frequent intercourse between Ceylon and South India. According to the Mahavamsa the invasions by Tamil kings into the kingdom of Ceylon were pretty frequent, and were resented by the Ceylonese. We hear of an old woman complaining to Gajabahu that among the 12,000 persons taken away by Karikila for making an embankment on the Kaveri, was her only son. Notwithstanding this, the Ceylon king's relations with Senguttuvan were cordial. As became an ally, he was present at the celebration of his victorious march to North India. ‘South India and Ancient Ceylon’ is a fascinating subject of study for a student of South Indian History, and it is hoped that a fuller treatment of the subject will be undertaken in the future.”<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">63</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">64</a></sup><sup id="fnref:p58-3"><a class="footnote-ref" href="#fn:p58-3">65</a></sup></p>
+<p>SOME FEATURES OF THE ADMINISTRATION</p>
+<p>Long and laborious research in ancient Indian polity has tended to remove the misconception generally prevalent that all ancient Indian monarchies were autocracies. The consensus of opinion among scholars of the modern day is that the ancient Indian monarchs were not autocratic, but were subject to the laws of the land both customary and statutory. There were democratic institutions in the country which kept the king under control and prevented him from acting unduly on his own initiative. Such institutions were common both in North India and South India.!</p>
+<p>But confining ourselves to South Indian polity we may make the statement that the king was benevolent and cared for the promotion of the welfare of his subjects. We know how the Cola king Karikila converted jungles into regions of fertility and wealth and how he undertook large irrigation schemes. There are stories told of his even-handed justice.* So was known the Dindyan Nedudjeliyan who gave up his life when he heard that he had meted out unjustifiable punishment to the innocent Kévalan. These instances are enough to prove that the king was no autocrat.</p>
+<p>ASSEMBLIES</p>
+<p>In the conduct of his administration the king was assisted by the assembly of five (aimperum-kuln) which consisted of the minister, the purdhila, the commander-in-chief, an ambassador and a spy, and by a group of eight officials (enpérayam), the superintenclent of the accounts, the head of the executive, the officer of the treasury, the chamberlain, the representatives of the citizens, the commander,<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">66</a></sup> the chief of the elephant-warriors and of the horsewarriors.’</p>
+<p>To illustrate ; King Senguttuvan was served by Villavankddai, the commander of the land forces, and Alumbilvel, the superintendent of income and expenditure. Safjaya and Nila were the chief messengers. Saiijaya was the head of the Kaitjuka-miikkal. The spies are described as wandering in different disguises in the capitals of the other kingdoms while the spies of other kings were going about in Vaiiji. The king consulted his officials before he undertook any business. That the queen attended such a council and had her say in the questions debated upon can be presumed from the fact that Senguttvan’s queen [langdvénmil was present in the Council Chamber and took part in the discussion when the question of erecting the temple to Pattini Dévi was decided.® The monotony of state business was often enlivened by dancing and music by the class of, Sikkaiyar whose head was Kiattulpatuvon.” The kingship was generally hereditary,” and the king reigned according to the laws of the land. As has been pointed out already the theory of Marumakkattiyam as prevalent among the Céras is not supported by the Silappadikiram. On the other hand its evidence nullifies any such theory. The king knew the evil effects of tyrannical rule” and hence endeavoured to do justice.</p>
+<p>FLAGS, ETC.</p>
+<p>The three kings of the Tamil land had as their respective standards, the bow, the fish, and the tiger. They<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">67</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">68</a></sup><sup id="fnref:p60-3"><a class="footnote-ref" href="#fn:p60-3">69</a></sup><sup id="fnref:p60-4"><a class="footnote-ref" href="#fn:p60-4">70</a></sup> were further distinguished by garlands of palmyra, margosa, and atti leaves and flowers. We search the texts in vain for a national Hag, for politically India was then divided into many nations each called after the name of their respective tribes.</p>
+<p>CONDUCT TOWARDS PRINCES</p>
+<p>Refractory sons were severely dealt with. The examples of Manunitikanda Cala, and Killivalwvayp are furnished by the epic. When it was feared that some prince would stand in the way of the legitimate heir succeeding to the throne, the former took to a life of renunciation. Tlangd-Adigal, the brother of Senguttuvan, is a case in point.</p>
+<p>INTERREGNUM</p>
+<p>Sometimes it so happened that there was an interval between the decease of the reigning king and the appointment of his successor. This was what happened at the death of Nedudijeliyan by the curse of Kanpaki. Then the council was in charge of the kingdom till Tlamjeliyan, the Imperial Viceroy at Korkai, was elected to the throne.’</p>
+<p>ROYAL AMUSEMENTS</p>
+<p>Among the royal amusements were dancing and music by professionals. The king often retired to what may be called a pleasure resort, ilavandikaippalli. He was generally accompained there by his queen. It is said that Senguttuvan spent some time in that park in the company of his queen Ilangdvénmal.*</p>
+<p>RELEASE OF PRISONERS</p>
+<p>Among the festivities of the state figured the king's birthday. It is called Perunal (also Perumangalam) when there was a general release of prisoners. Such general<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">71</a></sup> amnesty was also granted on other similar occasions. For example, on the occasion of the founding of the temple of Pattini Dévi, Senguttuvan ordered the release of prisoners,</p>
+<p>TULRABARADANAM</p>
+<p>The tulibdaradanam was a redeeming feature of the royal festivities. It was a gift of gold to the deserving, generally a §rélriya, equal to the donor’s weight. It figures as one of the sixteen mahadanas as prescribed by the Puriinas like the Maisya and the Linga Puranas.* Itis said that Senguttuvan made this gift to the Brahman Médlalan® on the banks of the Ganges after he had had the stone intended for the image of Kannaki bathed in the sacred river.</p>
+<p>DEPARTMENT OF FINANCE</p>
+<p>The department of finance was under the control of a body of officials who went by the name Kavidimakkal. Perhaps the Kividi was the chief finance minister who looked after the collection of revenues in the right season and in the proper way. He was one of the five officials whose advice was sought on questions of state finance by the king. His establishment went by the name ayakkanakkar, which, it is said, announced a remission of taxes when the temple of Kannaki was founded.</p>
+<p>COMMERCE, A SOURCE OF REVENUE</p>
+<p>As a source of revenue commerce came only next to agriculture. There was active trade by land and sea. It is said that bales and cartloads were numbered and marked (kanneluttn). The merchants were the wealthiest community in the land and the king befriended them by honouring them with titles. Etti® was one such title.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">72</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">73</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">74</a></sup></p>
+<p>TREASURE TROVE</p>
+<p>We hear of an Etti Sangaman, a flourishing merchant at Madura.! Treasure trove was generally the property of the state, and tended to swell the royal exchequer. But so far as the Pindyan kingdom was concerned we hear that the Pandyan Nedufjeliyan issued a proclamation to the effect that treasure and other legitimately acquired wealth belonged by right to the discoverer.</p>
+<p>This proclamation was the result of a representation made to the king by a poor young poet who was punished by the subordinate officials. Thus this was an exception and not the rule. The presents of the hillmen (like those at the Nilgiris) to Senguttuvan® and the tributes by sub-jugated monarchs were other sources of revenue, though the income from these items could not have been much.</p>
+<p>The chief item of expenditure was connected with the civil and the military establishments of the state, An idea of the military expenditure will be apparent from the number of ‘the fourfold army and commissariat which followed Senguttuvan on his northern expedition,”</p>
+<p>Chariots van we oe 100</p>
+<p>Elephants or _ se 500</p>
+<p>Horses _— ave cee 10,000</p>
+<p>Carts and carriages . cr 20,000</p>
+<p>Kaiijukar cs es we 1,000</p>
+<p>Dancing-girls wor 102</p>
+<p>Musicians oe , ars 208</p>
+<p>Jesters vis e's Vee 100</p>
+<p>WARFARE</p>
+<p>We have seen that the army of the ancient Tamils consisted of a fourfold classification of chariots, elephants, cavalry and infantry. The chief defence was by means<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">75</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">76</a></sup> of well furnished fortifications. The battlements and ramparts were mechanically provided with efficient mechanisms containing curious devices in the shape of monkeys, kinglishers, sows, vultures, serpents, horses and swans.’</p>
+<p>Before the king left his capital he entertained his soldiers with a grand feast and sent his sword and umbrella on the state elephant in dvanee, on an auspicious day. Alter having prayed to the gods in the temples of his city and in the Yajnadidas the king actually left his town. This was what Sengugtovan did on the eve of his northern expedition.” Such of the heroes as showed a bold front to the end and died, were honoured with Virakkal or Niwdukal, monuments raised in commemoration of their deeds of valour of which a good number are even now brought out by the spade of the archacologist. Before the actual operations, an ultimatum was generally sent to the enemy king to the effect that those who did not voluntarily surrender would have to submit to the horrors of war.”</p>
+<p>A number of musical instruments were displayed on the field of battle. These were kodumpazai, neduvayir, murasam, pandil, etc. The kings who still opposed him in open war were taken prisoners after their defeat and released on their submission. The wars were so fierce that the soldiers sometimes cast off their arms and escaped in the guise of ascetics, musicians and cancers, Brahmans and other non-combatants.” This points to the prevalence of ethical standards in ancient warfare in South India.</p>
+<p>DEPARTMENT OF JUSTICE</p>
+<p>Passing on to the department of justice we notice that the chief magistrates who sat in the hall of justice (Arakkalam) when they disposed of cases were Brahmans, The idea</p>
+<p>Canta xv, Il. 206-16. 2 Canto xxvi, Il. 52-66.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">77</a></sup> was that those dispensing justice must be versed in the law codes.’</p>
+<p>Though the kings were actuated by the best of motives in meting out justice there was sometimes a miscarriage as we note in the case of Kavalwn.* There were jails and superintendents of jails." As already noticed there was a periodical release of prisoners. Usually capital punishment was awarded in cases of theft. Among others the six chief offenders according to the laws of the state were false witnesses, pseudo-sanmydisins, unchaste women, dis loyal ministers, adulterers, and tale-bearers.*</p>
+<p>VILLAGE ADMINISTRATION</p>
+<p>Already we have seen that the empire was divided into nagus (perhaps answering to modern provinces) and a subdivision of the nadu was the kitgram (district). But the village was the unit of administration.</p>
+<p>Every village had a mamam or the village sabhi, where the elders transacted the business of the village. There were certain tribal settlements in the hills and forests. The Eiynar settlement may be cited as an example. Txcepting these settlements, the villages in general were not isolated groups far away from the link of humanity. There was active intercourse, political and commercial, between village and village and between village and city. Learned men and pious Brahmans of one kingdom felt at home in alien kingdoms. To cite an instance, the Brahman of Mankidu, a village in the Céra ndadu, visited sacred places as far as Cape Comorin through the Cala and Pandya kingdoms. In spite of the gloomy trail through woods and jungles the roads were safe. There were officials appointed by the state to look after the welfare of the villages, and these were to a large extent responsible<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">78</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">79</a></sup> for the peace and security of the rural parts, They were often aided by the village assembly.</p>
+<p>GEOGRAPHICAL DATA</p>
+<p>The celebrated commentator Naceinackkiniyar divides the whole “Tamil land into Jour divisions : Malaimanga~ lun, Colamandalam, Pagdyamandalam, and Topdaimandalim. In the days of the Silappadikaram there was no Tonciimandalan division as such. There were then only three divisions, Malaimandalum was alveady referred to as the Cera kingdom. It may be noted in passing that the term maydalam in the sense of a province or kingdom does not occur in the Sangam works.</p>
+<p>The ancient Céranddu was constituted by modern, Salem, Coimbatore, and the Nilgiri districts besides the whole of Malabar and a part of Travancore (Vélnadu). This kingdom occupied five of the twelve divisions which comprised all the Tamilagam. The five of the Céramandidam were Kuttanidu, Kudanidu, Kongunidu, Palinddu and Malidu (Malainiidu). Some of the titles of the Céras like Kuttuvan and Piliyan are coined from the names of these territorial divisions. The ancient Konguniidu comprised the modern districts of Salem and Coimbatore. The chief rivers of the Cera kingdom were Anporunai (Amardivati), Kudavaniru, Kidji (Noyyil), Kariyiru, Sulliyag,' Périyiru or Ponnini, and Bavini or Vani. To this kingdom Senguttuvan added by conquest Koduhiir in the south of the Mysore state. Vaiijikkaruvir® was the capital of this great kingdom. Tondi and Mudiri were the chief ports.</p>
+<p>‘We are furnished with a full and detailed description of the capital city, its suburbs, fortifications, streets and roads, public halls, museums, parks, temples and matoms and the palace.”<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">80</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">81</a></sup></p>
+<p>The late Kanakasabhai surmised that this Vaiiji might be Tiru-karr now a deserted village three miles from Kothaimangalam and this view has been adopted by some of the later scholars without bestowing much thought on this all-important question. This theory did not go unchallenged. Pandit M. Raghava Aiyangar first identified Vaiiji with Karuviir in Trichinopoly district, Following him Mahividviin R. Raghava Aiyangar, whose authority on the Sangam classics cannot be disputed, wrote a book in Tamil entitled Vadijimianagar. The long and short of this erudite thesis was to settle once for all the controversy as to the location of the original Céra capital, and after a critical examination of all the aspects of the question, he came to the only possible conclusion that this Vaiijikkaruviir was the present town Kardir in Trichinopoly district. It is not possible nor is it necessary to traverse the ground again. If epigraphy were pressed into service, the following would be read with interest : ‘A damaged record in the Siva temple here (Neriir, a village very near Kariir) mentions Karuvir as Vafjiminagaram which must help to settle the identification of the original Vaiiji at Kardr and not at Cranganore on the west coast."</p>
+<p>The chief mountains are the Kolli hills, the Ayirai hills (in which the Ayirai river has its source), and the chain of Anamalais. This river Ayirai®* must be Ponnini (Parnavihini). The hill Ayirai (Aivar-Malai) was sacred to the goddess Korravai, the deity of the Céras. The other hills of the Konguniidu are Nangi and Vandamalai, the latter south of Karuvir.</p>
+<p>THE PANDYAN KINGDOM</p>
+<p>It would appear that the ancient Pandyan kingdom extended far into the south where were the Kumari hill and the river Pahruli both of which had been swallowed up by the sea long before the commencement<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">82</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">83</a></sup> of the Christian era." As if to compensate for the loss of this territory, the Papdyan king Neduiijeliyan added by conquest Milalaikkipram® and the Muttirkkarram® from the Cilas, apparently territories in the modern district of Tanjore," and Kupdarkigzaum® from the Céras. It is only the gloss that gives this indication, and we have no other testimony to confirm it."</p>
+<p>If we are to follow the traditional account of three Sangams, and there is no reason why we should not, the ancient capital of the Phgdyan kingdom was also swallowed up by the sea, and this necessitated the moving of the capital to Korkai, probably the Kavitapuram of Sanskrit literature. From this again the capital was transferred to the mudern city of Madura, and this had been effected by the time of Pliny as he refers to it.” This became the seat of the great and ancient academy well known as the Sangam. Korkai also continued to be a chief city under the charge of the crown prince. The chief hill in the<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">84</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">85</a></sup><sup id="fnref:p68-3"><a class="footnote-ref" href="#fn:p68-3">86</a></sup><sup id="fnref:p68-4"><a class="footnote-ref" href="#fn:p68-4">87</a></sup><sup id="fnref:p68-5"><a class="footnote-ref" href="#fn:p68-5">88</a></sup> kingdom was DPodiyil, the residence of the sage Agastya if we are to believe the traditional account, and the important river was the Vaigai which was crossed when in flood by boats and canoes.</p>
+<p>The limits of the ancient Pandyan kingdom may roughly be stated to have comprised the modern districts of Madura, Ramnad and Tinnevelly, ‘The Vellir flowing through the Pudukkottai Ste formed its northern boundary. The Cola kingdom consisted of i part of the modern Trichinopoly district, as well as Tanjore, Chingleput and South Arcot districts. The Topdaimandalam which rose to prominence under the Pallas was an appendage to the old Colamandalam. It was in its torn divided into a number of nddus and kiprams. Like the Pandyan kingdom the Colamangalam had two capital cities Ugaiyr (Sans., Uragapuram) in the Trichinopoly district and Kivérippattinam in the Tanjore district. The latter achieved prominence under Karikitlaccaln, the son of Ilamcétcenni, but a part of it was destroyed by the sea in the course of two generations. It consequently lost its ancient glory as the principal scat of government.</p>
+<p>According to the Periplus the capital city Uraiylir wis the chief mart for pearls and the well-known Argynitic muslins ; Argynitic being an adjective derived [rom the name Uragapuram. Sixty years later Ptolemy states that Uraiyir was the capital. The Kaveri was the only important river of the Cola country.</p>
+<p>To conclude, ‘the traditional meeting-place of the three Tamil kingdoms was the temple of Sellandi Amman on the banks of the Kaveri, twelve miles west of Kulittalai and three miles below the junction of the Amarivati and the Kaveri. The temple was the common place of worship of the kings of the three Tamil dynasties ; a bund which runs<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">89</a></sup> to the south of the river marks the boundary between the Cola and the Pandya territories, and the Karaipottanar on the opposite bank of the river was the boundary between the Cola and the Céra kingdoms.”</p>
+<p>XII</p>
+<p>RELIGIOUS DATA</p>
+<p>Man is a religious animal and invokes the assistance of superhuman beings in his weal and woe, This invocation comprises rituals of fasting and feasting, singing and dancing. These are believed to please the deity who in his turn is expected to shower blessings on his worshippers. The chief gods invoked by the ancient Tamils were Séyon (also Murugan and Vélan) and Mayon (Krsna or the Black Gad). Other gods worshipped were Siva, Kopravai or the Goddess of Victory, Balariima, Varuna, Indra, etc. There is it view that some of these were peculiar to the different regions (of which five are distinguished) in the Tamil land.* But these are also Vedic and Purnic gods, and their mention in carly Tamil poetry shows that the assimilation and the blend of the two cultures, Sanskrit and Tamil, was a thing of the ancient past. The earliest extant work in Tamil, the Tolkappiyam bears evidence of this. Similar ideas are found scattered in the Silappadikaram, and the twin epics betray clear influence of the Buddha and the Jaina cults which had come to stay in the Tamil land.</p>
+<p>Side by side with these dissenting sects of which three are mentioned—the Buddha, the Jaina and the Ajivaka, the established religion of the land was in a flourishing condition. At the outset, it must be remarked that there was no nice distinction between the orthodox religion and the so-called religion of the dissenting sects. The fundamental principles of all these sects were the same, and the<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">90</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">91</a></sup> differences, if any, were minor and trivial. It was in philosophical outlook and speculation that there was any difference, and hence the masses of the people to whom the higher philosophy was a sealed book did not trouble themselves about it. The religious discussions were only among the cultured few, and differences in opinions and views among them were treated with mutual respect. By the orthodox religion we mean Saivism and Vadspavism. Even here the bitter hatred of the Saivaand Viignavi cults as separate sects, which was only a later growth on the tree of Indian religion, is totally absent in the Silappadikaram. It is not possible to say whether in the days of the epic a certain person was a Saiva or Vaisniwvie in his creed, and hence he cannot be marked exclusively a Saiva or exclusively a Vaisnava, In line, the sectarian spirit was totally absent, and every person was both a Saiva and a Vaispava. Maidari, a devotee of Krsna and hence a Vaignava paid respects to Kavundi-Adigal, a Jain saunyiisini.</p>
+<p>A classic example is Crap Sengutjuvan himself. Besides his prayers at the Agnihotradila of his palace on the eve of his expedition to the north, the king went to the Siva temple and bore the [eet of the Lord on his head as a mark of respect to Him. At this time the priests of the temple of Atakamitam, the local Viisnava temple, gave him the prasadam (garland of flowers) which he wore on his shoulders. The commentator has identified Atakamitam with the Trivandrum Padmanibhasviimi temple. But as Pandit R. Raghava Aiyangar has ably argued that once the thesis that Kariir was the capital of the Céras is established, it could not be that priests came all the way from Trivandrum to Kariir, and that therefore we must look for the; temple in or near Karr," Therefore this must be the Ranganitha temple in Karte, while the<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">92</a></sup> Siva temple must have been the ['adupatikail of that place.’</p>
+<p>The epic also mentions the great shrines dedicated to Subrahmanya like Tiruccendir, Tiruccengdde, Erakam acl Vegkunew® The dances tadikkiitte and keudatkkiitte are attributed to Subrahmanyiv as the kodukofli and the pandarangam wre to Siva.</p>
+<p>The worship of the Davi as the Kopravai or the Goddess of Victory and of Magimékalai as the chief guardian deity of the sea is seen throughout. The idea that Lakgmi, Saeasvati and Parvati represent different aspects of the same Power is evident from the vepbd in Canto xxii. This reminds us of the Lalitopikhyana portion of the Brahmayda Purine where it is stated that the original goddess at Kittel was Mahiliksmi who came to be known in latter times as Kamiksi. The ritual dance véluvavari in honour of Kormvii was often performed by hill tribes like the Magavir. “The opening lines of Canto xii, in fact the whole canto, describe this dance, and in this connexion we lind that among the bali (offerings) mentioned, human and bloody sacrifices were not uncommon.” The Dévi is often praised as the destroyer of Mahisisura.</p>
+<p>The ritual dance connected with Visnu goes by the name of the kuravaikkiittu (probably Sans., Réasakrida). This kind of dance was largely performed by the female members of the community in honour of the god Krsna who, tradition affirms, married the cowherdess Pinnai in the same way that Murugan married Valli, a hill girl. When Kovalan was executed under the orders of the Pandyan king, the city was visited with a number of ill omens which indicated some disaster to the city and its residents. According to the belief of the times such things could be averted by invoking deities dear to them, Hence<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">93</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">94</a></sup> a kuravaikkittu was arranged by Madari and her daughter Aiyai in the presence of Kapnaki. Another kuravaikkittu was performed by the women of the hill tribes on the Neduvélkupram, the hill which Kagnaki reached after the conflagration at Madura, and where, as she stood under the véngai tree, a celestial car came down and took her to Heaven. In honour of Kannaki, these ladies arranged a dance and performed it with success,</p>
+<p>Connected with the worship of Krsna was the worship of Balarama, his elder brother. That there was a cult of Balarama is obvious from the mention of a separate temple to him." Prof. R. G. Bhandarkar is of opinion that the cult of Balarama was known in Pataijjali’s time. It is not clear when the cult became extinct. It is remarkable that the worship of Balarima was in vogue in Tamil South India in the time of the Silappadikiram.”</p>
+<p>Again, we find evidence in the Silappadikdram of the existence of separate temples to the Sun God, the Moon God, the Kalpa Tree, the Airivada, the Vajra, Sattan, and other Pasanda gods." In the cities were found local shrines for the guardian deities. Such definite statements as to the existence of temples bear testimony to the fact that the institution of the temple had a much more ancient origin than that we would at present imagine. Evidence is not altogether lacking that temples existed in India in the fourth millenium n.c. as the recent finds of the Indus Valley indicate. Again, the four Batams named after the four castes and the Bata at the<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">95</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">96</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">97</a></sup> Batacatukkam were also offered prayers. Among the Vedic deities Indra, Varuna and Agni are invoked. In more than one place, there wre references to Védic Brahmans, their fire-rites, and their chanting of the Vedic hymns. The Brahman received much respect from the king and was often given gifts of wealth and cattle. The purdhite (aan) held a high status among the chief officials of the state, and he was a member of the cabinet which the king consulted on matters affecting the state. This is not unnatural as the Tamil kings claimed to be Kyatriyas and the Jiterary tradition connected them with the Solar and Lunar races,</p>
+<p>Among the deities of the heretical sects, viz. the Pasandas, of whom the Divikaram distinguishes as many as ninety-six scets, the Sittan is prominently mentioned. Even now remains of these old Sista temples are found in the boundary limits of villages, and people in distress invoke their aid to tide over their difficulties. As now, in olden days the temples of these deities were frequently visited by distressed people and their wishes were granted. These Sasta temples appear to be indigenous to South India, where they are largely found, especially in the Tamil districts. But in the age of the Silappadikaram owing to the impact of Sanskrit culture the Sasta cult was apparently treated as heretical in character.</p>
+<p>We do not propose to deal fully with the three dissenting sects of Hinduism to which reference has already been made. There are references to the Buddha, the Indravihira of Puhbir, and the Mabadi,* but the references to Buddhism which can be gleaned from the epic are very few. This is probably because the other epic Manimekalai gives a full treatment of the subject. In the same<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">98</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">99</a></sup> way there are but few references to the Samana sect, the Ajivaka, and to know what it is, one has to turn again to the pages of the Manimékalai. It may be remarked in passing that all these sects were patronized by Adoka, the Mauryan Emperor.</p>
+<p>Some details about the Jaina practices and customs are also furnished by the Siluppadikdram. From a study of Canto xv one is tempted © conclude that Kavala and Kannaki followed the Jain practice of bathing and clothing and eating. [n fact they did so at Madari’s house, But the evidence of the Manimékalai shows that they were Buddhists. As has already been said the distinctions between the orthodox religion and the other sects were not sharp. While Senguttuvan was of the orthodox faith, his brother [langd-Adignl is at least contended to have been a Jaina, und the poet Kilavinikan Sattar, their common friend, was a Buddhist. This is not peculiar to South India. We know, for example, that members of: Harsa's Family ‘acted on their individual preferences in the matter of religion’. While Prabhikaravardhana, Harsa’s father, followed the worship of the Sun, his elder son Rijyavardhana was a Buddhist. Harsa worshipped the Sun, Buddha and Siva. And yet there was no conflict of interests among them.'</p>
+<p>Again while the parents of Kovalwn were Buddhists, those of Kannaki embraced the Ajivaka faith.,* Thus different members of the same household followed different faiths and there was no sectarian spirit among them. Only two explanations can be offered for this. Either the people did not look upon religious distinctions seriously, or there were no fundamental differences between one sect and another. To every one of them, karma was a factor to be reckoned with. Man's actions bad or good sre<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">100</a></sup> bound 10 yiell results bid or good. Suffering in this birth may not necessarily be due to unrighteous acts done now but may be the result of past actions. Fence man must do his duty (svadharma) if he wants to attain salvation. The people in those days seem to have pinned their faith to this doctrine as mimy do even now,</p>
+<p>Before we close this section it is worth noting that of all the Vedic pods, the worship of Indra is prominently mentioned, In fer the whole of Canta v of the epic is devoted to a detailed description of the festival of Tndra and festivities connected with it. It woukd appear from the canto that the king interested himself in celebrating that Festival with grand success, and to witness it, gods and men came even from remote parts of North India, It was an annual festival lasting for a number of days. It commenced on the full moon day in the month of Cittirai (April), and with the preliminary worship of the guardian deity who was sent by Indra to help an ancient king of the Pubive line, Mucukunda. Sacrifices were offered in the live different manyams of the city of Puhir.! One feature of the festival was the removal of the drum from the Viajrakkattam to, the Airivada temple, where it was pliced on the nape of the elephant sacred to Indra. The bathing ceremony of Indra was the important day of the festival. We hear of the Indradhvajam festival in Sanskrit literature® which ean be identified with the ceremony of taletkkal in Tamil literature, but there was no actual celebration of Indra’s festival. How the ancient Tamils took to this special form of Indra’s worship still remains a puzzle.</p>
+<p>SOCIAL CONDITIONS: TOWNS AND TOWN LIFE</p>
+<p>If the Manimékalui can be characterized a philosophicoreligious work, the Siluppadikdram ean be said to be a TL 140-4. * py. Viramitradaya Rajaniliprakaso, pp. 421-33. treatise on political and social life." Here we have a description of the three capitals with their glowing culture and civilization. In the busy streets of the cities any number of people belonging to various nations were met, most of them having come on commercial ind other busi ness. The municipal administration was excellent. The roads and streets were kept in good condition and were lighted. Committing nuisance in public streets was punishable. The houses seem to have been well built and properly provided with ventilion, Seven-storied buildings were not uncommon in the ancient cities, thus pointing to a considerable development of engineering skill in ancient South India. Among the communities the Brahmans received much respect especially for their learning in the sacred lore and for their continuance of the fire-rites. They were often awarded rich presents both in cash and kind. They were left unmolested during times of war, as was the case during Senguttuvan's battle on the banks of the Ganges. Next came the merchant community, and being the wealthiest community its members were honoured with titles by the reigning chieftains of the land.</p>
+<p>Life in towns was one of luxury and ease. Some of the amusements of the people were dumb-shows and dancing accompanied by music, both vocal and instrumental. Women freely participated in such amenities of life, They attended temples and took part in the public dances. They decked themselves with costly attire and ornaments -and made themselves attractive. Their clothes were of cotton, wool, silk, and even rat’s hair. One mode of their decoration was the painting of their bodies with scented pastes and powders and the wearing of garlands of flowers. + The womenfolk in towns can be classified into two divisions : housewives attending to household duties and<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">101</a></sup> leading pure lives, and prostitutes who were public women living in special quarters where the voluptuous young men of the city thronged. Even married men resorted to these places and wasted all their wealth on these courtesans, caring little for their wedded wives. A typical example is Kavalan who spent all his fortune on Middavi the daneing=yirl, as result of which he became so poor that he had ww go to Madura to earn a living, Outside the city in the suburbs, were public places which were the residences of ascetics and penance-performers, both orthodox and heterodox.</p>
+<p>VILLAGES AND VILLAGE LITE</p>
+<p>If the town life was rich, the village life was equally so. The villagers, of whom the agriculturists, cowherds and shepherds formed the majority, led a simple life attending to their hereditary professions of cultivation and cattle-tending, The villages were not altogether cut off from the activities of town life. There were means of transport which were, primarily, hullock-carts on land and boats on water. Between the villages, or more properly between two great towns, thick forests abounded with wild animals and serpents, streams and springs of water, fruit trees and trees of other kinds, cornfields and flower gardens. Ilangd-Adigal gives us a vivid picture of all this when describing the route from ancient Puhdr to Madura.’</p>
+<p>The monotonous life of the villager was often enlivened by rural amusements of a varied character. Every village had a common dancing-hall (kalam).” Even the village women took part in these public performances like the tunangai, a kind of dance.” Having enough to eat and drink, the villagers led a contented and happy life. Notwithstanding the security and peace afforded by the<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">102</a></sup> kings of the land, theft was not uncommon. The Magavar who lived in forests and desert tracts, otherwise known as the Eiynar, who were often employed as soldiers in wars by the Tamil kings, had for their chief profession highway robbery." They often deprived the unwary wayfarer of his belongings : cate lifting was one feature of their thieving. They were addicted to liquor and ate from a common table, They hunted the wild hog, boar sud deer, whose flesh they ate, using their skins as clothes and their ivory teeth and nails as ornaments,</p>
+<p>MARRIAGE</p>
+<p>Another aspect of social life deserving notice is marriage. In the ancient Tamilagam two forms of marriage were prevalent, the kalovu and the karpu (i.e. marriage in secrecy and marriage in the open). [It was a peculiar custom of the kalewe that the lover secretly met the unmarried girl of his choice and made overtures of love to her. This roughly corresponds to the gandharva form of marriage. The lover usually came bearing a present in his hand as a token of his love. It was one of the divisions of the hkatkkilai form of love.* The whole of the canto ‘Kipalvari’ is a dissertation on the different stages of the kalava form of marriage.” The karpiyal form which had already taken the place of the kalaviyal, from the epoch of the Tolkappiyam if not earlier,* had come to stay by the time of the epics. Though there are details of the kalavu form of marriage, it seems to have been confined to certain communities such as those living near the seaside or those living in the hills. In other words, the people in the lower stages of culture adopted it. In the more civilized parts of the land, the form of<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">103</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">104</a></sup> marriage was that laid down in the Dharmasastras and the Grhyasiitras. The chanting of the Védic mantras by the purdhita, the circumambulition of fire and similar customs show the profound influence which Sanskrit culture had on the Tamils, If the Tamils took to northern customs of marriage, the northerners who settled in the Tamil land also adopted some of the Tamil practices in their system of marriage, The tying of fall (mangalyam) or a sacred thread to the neck of the bride by the bridegroom is an instance in point. There is no warrant in the ancient law-codes for this practice. It is a practice of the Tamils copied in later times by the so-called Aryans. This is another instance of the harmonious fusion of the two ancient cultures.’</p>
+<p>MUSIC AND DANCING</p>
+<p>Passing on, we meet with a wealth of material for an claborate study of music and dancing. There was ritual singing and ritual dancing. Dancing as a part of religious worship is in evidence among the ancient peoples. It is said® that ‘in early Christianity bishops led the faithful in the sacred dances both in the churches and before the tombs of the martyrs’. We also hear that the Tarahumare Indians of Mexico regard the dance as ‘a very serious and ceremonial matter, a kind of worship and inantation rather than amusement’,</p>
+<p>A dance conducted with the intention of moving the deity becomes a real form of prayer and this is in evidence in the Tamil classic. In addition there were dumb-shows ; but there is no evidence of any regular play having been enacted.</p>
+<p>The Silappadikaram furnishes the legendary origin of<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">105</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">106</a></sup> dancing. Once in the sabha of Indra, his son Jayanta misbehaved with the heavently actress Urvadi, in a manner that enraged the sage Agastya who cursed Jayanta to be born a bamboo stick in the Vindhya hills, and Urvadi a courtesan on the earth. Hence the name Jayanta is celebrated in the ceremony and worship of taluikkal. It was a bamboo stick symbolical of Jayanta. Often the handle of the umberlla of an enemy-king was used as the talaikkol. It was duly bathed and ddorned and carried in procession before it was finally taken to the public theatre. The actress for the day placed it on her head perhaps to serve as an equipoise when regular dancing began.</p>
+<p>The worship of Murugan and Mayan included dancing as a relieving feature of the occasion. The former is the war-god and the latter the love-god. But a number of dances are associated with gods like Siva, Durgd, Indrini, besides Murugan and Krsna. Adiyirkkunallir informs us that Krsna danced ten kinds of dances' (of which alliyakkattu, malladal, and kudakkallu are mentioned in the text) after his victory over Kamsa, Bindsura, and after the release of Aniruddha. Ilangd-Adigal refers to the dances of Siva, Murugan Kima, Durga, Laksmi, and Indvini. Siva is said to have danced the kodukolti and pandarangam dances after the burning of the Tripura (Three Cities) in the presence of Brahma who was his charioteer at that time.* Murugan is said to have danced the fudi after exposing the deceit of Strdsura ; Kama (the God of Love) the dance of Hermaphrodite ; Durgd the dance of marakkal after vanquishing the asuras; Laksmi (the Goddess of Wealth) the dance of pavai after her victory over the asuras; Indrani the kadayam after defeating Bapisura. But it is difficult to find similar references to these dances in Sanskrit literature. Of the eleven kinds of dancing,” two divisions are distinguished : milasninyatal (a dance fixing oneself in a particular station) ; and padam vilntatal. Six dances like<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">107</a></sup> the alliyam constitute the first division and five like the ludi the second division.</p>
+<p>In addition to these are the kwravaikkittn so elaborately explained in the epic and performed by the women of the cowherd and other conununities. It is said that Krsna and Pinnai once engaged in that kind of dance. There was also the kittu of the Magavar in honour of Koppiwai, The Silappadikaram shows an advanced state of evolution in the art of dancing. From primitive ritual dancing, it became transformed into a mere form of secular amusement. This must have been due to the profound influence exerted by the classic works like the Bharalanilya&#36;astra. The term dé§ikkiitin in the ‘Arangéprukiidai’ will itself explain the indigenous as opposed to the alien forms of dancing introduced into the Tamil country. In explaining the technical terms the commentator quotes as authorities such authors as Seyirriyanir, Mativiinar, Baratad@niipatiyir, Gupaniilutaiyir, Jayantaniilutaiydr.</p>
+<p>From a study of relevant portions of our epic, the Rattus may he broadly classified into wétliyal and poduviyal. Another classification was &#36;antikkdllu and vinddakkiittn." Dancing was always to the accompaniment of music. The Silappadikiram belongs to the class of fail tami] in the sense that it has six cantos on music— ‘Arangérrukadai’, ‘Kinalvari’, ‘Vénirkadai’, ‘Aycciyarkuravai’, ‘Kunrakkuravai’ and ‘Véttuvavari’. Melody is fully realized as the basis of Hindu music. The structure of the musical modes or rdgas rests invariably on a system of seven notes. W. W. Hunter remarks: ‘It is indeed impossible to adequately represent the Indian system by the European notation; and the full range of its effects can only be rendered by Indian instruments, a vast collection of sound producers, slowly elaborated<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">108</a></sup> during 2,000 years to suit the special requirements of Hindu Music."</p>
+<p>South Indian music, usually called Karnitaka music seems to follow largely the theory, modes and notation of carly Sanskrit musicians. But still in many respects it differs from them and maintains a distinet individuality unbroken for centuries together. Refinements were intros duced from time to time in the origina ragas.”</p>
+<p>It would be an interesting study to examine the ancient theory of music, and its practice by means of musical instruments in use.” But it is so technical in character that it is rather difficult to understand the [ull significance of the text in spite of elaborate commentaries on it. [uf is the technical term for music and singing, sccular and religious, and may be vocal or instrumental or both. Suffice it here to say that the ancient Tamils like the ancient Greeks had a highly developed art of music.’ There were musicians of both sexes. The male singers were known as panars and female singers as viralis and padinis. They went from place to place displaying their musical talents and thus earning their livelihood. Tn addition to these professionals the ancient Tamils were lovers of music. Four varieties of tunes—pan, panniyarriram, tiram, Hypatliram—-were developed, appropriate perhaps to each of the four regions into which the whole Tamil land was divided. The ‘Arang@rrukidai’ (canto iii) is a treatise by itself on the various aspects of musical science. Besides the text, the commentary throws welcome light without which it is not possible to make out anything of the ancient modes of Tamil music.</p>
+<p>The qualifications of the songster, the drummer, the flutist, and the vind player are described in elaborate<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">109</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">110</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">111</a></sup> detail. The songster must possess the instinct to group and develop the notes by distinguishing the foreign from the indigenous."</p>
+<p>He and his assistants like the drummer must be versed in nafaka literature which is divided into two parts, one relating to the king and the court, and the other relating to the common people. “The drummer had to adjust his performance to that of the songster so that the latter might uot feel the strain, nor the audience the monotony of the pure song. He supplied the deficiencies of the vocalist and the instrumentalist by appropriately swelling or reducing the sound of the dram. Ilis skill much depended on the practice of his hand.® The flutist was a practised hand in what was known as cillirappuparppr which was nasalizing the hard consonants in singing a musical piece. He must be an expert in the use of his fingers.”</p>
+<p>The vind player’ must be versed in fourteen palais, [our pertaining to the lower key, seven to the medium and three to the higher. In this way he adjusted the sound.</p>
+<p>From a study of Canto iii in the Silappadikiram three kinds of musical performance can be distinguishedthe vind, the lute and the vocal. The musician exhibited his skill either by playing on the vind or flute, or by singing, but in all cases he was accompanied by the low-voiced mydangam and simile instruments. Four kinds of vind are referred to by the commentator—périyal, makarayal, fakadayal, Sengittiyal. The yal was distinguished by the number of its strings. The flute was classified into five types according to the material of which it was made : bamboo, sandalwood, bronze, red catechu and ebony. Of these bamboo was the best, bronze middling while sandalwood and the others were inferior. The flute had seven holes for the seven svaras—sa, ri, ga, ma, pa, da, ni. Seven fingers were pressed into service when playing on the flute." The seven lingers are three of the left hand leaving out the thumb and the small finger, and four of the right hand leaving out the thumb.</p>
+<p>Of percussion instruments, which were generally hit with a stick and were accompaniments for any performance, thirty-one kinds were distinguished. All of them were made of stretched skins</p>
+<p>A qualified actress went through seven years’ training from her fifth year to her twelfth, and exhibited her skill on the public stage to win the appreciation and approval of the king.”</p>
+<p>XIV</p>
+<p>SUPERSTITIONS</p>
+<p>The remark has been made already that the ancient Tamils were, like all ancient peoples, god-fearing, simple, superstitious, and almost ready to take things for granted. That they had a number of deities and that they sent their prayers to the gods in their daily life has been indicated in the foregoing pages. It was an age of crude astrology, and its aid was sought whenever any one fell ill and sickness persisted. This was especially so when girls were stricken with love-sickness. Little knowing that their unmarried daughters were under the frenzy of love, their parents treated them for one sickness or another. The final relief came, of course, only with the marriage of the girl. Side by side with this, the ancient Tamils attached much importance to dreams, There was the belief that a dream foreshadowed coming fortune or misfortune. It was believed that a dream, as they remembered it, would come true at some future time. Kannaki had an evil dream which she communicated to Dévandi ; and the Pandyan queen dreamt a horrid dream 3 p. ror. 2 Studies in Tamil Literature, p. 204 0. on the eve of the conflagration at Madura, of which she informed her husband, the king Nedunjeliyan.! There was in existence a treatise on dreams which foretold the results of dreams, good or bad. Adiyarkkunallir quotes from that book in his commentary.®</p>
+<p>We may draw one or two references from the text to show how the ancient Timils were superstitions. The niko] and the practice of parasthanam on an auspicious day on the eve of starting on distant expeditions or other parts of the country may he cited. The appearance of a homp-backed bull from an opposite direction when setting out on any business was supposed to lead to calamity.” The following among others were supposed to spell disaster to the State: The falling down of the sceptre and the royal umbrella of their own accord ; the appearance of Indra's bow (it rainbow) at night, and the falling of stars during the day-time, were regarded as omens' foretelling that some evil was in store for the ruling house and even for the kingdom. ‘They had faith in gods and goddesses flying in the air to give aid to the distressed, such as the shipwrecked, and they also heard with faith the preachings of Ciranas, Yaksas and other divinities whose feet did not of course touch the earth. Faith in the efficacy of mantras like the padcdkyara and astaksara was widespread. Beliel in evil spirits who made a feast of dead and wounded bodies, and also frequented burial grounds, is attested to. The ancient Tamils had their own belief in expiatory ceremonies ; for example, Kavalan helped in her prayagcittam (expiation) the Brahman lady who killed the mungoose. They took purificatory baths in sacred. pools of water and gave lavish gifts in cash and kind to the deserving, all of which, it was believed, would stand them in good stead in their lives after death. It is significant that there was a treatise on theft known as Karavatam, to which the state</p>
+<p>2 Canto xx. IL rer. 2p. qo8.</p>
+<p>3 Cantu xvi, IL 100-101. + Canto xx, I 1 ff, goldsmith referred in his argument with the executioners of Kévalan."</p>
+<p>The existence of a high degree of excellence in the art of painting is clear from the reference to Owiyanil, to the different aspects and modes of painting, and the large use of it on walls of houses and on stage curtains. In this connexion the commentator furnishes notes from the Natakaniil, Panicabaratiyam and other works now lost to us. The carving out of Kanpaki’s image and the building of temples, pallis, and kaftams also substantiate the view that sculpture and architecture were developed to the same high degree as the other fine arts, such as music and dancing. In fact, mention is made of all the sixty-four arts known to the Tamils.?</p>
+<p>TRACES OF ARYAN CULTURE</p>
+<p>The life described in the Silappadikaram is generally permeated by Aryan concepts and Aryan religious ideas. This is also true of Sangam works like the Tolkappiyam, the Nayrinai, the anthologies of the Ahananizn and the Puyananiipu. It is evident that the Tamil imagination has been from early times influenced by Aryan culture. [It can be safely asserted that in the Sangam age the original Tamil culture was transformed into a synthesis of Sanskrit anc Tamil elements. The author of the Silappadikaram must have had first-hand knowledge of the Sanskrit works on drama and music as well as of the Epics, and the Puriipas. The following among the many may be cited as instances of Aryan influence in South India.</p>
+<p>(i) The opening lines of the first chapter are laudatory of Sirya, Candra, Indra, and</p>
+<p>Varuna of the Védic literature.”<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">112</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">113</a></sup> (ii) In the first chapter again we find that the marriage rites of Kovalan and Kannuki were performed in the Aryan fashion with the help of a lewned Brahman puréhita.</p>
+<p>The bridegroom went around the lire as enjoined” by the Grhiyasiatras on Vaiyas, and Kovalan wis a Vaidya, The lire-cult hiv been introduced into the Tamil country in much carlier times," and the monarchs of old engaged in Vidic Yajias or sacrifices,</p>
+<p>Instances of this are not lacking. We have the Cole Rigjustyamvitta Perunapkilli, the Céra Celkelu-kuttuvan, the Pandya</p>
+<p>Palyigidilai-Mudukagdumi. (iii) There is again a reference to the region of</p>
+<p>Uttarakurus or the Bhogabhimi of Sanskrit literature in Canto ii of the epic and elsewhere, and the Padirpuppalin speaks’</p>
+<p>of Palai-Cautamanir going to Heaven in human form helped by his king Palyanaiccelkelu-kuttuvan. (iv) The general description of dancing and music, the dance of Midavi in particular before the Cola king, and the very names Madavi,</p>
+<p>Citrfipati, and Madari lead us to infer that the author is indebted to Aryan ideas.</p>
+<p>Though the yal is a characteristic Tamil instrument, the art and science of dancing reveal borrowings from an alien culture. (v) The reference to the sifa and the magadha’</p>
+<p>among the establishment of the royal<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">114</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">115</a></sup><sup id="fnref:p88-3"><a class="footnote-ref" href="#fn:p88-3">116</a></sup><sup id="fnref:p88-4"><a class="footnote-ref" href="#fn:p88-4">117</a></sup><sup id="fnref:p88-5"><a class="footnote-ref" href="#fn:p88-5">118</a></sup></p>
+<p>household may point to the introduction of another Aryan institution.</p>
+<p>(vi) The epic mentions deities like Siva, Baladéva,</p>
+<p>Subrahmanya, Visnu and Indra, and their worship, in more than one ple.’</p>
+<p>To conclude, the dissemination of Aryan culture was largely brought about by that class of wandering mendicant whose business was to spread the light of knowledge from one part of the country to another, The exposition of the Paria is spoken of as lravarwraikkum- Seyal® and it was expounded by ascetics who mide the out skirts of the city their residence.</p>
+<p>From the [foregoing discussion it can be noted that there is nothing in the Silappadikdram which would mark it off from the cultural point of view as a poem belonging to an age different from that of the Purananire, Ahandwip, Effultogar, Paltuppatlu or even the Tolkappiyam, If detailed references are lacking in these works it is due to the difference in the themes of each respective composition. If the Pugananiru and Ahanagiye do not {urnish us with religious data, it is because they were sung to earn the patronage of chieftains by culogizing, sometimes unduly, their achievements. There is however the Paripadal, where a poet like Nallanduvanir shows himself versed in Vedic and Puriipic lore.”</p>
+<p>XVI</p>
+<p>THI AUTHOR OF THE POEM llangd was the younger son of king Céralitun, and his elder brother was the Céra king Senguttuvan celebrated in the Silappadikiaram. The word llangd means the younger prince, and perhaps it was more a title than a proper name. But what his real name was we cannot sity with any certainty. This young prince, who belonged Cantos v, ix and xiv. E Canto vy LL 170-81 FE, te opening lines of poem 8; cf. alsa poem g to a distinguished family connected by marriage alliances with the other ruling dynasties of South India and who was blessed with fortune and wealth, was destined to give up the pleasures of royalty and to take to a life of renunciation and self-sacrifice. This came to pass as follows.</p>
+<p>One day, when the king Céraliitan was sitting in the audience hall, there came to the court an astrologer who predicted the immediate death of the reigning monarch and the passing of the throne to his younger son. It was an age of faith in astrology, The prediction was a rude shock to Senguttuvan, the elder son of the king and the heir-apparent to the throne. Tlangd noticed this, and in order that his brother might enjoy the honour attached to the throne, became a monk so that he could not be king.! The assumption of holy orders was to assure his brother that he would not stand in the way of his hopes and aspirations, As a monk should, he left the palace for the kdttam (usually situated in a suburb) ; and his residence came to be called Kunaviyirkottam.*</p>
+<p>ILANGO, THE HISTORIAN</p>
+<p>Hangs led a secluded life, but a few scholars visited him now and then. His friend and companion was Kilavinikan Sittalai Sattaniir, the celebrated Sangam poet and the great author of the Manimékalai, another epic of no mean repute to which references have already been made. From the Padirruppatiu and other Sangam works like the Pupananiizu and Ahananiize anthologies, we gain an idea of the contemporary poets and scholars. Paranar to whom is attributed the fifth Ten was a contemporary of mr ——<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">119</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">120</a></sup> llangd. So also were Kapilar and others. Well qualified for the task as a member of an important royal family of the Tamil land, Ilangd, in his retirement, wrote what may be called a contemporary history of the three chief Tamil dynasties, and even planned to continue the epic Manimékalai himself. But having heard that Siittanir hiul begun and completed the work, he contented himself with the composition of the Silappadikaram.' Like the other poets of his age, he did not go from court to court eulogizing one chieftain after another. Ilangd’s task was to write history, and if we bear in mind the impartiality with which he has described the Cola and the Panclya chiefs, one has to conclude that he has in no way exaggerated the achievements of his brother. Thanks, then, to Iangd, we have reliable material for reconstructing the history of the period.</p>
+<p>HIS RELIGION</p>
+<p>We need not enter again into the controversy regarding the age in which Ilangé lived. From what we have said of Senguttuvan it follows that Ilangd also must be assigned to the latter half of the second century a.n. But far more important is the question of his religious faith. The term Kunavayirkéttam is interpreted by Adliyarkkunallir as Aruhankdil, the name generally given to the Jaina temples. From this and from the term Adigal being used as a suffix to his name, the late Mr. Kanakasabhai opined that Ilangd was a monk of the Nirgrantha sect of the Jains,*</p>
+<p>But this question is largely interwoven with the faith adopted and adhered to by his brother Senguttuvan. Adigal is a term of respect, and is in use even today among saints, seers and holy men to whatever faith they may<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">121</a></sup> belong. Again, the term kdlfam is a general name for temple, and cannot he said to denote particularly a Jaina temple.’</p>
+<p>While we are examining this question it is necessary to call in the testimony of another datum that goes to establish his religion beyond doubt. “This is the fact of Hango's attending the Vedic sacrifice elaborately performed by his brother alter his return from his northern expedition, A follower of the Jaina cule, with his watchword of ahimsa, could not he expected to attend a function like the Védie sacrifice. This, together with his presence on the occasion of the founding of the Pattini cult, conclusively shows that Tangs was a follower of the orthodox religion like his brother Senguttuvan. We have already seen that Senguttuvin was a follower of orthodox Hinduism. In fact, his very birth was due to special prayers offered to Siva.® But his was not the Saivism of the rabid type. He worshipped Vignu also. To him there was no difference between Siva and Visnu. Senguttuvan’s religion was what is known in the Sanskrit texts as the sendtanadharma. He was a tolerant Hindu monarch. He was the originator of the cult of the Pattini, to which Ilangd not only assented, but heartily co-operated in its accomplishment. One cannot make out any difference in his description between one particular sect and another. It is the view of the learned editor Dr. V. Swaminatha Aiyar that Saivism was the religion of Tlangd." While agreeing in the main with this view, we may respectfully point out that at the time of which we are speaking, there were no cut and dried sects like Saivism and Vaignavism. Jt would be therefore more appropriate to say that he was a follower of the established faith of the land, which we may call Hinduism in its broader sense,<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">122</a></sup></p>
+<p>XVII</p>
+<p>COMMENTATORS AND COMMENTARIES</p>
+<p>ARUMPADAVURAIVASIRIVAR</p>
+<p>It is unfortunate that we have not been able to discover the name and age of the distinguished commentator of the Silappadikaram, well known as Arumpadavuraiyiigiviyar. Though no clue is forthcoming for the identifica tion of this commentator, this much is certain that his literary attainments were of a high order, and that his special knowledge of musical treatises was undoubted. This commentary Arumpadavurai is the older of the two extant commentaries, the other being that of Adivirkkunallar. The excellence of the commentary is due to the fact that it explains fully the technical terms and phrases in the text, and interprets them in the light of their actual use in the Sangam epoch. Though only words and phrases which require interpretation arc pressed into service, the commentary is complete, and throws welcome light on the portion of the text to which the comments of Adiyarkkunallir are not available. Tn this way the commentary is useful and also valuable.</p>
+<p>That Adiyarkkunalliv was indebted to this Arumpadavurai is obvious from his own commentary, where in one place’ he explicitly acknowledges the sources from which he has taken his material. Adiyirkkunallir quotes him once by the name Arumpadavuraiyidiriyar. A study of the two extant commentaries shows how Adiyirkkunallir has simply followed him in many places, especially in the cantos which deal with the theory and practice of music. The greatness of the commentary lies in the fact that it furnishes rare and detailed notes on music and dancing. It is no exaggeration at all to say that without them nothing can be made out of the text. For, even with the two commentaries before us, it is difficult to get<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">123</a></sup> at the true interpretation of these technical terms relating to the art of music. Arumpadavuraiyasiriyar’s religion was, so [ar as can be gathered from the commentary, the established religion of the land, i.e. Hinduism, From the facet that he quotes the extant astrological work [inéndramalai in connexion with dridams' it may he said that he lived alter the author of the finéndramalai. But when the latter Hourished is itself doubtful,</p>
+<p>XVIIT</p>
+<p>ADIVARKKUNALLAR</p>
+<p>The other commentator is Adiyiirkkunallar, who is supposed to have lived, not without reason, in the fifteenth century Ab. As owe have alreidy said, he mentions Arumpadivuraiyidiviyar in one place and he has followed him in the main, sometimes adopting his very phrases and sentences, His is a commentary where due acknowledgement is made of the authorities from which he has taken his material. That he was a critical scholar and a re-searcher is seen from the portion of his commentary where he interprets the religion of the different characters in the epic, as also from his endeavour to fix the chronological limits of the exact day and time of Kovalan’s starting for Madura, cte. In pressing into service the astronomical data, though not in a way warranted by the original, the commentator shows himself an able astronomer and, we may add, an astrologer ton. That he was an accomplishe scholar and had made a special study of the musical treatises is evident from the names of the originals which occur in the commentary. The books quoted from are Indirakaliyam, Paiicamarapu, Barata&#36;éndpatiyam, and Mativanar-natakattamilail. It appears that these treatises, which were available to the commentator in his time,<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">124</a></sup> have been lost in the course of the last five centuries. The commentator is very meticulous about alien words, words in use in the Malainidu and the use of extinct proverbs. Such terms and expressions are interpreted with the care and the caution which they deserve. He also quotes an author Kaviceakkaraviruwd.! This may he a reference to Jayamkondin, the author of the Kalingalluparapi, or Opa-Kittar, the author of a parayi on Vikram cola as testilied to us by the commentator on the Takkaya gapparam.</p>
+<p>THE COMMENTARY INCOMPLETE</p>
+<p>But it is unfortunate that the whole of the commentary is not available. It is not available in respect of the cantos entitled ‘Kanalvari’, ‘Valakkuraikidai’, ‘Vadjinamalai’, ‘Alappatukidai’ and ‘Katturaikidai’, and the whole of ‘Vaijikkandam'.*</p>
+<p>Two explanations can be offered. One is that he did not write a commentary on these cantos and the other is that these portions have been lost. The latter theory seems more plausible in view of the internal evidence which can be gathered from the commentary. The following may be adduced :*</p>
+<p>(1) In his gloss on the term wari in ‘Avangérrukadai’, he says more details are furnished in Kinalvari’.*</p>
+<p>(2) Again, in the same kadai, in his gloss on the yal (I. 26) he says that an claborate examination of it is made in ‘Kanalvari’.”</p>
+<p>(3) In commenting on lines 27-8 of ‘Vénirkadai’ he remarks that he has spoken of it before under i etc. This ani is in the original text of *Kanalvari’,</p>
+<p>* Canta v, MN, 76-88, commentary, F Cantos xxivexxx.<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">125</a></sup></p>
+<p>(4) Again, in commenting on lines 106-7 of ‘Arangéppukidai’, the remark is made that it would be examined in extenso in 'Alagpatukidai’.!</p>
+<p>(5) Further, in his comment on lines 45-71 of ‘Venirkidai” he refers to the fact that additional details are given in ‘Katturaikidai’, and a reference may be made to lt is thus established that Adiyarkkunallir certainly wrote his commentary on all the kadads, and that the work as i complete one is now lost to us. Though we have no internal evidence to substantiate the theory that he also wrote a commentary on Vadjikkandam', yet in the light of his remarks quoted above, and in view of the fact that some portions of the commentary which according to him were actually written were lost, it is reasonable to assume that the commentator wrote a full commentary which is not traceable now, It may be that one day we shall find it in some private library in an out-of-the-way village.</p>
+<p>HIS RELIGION</p>
+<p>Though there are no definite data regarding the religion of the commentator, the assumption may be made that he was a Sava by faith. Tis leanings towards Jainism can be proved by his interpretation of the common terms as referring to the Jaina in many a place. To quote one example, he makes the kéftam in the Kunpaviyirkattam Aruhankoil, which has afforded some foundation for the theory that Tlanga-Adigal, who made it his residence, must have been a Jain.</p>
+<p>VALUE OF COMMENTARIES</p>
+<p>Tn examining the value of these annotations as sources of information of the early history of the ancient Tamil kingdoms, the late I. T. Srinivasa Iyengar was not prepared pnb *p. 237 to attach any importance to them.' But this view of the learned author cannot stand. [t may be true to some extent that the commentary is coloured by personal views, but generally the annotator aims at giving the interpretation handed down by an unbroken tradition, without the help of which no intelligible: meaning could be attached to several underlying allusions or references, 1 this interpretation can be corroborated by an independent source or sources, it compels our acceptance and approval.”</p>
+<p>Examining the work in this light, and remembering the paucity of the materials for reconstructing the history of carly South India, we must ever be grateful wo these annotators, whose authority cannot be questioned inasmuch as their works are quoted by the still more celebrated later annotators. Dr. V. Swaminatha Aiyar is inclined to the view that Naccinarkkiniyar was one such annotutor who quotes Adiyirkkunallar." Tf this is so, it speaks well of the authority, value and standing of our commentator on the epic.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">126</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">127</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">128</a></sup></p>
+<p><em>Scan pages 24–97 of the <a href="https://archive.org/details/in.gov.ignca.35913">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p31-1">
+<p>V. R. R. Dikshitar, Studies in Tqmil Literature and History, 2nd ed., 193 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Sila., preface p. 9; Talk. ‘Ceyyul', the gloss of Ilampirapar on sitlra 157.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Eg. DP. T. Srinivasa Aiyangar’s History of the Tamils, ch. XXIX; K. N. Sivaruja Pillai’s The Chronology of the Early Tamils, p. 42. The latter says that he is malnly guided by the literary test.,&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>For Paranar's reference lo Sengujfuvan see Padirr., fifth Ten; Pagan, t, 369; Aham., st. 212, ele,&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Ep. Ind., Vol. XV, pp. 246-55, ‘Two Pallava Copper-plate Grants’, «of. H. Krishna Sastri, # R. Gopalan, The Pgllavas of Kanei, p. gM, (Madras University, 1928). Palyinaic-celkelu-kuttuvan is said to be the younger brother&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>5t3, 2 St. Gg, 168, and 233. 8 Canto xxiii, Il. 55-60. Hameln] is the son and not the brother. The expression is similar to 1): ing, sons of the Pandavas. . From the padil:am of the ninth Ten it is seen that a certain Malyirkilin was the minister of Ilame@ral. The same padikam speaks of a Maiyirkilip as his grandfather, Either the twe Maiyirkilins are different, or the grandfather of IJamcéral was also his minister.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Septamil, Vol. XXVII, No.4; see also M. Srinivasa Alyangar, Tamil Studies, p. 103 fi.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Céravendartdyavalaklen in Tamil (1930); see also ‘Marumakleattiyam and the Sangam Literature’, Z.I.I, Vol. IX, No. 3, p. 255 fT.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Canto xxv, L 5.&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Identified with Kayilvepni, a village near modern Mannargudi.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Aham., st. gg; Pugam,, st. 6g (colophon) and st. 66.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>The term vadukkirundapay in the texts is translated ‘committed suicide’ by P. T. Srinivasa Aiyangar in Hislory of the Tamils, pp. 333-7.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Padirg., padikam to the seventh Ten. * p. 375 ML.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Fur an inscription of Gujabihu I, 171-193 on the elephants’ stables or Ratanapésida, see M.4.8.C., Vol. I, No. 2. See also chronological table in B. G. Singe's translation of the second part of the Mahavam&#36;a, p. 20. According to this, Gajubithu II ascended the throne in A.D. 1142. Cf. M.A.5.C., Vol. II, No. 1.</p>
+<p>Cf. Ep. Z., Vol. III, No. 1, ‘Ceylonese chronology’, p. 9. Also H. W. Codrington's Short History of Ceylon, pp. 24, 26-34; C.A., Vol. X, p. 115.</p>
+<p>This is also the view of investigators on the subject like Seshagiri Sastri, Kanakasabhai, Kris} i Aiyangar, and Nilakanta Sastri. It may be noted that Dr. 8. K. Aiyangar (Ancient India, p. 350) has answered the points raised by BE. Hultzsch in S.1.I., Vol. II, No. 3, p. 378, with regard to this question.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Canto XXXV. pp. 254-5. Pali Text Society, 1912.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>Dipa., st. 22, 14 and 28. Mahdvaméa, Intro, p. xxxviii,&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-4">
+<p>IHistory of the Tamils, p. 380.&#160;<a class="footnote-backref" href="#fnref:p38-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>V. A. Smith, A History of Fine Art in India and Ceylon, iy, p. 248. Also H. Parker, Ancient Ceylon, Fig. 272.</p>
+<p>? Sec frontispiece.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Canto xxviii, Il. 129-30. ? Canto xxvii, L 149. 2 Canto xxviii, I. 118,&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Canto xxvii, L 115; Aham., st. gy, ‘Mimilapir’,&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Cantos xxviii, IL 116-71 xxvii, Il. 118-23.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Ane, Ind, p. os; also the commentary of Arumpadavuraiyidiviyar an Sila., canto xxviii, L 117.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>Canto xxviii, 1169; Padiyy., st. 45. In these places he is callal Flumudimirpa.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>Cantu xxv, I 152-5. 8 Padikam to the Gib Ton,&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-5">
+<p>See M. Raghava Aiyangar, Cérap Sengujtuvay, pp. 28-9; also Ind, Ant,, 1889, p. 369.&#160;<a class="footnote-backref" href="#fnref:p41-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-6">
+<p>Canto xxvii, Il. 124-6. Padirg., st. 44, 40.&#160;<a class="footnote-backref" href="#fnref:p41-6" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-7">
+<p>The reference to the wearing of the garland of murgosa goes to prove that Mohiir Palaiyan was an ally of the Pépdyan king and more probably a general of his, (Maduraikkingi, IL soy-8. Aham., st. 346.)&#160;<a class="footnote-backref" href="#fnref:p41-7" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-8">
+<p>Pudirg., St. 41, 45, 40.&#160;<a class="footnote-backref" href="#fnref:p41-8" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-9">
+<p>e.g. apadifl guerydE ward sit Quidgier canto xvii, Ulvarivifuua’, 3. See canto xxviii, I 1355 canto xxix, ‘Osalvarl’, st. 1.&#160;<a class="footnote-backref" href="#fnref:p41-9" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Canto xxvill, Il. 114-22.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>The Chronology of the Early Tamils, pp. 124-5.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Padikam to the fifth Ten.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>For details see Ar. Sas, Bk. xii, [Skt.] also V. R. R, Dikshitar, The Manryan Polity, 1932, p. 120.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>Canto xxvi, II. 54-66. 4 Bk. vii, ch. G4, st. 3.&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Canto xxv, IL 115-31. [Skt.] Canto xxx, Il. 170 fT,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>1, 130-48. &amp; Aham., st, 246; cf. Magi, canto iv, Il, 107-8,&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Puflipappilai, N. 283-4.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>J. Burgess and Natesa Sastei, Tam. and Sans. Ins, No, 29, pp. 20424. See also Ane. Ind., p. 340.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>Cantos v, Il. go-104; vi, Il. 150-60; xxi, L 11 ff,&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Ayumpadavurai, canto iii, 1 11; also gloss of Adiyirkkunallir on cantos i, 11. 65-8, v, 1. 212, and vi, I. 15 [Skt.] Canto vi, IL 159-60, t Prof. K. A. Nilakanta Sastri in his learned study of Karikila accepts that the figure of Karikila is, to start with, thoroughly realistic and historical, and indicates his view that Sengu(fuvan came at least half a century alter Karikdla, if not earlier. (Studies in Cola History and Administration, pp. 47, 49-50.)&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Contra P. T. Srinivasa Iyengar, History of the Tamils, pp. 382-7; Dr. N. V. Ramanayya, Trilicana Pallava.</p>
+<p>? For Krishna Sastri’s opinion, see Ep. Ind, Vol. X, p. 58, n. 2,&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>St. 55.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Canto xxvii, Il. 118-23,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>dual but a group of persons. If the reference is to a certain&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Canto xxix, ‘Odalvari’, st. 3; and canto xxviii, L 141.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>See in this connexion V. A. Smith, The Early History of India, 4th ed., revised by So M. Bdwardes, 1924, pp. 462-3.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>The Tamils 1800 Years Ago, p. 7.&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-5">
+<p>Canto xxvi, 1 176,&#160;<a class="footnote-backref" href="#fnref:p50-5" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>According to Pandit M. Raghava Alyangar the king of Malva is under reference especially from the fact that he was present at the installation of the Pattigidévi. (For a temple of Pattini in EB, Milva, see T. G. Arava mudhan, The Kaveri, the Maukharis and the Sangam Age, pp. 41-2.)&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>See K, G. Sesha Iyer, I.LH.Q., Vol. 1.</p>
+<p>A Ind. Ant, Vol, XXXII, 1903, p. 349.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>CII, Val. 1, Pt. I, 1929, ‘Khardshihi Inscriptions’, by Sten Konow, Intro., p. Ixxvil,&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>According to inscriptivnal evidence; ibid. p. Ixxviii,&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Mayi., canto xxviii, Il. 168-72. # Sila, Canto xxviii, IL 147-8.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Uraipernkajfurai, [Skt.] 4.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>Kafturai at the end of the ‘Maduraikkindam'; also Ariyappadaitanda Nedufijeliyan.&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>See his verse in Pugam., st. 183.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Canto xxvii, Il. 114-38. 3 bil, IL 127-34.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>Pugam., st. 76 f.; Aham., st. 36. CI. the Sinpamanir copper-plate.&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-4">
+<p>Pugam., st. 367 where the poetess Avvaiyiir celebrates these three kings.&#160;<a class="footnote-backref" href="#fnref:p56-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-5">
+<p>Aham., st. 15.&#160;<a class="footnote-backref" href="#fnref:p56-5" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-6">
+<p>See paper by V. R. R, Dikshitar on ‘The Kaar' read to the All-India Oriental Conference, Patna, 1930, also his article in Indian Culture, Vol. I, Pt. 1., Calcutta, 1934; also in Pt. III, the contribution entitied ‘Who were the Satyaputras?”.&#160;<a class="footnote-backref" href="#fnref:p56-6" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Canto xxv, IL 156-7.</p>
+<p>[Skt.] DD. Bunoerji relates a legend that bd to the foundation of Sing pura which became the capital of northern Kalinga, Ie is inclined to identify this city with the village of Singur in the Hooghly district of SW. Bengal. History of Orissa, Vol. 1, p. 40.</p>
+<p>? Canto xxiii, L 138 fl. See also Mapi,, canto xxvi, 1 1510.</p>
+<p># For the derivation of Karunifar see Mysore Gazetteer, Vol. I, pp. 254-7.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Aham., st. 44 and 226, and Kupunlogei, st. 11,&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>See M. Raghava Aiyangur, Crap Senguffuvay, pp. 112-3.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-3">
+<p>An attempt has already been made by Mr. C. Rasanayagam in this direction in his book Ancient Jaffna, 1926. t For an claborate study of these institutions see V. R. R. Dikshitar, Hindu Administrative Institutions, 1929.&#160;<a class="footnote-backref" href="#fnref:p58-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Palamoli, st. 6; Mayi,, canto iv, IL. 107-8,&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Cantos iii, L 126; v, Lagy: xxvi, L 38 Also Magi, canto i, 1, 17.</p>
+<p>The eppérayam is also interpreied in a diffecent way as epperumiunaivar (Tamil Lexicon, Vol. 1, p. 20), These were professional people who catered&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>for the needs of the royal household, We hear Midari the cowherdess saying i that she had to send ghee to the palace the next day (canto xvii, 1. 7).&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-3">
+<p>Cantos xxv, Il, roy-r4; xxviii, I. 50. 3 Canto xxvi, l. 125.&#160;<a class="footnote-backref" href="#fnref:p60-3" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-4">
+<p>Canto xxvii, L 134. * Manpi., canto vii, I. 12,&#160;<a class="footnote-backref" href="#fnref:p60-4" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Canto xxvii, Il. 1328. ? Cantos x, L 31; xxv, L 4.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Canto xxviii, IL. 204-5.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Son V. R. R. Dikshitar, Matsya Purina, 193s, p. 06.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>Canto xxvii, II. 175-6. 4 Canta xxviii, Il. 204-6. [Skt.] Canto xv, 1. 163.&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Canto xv, 1 196. 2 Canto xxiii, 11. 128-0, Canta xxv, IL 35-85.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Canto xxvi, Il 128-40. See alo M, Raghava Aiyangar, op. city, [no144.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Canto xxv, IL 183-04. 4 Canto xxvii, Lazo,&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Cantos xxii, 1. 8; xxvi, L 246; xxviii, I. 222, [Skt.] Conte xvi, 1, 148 fT,&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>Canto xxiii, L 103. Mani., canto xix, [Skt.] 133. * Cantar v, IL. 128-34.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Sulli falls into the western sea; al its mouth is the town Mudiri,&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>Cantos xxvi, L go: xxviii, [Skt.] 106. Mani., canto xxviii; Sila, canto xxviii, Il, 48-50.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Gagetteer of the Trichinopoly District, Vol. I, 1931, p. 130.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>Canto xxviii, Il. 145-6,&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Canta aig IL g7-225 see commentary on canto vidi, Iho,&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>tis rether difficalt oo identify this, though South ladian inscriptions witen nwention this as part of Pagdinidu. For fostanee a record in the Tourteenth year of the Pagdyan king Jagivarman Sundara Pagdya of the thie tenth century An. relies to it (See also Tamil record No. 67 of 19100) Tamil records Nose qoo-1 of 1909 refer to two places, Kilkigru and Kojakagru as subdivisions of Mikdaikkaeran. Nawluvirktpre is another subdivision according to Tamil records, 130 of 1go8 and g25 of grr.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-3">
+<p>This is also referral to in a number of inscriptions, Tamil record No. 50 of 1400, dated in the thirteenth year of the Pagdyan King Jagiivarman mentions Muttiwckkiirgam in Pandyamandalim. See also 441 of 1004, 86 of 1905 and 8o and 200 of woz. In the thirieenth and fourteenth centuries Koppaliie seems to have been an important place in this subdivision (see Nos, 425 aod 429 uf 1913).&#160;<a class="footnote-backref" href="#fnref:p68-3" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-4">
+<p>K. A. Nilakanta Sastri. The Pandyan Kingdom, p. 28.</p>
+<p>S This can be indentified with Kupdarkigram occurring in the Madura inscription of a Papdyan king whose name is lost. According to this, Kupdir was the capital of Kundirkiirgam, and this kiggam formed a part of Aganivdu (see [Skt.] Vol. TI, p. 1036, ed. by V. Rangachary). According to a record of Trichinopoly district, 460 of 1908, it came lo be known later as Rajimariyana-Caturvadimangalam,</p>
+<p>op. 303.&#160;<a class="footnote-backref" href="#fnref:p68-4" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-5">
+<p>[Skt.] Warmingtan, The Contmerce between the Roman Empire and India, 1928, p. 167.&#160;<a class="footnote-backref" href="#fnref:p68-5" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>For a detailed description of the city, its fortifications, streets amd roms, see contos v and vi,&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Gazelleer of the Trichinopoly District, Vol. 11, 1931, p. 67.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>See History of the Tamils, p. 35 MW&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Vanjiminagar; cf. canto xxvi, commentary on L 62; T.4.5., Val. V. p. 116,&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Dikshitar also visited this ancient town amd is inclined to confirm the fearned pamdit’s opinion, [Skt.] Canto xxiv, p. 516.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>See in this connexion FE. A. Payne, The Siklas, introductory chapter,&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Canto ix, 1. 10.</p>
+<p>*Sce his Saivism, Vaispavism, and minor religious systems, p. 14.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Dewan Babadur Ko 5. Rumaswami Sastei drew my attention to a temple of Balarima at Udabhanéévaram on the seashore at a short distance from Udupi, dedi 1 by Sri Madhavieirys, worship being conducted there down lo the present time.</p>
+<p>An image of Balarima said to be a typical example of the Kushinu period, is one of the acquisitions noted in the An. Rep. of the U, P, Provincial Museum, Lucknow, for the year ending 1930.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>Canto ix, Il. 9-15.&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>It is interesting to note in this connexion that Sista or Mahdddsta is thee son horn of Siva when He cndieseed Mabini (Visgu in disguise), and hence he is called IHariharaputea, According to Adiyirkkunallic and the Divakaram another name for Sittan is Sitavihanag.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>Canto x, Il, 11-14. TV. A. Smith, The Early History of India, pth ed, revised by S. AL Edwardes, pp. 358-9. See also R. K. Moukerjee, Harsha (Rulers of Tindia Series),&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Canto xxvii, Il. 90-100.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>As Dikshitar has devoted a long chapter ta this question in his honk Studies in Tamil Literature and [History only a bare outline is given here,</p>
+<p>*Canto xiv, Il. 205-7, comm,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Cantos x-xi. [Skt.] Magi, canto iv, 1, 6, 8 Canta v, 1 70. Sen also Dikshitar’s paper “The Eiygar' in Semtamil, Vol. XXXI, No. 1,&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Tolk., ‘Porul’, silrams 104-6. ? For further details see canto xxiv, ‘Kuprakkuravai',&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>Tolk., 'Kagpiyal", siitra 4.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>The marriage of Kanppaki and Kovalap is a description of marringe in high life. See canto i fur the preliminaries, the pandal, the religious and sucial functions ending with the aSirvdda rites.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>[Skt.] Crawley, The Mystic Rose, Vol. 1, 1927, p. 371,&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Canto vi, L 46 fT, #ibid., 1. 30 IT. 3 ibid. 1. 65, comm,&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>For details see Adiyarkkunalliicr's commentary, pp. 79-80.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>The Imperial Gaselicer of India, Vol, VI, ‘India’, p. 111.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>See introduction to M. S. Ramaswami Aiyar's Svaramélakalinidhi. 3Fur a collection of important extracts from the epic see M. Alwaham Pandithar’s Karundmplasigaram, 1y17, pp. [Skt.] [.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>Fur a short history of music, see W. J. Turner's Music in "The [How and Why Series’, Canto ii, IL go-8. = ibid., 11. 45-55. A ibid., I. z6-hn. 4 ibid., IL. 70-9). ? Tor the construction of the stage, ibid., pp. 205-6.&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Canta xvi, 1 180, ? Vitsyiyana's Kamasiltra, Bk. 1, [Skt.] 3, st. 14-5, comm.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>For similar references see Tolk., ‘Porul’, sitra 88; Kalittogar, si. 141.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Mamudupirppin maraivali kajtile tivalam ceyvaln, canto i, [Skt.] 52-3.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>JILL, Vol. I, p. 233. 4 Tolk., ‘Porul’, sitra gz.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-3">
+<p>See also third Ten.&#160;<a class="footnote-backref" href="#fnref:p88-3" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-4">
+<p>Puram, st. 6 and 12.&#160;<a class="footnote-backref" href="#fnref:p88-4" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-5">
+<p>Canto v, L [Skt.] For similar references see (h</p>
+<p>o Madurailkhdnji, a</p>
+<p>Talalydlao ginatiuption of Mangwli Marwdanir whose contemporaneity with pagdyan is unmistakable. Sce P'wrant., st. 72.&#160;<a class="footnote-backref" href="#fnref:p88-5" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Sume biographers of Afoka have misunderstood (he real significance of Indian monastic life, and huve wrongly styled him monk-emperor.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Canto xxx, Il. 174-85. Aen&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>See the padikam to the Silappadilkiram. # See V. Kunakasubhai, The Tamils Soo Years Ago, p. 208.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Canto ix, Lofl. 2 Canto xxvi, 1 of-q. " Sila, preface, p. 17.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Canto wv, IL 157-60, commentary.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Canta xvii, p. 443.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Silu., preface, p. 20, + ibid, p. BR. Sibi, po 100,&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>History of the Tamils, pp. 371-2.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>See S. K. Aiyangar, Evolution of Hindu Administrative Institutions in Somth India, p. 14.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>For example cf. the lines comp go @rdomt dane? oo Guess of “Vigtus vavari' with IL 40-2 of Maduraikkinji, commentary.&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Abbreviations">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Abbreviations
+</div>
+</div>
+</a>
+<a href="the-silappadikaram.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. The Silappadikaram">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. The Silappadikaram
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

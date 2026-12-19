@@ -1,0 +1,679 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-3009688-text/canto-second.html">
+<link rel="prev" href="notes-to-canto-i.html">
+<link rel="next" href="notes-to-canto-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. CANTO SECOND - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-canto-second" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. CANTO SECOND
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Hours (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-hours-or-the-nuptials-of-barcelona.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN HOURS: OR, THE NUPTIALS OF BARCELONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nuptials-of-barcelona.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NUPTIALS OF BARCELONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-canto-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO CANTO I
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. CANTO SECOND
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="canto-second.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. CANTO SECOND
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-canto-second" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CANTO SECOND
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-canto-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO CANTO II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CANTO THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-canto-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO CANTO III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="posdata.html" class="md-nav__link">
+<span class="md-ellipsis">
+POSDATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-music-shell.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MUSIC-SHELL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-a-handsome-shell.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON A HANDSOME SHELL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-a-flower.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON A FLOWER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-a-stuffed-humming-bird.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON A STUFFED HUMMING-BIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-a-lady.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TO A LADY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-reconciliation.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON RECONCILIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-rouge.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE ORIGIN OF ROUGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-tropical-evening.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A TROPICAL EVENING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canzonet.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CANZONET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-comet.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE COMET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tear-and-the-smile.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE TEAR AND THE SMILE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madrigal.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MADRIGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistle.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. EPISTLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-young-venetian.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE YOUNG VENETIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-lines.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. INTRODUCTORY LINES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sonnet.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SONNET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dialogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. DIALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lines-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. LINES TO ———
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-playing-and-singing.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TO —, PLAYING AND SINGING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nmanished-hours.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. NMANISHED HOURS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-an-admired-singer.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TO AN ADMIRED SINGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-donna.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TO DONNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="label-for-a-patch-box.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. LABEL FOR A PATCH-BOX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-death-of-lesbias-sparrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ON THE DEATH OF LESBIA’S SPARROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-horace.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. FROM HORACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anacreon-imitated.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ANACREON IMITATED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-a-celebrated-actress.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ON A CELEBRATED ACTRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-transit-of-beauty.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE TRANSIT OF BEAUTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-statue-of-laocoon.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ON THE STATUE OF LAOCOON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jubilee-of-erin.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE JUBILEE OF ERIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="postscript.html" class="md-nav__link">
+<span class="md-ellipsis">
+POSTSCRIPT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-canto-second" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CANTO SECOND
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-canto-second">Chapter 2: CANTO SECOND<a class="headerlink" href="#chapter-2-canto-second" title="Permanent link">&para;</a></h1>
+<h2 id="21-canto-second">2.1 CANTO SECOND<a class="headerlink" href="#21-canto-second" title="Permanent link">&para;</a></h2>
+<p>CANTO SECOND.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">1</a></sup> ’T1s noon ;—how dazzling, in this golden zone, The sun flames forth from his meridian throne! And now his glorious eye, with pride, looks down On his beloved and noble-featured town, Which, towering from its elevated plain, Nearer his seat seems striving to attain, Yet finds that breezy elevation bring The grateful coolness of perennial Spring. Palace, and cupola, and dome, and spire, Gayly reflect the day-beam’s glittering fire : 10 Through the wide streets their streamlets brighter run, And fountains toss their spangles in the sun.— Fall on the ear, from church and convent, swells The chiming of innumerable bells, Loud-summoning to oft-recurring prayer Gay Caballeros, and Seiioras fair; These,—every gesture prodigal of grace,— Glance fascination from the half-veil’d face; Those—with gilt bits small fiery jennets hold, Proud of their scarlet housings, laced with gold. 20 Those fanes, I ween, could tell full many a tale Of gallantry beneath devotion’s veil; Dumb interviews of telegraphic cycs, Stolen appointments, and clandestine sighs. Religion’s rites their purpose half defeat, When either sex’s youth thus freely meet. Love is so like the cherubim, who shine, On hovering wings, around each holy shrine, He often mingles with their heavenly choir, And, unsuspected, darts contagious fire. 30 The golden Saint, that decks the Dama’s breast, Ts oft of only half her heart possest And the deep sable hue of her attire’ Oft covers other than devotion’s fire.</p>
+<p>um. * 3135 And now the tall cathedral’s belfry calls Its votaries to its high and massive walls, Where architecture’s muse, o’er every part, In mixt design, has lavish’d all her art A rich field, where the solid and the light In captivating harmony unite ; 40 And both combine to form the gorgeous style— The lofty tower, tall arch, and cloister’d aisle— Which best befits Religion’s solemn pile. Nor does th’ interior less elaborate shine In carved device, gilt roof, and costly shrine ; ’ And tesselated floors, whereon the day, With added splendour, sheds its mellow ray, Enrich’d with every bright prismatic hue, As the tall pictured windows it streams through, Which blush with gaudier colours than illume Flora’s gay realm, or Iris’ painted plume. Nor has fair Grecian Art withheld her hand, But lent the graces of her classic land. Corinthian shafts, majestic to behold, O’er which the light acanthus glows in gold. And well the golden South, with rich display Of gifts, has sought Heaven’s bounty to repay. And Painting, with her pencil’s poetry Has hung the walls, in many a gorgeous dyc; ’ And beaming from their niches looks divine, The imaged Saints in costly marble shine. The pomp of worship thrills the vaulted nave ;? Hosannas swell, lamps glow, and banners wave. The organ peals its soft seraphic notes, And frankincense in curling eddies floats. The ministering priesthood stand around, Their sumptuous vestments sweep the marble ground. Some in their hands tall waxen tapers bear, Some swing their golden censers in-the air. High o'er the rest Carranza’s form is seen, Conspicuous by his port, and lofty mien. Like some inspired Apostle, o'er the crowd He looks, as of his God's commission proud; Or like some Prophet, sent divinely forth To cry—Woe to tli inhabiters of earth ! A youthful Moses, charged with Heaven’s high will— Or loved disciple, whom Heaven’s visions fill. Harmonious voices chanted texts prolong, In speech, whose melody is almost song: And now Carranza, throned aloft in air, Pours from his hallow’d lips the solemn prayer. Soon as that voice’s rich sonorous sound, Filling the mighty temple's spacious round, Swells on the cars of the adoring crowd, Kach knee is bent, and every head is bow’'d; As the high multitud’nous ocean-waves Sink, when the south breathes, to their crystal caves. He ceases :—From the loud resounding choir The choral hymn’s entrancing peals aspire; And the rapt soul, dissulved in ecstasies, Secs to take wings, and soar into the skies; Such power is to exalted music given, Of blessing with anticipated heaven.</p>
+<p>And now has ceased that anthem’s rich accord Of mellow instrument and tuneful word. Faint on the ear its lessening echoes roll, Retreating heavenward-—bearing half the soul. The crowd is gone :—Carranza stands alone With Rosalita by the altar stone. The splendid structure, prodigally bright, 100 Dazzles with gilded furniture the sight. That sanctuary high, that shrine of shrines, Rich in all costly decoration shines. Saints, massive cups, and chalices which hold Christ sacrificed,’ all beam in burnish’d gold. In golden candlesticks, the bright array Of odorous burners dims the light of day; Fach candclabrum massive as the one Which erst within the Tabernacle shone. Like lofty aloes, by th’ enchanter’s wand 110 Transmuted into drossless gold, they stand; Spreading, like them, their slender branches round, And lifting their tall heads, with topaz crown’d. ‘There, too, in costly velvet broider’d, shone The Virgin-Mother, and her God-born Son; By studious hands of many a holy maid, With sparkling gems, and precious pearls, inlaid. From their pure looks beam innocence and grace, Which as an atmosphere pervade the place. Like some blest emanation from above, 120 Their smiles diffuse around the Godhead’s love; And shed such meekness, such religion there, He must grow holy, who but breathed the air. The Daina sign'd the cross upon her breast; And thus the priest his penitent addrest :— “ My daughter, fairest scion of the tree, Whose care the Heavenly Sire commits to me ! Beloved, and loveliest lamb of all my fold, Whom most thy pastor’s eyes with pride behold ! Ill should I a good shepherd's tendance keep 130 (Who layeth down existence for his sheep), Did I not warn thee how you heedless stray Where ravening wolves would seize thee for their prey. Polluting this once pure and favour’d land, Foul heretics, from some far godless strand, Have come on us, like Egypt's fiery shower, And ramble, seeking whom they may devour. As Saracens the Holy Land profan’d, So by these misbelievers are we stain’d. They call them English;—Saints! was not the curse 140 OF civil strife sufficient &gt;—but this worse Calamity must edge rebellion’s sword, And make this war of treason thrice abhorr’d ? Santa Maria guard thee from the thrall Of one of these vile sons of Belial !”</p>
+<p>VII.</p>
+<p>“ Father, with duteous reverence still I hear Him, whom my faith enjoins me to revere. Thy words have but prevented what my breast, O’erburthen’d, would, spontaneous, have confest. In vain cold reason would exert controul 150 O’er the instinctive impulse of the soul. In vain free-will’s coercion would arrest The tide of feelings Nature gave the breast. The heart's deep truths are oft by words belied :— T have not the hypocrisy to hide. And if it be a crime to place regard Where clashing faiths have Love's approach debarr’d, Then must I trust Heaven’s mercy to forgive This my life’s only sin ;—for, while I live, I fain must own how exquisitely dear 160 Young Sackville’s vows to Rosalita’s ear. Our fates, though sever’d, like twin streamlets, run ‘True to one point, till wedlock make them one. Then, after-life shall be one endless prayer, This my sole aberration to repair.”</p>
+<p>VILL.</p>
+<p>Misguided maid !—oh, soul decoy’d and driven, By wily Satan, from the path of Heaven ! Is not the infidel’s opprobrious name Enough from this offence thy heart to shame, But thou must take, in face of saints above, 170 An alien, and a murderer, to thy love, And, mocking both thy father and thy God, Espouse the hand red with Velasquez’ blood ? With heresy and murder thus to wed, Would draw Heaven’s speedy vengeance on thy head. Know, too, a brighter destiny is thine ! To me alone reveal'd by grace Divine. Thou to no sinful layman shalt be tied, Heaven's will ordains thou be a Churchman’s bride; By mystery permits a priest to be 180 Thy earthly lover, and that lover—Me.”,</p>
+<p>His trembling voice, flush’d cheek, and kindling eye, And heart that beats quick, fierce, and audibly, Speak passion's force, and reason’s lost command, As he essays to grasp her shuddering hand.</p>
+<p>“ Nam'st thou such sin,—nor fear'st the wrath Divine Should manifest itself by awful sign; Those niched Saints their marble silence break, And in denouncing accents dreadful speak; Or pictured Martyrs from the walls look down — 190 In speechless ire, and from their panels frown ? Oh pitch of guilt, beyond what words can tell! Heaven’s servants turn‘d the ministers of hell ! Then are no bounds to human infamy, And Carthagena’s tragedy’ no lie.”</p>
+<p>‘* All mortals are not ripe for bliss above ;— Nor to all priests does Heaven permit the love, Bright and immaculate, which angels féel ;— ‘Tis the sole, rare, reward of boundless zeal On the illustrious few alone conferr’d, 200 The tried apostles of the Holy Word.—</p>
+<p>In patriarch ages, when the World was new,— Ere yet, on wings of daring pride, man flew To scale Heaven’s crystal battlements, and Guilt In Shinar’s plain his Titan Tower had built,—— Angels themselves, inflamed with earthly love, Deign’d to forgake their golden thrones above, Saw that man’s daughters were divinely fair, “And, cleaving with ambrosial plumes the air, In flowery mount, or spicy valley, prest 210 The beautiful terrestrials to their breast ;— Folded them fondly in their purple wings, And proved that heaven which Love to mortals brings. Such intercourse was not esteem’d a stain On those pure lovers of angelic strain. And shall poor grovelling man the sex despise Which proved acceptable to angels’ eyes ? Nay, shall Heaven's pastors shun the joys of love, Who've special dispensation from above ? Love made the World; and love's the golden chain 220 Which hangs from heaven, and poises earth and main. Love is Creation’s law ; and nothing moves On earth, lives, breathes, or vegetates,—bat loves, Th’ Apostles of the Faith, and the great Lights Of the young Church, partook connubial rites. The law of celibate, by human hands, Was grafted on the Gospel's mild commands. No code Divine imposed that harsh decree, But zealous caution of the Holy See; To obviate household cares, which wedlock brings, 230 And place its priests above the bribes of kings, Bound by self-interest to no temporal throne, And blindly vow'd to its behests alone. Tradition only,—not the written word,— From age to age the forgery has transferr’d. Twas, too, an artifice, to cause the crowd Deem us with purer sanctity endow'd; A canon, framéd the vulgar to amuse :. But which the Church can privily excuse, As, oft, she divers penalties and pains, 240 And fasts, to mortify the flesh, ordains; Yet, when to her wise pleasure it seems fit, Those interdicts, and censures can remit. The power, that frames the ord’nance, has full Authority to alter, or annul.”</p>
+<p>As they, who cross the Andes’ topmost crest, With sudden stupor feel their sense opprest, And scarce can draw their thick reluctant breath, And hardly ‘scape the clutch of grappling Death !" So, for a minute’s space, she stands o’ercome, 250 By that wild language,— petrified and dumb. Slowly regaining consciousness, she kneels Before Madonna's face, and thus appeals :— “ Mother of God! canst thou still sweetly smile, When such atrocious thoughts thy shrines defile, Nor dost by present miracle confound Those who would desecrate thy holy ground ¢ And thou, Eternal Lamp !* that, ever bright, Lives, as an emblem of the Gospel’s light, Dost thou not feel thy flame grow wan and weak, 260 As priestly lips thus impiously speak ? Saints! but those accents of demoniac crime Freeze me, as the’ I trod some Polar clime. Who thought, thou holy profligate, to see A second Borgia’? unmask’d in thee ?</p>
+<p>* Kept always burning in Catholic churches. Apostate from the faith to which you've sworn False teacher! whom thy own mad lusts subborn: Falser than him, who, with forged Papal brief, Cozen'd, deluded Portugal's belief !8 Base sophister !—for this was knowledge given?” 270</p>
+<p>XII. “ Yea, more! ~ I charge thee hear the voice of</p>
+<p>Heaven! When last, on Corpus Christi’s holy feast, We soleninized the blessed [cucharist ;* What time the elevated Host, + in thought, The Saviour’s presence to his temple brought, While clouds of incense veil’d Him from the rest, To ime, in very deed, He stood confest. Like him the unbelieving Saint of old, I doubt if I, in truth, the Lamb behold, Or if my brain, flush’d with the solemn rite, 280 Gave a distemper’d vision to my sight; When, as reproachful of ny faith thus tried, He godlike smiled, and pointed to his side. ‘ My son,’ He said, ‘long time, with gratitude, Thy labours in my vineyard I have view'd. Such zealous efforts for thy Lord, demand Some signal dispensation at his hand— Some temporal reward, before-hand given On earth, as earnest of thy future Heaven— * The Lord’s Supper. + In the Roman Church, the Redeemer sacramentized. + Thomas. Go, and, absolved, a secret bride cspouse ! 290 But bind to one, and one alone, thy vows. Power, too, I grant thee to absolve from shame The partner of thy heav’n-permitted flame.’— — Whom then, ah whom, angelic as thou art, But thee, could I elect to hold my heart ? Een from thyself, my love I’ve yet conceal'd. Last night’s events demand it be reveal’d. "Twas when I shrived thee in the Convent’s school, While subject yet to academic rule, First o’er my heart the growing passion stole, 300 Which now, all-dominant, defies control. Then, ’twas not Thou should’st have confest to me The secrets of the soul,— but J to thee. What mortal bosom could elude Love's snare, In contact with a penitent so fair,— Pouring with honied accents in mine car The childish sins, ’twas paradise to hear; And, while for fancied faults self-blame you took, Belying all with your angelic look ?—- Fairer than Rachel, when her flock she drove 310 To Haran’s well, and kindled Jacob’s love, Or Tamar, paragon of womankind, For whom the love-sick son of David pined ! Not beauteous Esther, when——-”</p>
+<p>What hollow sound Mutters, like distant thunder, from the ground ? Stirr'd by no wind, the pendent lustres swing; Pull’d by no hand, the bells disorder’d ring; The window's rattling frame its crystal breaks,— The giant temple to its centre shakes ! “ Oh, mercy ! mercy [”—that soul-thrilling shriek 320 Is all the tlying maiden’s fears can speak Those words, still echoing through the aisles, attest How terror-smit the vanish’d utterer's breast. Not so Carranza :—stern and unsubdued, Mid lab'ring Nature’s agony he stood: “ Ay, let old Earth to her foundations quake! This soul more vehement convulsions shake. Shall I then tamely, and a prey to fears, At once resign the cherish'’d dream of years? Just when my hopes their fruits should realize,</p>
+<p>330 Shall they be ravish’d from my eager eyes ? Vor this have I, through many a painful hour, Attain’d the pinnacle of priestly power; That a vile alien, and a simple girl,. Should think to check my passion in its whirl ? Of what avail is Saintship's goodly fame, But to play more securely pleasure’s game ? This rule, in all religions, since the Flood,— Chaldean, Pagan, Christian,—has held good It is in Church.-affairs, as those of State,</p>
+<p>340 He must dissemble who would fain be great The farce of sanctity, whenever play’d, Has proved a profitable masquerade Lo! Mahomet the sacred pigeon hears ;— Fools! she’s but picking peas from out his ears. Well said’st thou, Leo, This same Christian creed Proves a convenient fable in our need. Who would its outward penances endure, Did they not covert luxuries procure ? Shall Popes and Cardinals wile amorous hours, 350 And we be exiled from Love's blissful bowers ? Nay, shall America but me behold, Of all her Priests, by help-mate unconsoled ?—" — We'll see what lesson Holy Church can frame, This disobedient damsel to reclaim. The Inquisition sleeps ;—by its own hands Our hierarchy’s cause now falls, or stands. We have ourselves to criminate, who yield To our own contumacious flocks the field. As War invests some town that tempts his cyes, 360 Into surrender I'll fatigue my prize: And her heart’s stern obduracy I'll tame, Till it yield, unresisting, to my flame.”</p>
+<p>XIII.</p>
+<p>Two suns have down the western Andes ® roll’d; The third a mournful pageant must behold. Slow-pacing through the streets, mid chanted prayer, A long procession moves with solemn air. Although ’tis the meridian hour of day, The blazing torches shed their flaring ray, Borne by bare-footed Carmelites, all drest 370 In sable scapulary, hood, and vest. As burn the flambeaux of the faith, the praise Of full-voiced hymn the cowled Fathers raise. Mid the dark throng, a female form shines bright, Array’d in bridal robes of dazzling white. But strangely, with her garment’s festal sheen, Contrast her faltering step, and downcast mien. No bashful glow upon her face appears: Her cheek is wan, her eyes are dim with tears. Whom goes she to espouse ?—El Carmen’s cell, 380 And rigid rule, the dismal tale shall tell. Soon must she, in that convent’s cloisters pale, Change the mantilla for a sadder veil; Those silks, that diamond-mounted comb, lay down, And the black hood assume, and woollen gown. Dead to the world, there must she, in life’s bloom, Incloister’d, find an antedated tomb; That stern, ascetic order’s code must know, And its austere observance undergo; And weep o’er the refeetory’s black bread, 390 Placed on the board beside Death’s ghastly head.— Ah, Rosalita! could thy Sackville see This deed of guilt, revenge, hypocrisy, Of baflled lust, of Churchman’s impious ire, And blind coercion of a bigot sire,— Collecting his brave English, few and worn, But desperate as the hope, yclept forlorn, Despite of all Morillo’s armed array, Through the battalia would he burst his way, Drag thee to-day, in spite of sword and fire, 400 Or, rushing on their bayonets, expire ! — Sad victim !—had she to her father sought The monstrous truth to tell, he would have thought She forged the impious falsehood, to malign The man of God—Carranza the divine; Or that from love's excess, and passion-crest, Her mind was wandering, and her reason lost. So hopeless, so abortive were the task, From that heav’n-mocking Priest to tear his mask.</p>
+<p>XIV.</p>
+<p>Slow wear the days within those cloisters dim, 410 Mid penance, fast, beads told, and chanted hymn. The tenants of those living catacombs Lead a long death, as cheerless as the tombs. No solace mitigates pain’s dreary round, But the dull walk within the garden’s bound. There might you see the flower, which, when it blows, The semblance of the Saviour's passion shows; A natural crucifix,— where imaged shine The cross, the thorny crown, and man divine. There, too, were graved on summer-house, and seat, 420 Texts suited to Religion’s stern retreat; Such as a sinful world’s delusions show, And wean our thoughts from vanities below.—</p>
+<p>Revolving all her bitterness of fate, In alone arbour Rosalita sate.. Over the garden-wall’s tall gloomy screen A tiny scroll is thrown by hands unseen With pellet loaded, the small crumpled sheet Falls, with well-aim’d precision, at her feet With wonder the phenomenon she views, 430 Opes it,—and these brief words her eyes peruse. An Indian, with two saddled steeds, will wait, Fo-night, without the convent's garden-gate. A bribed slave of the Abbess will procure All keys, which may thy secret flight ensure. Assume the rustic habit she'll provide; Then trust thy safety to thy Indian guide. There needs no name the writer to disclose; At once the welcome characters she knows:</p>
+<p>440 Presses them fondly to her joyful lips, And in her fluttering breast the billet slips.</p>
+<p>Time lags on leaden wings, till sweetest night Bring the delightful, promis’d hour of flight. Benign, she comes at length; and slumber falls Over the spacious convent’s massive walls; Save where apart pale sisters wake to weep, And in their secret cells lone vigils keep. And now the lovely novice softly treads, With trembling steps, where old Chapita leads,— Chapita, convert of the Muzos tribe, But not quite Christianized against a bribe.</p>
+<p>450 Through hollow-sounding corridors they glide, And cloisters mournful as the maids they hide. As sighs the night-wind through the arches high, They think they hear a step in every sigh.. They tread the garden's rustling walks, and see And hear pursuers in each waving tree. Till now the keys in the last barrier grate— And Rosalita stands without the gate. There sits the Indian, with two noble steeds,</p>
+<p>460 Of that pure stock which Andalusia breeds; A goodly legacy th’ Arabian left, When of usurp’d Granada he was reft. Beneath his broad straw hat no feature shows; A coarse roquilla* down his shoulders flows; Long trowsers, barken sandals on his feet, And spurs, a span in length, his garb complete.</p>
+<p>XVI.</p>
+<p>She mounts ;—in fearful, breathless haste they ride: Not one word utters that wild Indian guide; Nor, till they clear the city, silence breaks ; 470 Oh, blest surprise !—’tis Sackville’s sclf that speaks ! “ Soon as some Indian scouts thy fate made known, I penetrated, in disguise, the town; Resolved to free thee from monastic thrall, Or in the glorious enterprise to fall.. Some brave guerillas hover on our track, To guard our flight from chance patrol’s attack. Calm thy fears ;—coming, I escaped the foe; Their vigilance may now, too, prove as slow.” O’er rough ravines, where angry torrents fret, 480 And broken ground, with thorny bushes set, O’er wold and mountain, at his topmost speed, For love and life, they spur the reeking steed. Though your swoln cyeballs burn, and sweat in showers Stream down your panting flanks,— through night's long hours Still must ye urge, brave steeds, your desperate way; Your riders draw no rein till break of day.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">2</a></sup> Through sleeping hamlets, and past towns, deseried, Far off, by scatter’d lights, they hotly ride; And catch no sounds, amid the breathless dark, 490 Save their steeds’ tread, and distant watch-dogs’ bark; Or rushing of the zumbador’s loud wings, As he wheels o’er their heads in dusky rings; Startled that human visiters intrude On his loved starlight hours of solitude.°— Oh, ’tis a glorious sight for those whose breasts No danger, no disquietude molests, To gaze upon that splendid southern sky, Studded with all its starry marquetry, With constellations brighter than emboss 500 Pale northern zoncs,—the centaur, phoenix, eross,— And on its hue intense, untouch’d by mists, Purpler than violets or amethysts !— Day dawns ere they have measured half their flight; And in a wild sierra’s* woody height, An Indian hut gives safety and repose, Till night again her veiling curtains close. Soon as she draws her sable pall around, Again upon their rushing flight they bound. With queen-like fortitude the lady bears 510 The arduous toil, which fast her strength impairs And often to inquiring love replies With words of heart her feeble voice belies And though nigh ready from her seat to fall, With blitheness answers Sackville’s cheering call.</p>
+<p>* Sierra,—a long ridge of mountains. But strong affection, and the spirit’s pride, Much longer may not brave that dreadful ride; For, leaning o’er the saddle-bow, her form Faints, like the wild-silk'* bending in the storm; When, with the morning star’s emerging lamp, 520 They gain, at length, the long-wish’d patriot camp.</p>
+<p>END OF CANTO SECOND</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="451" height="720">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="451" height="720">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 40–61 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Hours:_Or,_Passion_and_Poetry_of_the_Tro.../nid=3009688">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p40-1">
+<p>These pious parrots peck the fairest fruit."—Dryden.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Mantle,—made of a large square of cloth, with a hole in. the centre to admit the head.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes-to-canto-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTES TO CANTO I">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTES TO CANTO I
+</div>
+</div>
+</a>
+<a href="notes-to-canto-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES TO CANTO II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES TO CANTO II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

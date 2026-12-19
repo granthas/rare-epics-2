@@ -1,0 +1,586 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-9085-text/kapila-s-instruction-to-devahuti.html">
+<link rel="prev" href="section-x.html">
+<link rel="next" href="instruction-by-narada-to-dhruva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. Kapila's Instruction to Devahuti - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-kapilas-instruction-to-devahuti" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. Kapila's Instruction to Devahuti
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sribhagavatam parts 1 to 9 and 12 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Page
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Section II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section X
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. Kapila's Instruction to Devahuti
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="kapila-s-instruction-to-devahuti.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. Kapila's Instruction to Devahuti
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-kapilas-instruction-to-devahuti" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Kapila's Instruction to Devahuti
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="instruction-by-narada-to-dhruva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Instruction by Narada to Dhruva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narada-s-instruction-to-prachinabarhis.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Narada's Instruction to Prachinabarhis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narada-s-instruction-to-prachetas.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Narada's Instruction to Prachetas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="instruction-by-bharata-to-rahugana.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Instruction by Bharata to Rahugana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prahlada-s-instruction-to-his-comrades.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Prahlada's Instruction to His Comrades
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-kapilas-instruction-to-devahuti" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Kapila's Instruction to Devahuti
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-kapilas-instruction-to-devahuti">Chapter 10: Kapila's Instruction to Devahuti<a class="headerlink" href="#chapter-10-kapilas-instruction-to-devahuti" title="Permanent link">&para;</a></h1>
+<h2 id="101-kapilas-instruction-to-devahuti">10.1 Kapila's Instruction to Devahuti<a class="headerlink" href="#101-kapilas-instruction-to-devahuti" title="Permanent link">&para;</a></h2>
+<p>Lordship over all thin).</p>
+<p>. Fajna (Bhagavan).</p>
+<p>Fame</p>
+<p>. Varuna.</p>
+<p>Treasure</p>
+<p>. Rudra.</p>
+<p>Learning</p>
+<p>Mutual love of hus-</p>
+<p>. Parvatht.</p>
+<p>band and wife</p>
+<p>. Bhagavan.</p>
+<p>Dharma</p>
+<p>Continuation of</p>
+<p>. Pitris.</p>
+<p>family</p>
+<p>.. Fakshas.</p>
+<p>Protection w. BMaruths.</p>
+<p>Strength (Ojas)</p>
+<p>Destruction of one’s</p>
+<p>* enemy (abichara)</p>
+<p>. Nerriti.</p>
+<p>Love (enjoyment of</p>
+<p>... Soma, the moon.</p>
+<p>sense objects) ne ree PMO Lee Py, Be</p>
+<p>Freedom from all</p>
+<p>... Bhagavin.</p>
+<p>desires from bondage is attained by intense love ‘Release for Bhagavan, and the means thereto is association with</p>
+<p>(Ch. III, v. 1 to 11.) those that love Him.</p>
+<p>(2) KAPILA’s INSTRUCTION TO DEVaAHOUTI</p>
+<p>(8k. ITI, Ch. XV to XXXTIT)</p>
+<p>(See para 27)</p>
+<p>914, Meditation (yoga) on the dima as distinct from the body leads to the highest goal. When this is 316 SRI BHAGAVATAM attained, the pleasures and pains yielded by . sense objects will completely disappear. This is my opinion. (Ch. XXV, v. 13.) This yoga, which I taught before tothe rishts, I will now teach you. (v. 14.) The mind is. the cause of one’s bondage and of his release. By attachment to sense objects it binds him; by finding pleasure in Bhagavan it sets him free. (v.15.) The mind regards the body as the dima; this is ahamébéara,. and it regards what is connected with the body: as belonging to its owner. This is mamakadra. From these spring desire for sense objects; unwillingness topart with them and other impurities. When these are wiped out and the mind becomes pure, it no longer feels. either pleasure or pain and regards them with equal indifference. (v. 16.) Then it becomes capable of perceiving: the true nature of the adtma@. It is other than matter in. the form of body, of the mind and of the senses. While matter is marked by the three gunas, satva, rajas and tamas, the atma is devoid of them ; while matter cannot: show itself and depends upon another for proof of its. existence, the atma is self-proved ; he is therefore known as svayam-prakasa, while matter is known as jada ;. while the body is a compound of the five elements, the atma is atomic in his size; while the body is capable of being separated one part from another, the afmda is indivisible. (v. 17.) Though the bodies are divided into classes as devas, men, beasts and vegetables, all the . a@tmas are of one class only, their only character being: jnana, ie. being self-proved; while the body does the actions of worldly men, the atma in his true nature is indifferent. When one realises the atma of this description by learning its true nature from a teacher (jndna), by desirelessness (vairdgya) and by love for Bhagavan (bhakti), matter in the form of his body, mind and senses will have no power to bind him. The last, vez., bhakti is the direct means for reaching Bhagavan and the other two bring it into existence, and make it grow. There is no other path for it. (v.18 and 19.)</p>
+<p>215. The means indicated both direct and indirect, come into existence by association with saidhus (worthy men), while association with others prevents their acquisition. (Ch. XXV, v. 20.) Who are sadhus? They are persons that put up with any injury done to them,. that are full of mercy for the troubles of others, that wish the welfare of all, that have therefore no enemy, that. control their mind and senses, and are marked by good conduct. They bear deep love for Me’ not for gaining any end for themselves; they abandon all their rela-- tions and regard Me as everything to them. They give: up every action that is opposed to My worship. (v. 21 and 22.) They find pleasure in hearing My stories, and in relating them to others; sufferings of various kinds. produce no effect on them; for their mind is fixed on Me. (wv. 25.) Association with sadhus should thereforebe sought in order, that the evils of association with bad men may be destroyed. (v. 24.) In their company one will hear My stories, which will describe My deeds,. and which will be pleasing to the heart and the ear.</p>
+<p>‘This refers to Kapila, an avatira of Bhagavan. 318 SRI BHAGAVATAM From this will result, step by step, eagerness to know the means to release, pleasure in knowing about Me \:and love for Me. (v. 25.) When love for Me springs up, and when My noble deede are thought on, desire for sense objects either in this world or in the other world will disappear. He will make efforts to control his mind and will practise yoga in the manner prescribed. (v. 26.) He will reach Me who am the .Gtma of all. (v. 26 and 27.)</p>
+<p>916. Reference was made in the preceding para to bhakti as the means to release. Kapila explained in ‘verses 32 to 42 of Ch. KX V what bhakti is, what its effects -are, and why Bhagavin alone should be loved and for Himself only, He said “ Bhakti is to fix the mind, the \:senses of perception and of action on My divine form without desire for any object. The mind should not think -of anything else ; the sense of sight should see My divine ‘figure and My shining face only ; the sense of hearing \:should hear the stories of My noble deeds; the tongue \:should relate the stories and repeat My names; the hands should do My service and the feet should go to My temple. (v. 32 to 35.) The effects of bhaktt -of this description are: (1) it destroys vdsands - (tendencies) created by the beginningless karma, -as the fire in the stomach digests food. (v. 33.) (2) It takes the yogi through the deva-ydina to the highest heaven, though he does not desire it. He will not hanker after the enjoyments afforded wby the worlds, through which he will pass; nor after ‘the abnormal powers that come incidentally to the yogi; nor even after residence in My world within the brahma-~ anda, He will enjoy bliss in the highest heaven. (v. 37.) (3) He will not return to samsdra ; for the world that he attains is not affected by time and has no end. His enjoyment of bliss will endure for ever. This is. one reason for his non-return; and the yogt himself will not desire to come back; for I am his dear atma; I shall be loved by him as a son is by his father. I am his well-wisher like a friend. I will teach him what is good for him like a guru and Iam the object of his worship. This is another reason. (v. 38.) It was stated that the yogi should love Me for Myself. He should love Me only; for no other devatd can release him from fear of samsdra. All other devatas stand in fear of Me, lest they should fail in any respect in the discharge of their duties. Vayu (wind) blows from fear of Me; the sun shines; Indra sends down rain ; the fire burns; and death runs about for the same reason. And he should love Me for Myself for everything else is perishable; viz., the enjoyments of this and of the other worlds; the body which is the means to such enjoyment and those that are connected with him through the body like wealth, domestic animals and home.” (v. 39, 41 and 42.)</p>
+<p>217. Kapila next explained, what the tatvas are, and how they differ from one another, The knowledge of this is a necessary adjunct to bhakti, and removes ignorance in regard to the nature of the atma and of Bhagavan. He said “The dima -is other than matter appearing in the form of body, the mind, the senses and ‘prana. He has no beginning ; he is devoid of the three 320 SRI BHAGAVATAM gunas of matter; he shows himself and receives the benefit of his perception. All products of matter are supported each by an dima abiding within it. (Ch. XX VI, vy. 1 to 3.) Though the aéma is of this description, he is connected with matter in one form or another to afford amusement to Me. Before the evolution of this world took place, the matter with which he is connected was in a subtle condition without name and form. When the evolution took place, it assumed the form of body, the mind, the senses and prdya, all of which, being characterised by the three gunas, are of the same nature as the subtle matter, Dwelling in the body, the ama forgets his own nature and identifies himself with the body. This connection with matter, whether in the ‘subtle or in the gross condition, is not natural to him, but comes about as the effect of his karma. It is therefore accidental. (v. 4 and 5.) Owing to this confusion of the aima with the body, he regards himself as the doer of action, though in reality that which does the action is the body and the senses under the lead of the three gunas. ‘This leads to samsara, and the afma@ becomes subject to the bondage of karma, In his own nature, i.e, when he is not connected with matter, he does not do worldly actions ; and he finds pleasure in himself ; but when he is connected with matter, worldly actions are done and they are followed by enjoyment ; the former pertain to the body and the senses, and the latter to the dtma within it.” (v. 6 to 8.)</p>
+<p>218. At Devahiti’s request, Kapila gave further 4nstruction on the subject of matter. He said: Matter is eternal and is the seat of three gunas, but it constantly changes its condition. At one time it is subtle, being without form or name. It cannot then be perceived by the senses. It is therefore said to be avyakta or asat. Atanother time it becomes gross and appears in various forms and receives various names. It is then said to be vyakta or sat. (Ch. XXVI, v. 10.) In this gross condition it appears in twenty-three forms, which are, mahat, ahankara, the five tanmatras, the five bhitas—ether, air, fire, water and earth—the five senses of perception, the five senses of action and the mind. Adding matter in the subtle condition (avyakta) the number is raised to twenty-four. Kala (time) which is concerned with creation, sustenance and Gestruction, and which leads to fear of samsdra, is the twenty-fifth taftva (substance), though in the opinion of some, it is only a capacity of hot aise Geet a a Myself. (v. 11 to 13 and 15 to 17.) Iam connected with bodies formed of the five bhiitas with My will (maya) inside of them in the form of purusha, i.e., dima, and outside in the form of time. In other words I control ere ee pep ae the bodies’ through the agency of atma and time.</p>
+<p>219. Kapila then described the changes of matter, from the subtle to the gross condition, in which it appears in the universe. How the various products were</p>
+<p>‘Whatever is controlled by an intelligent being from within is a body and he who controls it is the ama. The bodies therefore form Bhagavin’s bodies. Atmas and time also form His bodies, #.e., He controls both. Everything is therefore the body of Bhayaviin, and He is its atma. (vy. 18.) 322 SRI BHAGAVATAM formed, and by what beings they are controlled, are shown in a tabular form below:</p>
+<p>CONTROLLING SEXSE OF</p>
+<p>Cause Propuot ~ peng @U4LITY penogprion Avyakta Mahat Vasudeva Mehat Ahankitra : tea 8</p>
+<p>Fatkairika Pradjpumna</p>
+<p>Taijasa Aniruddha</p>
+<p>Thmasa Sankarshana Faikarika Mind and the Ahankira ten senses Tamasa- Sabdha tanahankira mitra Sabdhatanmitra Ether (akiga) Sound Ear Ether Sparga tanmitra Sparse tanmitra Air Touch Tvak</p>
+<p>(Skin) Air Ripa tanmata Ripa tanmitra Fire Colour Eye Fire Rasa tanmara Fasa tanmatra Water Taste Tongue Water Gandha tanmitra Gandha tanmaitra Earth Smell Nose</p>
+<p>(v. 19 to 45 of Ch. XXVI.)</p>
+<p>Note: (1) This evolution was brought about by the will Bhagavan at every step. He first gave a shake to avyokta, which forms His body, and by this, the equipoise of the three gupas was disturbed, and one or another gupa predominated over the others. (v. 19.)</p>
+<p>(2) The four beings that control mahat and the varieties of ahankara are the four vyflhas of Bhagavin, i.e, the forms in which He appears in connection with creation, sustenance and dissolution.</p>
+<p>(3) The mind known as antahkarapa or inner sense performs four functions: first it thinks and is helped by matter in the condition of avyakta. It is known as chitta. When it is serene, having subdued the qualities rajas and tamas, it enables its owner to perceive the true nature of afmd, and is then helped by avyakta. An idea of this condition of the mind may be gathered from the analogy of water, which is still, undisturbed by waves. Secondly it resolves and wills; in this it is helped by mahat. It is then known as buddhi. Thirdly when the body or the senses act, the mind regards the dtma@ as the actor. It is then helped by ahankara and is known as ahankara. Lastly it unites and separates; for instance, it regards the body and the atm@ as one though they are entirely different. Thus it unites. Though the aGftmas are all alike, the mind separates them into classes as devas, as human beings, as beasts and as vegetables. Thus it separates. The mind, is then helped by the taijasa ahankara, and is known as manas. (v. 27.)</p>
+<p>(4) The table shows that the ten senses came forth from the vaikarika variety. The faijasa variety gives them the capacity to perceive the svariipa (substance) of things without their attributes. (v. 29.) The perception of the things in so far as the senses are helped by the taijasa ahankira may be any of these thingsdoubt, i.e, uncertainty as to what an object perceived is, whether it is one thing or another; misconception, 7.e., perception of an object as possessing the attribute ef another object like perceiving a conch as yellow, or taking an object for an entirely different object like perceiving shell silver as silver; correct knowledge and memory. (v, 30.)</p>
+<p>(5) The senses of perception shown in the last column of the table should not be confounded with 324 SRI BHAGAVATAM the organs of the body in which they are located; for the senses come forth from the vaikarika variety of ahankara, while the body and the organs are formed from the compounded five bAiias.</p>
+<p>220. Verses 32 to 49 of Ch. XXVI fully describe the work done by the bhittas, by their peculiar qualities and by their appropriate organs. They are abstracted in the following table: Bhitas and their work.</p>
+<p>Ether. It gives room to all beings inside and outside and is the support of prana, the senses and the dima. (w. 34.)</p>
+<p>Air. It moves things; unites and separates them, connects particles of things with the sense of smell and sound with the sense of hearing. Jt also supports all the senses. (v. 37.)</p>
+<p>Fire. It gives light; creates hunger and thirst; makes articles of diet fit for taking in; removes cold and dries up moisture. (v. 40.)</p>
+<p>Water. It wets; brings particles of matter together by cohesion; enables one to live; removes heat and the fatigue caused by hunger and thirst ; it makes things soft and it predominates in the compounds. _ of the five elements. (v. 43.)</p>
+<p>Earth, It is the cause from which tangible objects are formed; it forms an image on which worship of Bhagavan is often done; it supports everything, requiring no support for itself ; it causes differences in the objects produced in the world with reference to the places in which they are produced and it reveals the ‘differences in those objects. (v. 46.) Qualities.</p>
+<p>Sound. It indicates objects, and in the form of the veda it proves the existence of Bhagavan. (v. 33.)</p>
+<p>Touch: It is soft or hard and hot or cold. (v. 36.)</p>
+<p>Colour or form (riipa): This distinguishes one object from another. (v. 99.)</p>
+<p>Taste: Though the taste of water is the same in all cases, yet by admixture with other things it appears as bitter, sweet, astringent, punjent or sour. (v. 42.)</p>
+<p>Smell: It is either sweet or repulsive; it is either mild as in a lotus flower or strong as in garlick ; it is sour due to fermentation. It is also a mixture of these. (v. 45.)</p>
+<p>Organs: Each sense perceives the quality that is peculiar to a bhita as shown in the last two columns of the table in para 219. The quality of one bhata is found in the next one along with its peculiar quality. Thus while sound is the only quality perceived in ether,, sound and touch are perceived in air ; sound, touch and colour in fire; sound, touch, colour and taste in water; sound, touch, colour, taste and smell in earth. (v. 47 to 49.)</p>
+<p>921. Mahat, ahank@ra and the five bhitas wereunable to form the brahma-anda, each existing by itself. Bhagavan therefore entered into them and mixed and compounded them in various ways. Then the non-sentient brahma-anda appeared, and from this. came forth Brahma. This anda has seven envelopes. 326 SRI BHAGAVATAM formed of water, fire, air, ether, ahankaira, mahat and pralyiti, each envelope being ten times as thick as the next inner envelope. (Ch. XXVI, v. 50 to 52.) Then the senses and mind separated from the body of Brahma. The following table shows the order in which this took place together with the devatd, that controls each and the place in which it is located.</p>
+<p>SENSE COREE OEE PLACE OF LOCATION Fak? (speech) Agni (fire) Mouth Smell Faye Nostrils Sight Sun Eyes Hearing Directions Eara Touch Vegetables Hair in the head, face and body Semen Water Sex organ sane Mrinju (Death) Anus ‘ala (strength) indra Hands Locomotion Fishow Feet Blood Rivers Blood vessels Hunger and thirst Oceans Abdomen Afanas Moon Heart Buddhi Brahmi P Ahankira Rudra 14 Chitta Atmit Pr</p>
+<p>(v. 54 to 61.) Each devafa entered its appropriate place in the body of living beings along with the sense controlled by it, but was unable to raise the body and make it perform its functions, as it is unable to do so during sleep. The body acquired this capacity, when the atma entered the heart. (v. 62 to 71.) Kapila concluded his<sup id="fnref:p373-1"><a class="footnote-ref" href="#fn:p373-1">1</a></sup> teaching in regard to matter in these words: “One should discriminate the atma from the body, the Senses and praya, and meditate on Bhagavan with desirelessness andlove.” (v. 72.)</p>
+<p>222. Kapila next explained how the ama should be discriminated from matter, in the form of body, senses and prana. Though the atma dwells in matter, he is not affected by its properties. When the sun is reflected on sheets of water, he is not affected by thesize of his reflections. Similarly the amd is free from the properties of matter; for in his nature he is not. liable to change of substance ; he does not do the actionsof worldly men, and he is devoid of the gunas or qualities of matter. Yet when he forgets his nature, identifies himself with the body and says ‘I do this or that. action,” he becomes attached to sense objects; he does. actions of various kinds to procure enjoyment from them,,. and in order to reap the fruits of such actions, he isin spite of himself connected with material vehicles and is born from good or evil wombs. This connection with one body after another is samsara. (Ch. XXVII,. ‘vy, 1 to 3.) Though the qualities of the body are not found in the atma, yet so long as he meditates on sense. objects, samsira cannot come toanend. It brings om suffering in the same way as dream perceptions bring” pleasure or pain to the dreamer, though the bodies, in. which he then moves about, do not really pertain tohim. Hence one should slowly bring under his control. the mind attached to sense objects by desirelessness,. and by uninterrupted bhakti (loving meditation on. 328 SRI BHAGAVATAM Bhagavan). (v. 4 and 5.) Desirelessness means non-attachment to sense objects. Helps for Bhakti should be obtained from the following: Not regarding the ‘body as the atma; not regarding things connected with it ag one’s own; regarding all beings alike ; absence of ill will towards any one; wishing the well being of ll: sympathising with the sufferings of others; doing the duties of one’s position (this is the foundation for everything else); control of the mind including the ontrol of the tongue (this includes preventing the function of the mind to unite and separate. This will be helped by the knowledge of the nature of matter and atma): speaking what is true, provided that it is helpful and agreeable ; absence from sexual intercourse; love for Me, hearing My stories; perceiving the atma within the body as controlled by Me; from this re- Jationship perceiving Me as controlling the dtma by My presence within him as the eye perceives the sun its controller; and dwelling on the object of meditation when the mind is disengaged.” Receiving help from</p>
+<p>‘Tn verses 15 to 18 of chapter XXIX, certain helps to Bhakti are enumerated. Leaving out those that are found in this para, the remaining items are: worship of Bhagavan as stated in the pancharitratantra. This is superio: to every other help; for it does not involve any injury to any being. This consists of seeing His place of worship and cwashing it, of offering service to Him; of praising and of -prostrating before Him; equanimity, showing respect to superiors, being merciful to inferiors and being friendly to _ equals, receiving instruction as to truth, reciting Bhagaviin's “&lt;names, rectitude and association with worthy people. these, one should do the meditation with its adjuncts, with fervour and with cheerfulness, living on what food comes without effort, observing moderation in regard to it, seated in a retired place and free from fear. He should take care not to see anything else other than My figure. One that meditates in this manner will be freed from karma-made bodies, and his attribute jnana will attain its full expansion never more to contract. He will reach Me, who am every relation to the afmd, who am in every object as its inner ruler, and who have no equal or superior. (v. 6 to 11.)</p>
+<p>993. It has been stated that one should see the atma within the body. Seeing that the atmad is subtle and of minute size, a doubt may be felt, as to how he can be perceived. The following analogy will explain how this may be done. The sun’s reflection on a sheet of water is perceived with the help of his rays revealing things on land; and by ignorant people the reflection is taken for the sun himself, The same rays enable another to see the sun himself shining in the sky: similarly, the attribute jnana of the atma enables him to perceive the body, the senses and the mind, all of which are products of ahankara, and an ignorant man mistakes the ahankara for the atma. The same attribute jnana enables another to perceive the dima as other than ahanka@ra, and as never changing in his substance. In the waking condition the atma shines vividly ; but owing to the activities of the body, the senses, the mind and buddhi they are mistaken for the atma; but when their activities cease in deep sleep, 330 SRI BHAGAVATAM the atma shines in the body though indistinctly ; for while the body sleeps, the dfma is awake; and as he does not then think of his body, he does not therefore take the body for the atma. That the dtmd subsists even in deep sleep is clear from the following statement made by one on rising from sleep “All this time I slept pleasantly.” This shows that the atma subsisted in deep sleep, and that his experience of himself was pleasant. Another statement is also made thus “I did not then know myself.” This also proves the same fact. By the term ‘myself’ reference is made to the character in which the a@tma regarded himself in the waking condition as a human being, as a brahmaya, as the father of A, as the husband of Band soon. It is’ this character that is not perceived in deep sleep. An ignorant man thinks that he has disappeared when the body is not perceived, and grieves like one that has lost his property. But this is a misconception ; for as stated already he does not disappear. That the dfma ts different from the body will be evident also from the fact that the a@tmd supports the body and controls its activities. When the atma departs from the body, it falls down, and begins to decompose, and it can never more do any work. In this manner one may discriminate the atma from the body. (Ch. XVII, v. 12 to 16.)</p>
+<p>224, Devahiiti doubted whether it was possible for the dima ever to sever his connection with matter ; for both matter and atma are eternal. Kaptla replied explaining what he had already stated on the subject in para-222 “One should do the duties of his position without a longing for their fruits, and as My worship. The qualities rajas and tamas of his mind will then be subdued, and it will become pure. He should also hear My stories. If he does so for a long time, love for Me will spring up and grow in intensity. He should then receive instruction as to the true nature of matter and of the atma, and should constantly think of their difference- When by this means and by practising tapas (diminution of sense enjoyment) the mind becomes serene, he should meditate on the nature of the dtma. Thus the connection with matter will be burnt everyday, and will by degrees completely disappear, as the piece of wood, from which fire is kindled by friction, burns up the wood itself. (Ch. XXV, v. 21 to 23.) When the sense objects, which are products of matter, are abandoned after enjoyment, and when the evils of connection with matter are daily thought on, matter will not bind him; for the atma will then have realised his own greatness. Dreams bring much suffering to 4 dreamer, but the same dream do not delude him, when he rises from: sleep; similarly matter does no harm to one that. knows the truth, that finds pleasure in the atma and. that meditates upon Me.” (v. 94 to 26.) Here three steps are indicated—(1) knowledge of the truth, (2) finding pleasure in the atma. This includes being: disgusted with sense objects. (3) Meditation om Bhagavan. These are re-stated with some amplification in v. 27 to 29 together with the final result. When one finds pleasure in the dima, he will after many births become disgusted with every material object. 332 SRI BHAGAVATAM including the world of Brahma. He will then realise the dima in his true nature, and perceive that he depends upon Me. All his doubts will then completely disappear. He will then meditate on Me loving Me for Myself. By this he will be freed from his karma-made bodies, and reach that place, (the highest heaven) from which there is no return to samsdra. In concluding his teaching on this subject, Kapila added the warning that “‘one aspiring for release should not be attached to certain abnormal powers, that will be developed from the meditation itself. He will reach the highest goal, on the attainment of which, death will have no power to laugh at him”. (v. 30.)</p>
+<p>225. In Ch. XXVIII, Kapila explained the mode of doing bhakti (meditation on Bhagavan). This meditation is known as ashta-anga yoga. Anga means that which renders service to another thing, and that which receives the service is known as Angi. Saméadht, t.e., meditation so intense that the meditator forgets even himself, is the angi; and is the direct means to release. The other seven are its angas, i.e, they render service to it, These are(1) Yama. It consists of the following: absence from sexual intercourse, abstention from doing injury to others, truth-speaking, abstention from theft, and attachments to things that are only barely necessary. (v. 4.) (2) Niyama. It consists of recitation of the veda, purity, a happy state of mind, and tapas (diminution of sense enjoyment). This should be practised with a mind under control, and it should ‘chen be turned towards the highest Brahma, (Vishnupurdza, amga VI, Ch. VII, v. 36 and 37.) Ch. XXVIII, v.2to7, enumerate these, and add the following as helps to bhakti: the doing of one’s duties co long as they may be possible ; withdrawal from prohibited actions, and the actions of worldly men ; satisfaction with the food that js obtained without effort, provided that it is pure ; and moderation in regard to it; service of Bhagavan and of those that love Him and practising the vow of silence. (3) Asana. Capacity to sit in one posture without fatigue; for fatigue will disturb meditation. This capacity should be obtained by practice. (v. 5.) Any sitting posture will do. But verse 8 recommends that known. as svastika. “A seat should be placed in a pure place; and the yogi should sit on it in this posture holding the body erect with his eyes turned towards the tip of the nose.” (v.12.) (4) Prana-ayama. Control of the breath. “The yogi should purify the path of prada by the process known as piraka, kumbhaka, and rechaka, or by rechaka, piraka, and kumbhaka. When this is slowly practised for some time, chitta or the thinking faculty will remain fixed on a thing without moving from it. The mind will soon get rid of the quality rajas as a piece of gold put into a fire and fanned gets rid of its impurities. The prana should be placed in one of the six centres in the body.” (v. 6,9 and 10). Paraka means to fill the lungs with air by breathing in; Rechaka means emptying them by breathing out ; and kumbhaka means doing neither process but retaining the breath still within the body. (5) Pratyahara. It is withdrawing the five outer senses from sense objects, 334 SRI BHAGAVATAM and fixing them within the heart. By this the attachment to sense objects will be destroyed. (v.5and11.) (6) Dharanad. This is fixing the mind on the object of meditation. By this the karma that stands in the way of steady meditation is burnt up. (v. 6 and 11.) This should be begun when the mind is controlled so far as to remain fixed on an object. The object of meditation should be a figure of Bhagavan. It is thus described in verses 13 to 18. “The figure is blue like the petal of a blue utpala flower; it has four hands holding the chakra, a lotus flower, the conch and the club; round the waist is a silk cloth of the colour of the stamens of a lotus flower; it has a crown on the head, the gem known as kaustubha hanging from the neck, a priceless string of pearls; a garland of fresh-blown flowers with bees hovering about it to drink the honey drops in the flowers; the mark known as srivatsa on the breast; a Waistband round the silk cloth adding lustre to its buttocks; braclets round the arms, wrist and ankles. The face is pretty like the lotus flower and the eyes are red like its petals. The whole figure is so beautiful as to rivet one’s eyes and mind upon it, and as to stir up love. It is in the prime of life, and is intent on blessing its devotees. This figure should be meditated on as being seated in the heart, which is in the form of a lotus flower. It is open however to the yogi to think of the form as standing, moving or lying down. (v. 19.) When the mind takes in the whole figure, and can remain fixed on it, it should be placed on any one part of it.” (v. 20.) In meditating upon this part the mind should be fixed on the following points, Feet—that the feet are like a lotus flower, that they bear on their soles the marks vajra (Indra’s weapon), ankusa (the rod of the elephant-driver), flag and lotus flower ; that they expel the darkness in the heart of the yoo! by the lustre emanating from the high and red nails in the toes, and that they destroy the impurities of his mind, as Indra destroyed the wings of hills; that the feet are so pure that Audra became blessed, and that ever afterwards bears the name Siva (blessed) by bearing on his head the water with which they were washed by Brahma at one time, and which runs under the name Ganges. (v. 21 and 22.) This meditation should be continued for a long time.</p>
+<p>Knees—that they are pressed and fondled by Sit with her hands soft as tender leaves placing them on her thighs—&lt;Sri, .the mother of the worlds, worshipped by the devas and having eyes like the lotus flower.</p>
+<p>Thighs—that they shine on the shoulders of the garuda bird (when He goes out); that they are strong and that they shine like the Kaya flower.</p>
+<p>Buttocks—that they are covered by a yellow silk cloth hanging up to the heels; and that over the cloth is a waist band, (v. 24.)</p>
+<p>Nabht (navel)—that it is situated in the abdomen which at the time of dissolution contained the whole world, and from which it came forth in the form of a lotus bud, the abode of Brahmdé. 336 SRI BHAGAVATAM</p>
+<p>The breasts—that they are like two emerald gems set on the chest, and that they appear white with the lustre from the string of pearls hanging from the neck. (v. 25.)</p>
+<p>The chest—that it is the abode of Srt, and that it. fills with bliss the mind and eyes of those that meditate on Him.</p>
+<p>The neck—that there is a gem Kaustubha on it (the devata controlling adtmas), which though worn as an ornament, yet receives beauty from the place on which it is put on. (¥. 26.)</p>
+<p>The hands—that the bracelets worn thereon were = ee a polished by the turning of the Mandhara hill, when the milk ocean was churned with it; that they support the rulers of the directions, and that they hold the chakra with unbearable tejas, the conch looking like the swan seated on a lotus flower, and the club dear to Him, red with the blood of the enemies’ soldiers killed ee ee. ee ee ee therewith.</p>
+<p>Vanamala (garland of flowers)—that swarms of bees hover over it with humming noise. (v. 27 and 28.).</p>
+<p>The face—that it is pretty like a lotus flower, that the ear-rings in the form of fish hanging from the lobes of the ears are reflected on the shining cheeks ; that it is pretty with its high nose, with two fish-like eyes, bright eye-brows and clusters of curls of hair hanging ee ee from the head, and that by this equipment it surpasses the beauty of the lotus flower with two fish in it, and with swarm of bees hovering round it. (v. 29 and 30.)</p>
+<p>Look—that the glances from the eyes are cast out of mercy to destroy the three kinds of suffering, mixed with beautiful smiles indicating His readiness to bless; and that when He smiles, the row of teeth white like the kunda flower is tinged red with the lustre from the underlip. (v. 31 to 33.)</p>
+<p>Laugh—that it satisfies every desire of those that approach Him, and that it dries up the ocean of tears, that spring from intense suffering of those that seek refuge in Him.</p>
+<p>Eye-brows—that they by His will delude even Cupid who tries to draw out yogts from their meditation by allurements. (v. 32.)</p>
+<p>(7) Dhyana—In this manner the various parts of the figure should be meditated on, the mind being fixed thereon with intense love and nothing else should be thought on. This is dhyana which means the repetition of the same thought without the intervention of a dissimilar part. The meditation should also be vivid like sense perception, and should be marked by high degree of love. “ When this is done the meditator’s heart will melt; his hair will stand on end; and tears will fall from his eyes every now and then,” These indications mark the attainment of the stage of samadhi. The yogt should endeavour to catch Me with his chitta (thinking faculty) as a fisherman tries to catch fish with his hook. (v. 33 and 34.) When the chitta has been trained by meditation on Me to remain motionless, he should think of My svariipa (substance) and also of the dtma (himself) as remaining 338 SRI BHAGAVATAM in his own nature and as unconnected with matter in any form; that in this nature his only character is that he is yndna (being conscious and self-proved), that therefore all a@tmas are alike, and that he is the form in which I appear. (v. 35.)</p>
+<p>226. Kapila next explained that when this meditation is continued till prarabdha-karma* is wiped out, he would go to Bhagavan in the highest heaven, and that he would not return to samsara. ‘ When meditation as described above is continued, till all prirabdha karma is destroyed by experience, the yogi reaches Me in the highest heaven, attains the utmost likeness to Me, i.¢., the eight qualities,? which he shares with Me, emerge; and he is no longer affected by the thoughts, that the body is the a&amp;tmda, -and that he is independent of Me. These thoughts were the cause of pleasure and pain in his life of samsara, nor does he care what becomes of his last body, ‘e., whether it has been cremated or remains lying on the ground amidst weeping relations, as a drunken man does not perceive whether his clothes are on, or off,</p>
+<p>' Prirabdha-karma is that which has begun to yield fruit. Karma that has not begun to yield fruit is known as sanchita and this ‘is annulled, when continuous, vivid and loving meditation is established.</p>
+<p>*The eight qualities are freedom from karma, freedom from old age, freedom from death, freedom from grief, freadom from hunger, freedom from thirst, possession of unchanging objects of desire and possession of an unfrustrated will. When one rises from sleep he no longer cares for what he saw in dreams. Similarly the yogi, who has reached his true goal, does not care either for the body, which he has thrown.up, or for those connected with it. The body under My control remains only so long as the karma, that brought it into existence, subsists, and when the karma disappears, connection with the body disappears at the same time.” (v. 36 to 38.)</p>
+<p>227. Kapila next reiterated the distinction between matter and atmas, and between them and Bhagavan in verses 39 to 44, and concluded with the attainment of release by doing bhakti. “As a person is different from a son and his property, so is he separate from his body also. Fire is different from the burning piece of . wood, from the spark that rises from it, and from the smoke that surrounds it. Similarly, I (Bhagavan) am different from the five bha@fas, the senses, the mind, subtle matter and atmas. I am all knowing, and the seat of the six qualities known as bhaga, I am also known as Brahma. Bhitas in the form of bodies are animated by dafmas who are alike; the bodies that are supported by the atmas, though they differ from one another, are yet alike as being the products of the five bhatas. I am the atma of both the bodies and the dtmas. Fire, though of the same character, appears different in different pieces of fuel, from which it is kindled. The pieces of fuel differ as their attributes differ. Similarly the amas, which are in the body, are of the same character. The yogi should by meditation sever his connection with matter, which under the 340 SRI BHAGAVATAM control of Bhagavan appears at one time in a subtle condition, and is known as asat, and which at another time appears as the manifested world, and is then known as sat. He will then attain his own nature.”</p>
+<p>228. Kapila next stated the various purposes for which bhakti yoga may be done. (Ch. XXTX, v. 7.) “When the purpose is to injure another, to secure praise for oneself, or to gratify ill-will, the bhakti is known as fimasa, ie, it is prompted by the quality tamas. It is done by angry persons, who see things in the world as independent of Me. When the purpose is to obtain enjoyment from sense objects, fame or lordship over others, the bhakti is known as rajasa, t.e., it is prompted by the quality rajas. One that does this, sees things in the world as independent of Me and worships Me in images alone. When the purpose is (i) that one’s karma should be destroyed, (ii) that he should please Me by doing all his actions as My worship, and (iii) that being My commands they should be done, the bhakti is known as satvika, i.e, it is prompted by the quality satva. One that does this regards everything in the world as My body, and Myself ‘as its atma. (v. 8 to 10.) The satvika variety of bhakti is of three kinds according to the purpose for which it is done. In the last kind, bhakti yoga is done without a longing for fruit of any kind and it leads directly to release. The mind of one that does this kind of bhaktt will, on the mere hearing of My qualities, tush towards Me as irresistibly as the waters of the ‘Ganges flow into the sea, and no thought of anything else will break its flow. (v. 11 and 12.) He will not accept the following kinds of moksha, though offered by Me, viz., being in the same world with Me, being near Me, having the same form as Myself, and having the same objects of enjoyment and the same degree of enjoyment as Myself. He will have My service only.” (v. 13.)</p>
+<p>229. Kapila next emphasised the importance of perceiving Bhagavan in every being. ‘I am ever present in all beings as their adtma. Hence one should treat others with respect, wish their welfare, look upon them as himself, and give them what they require. If the treats them with disrespect, and worship Me in an image, it will be like making an offering on ashes. He will be merely imitating the actions of worthy men, who knowing my presence in every object, offer worship to Me in an image. (Ch. X XIX, v. 21 and 22.) Whoever hates another person hates Meinreality. His mind will not attain peace. (v. 23.) I will not be pleased with any worship offered to Me in an image, however well it may be done by such a person. (v. 24.) This should ‘not be taken to cast a slur on the worship offered to Me in an image. It is necessary until one sees My presence in all objects. (v. 25.) Death will cause great fear to one that makes a difference between himself and another. (v. 26.) Objects animated by an dfma are superior to inanimate objects ; superior to them are those with prana ; superior to them are those with chttta {thinking faculty); superior to them are those in whom the senses act. (v. 28.) Among them, those that feel 342 SRI BHAGAVATAM taste are superior to those that feel touch only; superior to them are those that perceive smell also; superior to them are those that perceive sound also; superior to them are those that perceive the forms of things. Superior to the last are those that have an upper and lower row of teeth; superior to them are those that have many feet; superior to them are quadrupeds; superior to them are human beings. (vy. 29 and 30.) Among them, the best are those in the four castes; among them brahmanas are the best; among them, those that know the veda are superior; superior to them are those that know its meaning also (v. 31); superior to them are those that are capable of removing doubts. Among these those that do the duties of their own position are the best. Superior to them are those without attachments of any kind. They do not desire any fruits from Me other than My pleasure. (v. 32.) Superior to them are those who surrender to Me the fruits of all their actions, their bodies and themselves. They make no difference between one person and another ; for they regard everything as Myself, I do not see any one superior to them. (v. 33.) Hence one should treat all beings with respect, and prostrate before them with his mind, thinking that [have entered into them along with the dima.” (v. 34.)</p>
+<p>230. Kapila next explained the nature of kala (time), “It is My body and is other than matter, atmas, and their good and evil deeds. It brings about evolution of subtle matter as mahat, ahankdra and the five bhitas. It causes the destruction of beings, using one as an instrument against another. It controls Brahma and all others who control the whole world. {Ch. X XTX, v. 36 to 38.) No one is dear or hateful to it; no one is its relation. It is ever watchful, and entering into men, forgetful of its existence puts an end to them. (v. 39.) Everyone or thing in the world does his or its work from fear of time: the wind blows; the sun shines; Indra sends down rain; the stars shine; trees, creepers and herbs yield flowers and fruits in proper time; the rivers run; the ocean does not overstep its limits; the fire burns; the earth with its hills is not _ submerged under water; ether affords room to living beings; in short the devas in whose control this world of movable and immovable things rests, do their duties influenced by the three gunas of matter from fear of Me. Time has had no beginning and will have no end. Itis eternal.” (v. 40 to 45.)</p>
+<p>231. Inchapters XXX and XXXII Kapila described where dtmas go after death, and what they do. “ One that does Dhakti-yoga in the manner already pointed out, desiring to reach Bhagavan himself, travels by the path known as deva-ydna, goes through the sun and reaches Purusha, who is all-knowing, who is superior to those that are regarded as superior beings; who is the ruler of all; who is the creator and destroyer of the worlds and who binds and releases. (Ch. XXXTI, vy. 5 to 7.) One, that does every karma (action) without<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">2</a></sup> 344 SRI BHAGAVATAM a desire for its fruit, but dies before he knows the truth fully, goes to the world of Brahma. There he remains till that world comes to an end at the beginning of the prakrita-pralaya (complete dissolution) meditating on Bhagavan. When that world comes to an end, he reaches the Purusha along with Brahma, the ruler of that world. (v. 8 to 10.) This path is known as yogi-yana. One that remains in his home, leads a householder's life and does the duties of his position in order to attain wealth and enjoyment, attains his object. Again he does karma with the same object and attains them with success. Being blinded by desire, he; turns away from the means to release and worships with fervour the devas and pitris with sacrifices. He drinks the soma juice remaining after the offerings are made, goes to the moon by the path known as pitri-yana, and returns to this world. Worlds reached by men of good deeds come to an end at the end of a kalpa.” {v. 1 to 4.")</p>
+<p>232. The man of evil deeds, who has not carried - out the directions of the veda, and who has done what is prohibited by it, travels on the path to hell. “ He sees at the point of death two servants of Yama (God of death) fearful to look at, and with eyes full of anger. His. heart is filled with fear and he passes urine and faecal matter. (Ch. XXX v.19.) Yama’s servants put him into a body suitable for undergoing torture, bind him with ropes in the neck, and forcibly drag him on the path, as the king's servants carry an offender con- @emned for punishment. (v. 20.) Their threats break his heart, and. cause trembling in his body. He is bitten by dogs. These recall his past misdeeds to his mind. {v. 21.) The path is dark, and sandy and burns his feet like the sand under the midday sun in the hottest part of the year. There is no tree to give shade, no water to drink and no place where he may rest his limbs. He suffers from hunger and thirst, and from the scorching sun, forest fire and hot winds. He is unable to walk; yet he is driven being beaten by whips on his back. Here and there, he falls down from fatigue, and becomes unconscious. Then he gets up. In this manner he is carried to the abode of Yama. (v. 22 and 23.) The path is ninety-nine thousand yojanas long (yojana is ten miles); yet he has to reach his destination in two or three muhirtas (muhirta is 48 minutes). (v. 24.) Reaching it, he undergoes tortures like the following his body is surrounded with live coal and is burnt; he is made to eat his own flesh whether cut off from his body either by himself or by another. His intestines are taken out of his body and eaten by dogs and vultures; he is bitten by serpents and mosquitoes and stung by scorpions; his limbs are torn from his body one by one; his body is torn up by elephants and other animals; he is thrown down from the top of a hill; he is plunged in pools of water. (v. 25 to 27.) Men and women suffer torture in hells known as tamisra, andhafamisra and rauwrava for illicit intercourse. Do not doubt the existence of these. Places of enjoyment and torture are found even in this world; those that thought of only filling their stomach and of supporting their 346 SRI BHAGAVATAM family with the means therefor obtained by injury of others, abandon their bodies and families here and going to hell, suffer the fruits that they had earned. They travel alone with their evil deeds as their only equipment. They suffer like one deprived of their property. Being rendered pure by torture, the sufferer returns to this world.” (v. 28 to 54.)</p>
+<p>233. Kapila next explained in chapter XXXI the condition of the atm@ in the mother’s womb. “The atma returns from svarga or hell with a remnant of karma, and seeks a new physical body. He attaches himself to a man’s semen and gets into a woman's womb; in the first day after entry the semen gets mixed with blood; in the fifth day it assumes the form of a bubble, and in the tenth day it becomes hard like the karkandu fruit. It then becomes a mass of flesh or an egg. (Ch. XXI,v. land 2.) At the end of the first month, the head emerges; at the end of the second month, the hands and feet are put out; at the end of the third month, bones, skin, hair, nails, the sex organ and openings like the eyes and ears appear. (v, 3.) At the end of the fourth month, the seven elements of the body separate from one another. At the end of the fifth month, hunger and thirst are experienced, and at the end of the sixth month the embryo is enveloped within the amnion, and he then moves about on the right side of the abdomen. (v. 4.) He grows up with the food and drink taken by the mother and lies ina place not acceptable to himself; for it is filled with ‘urine, filth and worms. Every moment he is bitten all over the body with worms eager to satisfy their hunger; and the skin being delicate, he suffers pain and becomes unconscious. (v. 5 and 6.) He suffers also from the hot, pungent, sour and salt qualities of the mother’s feed. Being enveloped by the amnion and by blood vessels, his back and head are bent, and he lies with his head on his abdomen. (v. 7 and 8.) He is unable to move his limbs like a bird inacage. He attains in the seventh month memory and recalls to his mind the actions done during a hundred past lives. How can he be happy in this condition? (v. 9 and 10.) With folded hands, he then prays for protection to Bhagavan who put him into the mother’s womb. (v.11.") In the tenth month, the time for his coming into this world, he is pushed with his head downwards by the contraction of the mother’s womb. He then comes out with great difficulty out of breath and with loss of memory. (v. 22 and 23.)</p>
+<p>934. Condition after birth. Coming out of the mother’s womb, the baby is smeared with blood and moves about like a worm. (Ch. XXXI, v. 24.) He is nourished by his mother and others, who are ignorant of what passes in his mind. He often receives what is unwelcome to him, being unable to prevent it. (v. 25.) He is made to lie down on an impure bed, infested with flies and mosquitoes. He is unable to scratch his body, to rise, to sit, or to move hislimbs. (v. 26.) His tender skin is</p>
+<p>‘The prayer is contained in v. 12 to 21 and is omitted as unnecessary. 348 SRI BHAGAVATAM bitten by flies and mosquitoes, as one worm bites another worm. He is unable to prevent it and only cries. (v. 27.) Thus he passes the first five years of his life. During the next stage he is not given what he desires, and from ignorance he becomes angry and grieves. (v. 28.) When he attains youth, his attachments and anger grow with his body; he desires several objects and quarrels with others, whom, he regards as obstacles to their attainment, and this leads to his own destruction. (v. 29.) He does not know, that his body isa product of the five bhiitas, and regards it as himself (atma), and whatever is connected with it as his. For the sake of his body he does karmas (actions) of various kinds. He is connected with a body for experiencing the fruits of those karmas. Thus ignorance of the true nature of the body, the doing of karma and connection with a new body go round andround. This is samsira which binds him. (v. 30 and 31.) He is surrounded by bad people, endeavours to satisfy his stomach and the sex organ, and finds pleasure in this foolish life. In the end, he reaches hell. (v. 32.) By association with them, the following qualities gradually disappear, viz., truth speaking, purity, mercy, knowledge of the truth, being a man of few words, being ashamed in wrong doing, wealth, good name, forbearance, contro} of the mind and senses and well being. (v. 33.) One should not associate with them. They are ignorant of their true nature; their minds are filled with desire for sense enjoyment and they are instruments for women's “pastime, like the parrot which they bring up. They are therefore to be pitied by good men. (v. 34.) One Is not deluded and bound by attachment to other things to the same extent as he is by attachment to women, and to those that are attached to them. The danger of attachment to women will be realised, when it is known, that Brahma was allured by the beauty of his own daughter, and ran towards her. She took the form of a she-deer, and fled from him. But he took up the form of a he-deer, and followed her without shame. (v. 35 and 36.) If this be sc about the creator of the world, who is there among his creation, whose mind will not be deluded by the maya of Bhagavan, in the form of a beautiful woman? The only one, who can withstand the allurement, is Bhagavin Narayana Himself, (v. 37.) See the strength of My mya in the form of a beautiful woman. By the mere movement of her eyebrows, she causes the conquerors of worlds to fall at her feet. (v. 38.) The warning conveyed by Me to men applies with equal force to women also, If they desire release from samsdra, they should not associate with My may7 in the form of men, regarding them as the means of attaining wealth, children and home. She should know him to be her death in the form of husband, children and home, as the musical hunter is the death of a deer. (v. 41 and 42.)</p>
+<p>935. In their prime of life men seek various objects with great trouble, desiring pleasure from them, and attain them. But I, in the form of time, cause them to disappear, and they grieve on this account. (Ch. XXX, v. 2.) They do not realise that their body 350 SRI BHAGAVATAM does not endure, and foolishly regard as permanent, home, land and wealth connected with his body and with those that are connected with it. (v. 3.) In this samsira they attain birth after birth, but never find real pleasure. Yet they are not filled with disgust. Even one, that suffers torture in hell, is not willing to give up the body, in which he dwells and finds pleasure in such enjoyment as the place affords; for he is deluded by maya. (v. 4 and 5.) His mind is firmly rooted in his body, his wife, son, home, domestic animals, wealth, and relations, and he thinks highly of himself, Every part of his body is pained with the trouble taken to support them; and being unable to discriminate what is proper from what isimproper, he ever does evil deeds. (v. 6 and 7.) His mind and senses are agitated by the cunning devices of wicked women, when they are alone with them, and by the lisping words of their children. (v. 8.) His home is full of suffering which cannot be got rid of. Yet he diligently tries to remove it, and regards himself as enjoying happiness. (v. 9.) He wanders here and there and by doing much injury to others, he obtains the means of supporting his family ; he eats what remains after they had taken their meal, and in the end he alone reaches hell. He tries various means of livelihood, and when they fail, he is filled with grief, and being unable to do anything, covets others’ properties, Being in this plight, he lives an unhappy life. (v. 10 and 11.) When old age comes, and he is no longer able to support his family, his wife and others dependent upon him, do not treat him with the same respect as they didi before, as the cultivator treats with indifference old bullocks, no longer able to plough. (v. 13.) He is supported. by those that received support from him. Old age lays. its hand upon him and causes disfiguration, and he sees. approaching death; yet he feels no disgust for his homeand surroundings. (v. 14.) His food is brought to him. with disrespect; yet he receives it like a dog. Hebecomes ill and is unable to digest his food. Its. quantity therefore diminishes and losing strength, he is. not able to move about freely. (v. 15.) When the. moment for his departure from this world arrives, his. thrvat will be filled with phlegm. The movement. of his breath will be obstructed ; his eyes will protrude ;. he will be troubled with cough; and with inability to. breathe freely, and the heart will sound ‘ gur-gur’.. (v. 16.) He will then lie down surrounded by weeping relations; they will call to him, but he will not reply,. being in the hands of death. This is the fate of one-that does not control his mind and senses, and is. engaged in the support of his family. He departs. from this world unconscious from severe pain.. (v. 17 and 18.)</p>
+<p>236. (i) Kapila concluded his teaching in thesewords. “The atma travels from one world to another with a body, which he regards as himself (a@tma). Hereaps the fruits of his actions, and does new actions to. procure further enjoyment. (Ch. XXXI, v. 43.) The atma follows the body, which is a compound of the five bhittas in a subtle condition, and of the senses and mind... 3028 SRI BHAGAVATAM ‘Separation -from the physical body is his death. Getting into a new physical body is his birth. (v. 44.) In the physical body the five bhiitas are capable of perception ; but in the subtle body owing to their fineness, they cannot be perceived. The change from the former to the latter is death. When the subtle body becomes gross again and the Dbhitas can be perceived in it, the change from the one to the other is birth. (v. 45.) The eyes which are the seats of the sense of sight cannot perceive an object; so is the sense unable when not directed by the dtma. The atma alone perceives, but not the eyes or the sense. Hence both the eyes and the sense are different from the atma, who is different from the body also. (v. 46.) The wise man should thus realise the true nature of the dtma@ and should not fear his birth or death, and should not be elated at the birth of a son, or be depressed at his death. He should live in the world without attachaments. (v. 47 and 48.)</p>
+<p>(ii) Finally Kapila advised his mother to meditate on Bhagavan. The meditation would make her be disgusted with the outer world, and would enable her to perceive Bhagavan. She would then be freed from all connection with matter and attain her own nature. (Ch, XXT, v. 22, 23 to 27.) He reiterated the importance of getting rid of desire and of the misconceptions that the dima is the body and that he is independent of Bhagavan. The possession of desire will lead to rebirth. (v. 16 to 21.) Even the misconceptions will lead to rebirth whether the personage</p>
+<p><em>Scan pages 362–399 of the <a href="https://archive.org/details/in.gov.ignca.9085">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p373-1">
+<p>1'The sense of taste appears to be included in vak, its place of location being the same.&#160;<a class="footnote-backref" href="#fnref:p373-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>By the term ‘time’ reference is made to Bhagayin in the form of time; for it is His inseparable body.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-x.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. Section X">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. Section X
+</div>
+</div>
+</a>
+<a href="instruction-by-narada-to-dhruva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. Instruction by Narada to Dhruva">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. Instruction by Narada to Dhruva
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

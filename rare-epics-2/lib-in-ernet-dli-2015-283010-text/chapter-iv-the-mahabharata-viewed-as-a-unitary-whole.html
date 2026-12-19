@@ -1,0 +1,507 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-ernet-dli-2015-283010-text/chapter-iv-the-mahabharata-viewed-as-a-unitary-whole.html">
+<link rel="prev" href="chapter-iii-heterogeneous-character-of-the-present.html">
+<link rel="next" href="chapter-v-genesis-of-the-mahabharata-views-of-joseph.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita And Modern Scholarship (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-and-modern-scholarship.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA AND MODERN SCHOLARSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-authors-apology.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AUTHOR’S APOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I: INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-garbes-theory-examined-further.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-two-the-gita-and-the-great-epic-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART TWO: THE GITA AND THE GREAT EPIC OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-original-gita-and-the-epic-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER I: THE ORIGINAL GITA AND THE EPIC GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-gita-viewed-as-an-integral-part-of-the-epic.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER II: THE GITA VIEWED AS AN INTEGRAL PART OF THE EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-heterogeneous-character-of-the-present.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER III: HETEROGENEOUS CHARACTER OF THE PRESENT MAHABHARATA EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-iv-the-mahabharata-viewed-as-a-unitary-whole.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-genesis-of-the-mahabharata-views-of-joseph.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V: GENESIS OF THE MAHABHARATA: VIEWS OF JOSEPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-upanisadic-origin-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI: UPANISADIC ORIGIN OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-epic-and-the-gita-as-the-works-of-a-krsnite.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER I: THE EPIC AND THE GITA AS THE WORKS OF A KRSNITE AUTHOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-gita-and-the-narayaniya-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER II: THE GITA AND THE NARAYANIYA SECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-upanisads-and-the-gita-in-relation-to-bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER III: THE UPANISADS AND THE GITA IN RELATION TO BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="positive-results-of-book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. POSITIVE RESULTS OF BOOK I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole">Chapter 7: CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE<a class="headerlink" href="#chapter-7-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole" title="Permanent link">&para;</a></h1>
+<h2 id="71-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole">7.1 CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE<a class="headerlink" href="#71-chapter-iv-the-mahabharata-viewed-as-a-unitary-whole" title="Permanent link">&para;</a></h2>
+<p>(MR. SUBBA RAO’S ARGUMENTS REFUTED) SECTION I. ‘THE MAHABHARATA INDEX ”’ REPRESENTING THE</p>
+<p>ORTHODOX TRADITION 138. Subba Rdo and Joseph Dahlmann are perhaps the only scholars who have tried to read into the Mahabharata the working out of a unitary plan in spite of all its inconsistencies, irregularities, repetitions and interpolations, and who have sought to discover in the Great Epic a harmonious combination of history and truth, of poetry and morals, and according to whom all the parts of this monumental work, narrative as well as didactic, are so closely interwoven that one has no meaning and cannot be properly interpreted without the other. Viewed from their standpoint, the various parts of the Mahabharata in its extant form make up a systematic unity, and the philosophical and teligious episodes, including the Bhagavad-Gita and the like, are integral parts of the Epic whole. We shall take up for our consideration the views of Mr. Subba RAo in this chapter, and devote the next to the discussion of Dahlmann’s theory. 139. If we want to have a fairly correct idea of the important place which the Mahabharata occupies in ancient literature of the Hindus and the high honour in which its supposed author Krsna Dwaipayana, also called Badaréyana Vyasa, is held to this day by the enlightened Indians of the orthodox society, we could not consult a more reliable and competent authority than Mr. Subba Rao, who in his preface to the Index of the Kumbhakona edition of the Mahabharata (published by T. R. Krsnacharyya, 1914) has faithfully represented the orthodox and traditional view of the Mahabharata in relation to its various didactic elements. A critical estimate of the traditional point of view, as represented by Mr. Subba Rao, will help us to a large extent to determine the exact relation between the Gita and the Mahdbhédrata ; and it is “by removing the husk from the kernel of truth contained in the time-honoured dogmatic assumptions accepted by these orthodox scholars of our country, that we may expect to arrive at sound and definite conclusions with regard to the constructive side of our study of the religious and philosophical background of the Bhagavad-Gita. 140. In the Mahabharata Index, Mr. Subba Rao has dwelt on two important topics at some length from various points of view, viz., (i) that the Mahabharata had been from the beginning a work of reputed extent and character, and (ii) that Srkrsna as an Avatdra (incarnation) of the Almighty God, was really connected with the Epic story which is but a subordinate theme in the work. With regard to the first point, he has maintained that the author of the Mahabharata was the same Vyasa who compiled and divided the Vedas, composed the Puranas and Brahmasititras, and who belonged to the family of Kurus, and that the Great Epic is at once a vast storehouse of Vedic wisdom partaking of the character of Purdnas and also an itihdsa, an authentic history of the Kuru race and the great war between the sons of Pandu and the sons of Dhrtardstra, so that both the narrative and the didactic elements of the Mahabharata are original contributions of this illustrious author, forming mutually supplementary parts of the same whole or members of the same’ organization. With regard to the second point, we are told that the central object of Vedavydsa in writing this Epic was to glorify the deeds of Krsna, who was recognized to be the “supreme spirit descended on earth in human form with a view to securing the triumph of righteousness. We are at present concerned only with the first point, while the second point will occupy our thoughts in the next book. (vide Part IIT.) 141. When we examine the grounds on which Mr. Subba Rado bases his view of the Mahabharata as a unitary whole, we find that the arguments advanced in support of his conclusions are more or less in the form of assumptions, which have no secure basis on ascertained facts of history but rest mainly on time-honoured traditions. These latter themselves are either products of superstitious faith in a particular religious creed or have been vitiated by some theological dogmas, so that it is difficult to subject them to historical criticism or pass any judgment on them from the rationalistic standpoint.</p>
+<p>SECTION II, VYASA AS THE SOLE AUTHOR OF THE EPIC 142. The subjectivity and the inconsistency of his arguments will be more than apparent if we consider the question of the unity of the authorship of the Epic, which is perhaps the cornerstone of his theory of the unitary character of the Mahabharata (a) “Admitting to be true all the circumstances that the critics may point out,” says Mr. Subba Rao, “we may still continue to believe in the uninterrupted tradition that Badarayana Vyasa was a real personage, the real and sole author of the original Mahabhdérata. Otherwise it is inexplicable why Vydsa is interwoven in the whole history much more intimately than Krsna himself.” Curiously enough, it is on the basis of the same “ uninterrupted tradition ” and of the Epic story itself that Mr. Vaidya has built up his theory of the three successive editions of the Mahabharata in the hands of Vydsa, Vaigampdyana, and Sauti with copious addition and interpolations at each new stage of its development, and it is on the same data that Mr. Tilak has tried to establish that Vydsa was not only the author of the original Bharata but also the editor of the Epic Mahabhdrata and that from the lesser Bhérata, which was also called ‘the Triumph ” (Jai), the same Vyasa composed the greater Bharata or the present Mahabharata. Thus we find that neither the ancient tradition nor modern scholarship of educated Hindus supports the dogmatic assertion of Mr. Subba Rado that Vyd4sa was the real and sole author of the original Mahabharata. 143. (6) Mr. Rao himself has admitted a considerable number of later additions and interpolations in the Epic and we have seen that all competent authorities of the East and the West are almost unanimous in regarding chapters like Santiparta, Anusasanaparva and similar didactic portions of the Mahabharata as compositions of foreign authors or later editors ; and yet in spite of such cogent reasons and critical views, Mr. Subbé Rao would cling to his belief that Vydsa is the sole author of the work. For him any few passages or even any portion of the matter which we might now consider to be interpolations cannot prove the multiplicity of authorship. How can they, if the unitary character of the Epic and the unity of its authorship are accepted as an article of creed ? *</p>
+<p>144. (c) Mr. Subba Rao gives to his faith the appearance of reason when he supports his position with the remark that ‘‘ the ror appelation ‘ Vydsa’ has always pointed to one person who was at one time able to cope with the gigantic work of composition can and the re-arrangement of all the recoverable Vedas. Only such a person should certainly be credited with the power of using all his lore towards a grand practical purpose as the production of the Mahabharata.” But what if the term “ Vydsa’’ does not stand for a proper name but for an epithet or title of distinction applied to a class of scholars and thinkers who were entrusted with the editing, arranging, systematizing and even composing the scriptural texts of ancient India, as Bankimchandra and other scholars have suggested ? Otherwise it is inconceivable how one and the same Vydsa could be credited with the division of the Vedas, the authorship of the whole of the Great Epic, the composition of all the eighteen Purdnas and that of the Brahmastitras—works which present very different strata of thought and language and are evidently products of different periods of Indian history widely remote from one another. SECTION III. THE MAHABHARATA AND THE PURANAS AS THE</p>
+<p>_ WORKS OF THE SAME VYASA 145. But this learned scholar is not to be daunted by any of these difficulties. For, with regard to the relation between the Mahabharata and the Puranas, he says, ‘‘ That Badardyana Vyasa was the author of the work (ie. the Epic) is not merely an oral tradition, but it is a fact so frequently declared in the Puranas without an exception.’’ And yet he asserts in the same breath, that ‘If Vydsa re-arranged and recovered the Vedas, he also amplified these good old Purdnas in recasting them in the popular ' style.” It passes our understanding how these two statements of Mr. Subba4 Rado can be reconciled. For, if all the eighteen Purdnas without an exception have quoted the Mahabharata as the work of Vyasa, the Mahabhdrata must have been an earlier _ work known to all of them, and in that case the Epic and the Purdnas could not be works of the same author. What is more curious is that the Epic Mahabharata in its present form mentions the eighteen Puranas as if the latter had already attained reputation and become authoritative, and that Vydsa himself plays an important role in the story of the Epic as well as in the myths of some of the Purdnas. 146. Another instance of self-contradiction and chronological inconsistency in the views of Mr. Subba Réo may be discovered in the proposition put forward by him that the ‘ Mahabharata is an encyclopaedic compilation of all available informations contained in the old Puranas, with other additions,” for this proposition can hardly fit in with the fact that the Purdnas declare Badardyana Vyasa to be the author of the Epic. As a matter of fact, such mutual quotations and admirations are so common in the ancient scriptures of India that it is idle to base the antiquity or authenticity of any particular text or of its author on an allusion or refer- — ence made in another work. 147. Mr. Subbd Rao himself has been compelled to make a distinction between the old and the new Puranas, and to admit that the Purdnas were not originally the works of Vydsa, but belonged to the early Vedic period and were later on amplified and recast by Vydsa. What, then, prevents us from extending the same hypothesis to the Mahabharata and accepting the views of Bankimchandra, Vaidya and Tilak that there was an older Bharata as well as a newer Mahabharata, and that Vydsa was only one of the many authors whose contributions have gone to make up the bulk of the present Epic? 148. I am entirely in agreement with Bankimchandra, who says that Vyasa was only a title (Upddhi) awarded to Krsna the Islander for his memorable work of. the ‘‘ Division” or “ re-arrangement ”’ of the Vedas, and that the compiler of the Vedas may not have been the same person who edited the Puranas, but this latter also may have been the recipient of the title of “Vyasa.” To Bankimchandra the eighteen Puranas in their present form do not appear to have been arranged or edited by the same person or at the same period, for the Puranas themselves contain evidences of their having been compiled in different times. Whoever then prepared a compilation after reading several Puranic stories was entitled to the designation of Vyasa, and the tradition of eighteen Purdnas being the works of Vydsa may have been due to this fact. There are many reasons for thinking that Vyasa was not a single person, but was a title conferred on many persons, Vyasa the composer of the Vedantastitras and even a Vydsa who was the commentator of the Pataiijala system of philosophy — both of them could not be one and the same Vyasa (Krsna Charitra, Part I, ch. 14). We may add that even if Vyasa were the author</p>
+<p>103 of the Gitd, it might not have been the same Vyasa who composed the Mahabharata. Accepting this view of the case, the assumption of the common authorship of the Purdnas and the i Mahabharata falls to the ground, and therewith one of the main foundations of Mr. Subb4 Rao’s hypothesis of Vydsa being the sole author of the Mahabharata is shaken. SECTION IV. THE MAHABHARATA AND THE BRAHMASOUTRA COMPOSED</p>
+<p>BY THE SAME VYASA / 149. What we have said about the relation between the Mahdbhdrata and the Purdnas applies equally to that between the Mahdbhdrata and the Brahmasiitras. Nevertheless this learned editor of the Mahabharata Index adduces in support of his conclu- , sions this doubtful assumption sanctified by the Indian tradition, _ viz., the proposition that the same Vydsa, who composed the Epic, was also the author of the Brahmastitras. The references to Smrtiin the Brahmasfitras are interpreted by all commentators as references to the Mahabharata. From this Mr. Subba Rao infers that ‘‘ their common author did so refer to his own work to secure its recognition among the authorities prior to the Siitras.”’ Evidently Mr. Rao does not fully realize the precise bearing and implication of this inference, for, strictly speaking, it amounts to a confession that Vydsa, the supposed common author of the Mahabhdrata and the Brahmastitras, was guilty of an intellectual dishonesty and almost committed a moral offence of resorting to a similitude with a view to securing recognition for one of his own works (viz., the Mahabharata). In other words, Vyasa mentioned the name of the Mahabharata in the Brahmasiitras, another later work of his, with'a view to raising the position of the former among the ancient works of great authority as a scriptural text.</p>
+<p>150. The force of this objection may be realized if we quote Mr. Subba Rado himself. He tells us, inconsistently enough, almost in the same breath that ‘‘ This quotation of the Bharata in the Siitras is the best evidence for proving the greatness of the authority of the Bhdrata at the time for deciding a question.”’ In other words, this great scholar would have us believe that although the Mahabharata and the Brahmastitras are works of the same author,</p>
+<p>104 the latter has referred to the former as a great authority in order to secure a particular end, viz., to give to the former the appearance of an ancient work of the same standing as other scriptural texts prior to the Sitras, and yet he would uphold the great authority of the Mahdbhdrata on the ground of tts being quoted in the Brahmasitrvas. Tf the supposed common author really wanted to deceive anybody by this seli-quotation, we must admit that his object has been more than fulfilled in as much as even scholars like Mr. Subba Réo have been most effectively misled by this false appearance. 151. But the anomaly becomes still more puzzling when we take into consideration the conflicting views held by many learned Pandits in regard to the interpretation to be put on the word “ Brahmasttrapadaih ” i.c., the teachings of the Brahmasttras as quoted in support of certain doctrines in Chapter NIT. 5 of the Bhagavad-Gita which is a part of the present Mahdbhérata. Thus even an eminent scholar like Mr. Tilak not only ascribes the authorship of the Brahmasitras to the compiler of Mahabhérata (viz., Vedavydsa), but maintains that the Bhagavad- Gita as a part of the great Epic had been composed by Vyasa earlier than the Vedantastitras. And yet in explaining the reference to the Brahmastitra made in the Gita (Chapter XIII. 5) he gratuitously assumes that this verse must have been a later addition inserted by Vydsa himself at the time of editing the Mahabharata Epic after his composition of the Brahmasiitras. According to Tilak the object of the interpolation of this verse on the part of the great Vydsa was to secure for his later works (viz., Vedantastitras) a recognized place among the authoritative scriptuial texts. This view of Tilak indirectly lends support to that of Subba Rao, and both these scholars while adhering to the orthodox position unconsciously admit the possibility of interpolations in the Epic and the Gita. What is more, they expose the great Vyasa to the charge of intellectual dishonesty or similitude, which is wholly untenable as it is inconsistent with the high level of rectitude and truthfulness preached and practised by the Rsis of old. The interpretation of this reference to Brahmasifitras as given by Tilak is unnecessary too, as most of the old commentators on the Gita explain the term “ Brahmasttras ” in the sense of the Upanisads, which are the earliest foundation (the first of the three prasthinas) of the Vedanta Philosophy, the Gita and the Brahmastitras of</p>
+<p>105 Badardyana representing later stages of the development of the system.?. SECTION V. UNITY OF THE DIDACTIC AND THE NARRATIVE PARTS</p>
+<p>OF THE EPIC 152. ‘The genius of the author,’ says Mr. Subba Rao, “‘is shown in combining two sets of truths, viz., (i) the true history of the Kuru race and the Great War, and (ii) a vast store of eternal and yet practical knowledge embodied in the Vedas, which he tried _ to recover, arrange and systematize. He has blended facts of history and consecrated truths of old into a consistent mass.’ “To a philosopher, gross concrete facts are but particular expressions of the general and eternal truths and so he can make them speak what he reads in them. Thus the work became Itthdsa, at once an authentic history and a striking exposition of didactic truths. The grand living notion of the Mahabharata can be justified and realized only by taking our stand on this ground. Otherwise it is absurd to suppose that the work was so great and so highly sanctified simply because ‘it consisted of 24,000 verses describing the discharge of arrows and weapons, bloodshed and atrocity and devilish dance of headless bodies.” 153. There is perhaps nothing unnatural or unreasonable in the assumption that the author of the Mahdbhdrata, if he belonged to the family of Kuru Princes at all, was not without a bias of family pride and nationalistic spirit, which may have subconsciously, if not directly, worked in his mind as he composed this illustrious story. This assumption of a family connection between the Poet and the principal heroes of the Epic may enable us to some extent to solve the problem of why the narrative of events of the war seems to be partial and favourable now to this and now to that belligerent party, without having resort to the hypothesis of a Kuruite rehandling of an originally Pandavite tale or a Pandavite rehandling of an originally Kaurava (ie., pro-Duryodhana) story, as advanced by some scholars. 154. But there is not the slightest evidence to sustain the opinion of Mr. Subba Rao that the author of the Epic has “ blended<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">1</a></sup> facts of history and the consecrated truths of old into a consistent mass,” or that the Mahabharata is ‘‘ at once an authentic history and a striking exposition of didactic truths.” We must pronounce his judgment on this point as being too subjective to be true. Even admitting with Mr. Rdéo that “a philosopher may view gross concrete facts as particular expressions of the general and eternal truths and can make them speak what he reads,’’ we cannot accept the view that a philosophical work can make facts of fictions or turn an imaginary story into a historical reality. We must not be misunderstood. We have nothing to say against the historicity of the Kurus, the Pandavas and the Yddavas and other races that are mentioned in the Epic, or against that of the Great War of Kuruksetra. All these heroes and heroines of the Epic may have been human beings like ourselves that once lived in this ancient land of the Bharata, and the epic story may have been based, for aught we know, on certain historical facts and events vitally connected with the destiny of the Indian people in that remote antiquity. But admitting all these, we are not entitled to regard the Epic Mahabharata as an authentic history any more than we can treat the plays of Shakespeare or the novels of Sir Walter Scott as text- — books on history, although the materials for certain plays and novels of these renowned writers were taken from the real history and the actual life of men. Nor have we any better right to hold that the exposition of didactic truths in the Mahabharata forms an integral part of the Epic or is an exact reproduction of the discourses or conversations that actually took place in those pre-historical days, or that these didactic portions were composed by the same hand that wrote the Epic story, than to consider that the speeches of Antonio and Brutus given in Shakespeare’s Julius Caesar represent exactly what took place in Rome more than two thousand years ago, or are verbally reported from the direct narratives of contemporary witnesses, or that the didactic truths contained in the metric portions and the fabulous stories of the Hitopadega are written by the same author. Does Mr. Subba Rdo wish us to believe that all the legendary stories (Akhydnas and Updkhydnas) with didactic expositions, which intersperse the narration of the development of the central theme in the Epic, are taken from actual facts of the ‘‘ authentic history’? To take for instance the particular case of the Bhagavad-Gitd, are we to believe that the whole of the eighteen chapters and seven hundred verses of our text</p>
+<p>107 faithfully and accurately represents the conversation that actually took place between Safijaya and Dhrtarastra and between Krsna and Arjuna on the eve of the Great War? Iam afraid such attempts to knit together the epic story of the Great War and the didactic sections contained in the Mahabharata betray an uncritical and unhistorical spirit and may fitly be compared with the old method of studying the Bible which still prevails among the orthodox clergy, and according to which the Holy Bible is to be looked upon as a revealed scripture of infallible truths representing at once the authentic history of some ancient races and the reliable biography and teaching of the prophets and saints of the Jews and Christians. 155. To establish his thesis that in the Great Epic facts of history and the consecrated truths of old have been blended into a consistent mass, Mr. Subba Rao has boldly pried into the secrets of the mind of its great author, and discovered the inner motive and the main object of the writings of Vyasa. According to this learned editor of the twentieth century, “ Badardyana’s ambition was to write a practical exposition of the matter which comprehended the whole field of his labours and to make his work brilliant with striking illustrations he enriched it with his wisdom.’ Hence it is that the Bharata is looked wpon by sages and saints as superior to the Vedas themselves. The Mahabharata, he tells us, is not an epic, _ for an epic does not rise to the rank of the Vedas. Upanisads speak of the Mahabharata as Veddndm Vedah (i.e., the Veda among the Vedas): it was not only regarded as the fifth Veda, but as something more than the four Vedas. It is an Jtthdsa, its aim being © primarily and mainly to illustrate the general and abstract truths by reference to authenticated history; it is a link in the growth of traditional literature connecting the Vedic on the one side and the post-Vedic on the other. Again we are told, the aim of Badardyana was to exhibit the whole range of Vedic thought in one place in order to compel a certain conclusion for all times to come. The Vedas speak the truths observed both in general and in the particular. The seer or the world could see these truths in the history of Kurus and Pandavas, i.e., the theories of life were exemplified in that history in a very striking manner. 156. In another passage, Mr. Subba Rao says: “ The first theme of Vyasa was to benefit the world by means of wisdom contained in the whole range of literature he had to purify and edit. The history of his own race, the state of society and the view he had</p>
+<p>108 of the future, all combined to concentrate his attention on the representative character of men and events that passed before his eyes. The latter theme, the phenomenal phase of the world, was made to serve as an apt illustration of the first. “The Updkhydnas are also generally historical in matter and typical accounts handed down from antiquity. The didactic portions are necessarily the inferences of valuable truths following from the concrete history.” Lastly, apprehending perhaps that all these explanations might not suffice to disarm the criticism of his opponents, who fail to recognize the unity of the Epic as a whole and who refuse to accept the oneness of its authorship, Mr. Rao remarks in another place: ‘‘ All the circumstances adduced in support of the theory of many authors may be explained away by recognizing a dramatic spirit in the author, who apparently makes many and different characters speak the truth at every step.” The meaning of this is made clearer in another passage which is more explicit on the point: “Is the historical setting incompatible with the didactic form ? The authors or the interpolators seem to have exceeded all limits of propriety and indulged in reflections and discussions which are by no means necessary toadvance the theme: they had no sense of proportion necessary for a symmetrical and harmonious whole. But these objections are removed and all didactic materials are justified in the light of the dramatic purpose at the bottom. Besides, the exposition of didactic truths is the main theme, and history comes in as illustrations, and that history is made very striking as illustrations ought to be.”</p>
+<p>157. Now, much as we appreciate the valuable suggestions about the nature and the object of the Mahabharata, contained in these deep-meaning statements of Mr. Subba Rdo, we are sorry to differ from him as to the truth of his main theory, which appears to us to be untenable on the following grounds :—</p>
+<p>(i) Two parts of Mr. Subba Rdo’s theory can hardly fit in with one another. He says at one and the same breath (a) that the story was written in illustration of the eternal truths of Vedic wisdom, and (b) that the didactic portions are necessarily the inferences of valuable truths following from the concrete history. We are thus at a loss to understand which of these two elements, viz., the exposition of didactic truths and the description of the story illustrating these truths, had priority of claims on the ground- plan of the Epic as designed by the original author. We may well concede</p>
+<p>109 that the epic story was written with a view to strikingly illustrate certain eternal truths of history and general theories of life; but in that case we cannot at the same time maintain that the didactic elements are inferences from the story. Or to reverse the case, the story of the war between the Kurus and Pandavas may be the main theme, from which the didactic truths were drawn as inevitable corollaries, but then we are debarred from holding that these corollaries were the chief goal or theme, of which the story was merely an exemplification. 158. (ii) Every heroic poem or epic, nay, every drama or novel, conveys some moral lessons for the guidance of mankind, and many of them contain long discourses on the supremacy of right over wrong and enable us to deduce from them conclusions in favour of the ultimate triumph of virtue, but that does not elevate these literary productions to the rank of authentic history, nor of authoritative Smyrtti or Law Book. As Winternitz remarks: “ Surely if this be enough to warrant the original Smrti character of the Mahabharata, we shall find few works of fiction in our libraries which might not as well be shelf-marked as ‘Law Books.’ In most of them (at any rate in those of the good old style) we shall find a virtuous hero with a villain as his counterpart, heart-rending sufferings of the virtuous, and the most provoking prosperity of the wicked, until the glorious triumph of virtue over vice exactly as in the Mahabharata.’’+ 159. (iii) Even granting that the original Epic Bhdrata of 24,000 verses was not purely a descriptive poem on the battle of Kuruksetra, but was rich in truths of the Vedic wisdom and moral exhortations, it does not follow that all the didactic portions of the Mahabharata form a harmonious whole and are systematically combined with the epic story. No dramatic spirit and no sophistical interpretation can explain away the fact that in the Epic there are teachings of very different types and schools of thinking and of widely divergent sects of religion, sometimes mutually conflicting, at other times showing unmistakable signs of mechanical combination through a spirit of eclecticism which is surely a product of later times. How will Mr. Rdo account for the fact that the same hero and religious teacher, say Krsna or Arjuna, appears in different. forms on different occasions and is credited with utterances and. behaviours violently in contrast with one another? No honest<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">2</a></sup> student of the Mahabharata who approaches the study of its contents with the right attitude and unbiassed or impartial spirit as well as with necessary equipments of critica] insight and historical spirit, can fail to be struck by the amazing variety of religious and philosophical materials in the Epic, which represent different strata of thought and language, separated from one another by wide intervals of time, and which are yet put in the mouth of the same person or said to belong to the same school of thought (e.g., the teachings in the Bhagavad-Gita, the Ndrdyaniya section and. the Anugita). Some of the modern scholars have declared these incongruities in the Epic as puzzling anomalies, and given up in despair all attempts to discover any systematic unity in its contents, while others have candidly sought to remove these contradictions by showing how different authors have contributed to the different parts of the Epic at different periods. Telang, Vaidya, Bhandarkar, Bankimchandra, all belong to this last-mentioned class. Even Mr. Subba Rao himself has admitted that many interpolations were made by later Buddhistic and other foreign writers of non-Vedic schools, which altered the character of this Brahmanical text. How does he guarantee that within the purely Brahmanical portions of the Epic the unity of the didactic elements has not been impaired by the Visnuite and Shivaite scholars competing with one another in inserting appropriate sections in glorification of their own respective gods—as is evident from certain chapters in the Santiparva ? 160. (iv) While we agree with Mr. Rdo in his view that the Mahabharata had its root in the Vedic religion and society, we are far from accepting his view that the “‘ Mahabharata exhibits the whole range of Vedic thought in one place” and that it is “ a practical exposition of the matter which comprehended the whole field of the labours of Bddardyana in respect of the Vedic lore”— propositions which share the faulty character of too sweeping a generalization. One does not find in the Mahabhdrata a systematic development of the Vedic wisdom, far less a detailed discussion or summary of all the portions of the Vedic literature, covering the Sarhhitds, the Brahmanas, the Aranyakas and the Upanisads. A comprehensive exposition of the whole range of Vedic thought, as presented in the entire field of Vedic literature—if it was ever attempted at all by Vydsa or any other author— has not come down to us and is at least not to be found in the present Epic, not even in its didactic episodes, as they contain a heterogeneous mass of</p>
+<p>Iit I ideas and theories prevalent in the various post-Vedic periods, put together side by side with much that is admittedly of a Vedic origin. -16r. (v) The Mahdbhdrata is no doubt regarded as a fifth Veda, but it is not the first nor the best of the Vedas, as it does not belong to the Sruti but to the Smrti class of Indign literature, and as such occupies a lower rank, just as the fifth Veda. Mr. Rao’s conception of the Mahabharata as Veddndm Vedam or the Veda of the Vedas is based on the doubtful interpretation of a passage in the Chhandogya Upanisad, in which, however, the term ‘‘ Veda of the Vedas” refers to Grammar and not to the Epic, according to Sankara and other commentators. 162. (vi) But Subbd Rao’s enthusiasm exceeds all limits of propriety and violates all canons of historical criticism when he maintains that the Updkhydnas (legends and stories) which interrupt the main story of the Epic along with the didactic episodes are generally historical in matter. We need not stop to discuss this extremely credulous view, but leave it to the judgment. of the academic circle of historians, with the remark that a sound critic like C. V. Vaidya and even an orthodox scholar like Bankimchandra saw the futility of proving the historicity of all the incidents’ and details of the Mahabharata story, and they not only regarded these Updkhyanas as later interpolations, but also explained some of them symbolically or metaphorically or gave a mode of spiritual interpretation to them. 163. (vii) Mr. Subba Rao has cited the authority of the great Gent Eee ce Sanwa eee Sr Madhavachdryya in support of his conclusions without realizing that the opinions of this scholar of Medieval India, if examined carefully, are either open to the same objections as we have pressed against Subba Rao, or serve to weaken the foundation of Subba Rao’s theory. For (a) according to Mddhavdchdryya, the “ History” of the Mahabharata has been extracted “‘ from all Puranas, from the Panchardtra, from the Bharata, from the Vedas and from the Ramayana.” This means that we must regard the Mahabharata to be a later product of the post-Vedic age when the Vedas have already found their rivals in other scriptures like the Puranas, the _ Pafichardtra and the Ramayana, each of which perhaps claimed<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">3</a></sup> zealous adherents among the orthodox circles of the Brahmanical society, and that the author of the Mahabharata attempted to combine in the Epic the teachings of the Vedic schools, of the Bhagavata sect, of the Puranas and the Vedanta, as well as the materials already existing in the original Bhdrata and Ramayana. But how could Mr. Rao reconcile this position of the Mahabhdrata in the history of Indian literature with his view about the antiquity of the Epic (the date of which he believes to be somewhere about 3000 B.c.) and with his supposition that Badardyana who composed the Mahabharata and divided the Vedas, recast the Puranas and was the author of the Brahmastitras? According to the traditional commentators, the Brahmastitras of Badardyana criticize and refute the Buddhistic philosophers and therefore presuppose the existence of the Buddhistic religion. Will Mr. Rao concede that the division of the Vedas and the remodelling of the Puranas took place at about the period when Buddha was born, or that the Mahabharata as a practical exposition of the Vedic wisdom was an outcome of the age when the non-Vedic Buddhistic movement was threatening to destroy the Brahmanical religion ? 164. (viii) Subba Rao refers to the distinction made by Madhavacharyya in his Tdtparyya Nirnaya between two classes of works known as the Nirnaya Grantha and the Nirtdyaka Grantha, the former furnishing facts that should be understood as true in themselves and the latter laying down general principles by which these facts may be correctly grasped and interpreted in their true relation. Thus the Bharata is the foremost work among the first of these two classes, while the Brahmastitra is the foremost work among the second. While recognizing the authority of the Rgveda, Paiichardtra, Bharata, original Ramayana and Brahmasiitra as self-evident, Madhavacharyya states emphatically that Bharata is the most explicit and unmistakable expression of truths. We would ask Mr. Rao how this view of the relation between the Mahabharata and the Brahmastitras could be reconciled with his own position that the author of the Epic was so anxious to secure the recognition of this work among the authoritative scriptures of old that he had inserted in the Brahmastitras some references to his own work under the heading of Smrti? Moreover, does not the contrast between the Mahabharata andthe Brahmastitras drawn by Madhavacharyya as that between works furnishing facts which are true in themselves and works laying down general principles for the</p>
+<ol>
+<li>correct understanding of those facts, equally apply to the relation between the narrative part or historical setting and didactic portions of the Epic? As the author of Tdtparyya Nirnaya himself admits, “ Bharata is the guide to or standard of all the right conclusions which the several scriptures are intended to teach, these conclusions being illustrated in the Bharata by reference to the authenticated facts.’ In other words, according to the views of Médhavacharyya the Mahdbhdrata includes within itself both the concrete facts and general principles, and stands by itself as a self-contained whole and does not need the support of any other apologetic work like the Brahmastitras, as Mr. Rao supposes. 165. There is one other significant remark made by Madhavacharyya which is worth noticing. According to him, the Bharata Epic bears a triple interpretation,* viz., (t) Astika, or historical, (2) Manvdédi or moral and religious, and (3) Uparichara or transcendental (or metaphorical) ; e.g., applying the last mode of interpretation, we may regard Bhima, Draupadi, Kauravas and the like as standing for different characters and qualities of men or branches of knowledge. From this point of view the whole Bharata may be said to bear an ethical interpretation, whether in its historical aspect or any other. Now, accepting this view of Madhavacharyya as representative of the orthodox traditional school, are we not justified in holding that the whole of the Epic, including its so-called historical parts, is capable of a purely moral and religious as well as allegorical and philosophical explanation, without reference to any real events of the past history? Nothing could be more helpful to us in understanding the proper significance of the Mahabharata and in forming a correct notion of its origin than these explicit statements of a great Indian scholar of the twelfth century. The « Astikddi” interpretation of Médhavachdryya which assumes that there are historical foundations for the principal character and incidents of the Epic, and that the historical aspect of the Epic, too, _ may be studied apart, implies without doubt that evenif the didactic portions of the Mahabharata are altogether excluded or eliminated there will still remain for our treatment the narrative events of the<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">4</a></sup> story as a connected whole. But the great old commentator seems to lay greater stress on the ethical interpretation of the Epic, and that again under the religious influence of Bhagavatism or Vaisnavism, as we shall see presently. It is remarkable that Bankimchandra and other orthodox scholars have freely applied the third mode ot interpretation (i.e., that according to Uparichara. or the allegorical one), as they explain all supernatural or miraculous elements in the Mahdbhdrata and the Purdnas (especially. those relating to the life-history of the Pandavas and Krsna and to the incidents of the war) by resorting to metaphorical and symbolical ways of expressing great and deep spiritual thoughts rather than taking them in their literal and superficial meaning. This only confirms our position that the Mahabharata is not an authentic history, but that poetic exaggerations and imaginative fictions have to a large extent vitiated the grain of facts therein. It may be mentioned that the first chapter of the Gita with its descriptions of the battle scenes has been interpreted in a spiritual sense even by those who regard it as part of the original Epic. SECTION VI. CONCLUDING REMARKS ON MR. SUBBA RAO’S THEORY</li>
+</ol>
+<p>BEARING ON THE POSITION OF THE GirA 166. We are perfectly in agreement with Mr. Subba Raéo’s view with regard to the Vedic root of the Mahabharata as a work on Smrti or Dharmagrantha (Scripture and Law-book), as an authority on moral, religious and philosophical truths. The orthodox society based on the Vedic religion still regards the Mahabharata as a fifth Veda. As Mr. Subba Rao states, the sanctity and value attached to the Epic Bhdrata was in no manner less than that attached to the Vedas, although he has overshot the mark in adding that the only distinction between the regular Vedas and the Bharata lies in that the former were important by their vocabulary, but the latter was important by its contents, by the wisdom and reliableness of its author, by the genuineness of its guidance to truth. Itmay also be conceded that according to the Indian tradition Itihdsas and Puranas are Upa-brihhanas, i.e., illustrative exposition of the Vedic knowledge. 167. Again we are not prepared to accept the arbitrary assumption of Mr. Rdo that Badardyana, after restoring the Vedas and arranging them into convenient groups, wrote the Itihdsas and</p>
+<p>115 the Purdnas and Brahmasitras, his grand object being to furnish a key to the traditional knowledge locked up in the Vedas and to make the Vedic wisdom available in a form fit to be grasped both by the common people and by the thoughtful enquirer. But we admit at the same time that Mr. Subba Rao has hit upon the guiding principle for a true understanding of the ancient Indian literature in so far as he has aimed at tracing the continuity of the line of development of all our sacred literature, with all the philosophical, religious and ethical ideas contained in them, from their ultimate source and root in the Vedic lore. We may thus concede that all the didactic materials in the Great Epic must be read and explained in the light of the Vedic wisdom and that the Mahabharata in its present form is nothing more than an appendix to the Vedic religion, as its teachings distinctly bear the traces of Brahmanistic influence—in spite of later foreign accretions of a non-Vedic and even anti-Brahmanic character. 168, We may go further and agree with Mr. Subba Rdo when he says that the serious interference in considerable portions of the existing Mahabharata with the spirit of the true Vedic wisdom, which is still the prevailing force in the Epic, is due to the struggle between the two parties—Vedic and non-Vedic—which seems to have been symbolized in the warfare between the Devas and the ~ Asuras, as described in the Rgveda and philosophized upon in the Upanisads, and further elaborated in the Purdnic stories. For it is quite conceivable, as Mr. Rao suggests, that there were systems antagonistic to the authority of the Vedas as well as to truths _ contained therein before and after the restoration of the Vedas, and the loss of the Vedas and Vedic knowledge may be attributed largely to the mischievous interference by the followers of such schools of thought. This view of Mr. Subba Rado that the Mahabharata which was originally a Brahmanistic work and a compendium of Vedic wisdom, was tampered with by foreign authors from time to time is also supported by Holzmann, who surmises that the Epic received its present form in the hands of a Buddhistic poet. Now the admission of all these points has an important bearing on our view as to the nature of the Bhagavad-Gita x69. (a) While we have maintained, unlike Mr. Subba Rado, that the Gita was a later interpolation in the Mahabharata and was not an integral part of the original Epic, there is substantial. agree- - ment between his view of the Vedic origin of the Mahabharata</p>
+<p>116 and our position as to the Upanisadic character of the Gité. Neither the philosophy nor the religion of the Gita justifies us in assuming that ‘this poem of ours originated from a non-Vedic soil or was conceived by an author who was outside the pale of the Vedic society, as the followers of the Bhagavata school and modern scholars like Garbe and Grierson would have us believe. We are, therefore, guarded by hoary traditions in accepting the teachings of both the Mahabharata and the Bhagavad-Gita to be products of the Vedic wisdom. So far we are at one with Mr. Subba Rao. r7o. (b) If the Mahdbhdrata is not a unitary whole, if there have been later interpolations of a didactic kind in this great work, then it follows that the Gita is not an integral part of the Epic, but a later addition. Granting for the sake of the argument that the Gita has always been a part of the Great Epic and is not one of the interpolated texts, we would be justified, on the basis of Mr. Subba Rao’s admissions, in maintaining that the Gita has not altogether escaped from the “ errors due to careless transcriptions or to the difficulties in deciphering the originals’”’ or ‘‘ from the errors arising out of the uncurbed imagination of the intelligent reader or the ignorance of the illiterate scribe.” For it is impossible that the Gita alone, of all the portions of the Mahdbhdrata, should have remained free from foreign matter and later topics, which have found their way into the Epic as a whole. In view of the beauty and sublimity of the Divine Song, and the far-reaching influence and wide popularity which it commanded from the eariiest times, is it not far more reasonable in theory and far more probable in fact that the Gita suffered, like any other part of the Mahabharata, from sectarian tampering or serious interference at the hands of the people who sought to introduce new matter or suitable changes with a definite purpose of their own? We shall try in the sequel to show how slight modifications and alterations in the ordering of the materials and in the sequence of the verses and even additions of a few lines in some chapters of the Gita episode of the present Epic, must have taken place in course of ages. We shall, however, go further than this and maintain that the Gita was inserted in the Mahabharata by some later partisan editors or diaskeuasts, who at the time of incorporating =e is the poem into the Epic made certain changes in its original setting and also perhaps added some verses here and there to gain their sectarian ends.</p>
+<p>117 tyr. (c) In the light of what Subba Rédo, following Madhavacharyya, calls the Uparichara (i.e., allegorical or metaphorical) interpretation of the Epic, we may do away with the historical setting of the Gita and give to it a spiritual explanation. As we have previously remarked, the teachings of the Gita were not meant to induce Arjuna to fight, nor have they anything to do with the Kuru-Pandava war, but they are intended to help the human soul in its spiritual battlefield in every age and every country. To take the first chapter of the Bhagavad-Gitd in its literal meaning and to seek an objective basis for this historical setting in the supposed or real events of a remote antiquity is to miss the true significance of this sublime poem and to narrow the range of its eternal and universal truths by confining the application of its moral and religious lessons to a particular local and temporal field of action, while the poet of the Gita certainly intended to preach these lofty truths to all men of all races and to see them realized throughout the whole stage of human life for all ages to come. 172, (d) It is natural that these orthodox scholars, whose regard for truth is limited by their faith in the Divine Incarnation and who read all facts in the light of their theory of a dramatic purpose supposed to have been lying at the bottom of the Epic story, should try and justify the lack of proportion and propriety, and the want of symmetry and harmony in the “Great Epic, especially with regard to the discrepancy between its historical setting and didactic form. But even they have been compelled to acknowledge that exposition of didactic truth is the main theme and history comes in as illustrations, and that that history is made very striking, implying that the historical matter, if any, is sub-ordinated to the moral purpose, and even exaggerated to a-large extent in order to add to the strikingness of the example. The value of the Gita should therefore be sought not so much in its supposed Epic connection or historical association but in its moral and philosophy. ° 173. Now from the discussion of the views of Mr. C. V. Vaidya and of Mr. Subba Rado it follows that there is more than one possible way of viewing the whole question of the origin of the Mahabharata and the relation between the didactic and the historical portions of the Epic. Three alternative hypotheses seem to suggest themselves at this stage, viz., (i) that before the present Maha-</p>
+<p>118 bhdrata there may have been originally two separate works or two classes of literature, one concerned with religious, moral and philosophical truths of an abstract and general kind and the other dealing with historical matter—mythical stories and legendary narratives, out of which the author of the Great Epic probably formed a single big treatise by combining these two classes into a connected whole and applying his editorial discretions for such additions as were necessary for the purpose; or (ii) that the poet himself may have written the narrative portion out of the historical and traditional materials supplied by his age, moulding these in the light of the ideals and experiences of his own, and he may have incorporated some of the moral and philosophical works extant in his age into the framework of the story, mostly retaining their old forms, but dressing them in his own language as far as possible; or (iii) the whole of the didactic portions may have been added to the original writings of the author of the Epic by later interpolators in subsequent ages with a view to turning the Epic into a Smrti or Law-book and to elevate it to the rank of the fifth Vedd. Untfortunately we have no means of ascertaining which of these alternatives represents the actual line of the development of the Epic, and whether there may have been other possible varieties of circumstances that Jed to the evolution of its present form. But whatever may have béen the original extent and character of the Epic, however it may have received its present shape, we have found no reasons or circumstances arising out of these controversial topics to shake our previous assumption that the original Epic was not wholly a narrative of historical events or mythical stories, but included didactic lessons as well, and that the original Gita was not a part of the Mahabharata, but had an Upanisadic character and was later on inserted in the Epic exactly at a place where some didactic elements of similar contents were already found. This brings us to the point where we can profitably discuss the theory of Dahlmann on the genesis of the Mahabharata, according to which the Epic was from the beginning a text-book of didactic truths.</p>
+<p><em>Scan pages 119–139 of the <a href="https://archive.org/details/in.ernet.dli.2015.283010">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p126-1">
+<p>Jt may be noted here that while according to Mr. Subb4 Réo the Bhérata is quoted in the Brahmasfitras, according to Tilak the Brahmasifitras are quoted in the Gita (which is a part of the Bharata) and that the object is the same in the both cases, viz., to raise the status of a later work by citing its authority in earlier texts written by the same author.</p>
+<p>106&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>Quoted by Dahlmann, Genesis des Mahdbhdrata,</p>
+<p>tro&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>Vide Vaidya’s criticism with regard to the Tirthaydtra, Saraswatt Updkhydna, Yaksa-prasna episode, marriage of Draupadi, Krsna-Duryodhana dialogue in the Gaddparva; and the story of Upamanyu praising Siva and mentioning Krsna’s penances for years, and cf. Bankimchandra’s remarks on the marriage of Draupadi,. ‘the burning of the Khandava forest, etc.</p>
+<p>Ii2&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>There is a difference of opinion as to the meaning of the words ‘' Astika,”’ “Manvadi” and ‘‘ Uparichara,” as Mr. Rao himself has noted. Some take them to mean theories founded by the sages Astika, Manu and Uparichara respectively, others (e.g., Vaidya) explain them as referring to three different editions of the Mah4bhérata, viz., the works of Vydsa, Vaigampdyana and Sauti beginning with the words Astika, Manu and Uparichara respectively,</p>
+<p>114&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iii-heterogeneous-character-of-the-present.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. CHAPTER III: HETEROGENEOUS CHARACTER OF THE PRESENT MAHABHARATA EPIC">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. CHAPTER III: HETEROGENEOUS CHARACTER OF THE PRESENT MAHABHARATA EPIC
+</div>
+</div>
+</a>
+<a href="chapter-v-genesis-of-the-mahabharata-views-of-joseph.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. CHAPTER V: GENESIS OF THE MAHABHARATA: VIEWS OF JOSEPH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. CHAPTER V: GENESIS OF THE MAHABHARATA: VIEWS OF JOSEPH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

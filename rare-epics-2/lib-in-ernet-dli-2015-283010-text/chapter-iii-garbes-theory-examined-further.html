@@ -1,0 +1,507 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-ernet-dli-2015-283010-text/chapter-iii-garbes-theory-examined-further.html">
+<link rel="prev" href="chapter-ii.html">
+<link rel="next" href="part-two-the-gita-and-the-great-epic-of-india.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. CHAPTER III: GARBE’S THEORY EXAMINED FURTHER - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-chapter-iii-garbes-theory-examined-further" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita And Modern Scholarship (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-and-modern-scholarship.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA AND MODERN SCHOLARSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-authors-apology.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AUTHOR’S APOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I: INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-iii-garbes-theory-examined-further.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-iii-garbes-theory-examined-further" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-two-the-gita-and-the-great-epic-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART TWO: THE GITA AND THE GREAT EPIC OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-original-gita-and-the-epic-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER I: THE ORIGINAL GITA AND THE EPIC GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-gita-viewed-as-an-integral-part-of-the-epic.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER II: THE GITA VIEWED AS AN INTEGRAL PART OF THE EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-heterogeneous-character-of-the-present.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER III: HETEROGENEOUS CHARACTER OF THE PRESENT MAHABHARATA EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-mahabharata-viewed-as-a-unitary-whole.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER IV: THE MAHABHARATA VIEWED AS A UNITARY WHOLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-genesis-of-the-mahabharata-views-of-joseph.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V: GENESIS OF THE MAHABHARATA: VIEWS OF JOSEPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-upanisadic-origin-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI: UPANISADIC ORIGIN OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-epic-and-the-gita-as-the-works-of-a-krsnite.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER I: THE EPIC AND THE GITA AS THE WORKS OF A KRSNITE AUTHOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-gita-and-the-narayaniya-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER II: THE GITA AND THE NARAYANIYA SECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-upanisads-and-the-gita-in-relation-to-bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER III: THE UPANISADS AND THE GITA IN RELATION TO BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="positive-results-of-book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. POSITIVE RESULTS OF BOOK I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-iii-garbes-theory-examined-further" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER III: GARBE’S THEORY EXAMINED FURTHER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-chapter-iii-garbes-theory-examined-further">Chapter 3: CHAPTER III: GARBE’S THEORY EXAMINED FURTHER<a class="headerlink" href="#chapter-3-chapter-iii-garbes-theory-examined-further" title="Permanent link">&para;</a></h1>
+<h2 id="31-chapter-iii-garbes-theory-examined-further">3.1 CHAPTER III: GARBE’S THEORY EXAMINED FURTHER<a class="headerlink" href="#31-chapter-iii-garbes-theory-examined-further" title="Permanent link">&para;</a></h2>
+<p>SECTION I. THE GiTA AND THE SANKHYA-YOGA SYSTEMS 45. Another difficulty in Garbe’s representation of the Gita requires acritical examination. With aview to supportinghis theory of interpolation, he assumes an extraordinary and really curious mixture in the Gita of the theistic religion of the Bhagavatas with the atheistic philosophy of the Sankhyaites. “It has been long known,”’ says Garbe, “ that the teachings of the Sankhya-Yoga are largely and wholly the foundations of the philosophical thoughts of the Bhagavad-Gita and that beside them the Vedantaisconsiderably kept in the background. How often are Sankhya and Yoga mentioned with names, while Vedanta appears only once (XV. 15), and that also in the sense of the Upanisad. Thus even if we consider the part played by the philosophical systems in the traditional Gita and if we keep before our eyes the incompatible contradiction between the SAankhya-Yoga and the Vedanta— which can be removed only through a distinction between the old and the new—the Vedantic elements of the Bhagavad-Gita arefound tobenot original. a 46. In this view of Garbe’s one can notice a number of wrong interpretations of our, text and also an incorrect reading of the history of Indian Philosophy. (i) The Gité has been from the ancient times recognized as one of the principal text-books of Vedanta philosophy, and Badarayana’s Brahmastitras refer constantly to the verses of the Gita under the Smrti (tradition) as to those of the Upanisads under Srutis (revelations). We have already seen that as regards the combination, of - Theism with Pantheism, the Gita belongs essentially to the thoughtcircle of the Upanisads. According to a traditional poem eulogistic ‘of the Gita, the Upanisads are said to be the cows, Krsna the milkman, Arjuna the calf, the wise the drinkers, and the nectar of the Gitdé the milk. An impartial and unprejudiced study of the poem will confirm, instead of discarding, this traditional view. 47. (ii) Garbe had to leave out 134 verses of the Gita in order to eliminate the Vedanta elements from it altogether. But we can get rid of the SAnkhya elements of the poem by taking away 45 verses only. Hence taking into account the character of the poem as well as the numbers of verses associated with the several systems of philosophy, we can equally well and perhaps more plausibly regard the Vedantic verses as‘the original and the Sankhyaite portions as interpolations. 48. (iii) That the Gita has not mentioned the name of the system of Vedanta rather proves its old age, for the Sitras of the Vedanta may have been still unknown at the time of the composition of the Gita. Nevertheless the whole poem breathes the spirit of Vedanta. Many verses for example have been quoted word for word from the Upanisads. Not only is God designated as the creator of Vedanta, but even teachings which apparently resemble those of the Sankhya (i.e., the conceptions of Purusa and Prakrti) are said to be the words of Brahmastitras (Gita XIII. 5). Of course it is an open question whether the Gita refers to the Brahmastitras of Badardyana or the Upanisads generally or an earlier treatise on the Vedanta system. But there could be no two opinions as to the fact that there are in our text several quotations from the verses of the Upanisads and a larger element of the Vedénta than of the Sankhya philosophy. 49. (iv) -When, however, we carefully examine the places where the words Sdnkhya and Yoga are expressly mentioned, it becomes evident that the author could not have meant by these terms the’ prevalent systems of philosophy bearing these names. For insiance, Gita IT. 39 refers to certain verses preceding it as having been taught by Sdnkhya, although the contents of these verses have nothing to do with the doctrines of the Sdénkhya. In the Gita Ill. 3 “ Sénkhya ” is expressly identified with knowledge and Yoga with action. Gita V. 4, 5, apparently suggest the unity and the similarity of Sétkhya and Yoga, but these terms here really connote ‘‘renunciation of work’ and “ devotion to the path of action,’”’ respectively. It is interesting to observe that during the age of the Gita the controversy between the Sdnkhya and the Yoga was not about the existence or non-existence of God, but about the superiority of the path of knowledge or that of action— (knowledge involving re-wat nunciation of works)—as will be apparent from the contrast that is made between Sannydsa (renunciation) and Yoga (acting in the spirit of Devotion) with reference to Karma in the verses V. 1-2, 3, 6. In G. XIII. 25,Sankhya-Yoga and Karma-Yoga are usedin the sense of paths of knowledge and devotion to work respectively. Still more convincing is G. XVIII. 13, where we are told that the doctrne of Sdnkhya teaches five causes of the success of actions. In fact, however, no texts belonging to the Sankhya system mention these causes. Deussen and Schréder are right in translating the word Sdnkhya as “ berechnende Uberlegung ” (calculating consideration) and “ Weisheit der Reflexion” (wisdom of contemplation). Some Indian commentators even explain the word Sdukhya in the Gitd in the sense of the Vedénta. Sankardnandi interprets it as ‘“‘ samyak khydyate anena iti,” or that through which the nature of the essence of the soul and of the non-mental (matter) becomes dis-. tinctly determined or enlightened is SAnkhya, i.e., Veddnta. In any case, the terms Sankhya and Yoga in the Gita referred respectively to the traditional modes of spiritual discipline, viz., the path of knowledge and the path of action and not to the well-defined philosophical systems. 50. (v) If we consider the original meaning of the word Sdnkhya and the genesis of the Sankhya teachings, we arrive at the same conclusion, viz., that the Gita understands by the word Sankhya something quite different from the renowned system of the same designation. Already in the Svetdsvatara Upanisad (VI. 13) God is said to be “ Sdankhya-Yogddhigamya,” i.e., ‘‘ attainable through Sankhya and Yoga” and the Sdikhya and Yoga elements are ‘mentioned by names, e.g., Prakrti, Pradhana, Bhogya and Bhokté, three gunas, the Soul’s independence of matter, etc. Still the whole Upanisad is so predominantly theistic in its religious content and so completely pantheistic and Veddntic in its philosophical tendency that one is inclined to suspect that the concepts present in this text are only Sankhyaite in appearance but in reality they belong to the philosophy of the Upanisad. As Max Miller says, ‘‘No doubt there are expressions in this Upanisad which remind us of technical terms used at a later time in the Sdnkhya system, but of Sankhya doctrines which I had myself formerly suspected in this Upanisad I can on close study find very little. Mr. Gough is perfectly right when he says that the Svetdsvatara Upanisad propounds in Sankhya terms the very principles that Saénkhya philosophers make it their business to subvert.’’ One might doubt as to the propriety of calling certain terms “ Sdikhya terms ” in a work written at a time when a Sankhya philosophy, such as we know it as a system, had as yet no existence and when the very name Sdnkhya meant something quite different from the system of Kapila. I have already noticed the close relationship between the Gita and the Svetdsvatara Upanisad and this remark of Max Miiller applies therefore wholly to the Gita as well. 51. (vi) But when we read the other philosophical texts of the Mahabharata, which are considerably later in origin than the Gita, it becomes unmistakably clear that Max Miiller’s last supposition is entirely in agreement with facts. In Moksadharma 218, Pafichasikha, the spiritual son (or pupil) of Asuri and Kapila, is said to communicate the Sankhya doctrines to King Janadeva of Mithila as an incarnation of Kapila himself (the founder of the Sdnkhya school). Here we read of the comprehension of the indestructible Brahma by Asuri (14). In chapter 219, a follower of Kapila sees the highest Brahma that is unspotted like ether,.in the faculty of Buddhi (Intellect). In chapter 301, the Tattvas and Gunas of Sankhya are enumerated in their proper order and the Sattva is said to be dependent on Atman, Atman on Narayana, Ndrdyana on Moksa (23) and even the distinction between Jivatma and Paramatma is mentioned (77-78). Through knowledge one can see the world enveloped by the mdyd of Krsna. The world is said to be an ocean and the knowledge of Vedanta a saving island. The followers of Sankhya attain the Sattva by the Rajas, the Lord Narayana through the Sattva and the Supreme Soul through Narayana (77); Paramdtma is said to pervade the soul with all qualities (98). When the soul rises above all distinctions and attains the Supreme Soul which is above dualism, then it has no sins and no duties and does not become separated from Paramdtma. This is said to be the highest goal of the wise Sankhya teachers (XX). Sdnkhya Sdstra is, as it were, the incarnation of the formless highest Brahma. He who knows well this old SAnkhya teaching, boundless like the wide ocean, is Nardyana’s own self. (Also see chapters 307, 308, 349, 350, 352, 353, etc.) 52. When one considers the theistic and sometimes.even Vedantic character of the Sankhya doctrines taught in these passages, and also the respect and awe with which these teachings have been regarded and accepted in the religious writings throughout the epic and the Purdnic periods, one feels irresistibly drawn towards the conclusion arrived at by Joseph Dahlmann that the sober, rationalistic and atheistic Sankhya philosophy, as it is known to us, might have been preceded by an older and wholly theistic form of the same philosophy, and that this older form of Sankhya philosophy is to be found in the great epic Mahabharata and especially in the Bhagavad- Gita. From this standpoint it can be easily understood why Kapila is counted among the greatest knowers of Brahman and why Sdfikhya (as also Yoga) is so highly praised in many places in the Mahabharata. It is only when the theistic elements were left out, that this system came to be regarded as “ Sdstvaviruddha” or con- - trary to scriptures (cf. Sankara’s commentary on Brahmastitras JI. x.5 and IT. r. 12).+ 53. Even the principal elements of the SAnkhya doctrines can be derived in their details from the theistic-pantheistic conceptions of the Upanisads. Deussen, whose authority on Indian Philosophyis indisputably high among the Western scholars, has successfully undertaken and fulfilled this task in his Philosophy of the Upanisads. For he has traced step bystepthe genesis of the doctrine of Dualism, the gradual course of evolution of the doctrines of Gunas and liberation, and even the principle of pessimism taught by the Sankhya right up to their ultimate source in the Upanisads. Deussen holds accordingly that the philosophy of the epic age in general was not a “« Mischphilosophie’’ (eclectic or mixed philosophy), as Holzmann and Garbe maintain, but was rather an Ubergangs philosophie (a transitional one), i.e., the philosophy of the period between the Vedic and the classical Sanskrit, in which the transition of the Idealism of the Vedanta to the realistic mode of thinking prevalent in the classical Sankhya is effected before our eyes. 54. Hopkins too considers the system of the Gita to be “in general that of the Sankhya-Yoga,”’ but admits that “ there is much which is purely Vedanta.” He even goes so far as to assert that the Gita was probably composed as it stands before there was any formal Vedanta system, and in its original shape without doubt it preceded the formal Sankhya ; though both philosophies existed long before they were systematized or reduced to Siitra form, one has not to imagine them as systems originally distinct and opposed. They rather grew out of a gradual intensification of the opposition in-<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">1</a></sup> volved in the conception of Prakrti (nature) and Maya (illusion), some regarding these as identical, and others insisting that the latter was not sufficient to explain nature. The first philosophy (and philosophical religion) concerned itself less with the relation of matter to mind (in modern parlance) than with the relation of the individual self (spirit) to the Supreme Spirit. Different explanations of the relation of matter to this Supreme Spirit were long held tentatively by philosophers who would probably have said that either the Sdnkhya or the Vedanta might be true, but that it was not the chief question. Later came the differentiation of the schools, based mainly on a question that was at first one of secondary importance. (Vide Hopkins’ Religions of India.) We shall deal with the problem of the relation between the Sdnkhya and the Vedanta concepts as found in the Gita, when we consider the philosophical background of our poem. It is enough to observe here that Hopkins has certainly hit upon the right point when he refers the Gita to a date earlier than that of the formal: Sdénkhya and the Vedanta systems, and this is perfectly in accord with the position of the Gita in the philosophical history of India, that we shall try to establish on other grounds. 35. Schréder also admits after a careful examination of all the views that a theistic religion like the one taught by the hero and the religious founder Krsna, might be quite simply and naturally linked with the Atman-Brahman teachings of the Upanisads, indeed far more naturally than with the atheistic doctrines of the Sankhya. 56. Thus the fact that at the time of its origin, the Sankhya system had not assumed its present form and that the word “ Sénkhya” was used rather in the sense of speculative philosophy in general and of a mode of thought influenced by Vedantism and Theism in particular, is established by reference to the above-mentioned cases of the Svetdsvatara Upanisadand the Moksadharma as-well as to the general convergence of the opinions of such scholars as Deussen, Max Miiller, Hopkins, Dahlmann and Schréder. 57. (viii) Garbe cannot meet this objection with the reply that the Sdnkhya system, when combined with the Yoga, could offer a theistic basis for the Gita. For the Yoga system itself is, as Garbe recognizes, “only externally furnished with a theistic form (Etikette) in so far as the idea of God in the Yoga sitras is grafted upon its framework in a quite external and mediated fashion, which disturbs the natural sequence of the context,” while theism forms an indispensable and essential constituent of the religious philosophy of the Gitd. Garbe is compelled to go further and maintain that the Yoga philosophy has borrowed the conception of God from the Bhagavata religion and that the Bhdgavatas have in turn adopted the idea of Yoga and so transformed it as to give it the meaning of devotion to God. Here also Garbe betrays his lack of appreciation of the Upanisad literature. For the assumption of a mutual influencing of the religion of Bhagavatas and the system of Yoga Philosophy is not only historically without any conclusive evidence but also theoretically quite inadmissible and unnecessary, when one considers that the concept of Yoga as well as that of ISvara are found in the Upanisads of very ancient times. As Deussen shows, the Yoga philosophy is a perfectly legitimate and intelligible consequence of the teachings of the Upanisads. Already in the Chhandogya Upanisad, 8. 15, Brhadaranyaka Upanisad, 1. 5. 23, Svetdsvatara Upanisad, IT. 3, 4, 8-r0 are to be met with certain processes of mental disciplines corresponding to such yoga elements as Pratydhara, Pranayama, etc., and even the term Yoga is used in its technical sense in the Katha Upanisad, I. 2. 12, 11, 3, 18, Svetdsvatara Upanisad IT. 12, 13, VI. 13, etc. Indeed the theory and the practice of Yoga had developed, at first, in connection with the religion of the Upanisad period and not out of the soil of the atheistical Sankhya doctrines. Why then should we assume that the Gita philosophy, the root of which lies unmistakably in the Upanisad or the Vedanta, has borrowed the concept of Yoga from a foreign system of a later period, viz., the SAankhya-Yoga, especially in view of the fact that the term Yoga has been used to convey different meanings in different places of the Gita, and that there is no mention in it of the details and the excesses of the traditional Yoga. 58. (ix) According to Garbe, the main principles of the Sankhya system are found in their spotless purity in the following verses of the Gita :—IT. 11-16, 18-30 ; If. 27-29; V.14; VII. 4-5, VIII. 19, etc. On a close examination, however, one who is acquainted with the older Upanisads will find that these verses contain nothing surprisingly new, nothing that would require the help of an atheistical philosophy for its explanation. The ideas contained in Gita II. II-13, viz., the conception of the distinction. between the body and the soul, the freedom and the immortality of the spirit, continuance of life after death, re-birth (transmigration), etc., find expression already in the oldest Upanisads and indeed make up the essential] foundation of their thoughts. The views of the activity of Prakrti, the passivity of the Purusa, the three Gunas, five elements, eleven organs of sense, five objects of sense, Ahankdra, Buddhi, and Avyakta, which meet us in the so-called Sankhya portions of the Gita, are either expressly mentioned in the later but pre-epic Upanisads like Katha, Svetdsvatara, and Maitrdyani! or can be explained as continuation, expansion or combination of the Upanisadic thoughts. In fact, as we have said before, Deussen has derived the whole of the Sankhya system with its chief elements (viz., Dualism, evolutionary grades, Gunas, pessimism and theory of liberation) step by step from the Upanisad philosophy. 59. It is therefore much more reasonable to assume that our author has received the so-called Sdnkhya views as his spiritual heritage from the Katha, Svetdsvatara, Maitrdyani and other Upanisads, and that the present Sdnkhya system is nothing but a later development of the same stream of thought, than to hold the opposite view that the religion of the Gitd was founded on the atheistical Sankhya philosophy. Garbe himself has observed that some of the terms of the Sdnkhya, such as Buddhi, Ahankdra, Manas, Prakrti, Atman, are not always used in the Gita in their technical significance. Still he does not admit that our text belongs to an earlier period than that of the systematic philosophy, but rather discovers Sankhya ideas everywhere in the Gita, in the verses in which such ideas easily lend themselves to be traced from the Upanisad literature, e.g., the idea of the evolution and re-absorption of the world (G. VIII. 18, 19) as well as the idea of the World-periods, the physiological representations of the inner organ and the senses, the contrast between matter and spirit, etc. (Gitd III. 40, 42; XIII. 5). All these, says Garbe, are pure SAnkhya teachings, as if he had not the slightest suspicion of their being Upanisad doctrines as well.* 60. (x) The condemnation of Vedic rites and of the ceremonies performed according to Brahmanic rituals is also, according to<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">2</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">3</a></sup> Garbe, a genuine Sdnkhya view, notwithstanding the recognition of the authority of the Vedas by Sankhya and the denial of the same by such Upanisads as Isa (9-11), Kena (I. 4-8), Katha (IT. 4-8, 14, 22), Mundaka (I. 1. 4, 5, I. 2. 8), and Svetdsvatara (IV. 8, 9). This one-sided and prejudiced view of an otherwise profound scholar seems to be very unfortunate, but can be easily explained on a psychological ground, viz., that Garbe’s long occupation with the Sénkhya philosophy might have generated in his mind a psychical illusion, owing to which he saw every philosophical teaching in other texts or systems as coloured by the Sdnkhya. 61. We have'thus seen that the assumptions of Holzmann, Hopkins and Garbe are all alike unfounded. The Gita can neither be regarded as a work originally pantheistic, and later on theistically interpolated through Krsna-Visnu worshippers, nor as a Vedantic re-handling of a religious text-book of the Bhagavata sect, philosophically ‘grounded on the Sankhya-Yoga doctrines. I am inclined to believe that the Bhagavad-Gita may have re- _ ceived some insignificant additions after it had been inserted in the © Mahabharata and recognized as a Vaisnava scripture. As far as I can judge, the only verses which admit of being regarded as interpolations are IX. 11-13 and XI. 41-42, as these contain personal references to Krsna and are ill-suited to the general conception of God in the Gita. we:</p>
+<p>SECTION II. THE SO-CALLED VEDANTIC INTERPOLATIONS IN</p>
+<p>THE GiTA 62. Now I turn to that part of Garbe’s Introduction to the Translation of the Gita, where he has determined the exact number of verses in the original Gita and laid his finger on the individual verses which, according to his theory, are later additions. (i) As regards the pantheistic verses, we have already proved that they do not at all contradict the theistic basis of our poem, but rather indicate its relationship with the Upanisadic thought. _Therewith we restore to our poem 134 out of 170 verses banned by Garbe. It is remarkable that under the so-called Vedantic interpola- - tions Garbe includes many verses which to the Indian mind convey no pantheistic meaning at all, but would unconditionally pass for theistic ones in so far as they give expression to the Divine omnipresence and - omnipotence in a way peculiar to the Indian thought. Thus the 40, XIII. 13, 17, XV. 12, 15, of the Gita exhibit not only the finest poetical art of the author, but also the sublimest notion of God conceivable by a theistic worshipper. Even the devoutest Bhagavata and Vaisnava would not exclude a single verse out of these passages as pantheistic and therefore inappropriate to the worship of Krsna-Visnu. For as implied in G. XI. 40, God is to an Indian theist, “ present in everything, pervades everything, and therefore is all.” It is from this standpoint that God is said to be the fluidity in water, light in the sun and the moon, the life and the seed of all beings, and regarded as the sacrifice, the drink, the food, butter and fire, and identified with Visnu, Indra, Siva and others. And yet God’s reality is not wholly exhausted in them and He is not conceived as wholly immanent in them; for, as G. X. 42, expressly says, God always pervades the whole universe only with a part of His Being and remains therefore ever transcendent. In the Gita VII. iz, the poet carefully avoids Pantheism by representing God as the strength of the strong in so far as it is free from desire and passion and as desire in all beings in so far as they do not violate the law. That God burns (or gives heat in the form of the sun), withholds the rain, or showers it (Gita IX. 19), that it is the Divine splendour that lends brightness to the sun, the moon and the fire, that it is the Divine glory that, permeating the soil, supports all the beings by His energy and having become the sap brings the plants to. ‘life and nourishes them (XV. 12-15)—these thoughts are not likely to be contested by any pious Indian as antitheistic. And yet according to Garbe all this is pantheism and must be made a clean sweep of from the text of the Bhagavad-Gitd. I believe this learned scholar confounds Indian theism with Christian Deism, and has characterized as pantheism all the verses in the Gita that are not ‘compatible with the latter. 63. (ii) Again Garbe regards G. III. 9-18 and IV. 13, 32-33 as Vedantic-ritualistic interpolations. I admit that the subjects treated in these verses are not at all important for the main thought of our poem and therefore can be easily removed from it without creating a perceptible gap. But I am inclined to find in them too a proof of the comprehensive character and the reconciling spirit of our poem, It has throughout combined the lower and the higher, the popular and the philosophical standpoints, and placed side by side the sacrificial ceremonies and materialistic worship of the masses and the highest spiritual and devotional adoration without abandoning at the same time the Vedantic conception of God. Similarly the selfish motives and worldly considerations set forth in G. IT, "34-37, represent a line of thought directly contradictory to the ideas expressed in G. IT. 38-47 and yet both are equally valuable for the various classes and grades of men. The various kinds of sacrificial performances are enumerated and recommended beside the worship of other gods in semi-idolatrous forms (e.g., G. IV. 12, 23, 24, 33, VIL. 2r-23, IX. 15, 16, 20-21, 23, 26, XVII. 11-13, XVIII. 5, 6), and yet the author has repeatedly and emphatically declared that these methods are of a lower quality and of a lesser value than the worship of the supreme Soul in faith and love, the knowledge of God and the performance of duties without interest and regard for consequences (e.g., G. IT. 42-46, etc.). From the same standpoint G. XII. g-12 expressly offers us several alternatives of religious practices so that failing in the one the seeker after spiritual life might resort to the next lower mode of discipline suited to his capacity. There is therefore nothing against the presumption that G. ITI. 9-18 represents this general spirit of the Gita. With regard to G. XVII. Garbe remarks that the author has here mentioned the various kinds of sacrifices, the custom of paying respect to the Brahmanas and the practice of reading aloud the Vedas, which were known to him through the cultural life of his people, in order to bring them under the scheme of Sattva, Rajas, and Tamas, without the idea of recommending them. But this opinion is hardly tenable in view of the didactic character of the whole poem. The threefold division itself signifies the preferability of the one (the sativa type) and the condemnation of the other (the amas type). Moreover in G. XVIII. -§, 6, sacrifices, charities, and ascetic practices are recognized as the means of purification for the wise. When Garbe replies in this case that in contrast with the Mimdthsa, any regard for consequences has been forbidden here, he ignores that the same condition applies. -also to G. III. 9-18, as the verse immediately following this passage enjoins ‘‘So do thy work, but do it without attachment” (G. III. 19). It is hardly necessary to assume the verses G, IV. 31-32 to have been interpolated if we read them in the light of the spiritualistic interpretation of the sacrificial religion that we find in the Gita. Nor is it at all justifiable to leave out the verses G. IV. 34-35, which are some of the finest utterances of a poet, teaching the noblest duty . of reverence and service due to our teachers and the sublimest ideal of God-consciousness, which has always characterized Indian thought. 64. (iii) The same is true of the Brahministic teachings about the times favourable and unfavourable to the dying (G. VIII. 23-27), ino ASIN eh i BIS I admit that the higher principles of the Gita have nothing to do with these externalities. But we have in these verses only an imitation of the Chhandogya Upanisad, V. 3-10 and Brhadaranyaka Upanisad, VI. 2, and this is quite in keeping with the whole character of the poem which, as we have repeatedly affirmed, is pervaded throughout by the Upanisadic thought. It seems really very strange and unfortunate that the old Indian sages and poets used to recommend such superstitious ideas and rituals besides many highest metaphysical thoughts and deepest religious conceptions, It is nevertheless inadmissible for us to maintain that those thinkers were then in a position to recognize the inappropriateness, incompatibility or discord between their noble and sublime philosophy and _ their imperfect cosmology and crude theory of the hereafter. Such contradictions are found practically everywhere in the ancient literature of the world: (cf. Jesus’ belief in the evil spirits and eternal hell and the cosmogony of the Bible). The author of the Gita was by no means independent of, or uninfluenced by the social environment and the intellectual atmosphere of his age and he has included in his poem some of these ideas which we, with our present-day scientific and philosophical training, consider to be untenable, but which even to this day serve to make this ancient poem intelligible to the masses and acceptable as a popular religious scripture, Garbe goes too far when he tries to purge our text of all the anti-quated ideas and to clothe it with a garb that can wholly suit the twentieth century. 65. (iv) The use of the word Mdyd in the Gita is supposed to lend another support to Garbe’s theory of Interpolation. For in G. IV. 6 and G. XVIII. 61, the term Maya has the old meaning of magic or miraculous power, while in G. VII. 14, 15, 25 (which, according to Garbe, are Veddntic interpolations) the word is used in its technical meaning, viz., cosmical illusion. But as Dr. P. D. Sastri has sought to prove in his “ Doctrine of Maya” the word Maya has been used in both senses throughout the whole Vedic literature (cf. Deussen’s Philosophy of the Upanisads, pp. 214-5)— and in fact the one leads inevitably to the other meaning. As regards the uses of the word in the Gita, Hopkins has rightly said,</p>
+<p>47 E “Tn not a single case is it necessary to interpret the term Mayé in the Vedantic, ie., in SAnkara’s sense (vide the Great Epic of India, 119). For in G. VII. 14, 15, 25, exactly as in G. IV. 6 and XVIII. 61, the author speaks of the magical power of God by which the ignorant, the evil-doers, the fools are deceived, so that they cannot know God and it is by the same miraculous art, that the unborn and undying Being appears to be born again and again (G. IV. 6). The same thought appears in another form in G. VIT. 13, but Garbe would not like to exclude this verse, because the word “‘ Maya ” is not expressly mentioned there. 66. (v) Another proof of Garbe’s incorrect reading and wrong interpretation of our text as well as of his prejudice against all that appears on the surface to be Vedantic, is found in the fact that he has put a ban on the verses G. V. 6, 7, 10, 16-22, 24-26, while retaining the verses G. II. 48, 55-57, G. III. 28, G. IV. 19, 20, 22, 23, although the principal idea underlying all these latter passages is exactly the same as in the former. The only distinction between these passages lies in the presence of the word “Brahma” in the one and its absence in the other. But this word also signifies a personal God and in this sense the verse in question can be explained quite well. Similarly G. XIII. 23 entirely agrees with G, IV. 14, and yet Garbe has retained the latter, while leaving out the former as an interpolation. I have already dealt with the \~ verses G. XVIII. 50 and 54, where the poet uses such words as Brahmabhuta» and Brahmanirvana, which are unbéarable for Garbe. The verses G. VIII. 1-4 which are also regarded by Garbe as Vedantic interpolations may be restored to our text in the same manner. 67. (vi) Again, is it not absurd to maintain, as Garbe does, © that the verses G. XVIII. 54 and G. XIV. 27—where a distinction is drawn between Brahma and Krsna and where the latter is evidently regarded as higher than the former—are Vedantic interpolations? Ifa rehandling of the text is to be thought of here at all, could it not be nearer the truth to assume that here a worshipper of Krsna, filled with sectarian enthusiasm, had taken the pen in hand with a view to suggest the superiority of his own religion over the Vedantic view ? » 68. (vii) G. XVIT. 23-28 appears no doubt to be out of place here, but I cannot agree with Garbe when he maintains that the ideas expressed in these verses are as unsuitable to the Bhagavad-Gita in general as possible. They rather confirm the Veddntic character of our poem. Moreover, the verse 28 is related to the question asked by Arjuna in the beginning of the chapter and restores the unity of the context which was broken by the detailed exposition of the threefold classifications in G. XVII. 7-22. 69. (viii) In G. IIT. 23 Garbe finds another instance of interpolation on the ground that the last line of this verse is almost the same as that of G. IV. rz and as the latter is grammatically correct while the former contains an irregularity, G. IV. 11 must be older than G. III. 23, as Béhtlingk also remarks. Moreover, adds Garbe, the wording of the second line of the verse has here quite a different meaning from that inG.,IV. 11. But Garbe forgets that strict conformity to rules of grammar has not always been a virtue with great poetical geniuses, and the author of the Divine Song could certainly lay claim to a slight concession in the use of grammatical forms. As regards the same mode of expression being employed to convey different meanings, there is an instance to the point in the Gitd itself, viz., the first line of G. III. 35 agrees with the first line of G. XVIIT. 47 only in words, while there is a ‘ considerable difference in their significance, as can be gathered from a reference to their contexts.</p>
+<p>SECTION III. THE SO-CALLED CONTRADICTIONS IN THE Gitdé 70. In the verses of the Gita VII. 26, IX. 29, and XI. 7, 13, 15, 16, 18, 19, Garbe has discovered some philosophical contradictions (of thought) concerning the peculiar conception of God in the Gité, which certainly appear to be very difficult to remove. (i) According to G. VII. 26, nobody knows God, and yet according to G. VIL. 24 only the fools do not know him. (ii) God is in one place (G. IX. 29) conceived of as treating all beings equally alike, so that to Him no one is contemptible and no one lovable. (Cf. also G. V. 29, where God is said to be the friend of all beings.) And yet in other places we find it stated that such and such men are specially dear to God (G. VII. 17, XII. 13, etc.). (iii) The Divine form which Krsna reveals to Arjuna contains in it the whole world, all gods, all beings and all things, and is without a beginning, a middle, or an end (G. XI. 7, 13, 15), and yet in G. XI. 20-23 all the worlds, all the supernatural and spiritual beings are said to be looking at Krsna (i.e., the Divine form) with wonder and astonishment, and in verse 32 of the same chapter Krsna is reported to be declaring, “I am actively engaged in destroying the worlds’’—an expression ill-befitting an omnipresent Being, who pervades and fills the whole universe through and through. ho However insoluble these contradictions may appear to be it has been possible for our learned commentators who were gifted im by providence with a pious insight into the nature of God and His relation to man and the world, to discover and comprehend some deeper meanings in these passages, and thereby to offer a solution for these apparent inconsistencies in our text.</p>
+<p>7x. (i) It is generally recognized by the religious minds of the po civilized nations that in His transcendent nature God is unknowable Hy to man and yet He reveals Himself out of grace to the blessed few. pe Theologically considered, there appears to be a contradiction here, \: but there are some valuable elements of truth in such modes of expression current in many of the religious text-books of the world.</p>
+<p>“The eye does not reach there, nor speech, nor mind: we do not \: _ perceive nor conceive that which is beyond the known and above a the unknown.” (Kena. I. 3.) ‘‘ He who does not conceive of It (i.e., Brahma) has rightly conceived. He who thinks of It does not know. It is unknown to those who know and known to those who do not know.” (Kena. II. 3.) “ That from which the words come back with thought, without finding it, the sage knowing that</p>
+<p>Brahman as joy never fears.” (Taitt. II. 4.) These and similar passages in the Upanisad may be quoted in support of the ideas underlying the verses of the Gita.</p>
+<p>Thus God is neither wholly unknown nor is He wholly known.</p>
+<p>I do not see how even pure Theism could deny this unknowability ane of God, in as much as the true nature of God as a noumenal substance ‘ie remains. above time, space and causality, whereas human know- ‘ ledge is conditioned by time, space, and causality. i It is just this thought that Krsna gives utterance to in the verse</p>
+<p>G. X. 2, the theistic character of which is doubtless. Many mystic saints of the East and of the West have declared the Divine 1 glories to be unspeakable and unthinkable, and yet to be not inaccessible to the intuitive apprehension of the purein heart, to whom</p>
+<p>God chooses to reveal Himself out of His infinite love and compassion. -<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">4</a></sup> 72. (ii) The same is true of God’s equal regard and love for all men. A pure theistic religion like Christianity also speaks of God, that “ He maketh His sun to rise on the evil and the good and sendeth rain on the just and the unjust’ (Matthew v. 45) and yet promises special blessings for the poor in spirit, for the meek, for the merciful, for the pure in heart and so on (Matthew v. 3-10). On the other hand, a deeper spiritual meaning underlies the verse G. IX. 29. God’s love is certainly infinite and therefore equal for all men, for the good as well as for the bad. But those who are devoted to Him in worship have a pure heart and can see God, whereas the sinners and evildoers cannot see the omnipresent God, owing to “the eye of their souls’ becoming defective. As the commentator Madhustidana says, ‘‘ Just as the sun shines everywhere, but becomes reflected only in a clean mirror and not in an opaque earthen vessel, and yet we cannot say that since the sun is reflected in the mirror and not in the earthen plate, it loves the one and hates the other, so is God said to have equal regard for all beings and yet to reveal Himself in the pure heart of the worshipper, remaining unknown to the unholy mind of the unbelievers, we cannot therefore say that he is friendly towards the one and unfriendly towards the other.” Thus it is only from the human standpoint that we represent the pious men as being dearer to God than the unbelievers. 43. (iii) Concerning the verses G. XI. 7, 13, 15, it is to be observed that the revelation of the Divine form should be understood only as a symbolical representation of the highest spiritual experience of communion with God or of God-vision in rare moments of mystical contemplation, We should not therefore take these descriptions too literally or verbally, for God is obviously supersensible in His true nature and cannot be seen by the physical eyes. When a man wants to see the whole universe as the body of God, it is physically inevitable that he himself too participates in this Divine body as a limb and cannot therefore stand outside this divine form as a spectator nor offer prayer to Him as a worshipper. Again, we have to remember that the revelation of God was meant only for Arjuna, and only to him was granted by God’s grace that “ eye of the soul ”’ which alone can perceive the Divine Maya or mystery, and it would be therefore meaningless to say, “‘ the three worlds are trembling at the sight of thy wonderful and austere form, the Rudras and others gaze thee with astonishment,” and the like except in a symbolical manner. The spiritual meaning and the underlying idea of this chapter confirm all that we have said about the peculiar character of the Gita. 74, This chapter presents for instance both the immanent and the transcendent conception of God. In G. X. 20 Krsna says, ‘‘I am the self that dwells in the heart of all beings; I am the beginning and the middle and also the end of being.” Thus God is immanent in every soul and pervades the whole world. But this He does with one part of His being only (vide G, X. 42), which means that God is transcendent. Now, it is these ideas, which are put in the mouth of Krsna in Chapter X, that the poet has tried to represent symbolically in sensible forms in Chapter XI. It is strange that Garbe sets aside as interpolation the most beautiful and highly poetical description of the manifestations (Bibhuti) of God in Chapter X, and yet retains as original the substance of Chapter XI, without realizing that the latter cannot be properly understood without the help of the former. The so-called contradictions in Chapter XI pointed out by Garbe are removed when we take the verses 7, 13, 15, 16, 18, 19 as representing God to be immanent and the verses 20-23 as representing Him to be transcendent. 75. We find another explanation of this apparent inconsistency in the verses 25-34, where God is pictured as the fearful, ruthless incarnation of Death, who causes the destruction of men. Here, too, as the supporter of the world, God embraces all beings in His body, but as the destroyer He is different, so to speak, from His own loving form, so that the poet is not inconsistent with himself when he says, ‘‘ As the various streams of water flow to the ocean, as the moths or insects fly to the burning fire with great haste for their .own destruction, so do men enter into the blazing mouth of God.” If there is a contradiction here, it arises out of the limitation of human knowledge and of human language, ie., out of the impossibility of representing in sensible terms the highest philosophical truths and religious experiences. Such a defect, if it is a defect at all, is certainly excusable in the poet of the Gita all the more as his attempt in this symbolical description bears the marks of originality and has been very successful as an aid towards spiritualfue izing, refining and elevating the popular representations of Divinity in India. Garbe’s Christian and deistic conception of God hinders him from grasping the immanent conception of God in Indian Theism and so he suspects Veddntic interpolation of a pantheistic type in. these verses. 76. Thus everywhere we see that what appears at first sight to be a contradiction in our poem is really an imaginary one or is due to misinterpretation, and disappears in the light of higher critical judgment and deeper spiritual insight. The same consideration holds good in the case of the Bible, where Jesus says, “I am not come here to destroy but to fulfil” (Matt. v. 17), and yet repeatedly affirms in other places, ‘‘ Ye have heard that it was said to them of old time . . . but I say unto you,” etc., as if he had formulated a new code (Matt. v. 21-44). Again, when Jesus says, ‘‘ Think not that I came to send peace on the earth, I came not to send peace, but a sword. For I came to set a man at variance against his father and the daughter against her mother, and the daughter-in-law against the mother-in-law,” he seems to contradict his own saying, “T come not to destroy.” Or, to take another example (Mark ix. 40), “‘ He that is not against us is for us ” seems to be inconsistent with Matt. xii. 30, “ He that is not with me is against me and he that gathereth not with me scattereth abroad.” Nevertheless pious Christian scholars do not see any contradiction in these passages, but rather reconcile them into a deeper and inner unity.? 77. Garbe’s attempt to discover a defect in all these smaller details of our text, which we have now found to be blameless, proves rather his own narrowness and one-sidedness and his misdirected and perverted scholarly enthusiasm. Well could an Indian commentator, like Mallinath or Kullukabhatta, raise a protest against his criticism of the Gita and exclaim in the slightly altered lines of Goethe</p>
+<p>“Was ihr nicht fasst, das fehlt euch ganz und gar,</p>
+<p>Was ihr nicht gefallt, glaubt ihr sei nicht wahr,</p>
+<p>Was ihr nicht passt, hat fiir euch kein Gewicht.’’<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">5</a></sup> 78. Lastly, in support of his theory Garbe calls our attention to the circumstance that through the exclusion of 146 verses believed by him to be unoriginal, no real gap occurs in our text, but on the contrary, the connection of the context previously interrupted is restored through the removal of such verses, for example, as G, III. 9-18, VI. 27-32, VII. 7-11, VIII. 20, IX. 6. Unfortunately our poem is so composed that many other verses, and indeed a whole chapter or two, can be taken away from it without producing any noticeable break in the sequence.t_ As Garbe knows, the renowned German scholar, Wilhelm Von Humboldt, was inclined to close the original and genuine Bhagavad-Gita with the eleventh chapter. Hopkins in his Great Epic of India (p. 225) calls the first fourteen chapters of the Gita “ the heart of the Gita.” Garbe himself admits that the last songs (chapters) fall far behind the preceding ones and assumes that the author’s power had declined towards the end of the poem.? 79. I admit that the lack of a systematic method and the repetition of the same thought in different passages favour the sup- - position of interpolations in the Git4. For instance, G. IT. 31-38 seems to me to be somewhat out of place, for the verses preceding them and those succeeding them are philosophically well-connected, and the removal of these few verses from the middle would restore the unity of thought which is disturbed by their intrusion. Moreover, the ideas expressed.in G. IT. 31-38 are too utilitarian to allow of their fitting in with the doctrine of disinterested action taught in the Gita. The same is true of G. IIT. 30-32. And yet Garbe does not think of excluding these verses. Similarly, following Garbe’s method we could regard G. X. 10-11 and G, XII. 1 as immediately linked with one another in the original form of the Gita, and therefore remove the eighty-six verses intervening between them (i.e., G. X, 12-42 and the whole of Chapter XI. 1-55) as interpolations because the question asked by Arjuna in the beginning of the twelfth chapter fits very nicely with G. X. 10-11, both in thought and expression; and the very wording of the opening question in<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">6</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">7</a></sup> G, XII. x reminds us of the ideas and words of X. ro-11 (cf. “‘ Satatayukidném Bhajatém” in G. X. 10 with “ Satata-yuktd Bhaktdh” in XIT. 1) so that even if all the intervening eighty-six verses are left out no break in the context will-be perceptible. And yet in the whole of the Gita there are few verses that are poeticallyspeaking finer than those lying between X. 12 and XII. 1. 80. I have already remarked that only four verses in the Gita, viz., IX. 11, 12 and XI. 41-42, seem to me to be entirely out of ' keeping with its moral and religious spirit, and create a suspicion in my mind that they may have been later additions made by sectarian advocates of the Vaisnava cult. But I would not like to touch this sacred poem with my profane hand and strike out a single verse that does not fit in with my idea of consistency. For, to quote again from the words of wisdom uttered by Max Miiller, “Where we can never hope to gain access to the original documents, it is almost a duty to discourage the work of reconstructing an old text by so-called conjectural emendation or critical omission.”</p>
+<p>SECTION V. CONCLUSIONS OF PART I 8z. While reserving for discussion in the next two Parts the problem as to whether the Gita was a genuine part of the original Mahabharata, as believed by Telang, or whether it was inserted in the body of the latter at a later stage of its development in the place of an older dialogue, as suggested by Holzmann, and also the problem as to whether the Gita may be regarded as an independent work, which originally existed in the form of an Upanisad before its insertion in the Mahabharata, as is suggested by the Mahabharata itself and by some Indian commentators and as is also conjectured by Hopkins, I have come to the following conclusions as a result of my discussions in this Part :— (i) The text of the Gita has remained substantially unaltered in spite of numberless interpolations that have taken place in other portions of the Great Epic, as was believed by so many able scholars like Telang, Lassen, Schlegel, Pratapchandra Roy and Wilhelm Von Humboldt. (ii) The Gita is naturally linked both by language and by thought with the thoughts of the Upanisads and has always been associated by the Indian tradition more with the Vedanta Philosophy based on the latter than with the Sankhya-Yoga. Garbe is therefore entirely mistaken in holding the philosophical elements of our poem to be founded on the Sdikhya-Yoga system, In this view I am supported by Paul Deussen, Edward Hopkins, Leopold Von Schréder and Joseph.Dahlmann, as wellas bythe Indian commentators in general. (iii) The theory of interpolation in the Gita as set forth by Richard Garbe is entirely without foundation, for the mixture of theism and pantheism, the theory of incarnation and the elements of Sdnkhya-Yoga philosophy contained in the Bhagavad-Gité may very well be explained by reference to the philosophical genius and the religious history of the Indian people. (iv) The Krsna of the Gita is not the same historical or mythical person who is deified in the Vaisnava scriptures like the Harivarhéa, the Bhagavata Purana, and the Visnu Purana. Nor are the teachings of the Gita the same as those of the Narayaniya section of the Moksadharma episode in the Great Epic which is associated with the Bhagavata religion. (v) The Gita was not written by a sectarian poet for a particular sect, but is meant to be and has always been a sacred code of devotion, philosophical insight, and moral and religious culture, universally accepted by all seekers after God, irrespective of caste, creed and colour. (vi) Lastly, I have found reasons to suspect that a few verses here and there betray a foreign origin and may have been added by interested sectarian writers, and these seem to have found entrance into this popular scripture along with other interpolations. These conclusions will be confirmed as we proceed to discuss in detail the relation between the Gita on the one hand and the Upanisads, the Mahabharata, and the Bhagavata scriptures on the other hand. A right perspective of the relations among these sacred books of the Hindus in the light of modern scholarship is very important for a proper understanding of the philosophical and religious foundations of the teachings of the Gita, siete eed</p>
+<p><em>Scan pages 54–74 of the <a href="https://archive.org/details/in.ernet.dli.2015.283010">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p58-1">
+<p>Garbe is not right in holding that the Sankhya doctrines were originally non-Brahmanical and the numerous references to the scriptures are only later additions in it.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Cf. Gita. V. 13 with Svet. III. 18, G.XIII. 13, 14, with Svet, III. 16,17, G. I, 19, 20, 29, with Katha II. 19, 18, 7. . Also vide Sveta. Up. 1, 3, 8,.9, 10, 12, IV. 5-75 V. 5, 7,10, 12, VI. 2-4, 16, Katha III. 10-13, VI. 7-8, Pragna, IV. 7, 8, Mund. I. 1, 8, 9, II. 1, 3 with Chhand. VI. 8.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>According to the Gita matter and spirit are only the lower and higher natures of God and this is also the position of many Upanisads, Svet, III. 2, IV. 1. V.3. VI. 3-4, Kath. V1.7, 8, III. 10, Pragna IV. 8, Ait, I. 1-4, Chhand, III. 19, VI. 2. 1-3, 3. 1-9. 1-4, Br. I. 2, 1. I. 4, 1. V. 10, V. 24, 15. I. Regv. 10, 190. 3, Taitt. [Skt.] 1, IL. 3-7. Mund. I. 1, 7-8. IL 4.1.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Garbe’s supplementary note notwithstanding. Cf. G. IV. 6.—God is without birth and without change, i.e., timeless and causeless.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Of course we are not, as some Christian apologetics do in respect of the Bible, accepting every word of the Gita as a divine revelation or as an infallible truth. ? Quoted from Faust, meaning</p>
+<p>“What you cannot grasp, that do you miss wholly and entirely,</p>
+<p>What pleases you not, that you believe not to be true.</p>
+<p>What suits you not, that has for you no weight.”</p>
+<p>353&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Cf. quotation from Wilhelm Von Humboldt, supra.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>I do not agree with this last remark of Garbe’s for in the last chapters some of the principal teachings of the Gité receive a vigorous and. beautiful expression and all the ethical, philosophical and religious doctrines are briefly summarized and classified with special reference to their application in practical life.&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHAPTER II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II
+</div>
+</div>
+</a>
+<a href="part-two-the-gita-and-the-great-epic-of-india.html" class="md-footer__link md-footer__link--next" aria-label="Next: PART TWO: THE GITA AND THE GREAT EPIC OF INDIA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PART TWO: THE GITA AND THE GREAT EPIC OF INDIA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,655 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2666199-text/notes-and-illustrations.html">
+<link rel="prev" href="lecture-vii-veda-and-vedanta.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES AND ILLUSTRATIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-and-illustrations_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-what-can-it-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIA - WHAT CAN IT TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-to-new-impression.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE TO NEW IMPRESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-can-india-teach-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WHAT CAN INDIA TEACH US?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-truthful-character-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. TRUTHFUL CHARACTER OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-human-interest-of-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. HUMAN INTEREST OF SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-objections.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. OBJECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-the-lessons-of-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. THE LESSONS OF THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-vedic-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI. VEDIC DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii-veda-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-and-illustrations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-illustrations_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-illustrations_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ILLUSTRATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-and-illustrations">NOTES AND ILLUSTRATIONS<a class="headerlink" href="#notes-and-illustrations" title="Permanent link">&para;</a></h1>
+<h2 id="notes-and-illustrations_1">NOTES AND ILLUSTRATIONS<a class="headerlink" href="#notes-and-illustrations_1" title="Permanent link">&para;</a></h2>
+<p>‘ Paer® a &amp; WW ier ere Be ee ere nmeateten re ee ee</p>
+<p>NOTE A, p. 9% ON THE TREASURES FOUND ON THE OXUS AND AT MYKENAR, The treasure found on the north bank of the Oxus in 1877, and described by General Cunninghan in the Journal of the Asiatic Society of Bengal in 1881, contains coins from Darius down to Antiochus the Great and Euthydemus of Bactria. The treasure seems therefore to have been buried on the bank of the river at the time when Euthydemas marched against Antiochus, who invaded Bactria in 208 3.0, Euthydemus was defeated, and the treasure, whether belonging to him or to one of his nobles, was left untouched till the other day. There can be no doubt as to the Persian character of many of the coins, figures, and ornaments discovered on the bank of the Oxus, and we must suppose therefore that they were spoils carried away from Persia, and kept for a time in Bactria by the victorious generals of Alexander. Now of all the hypotheses that have been put forward with regard to the treasure found at Mykenae, or at least meets us again in the various works of art found on the Oxus, We have the king in his two-wheeled charict, 6, 7), and in the gold relic (Pl. xii, 8). We have the peculiar Persian trowsers, the sarabfra (sariwil), in the gobi statue (PL xii, 1), and again in the silver statuette (PL xi). Bosides this, wo have (Pl. xv, 6) the stag in gold, corresponding to the stag in silver-lead (Pl. 172, Mykenae). We have the figure of » man in bronze (Pl. xix, 4), and of a king in gold (P1. xii, 1), both reminding us of the figure of a man found at Mykenae (PL 86), and wo have the small pigeon (Pl. xv, 8) which might have come off from one of the figures found at Mykense (Pl. 106, and 179). All this would become intelligible, if we might trace the treasures found on the Oxus and the treasures found at Mykenae back to the same source—namely, to booty found by Macedonian generals from the palaces of Darius. This would not explain the origin of all the treasure found in the tombs of Mykenae, but it would give a clue to some of them, and thos impart a new interest to Dr, Schlicmann's discoveries. I have quoted the numbers of the Mykenae plates from the Collection of the original photographs presented to me by Dr, Schliemann. Seo also Journal of the As. Soc. Bengal, 1883, p. 55.</p>
+<p>NOTE B, p. 25.</p>
+<p>ON THE NAME OF THE CAT AND THE CAT'S EYE. Onur domestic ent came to us from Egypt’, where it had been tamed by a long process of kindness, or, it may be, of worship*, In no classical writer, Greek or Roman, do we find the cat ns a domestic animal before the third century A.D. It is first mentioned by Caesarius, the physician, brother of Gregory, the theologian of Nazinnzus, who died 369 ap. He speaks of adrra: i8ppo. About the mmo time Palladius (De re rustica, IV. 9, 4) writes: ‘Contra talpas prodest catos (cattos) frequenter habere in mediis carduetis (artichoke-gardens), Mustélas habent plerique mansuetas; aliqui foramina earum rubrica et succo agreatis cucumeris impleverunt. Nonwulli joxta cubilia talparom plures cavernas aperiunt, ut illue territae fagiant solis admissu. Plerique Jaqueos in aditu earum setis ponunt. Hebn supposes that talpa here means mouse. But whether it means mouse or mole’, it is clear that when<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">1</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">2</a></sup> Palladius wrote (fourth century A.D.), tame mustelae were still more common than cata, whether called cati or eatti. Evagrius scholasticus (Hist. Eccl, 17, 23), about 600 a.p,, speaks of xdérra' os the common name of aidoupos, here meant, therefore, for cat. He says: aidouper fe kdrrav 4 ovvibes Aye, And Isidorus, his contemporary, expresses himself in the same sense when saying (12, 2, 38), ‘hune (marionem) vulgus catum a oa: vocant.” If we admit, in the absence of evidence to the contrary effect, that the tame cat came from Egypt to Greece and Italy in the fourth century a.p., and that the shrewd little animal was called by the Romans cdtus, everything else becomes intelligible. In the ruins of Pompeii, where the bones of horses, dogs, and goats have been found, no bones of cats have hitherto to be intended for cats, are now proved to be at all events not pictures of the tame cat?, In the language of Roumania no traces exist of the word eatus, probably because at the time when that Romanic dialect became settled in Dacia, odtus did not yet exist as a Latin name for eat *. Mice were very troublesome, no doubt, to Greeks and Romans, but they fought agninst them, and aguinst lizards and soakes also, not by cats, but by the yehé) or yeF, the Tere, and the aléAcvpor or afdovpor. We must not suppose that the names of these animals were used by the ancients with anything like zoological accuracy. So much only is certain that, before the fourth century 2.0., none of them, to the shrew-mouse, which looks like a amall mole, and belongs to a femily not far d from the falpid Topo dees not moan a —, though in general langunge it is thus loosely<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">3</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">4</a></sup> ON THE NAME OF THE CAT AND CAT'S EYE. 263<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">5</a></sup> In the Greck fables, down to Babrius, efcepor need never be taken for a tame cat, but for a weasel, marten, or possibly &amp; wild cat’, The Romans did not transfer the name of Mustela’ to the eat, but by a kind of popular etymology, changed cattue into cdtus, and these two names, rdrra and catus, found their way afterwards into nearly all the languages of Europe’. In Germany the arrival of the cat* must have been sufficiently early to account for the adoption of cata, instead of weasels (0.H.G. wisula, or wisale), as drawing the chariot of the goddess Freya’, unless we admit that here too the cat intended was originally the wild-cat, particularly as its place is often taken by the gold-bristled boar and the falcon *. We now come to the question, whether the cat was known “at an early time in India, The two principal words in Sanskrit for cat are mérgfira and vidila. Mirgirs means the cleaner, the cat being well known for its cleanliness, The wild-cat is called aranya-mirgira, the forest-cat (Paitkatantra, p. 165, 1. 14). Manu (XI. 131) places mirgira by the side of the nakula, the ichneumon, and in the Pafikatantra (p. 110, 1. 23) we<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">6</a></sup><sup id="fnref:p291-2"><a class="footnote-ref" href="#fn:p291-2">7</a></sup></p>
+<p>ON THE NAME OF THE CAT AND CAT’s EYE. 265 read that there is a natural enmity between cats and dogs (sirameya-mirgirindim) and between ichneumons and serpents (nakula-sarpinim). This instinctive enmity between certain animals was 80 well known that Panini gave a rule (II. 4, 9) according to which compounds may be formed of the names of such animals. But among these compounds we find in Piinini neither cat and dog, nor cat and mouse. Panini knew the wild-cat, the vidila (VI, 2, 72), but not the tame cat, the enemy of dogs and mice, Nay, even Patafigali, the author of the Mshibb&amp;shya, does not yet mention the cat amonP the animals exhibiting an instinctive hatred of other animals (II. 4,9). He gives in the Mahfibhdshya instances (IL 4, 12, 2) of such instinctive enmities, as kikoldkam, crows and owls, svasrigilam, dogs and jackals (even aramana-brihmanam, mendicants and Brilhmans), but not cat and dog, or cat and mouse. The later KAsikfi, on the contrary, gives oe oo miirgira-mfishakam, cat and mouse, as the very first instance of IL 4, 9. Again (IV. 2, 104), the animals mentioned by Patafigali for « similar purpose are ahi-nakulikah, serpents and ichneumons, and svivarihikiA, dogs and boars, but not cat and dog, nor cat and mouse. In the Chinese translation of the story of Bedd Gelert, made by Fa Hian about 412 a.v., the animals that hate each other instinctively are the snake and the nakula, the little bird and the hawk, the Sramana and Brihmana, the stepmother and the child of another wife’,</p>
+<p>A strong confirmation of the comparatively late date of the cat, as the enemy of mice, in India is furnished by the Pafikatavtra. Here we read (V. 109)%, ‘A mouse, though born in the house, must be killed, because it does mischief. A cat is asked for from elsewhere, and paid for, because it is useful.’<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">8</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">9</a></sup></p>
+<p>Bat in the Arabic translation (Guidi’s Codd. F. and V.), instead of the oat we find the faleon ; in the Directorium the nisus, or sparrow-hawk ; in the Stephanites the Mpag, and in the old Spanish translation, the azor.</p>
+<p>It might have been supposed at first that as the cat oceurred in the Paftkatantra, the Arabic translation had changed the cat into a falcon, Bat no. The old Syrinc version, which is older than our Pafikatantra, has: ‘ Mice, though bred in the house, are killed on account of their mischievousness, but falcons are caught on account of their usefulness, and carried on the hand*’ This leaves no doubt that in the original the simile was taken from the mice and the falcon, and that the somewhat lame simile of the eat and the mice is of later date. The second name for cat in Sanskrit is vidila or bidila. Tn the Vagneaneyi-sambité (XXIV. 31) vrishadamsa is explained by vidiile, and kept quite distinct from nakula (XXIV. 32), which occurs in the Atharva-veda (IV. 139, 5) as an animal hostile to serpents. Manu also (XI. 159) clearly distinguishes vidila from nakula, and his vana-vidila is most likely meant for the wild-cat. Pinini must have known the word, for in VI, 2, 72 he gives a rule for the accent of the compound bhikshi-vidila. Professor Buhler has called my attention to a viirtike, mentioned by Patafigali (Mahibh. IIT. 2, 84, 4; ed. Kielhorn, ii. p. 555), where the vidala is mentioned as akhu-han, mouse-killer. It is difficult to analyse this word. I thought at first that it might be connected with vidala (bidala, in the Ait. Ar, IIL 1, 2, 6), which means cut in half, split in the middle, whish woald be a very appropriate term for a cat's eye. But this would leave the lingual @ unaccounted for. In the Undidi-sdtras (I. 117) it is derived from vid, to shout, with a Professor Bahler thinks that the oat was changed into a faleon, because in Porsia the cat was an unclean animal, Ho believes that the original Paftkatantra is older than the beginning of the Christian era,</p>
+<p>ON THE NAME OF THE CAT AND CAT'S EXE. 267 the suffix fla. This suffix shows a certain analogy with dliya in mirgiliya, another name for cat. The question then arises, whether from vidiila a derivative vaidilya might have been formed, and whether this word could have given rise to the Greek afovpor or aléAcupor, instead of aldtcs and otpd, as commonly supposed. We should have to admit a parallel form vaidirys, and then a transition Of oppor into ovpos, allowing at the same time the possibility that the word came into Greek, not as a oommon Aryan word, but as a foreign name for a foreign animal. And this suggests a new question. Vaiddrya and yaidirya, the very form that would best correspond to the Grook athovpos, means in Sanskrit the cat's eye. The cat is called manivaidiryalokana, i.e. having eyes like the Vaidirya jewel. It is true that so ancient a grammarinn as Pinini (IV. 3, 84) derivos vaidirya from vidira, ‘very distant,’ and that accordingly it is often spelt with a dental d. But this seems an after-thought. The transition of vaidirya into vaidirya is not impossible, even in Sanskrit, if wo remember such parallel forms as diva and daviyas, sthiils, sthaviyas, &amp;e. If then vaidirya was connected with vidils, cat, and meant originally a cat's eye, it is strange, to say no more, that the Prakrit form velariya should, as Pott pointed out, appear in Greek os Aijpudror, again a foreign name for o foreign jewel, i.e. for the beryl. It is true no doubt that, scientifically speaking, the cat's eye and the beryl differ, but in some cases, as Professor Fischer informs me, the colour of the beryl is like that of the eyes of a cat, though it never has that peculiar waving lustre which is perceived in all real cat’seye minerals, when they have been cut convexly*.”</p>
+<p>Vaidirya is also used as the name of the country or the mountain where the vaidirya mineral is found*, At the time<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">10</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">11</a></sup> of Varihamihira (Brihat-samhit&amp; XIV. 14), in the sixth century, the mines of beryl stone were said to be in the south of India. But in the commentary on the Unddi-sitras (UL 20) we hear of Vidira as the name of Bilaviya, being either » mountain or a town, from whence the best Vaidirya stones are said to come. In the commentary on Panini also (VI. 2, 77) this Bilavaya is mentioned as the name of a mountain.</p>
+<p>It was objected by Kityfiyana that Panini’s rale (Pin. IV. §, 84), according to which vaidirya is formed from Viddra, must be wrong, because the Vaidirya jewel does not come from Vidéra, but from B&amp;laviya, and is only out or polished at Vidira. We are not concerned here with the manner in which Patafigali tries to solve this dilemma, bat with the dilemma itself, that is, with the fact that in Kityfyann’s, or, at all events, in Patafigali’s time Vaiddrya stones were known to come from the mountain Bilaviya, not from Vidira, Woe know nothing else about this Bilaviya mountain, but Burnouf, by a very bold combination, tried many years ago to identify the name of the Bolor or Balur-tigh? with the Vaidirya mountain, the mountain supplying the Vaidirya jewels, This would indicate new points of contact between the East and the West, which however it seems premature to follow up, Even the coincidences and similarities touched upon in this note are by no means firmly established, and I have only put them together because, if we should come to the conclusion that there is no historical relationship between vidils, vaidirya, afAoupor, Bidder, and Belur-tigh*, we great Dekhan rivers rose in thom, He also refers to Ptolemy's</p>
+<p>Spm.<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">12</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">13</a></sup></p>
+<p>ON THE NAME OF THE OAT AND CAT'S EYE, 269 should, at all events, have Joarnt the useful lesson that the chapter of accidents is sometimes larger than we suppose.</p>
+<p>A competent critic, reviewing Professor Rolleston’s ‘Scientific Papers and Addresses’ 2 vols., published after his death by the Clarendon Press, has the following remarks:—</p>
+<p>‘Professor Rolleston’s favourite stadies were many; but i a re go -mrrane hp ma clay — archmological zoology or zoological archeology. The opening essays of the second volume, “ On the Domestic Cat, of Ancient and Modern Times,” and “On the Cat of the Ancient Greeks,” are interesting in themselves, and well exemplify his mode of treatment, while they abundantly display his immense erudition, both classical and scientific. Their object is to show that the white-breasted or stone marten, Afustela Joina, was “functionally” the “cat” of the ancients ; and though the two papers occupy only seventeen pages, they bring together a mass of evidence that betokens an astounding width of reading in ancient and in modimval literature as well as in modern science. It may be doubted, however, whether more is proved than that yej was some kind of Mustela which was kept as a house-pet. To the numerous quotations from Greek writers might have been added a somewhat Rabelaisian line from the Clouds. Catus and catta, the etymological ancestors of our “cat,” are Low- Latin words, though the latter is found in Martial (XIII. 69)—</p>
+<p>“Pannonicas nobis nunquam dedit Umbria cates ;" Soa eee te aigeahenalny. ng Snagrabere fend mr ie fall se Gach the cst is nob mentineed Le’ the Dilhes</p>
+<p>Rolleston does not cite the pasange, neither does lately been re-established as the real name of « real mountain by Robert Shaw. He found that the name was applied by the Kirghis to the district of Xitral. Goneral Cunningham states that the same name, Palor, Balors, Balornts, is applied to the city of Iskardo, Seo Le Muséeon, vol, i, p. 868, Hiouen-thaang also (1, 278) describes the kingdom of Pololo (Bolor) as rich in precious metals. singular fact, seeing that it was domesticated in Egypt in very early times. In the apocryphal Book of Baruch, however, the cat is once mentioned, Of catus, the etymology is as uncertain as the origin of puss herself, The word may be connected with catulus, a puppy, diminutive of canis, the playfulness of the kitten and the puppy being similar in character; or possibly with the Sabine word cdtus, a form of actus, having the signification of “sly” or “cunning.” The Greek atvpor is somewhere fancifully explained as meaning Dew riv ebpix, “to wag the tail.” The Arabic word is gift or quff, Syr. kato. In Chinese a cat is known as Ha li, “house-fox,” or perhape, “house-marten;” in Tapanese as neko, “ rat-killer,” showing that in both countries the cat was an importation. It was domesticated in Europe in the early centuries of the Christian ers, but was certainly not common until after the Crusades.’</p>
+<p>Page 33. Professor Cowell calls my attention to the fact that Sir William Jones was thirty-seven years of age when he sailed for India, and that he received the honour of knighthood in March, 1783, on his appointment as Judge of the Supreme Court of Judicature at Fort William, at Bengal. See ‘Works of Sir William Jones, with the Life of the Author, by Lord Teignmouth,’ vol. i. p. 402.</p>
+<p>NOTE 6, p. 49.</p>
+<p>ON VILLAGE BSTATES. As Colonel Sleeman’s ‘Rambles of an Indian Offcial’ are not easily accessible, I give some more extracts from them bearing on village communities as he knew them. In the tenth chapter of the first volume he writes :-— ‘Nine-tenths of the immediate cultivators of the soil in India are little farmers, who hold a lease for one or more years, as the case may be, of their lands, which they cultivate with their own stock. One of these cultivators, with a good plough and bullocks, and a good character, ean always get good lands on moderate terms from holders of villages. Those cultivators are, I think, the best who learn to depend upon their stock ond character for favourable terms, bold themselves free to change their holdings when their leases expire, and pretend not to any hereditary right of property in the soil. The lands are, I think, best cultivated, and the society best constituted in India, when the holders of Betates of Villages have a feeling of permanent interest in them, an assurance of an hereditary right of property which is lisble unaffected by the common law, which prescribes the equal subdivision among children of landed ag well as other private property the Hindus and Mohammedans, and where the immediate cultivators hold the lands they till by no other law than of common specific contract.</p>
+<p>‘When I speak of villages, I mean the holders of lands that belong to villages, The whole face of Indis is parcelled ont into estates of villages. The village communities are composed of those who hold and cultivate the land, the established village-servants (grima-bhrita), priest (grfimayigin or grima-yigaka, a despised office), blacksmith (griimakarmira), carpenter (grima-takshs, Pain. V. 4, 96), accountant (grima-lekhaka), washerman (grima-raguka, whose wife is ex officio the midwife of the little village community), potter kulala, Pin. VL 2, 62, com.), watchman (grima-péla), barber (grima-nipita, Pin. VI. 2, 62,.com.; also called manth), shoemaker, &amp;c. In some parts of Central and Southern India, the Garpugree? who charms away hailatorms from the erops, and the Bhoomka (Bhimika) who<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">14</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">15</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">16</a></sup></p>
+<p>ON VILLAGE ESTATES. 2738 ‘In some villages the whole of the lands are parcelled out among cultivating proprietors, and are liable to eternal subdivision by the law of inheri which gives to each ono the same share, appoints @ man for this duty, either as @ salaried servant, or as &amp; lessee, with authority to levy from the cultivating proprietors a certain sum over and above what is demandable from him.</p>
+<p>ON VILLAGE ESTATES. 275 forward and honest, and the soil is very fertile. The king is called Mea-lun, and his capital is surrounded by walls,’ &amp;c. This was in about 231 a.p, In 605 we hear again of the emperor Yang-ti sending an ambassador, Fei-tu, to Indis, and this is what among other things he pointa out as peculiar to the Hindus: ‘ They believe in solemn oaths!’ Page 56, L 9, add: Again in the thirteenth century, Shems-ed-din Abu Abdallah quotes the following judgment of Bedi ear Zenfin: ‘The Indians are innumorable, like grains of sand, free from all deceit and violence. They fear neither death nor life*’<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">17</a></sup></p>
+<p>NOTE D, p. 70.</p>
+<p>TEXTS ON VENIAL UNTRUTHS. Gontama V. 24: Kraddha-brishta-bhitartalabdha-bilssthavire-midha-mattonmattavikyany anritiny apitakini. ‘Vasishtha XVI. 35; Mahdbh. VIIL &#36;436:</p>
+<p>Vivahakile ratisamprayoge prinityayo sarvadhandpahire viprasya Aarthe by anritam vadeta, If'a man speak an untruth at the time of marriage, during dalliance, when bis life is in danger, or the loss of his whole</p>
+<p>(is threatened), and alzo for the sake of o Brihmana, it has been declared that these five untruths are not mortal sins, Gautama XXIII. 29: Vivihamaithunanarmirtasamyogeshy adosham eke ‘nritam. Some declare that an untrath spoken at the time of marrings, during dalliance, in jest or while ono suffers severe pain, is venial..</p>
+<p>Vishun VILL 15: Varninim yatra bodhas tatrinritens. Whenover the death of a member of any Sf the four castes (would be occasioned by trae evidence, they are free from Blame) if they give false evidence.</p>
+<p>Manu VILL. 103: Tadvadan dharmato ’rtheshu ginann apyanyathi narah,</p>
+<p>Na svargik kyavate lokid daivim vitam vadenti tim.</p>
+<p>Sidravitkehatraviprinim yatrartoktea bhaved badhah,</p>
+<p>Tatra vaktavyam snritam tad dhi sxtyid visishyate.</p>
+<p>In some cases a giver of false evidence from # pious</p>
+<p>TEXTS ON VENIAL UNTRUTHS, 277 motive, even though he know the trath, shall not lose o seat _— such evidence wise men call the speech of the Whenever the death of a man, either of the servile, the commercial, the military, or the sacerdotal class, would be oceasioned by true evidence, falsshood may be spoken; it is even preferable to truth. Comm. Tnthi Gantamah, Ninritavadane dosho yaggivanam ket na tu pliplysso givanam iti, Mahabh. I, &#36;412: Na narmayuktam vatavam hinasti</p>
+<p>Na strisha rigan na vivihakilo,</p>
+<p>Prinatyaye enrvadhanipabire</p>
+<p>Pafikiuritiny fbur opatakani.</p>
+<p>Mahibh. IIT. 13844: Prinlintike vivahe Aa vaktavyam anritam bhavet,</p>
+<p>Anritenn bhavet satyam entyensivinritam bhavet.</p>
+<p>Mabibh. VII. 8741: Sa bhaviims tritu no dron&amp;t, satylg gyfyo’nritam vakah,</p>
+<p>Anritam givitasyirthe vadan na sprisyate ‘nritaih.</p>
+<p>Kimintshu viviheshu gaviim bhakte tathaiva ka</p>
+<p>Brihmaniibhyupapattan Za anrite niisti pitakam. ©</p>
+<p>Manu (IV. 138) quotes what be calls o primeval rule, namely, ‘Say what is trae and say what is pleasant, but do not say what is tras and unpleasant, nor what is pleasant and not true,’</p>
+<p>In the Vishna-parina (Wilson's translation, p. 312) the same mixed légson of truthfulness and worldly wisdom is repeated: ‘Let a wise man ever speak the truth when it is agreeable, and when the truth would inflict pain let him hold his peace. Let him not utter that which, though scble, would be detrimental ; for it were better to speak that which would be salutary, although it should give exceeding offence. A considerate man will always cultivate, in act, thought, and speech, that which is good for living beings, both in this world and in the next.’</p>
+<p>THE YUEH-CHI. 279 poured into Bactria, then occupied by the Tochiri (Téyopes Strabo), and called Ta-hin, or Tocharia (now Tokbiristiin), Se i ak agg and Tochiri Persians, and "EdéaMiras or White Huns by the Byzantine historians, Colonel Yule (J.B. A.S. vi. pp. 92-120) likewise in favour of the identity of Tocharoi (Strabo), or Tu-ho-lo, or Tokhares (Arabian) with the Yueb-chi. ‘The beginning of the migration of the Yueh-chi from the Eastern portion of the basin of the Tarym is fixed at 157 2.0. their arrival in Transoxiana and their conquest of Bactria at about 128 2.0. Strabo speake of them as ‘Avvo, amarel, Téxepe, an Zandpesdos, and es coming from beyond Bactria. He also calls them Thagori, which Richthofen identifies with Hiouen-thsang’s Tu-bo-lo, which is the Sanskrit Tukhdra. Chang Kien, who was sent by the Emperor Wu-ti to induce the Yueh-chi to make war against the Hiang-nu, met with them on the banks of the Tu-kwai-shui (Sarkhab), their northern boundary being the Oxus (Kwai-shui), This must have been between the years 139-126 no, though rather towards the end of that time. The Yuch-chi are described as of a pink and white complexion, and as sccustomed to shoot from horseback. They were then 7000 li north of Indias. Their country was bounded on the South by the districts lately conquered by the Ta-hia (Tochiri) and on the West by Ansik, i.e, Parthin, ‘They were herdsmen and nomads, and resembled the Hiung-nu in manners and customs. Driven out of their seats by the Hiung-nu, they fell on the Tochiri from the West, and defeated them’,<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">18</a></sup></p>
+<p>then followed the course of the Surkhib, and founded a royal residence on its northern bank. Some of them tock refuge in Little Tibet (Khiang or Kanka), and wore called the Lesser Yach-chi. To the South-east of the Toch&amp;ri Iny Shen-tuh, i.e. India, and when Chang Kien was with the Tochiri, he saw articles of trade brought to their country from India. India was reckoned to be some thousand li to the South-east of Ta-hia (Bactria). The country was said to be cultivated, and the manners and customs of its inhabitants were very similar to those of the Tochiri. The climate was damp and hot, and the people made use of elephants in war. It lay near great river’. So far our information about the Yueh-chi and their distant relation to India rests on Sze-ma Tsien, who was born in 163 2,0"</p>
+<p>If now we proceed to the Annals of the After (or Eastern) Han Dynasty (a.p. 25-220), or to the Annals of the Sui Dynasty (4.0. 589-618), we find some more information about the same subject, for which I am chiefly indebted to Professor Legge*. The Annals of the After Han Dynasty were written down by Han Y6, who was killed in 445 a. D., and we there find the following account of Tien-chu, that is, India, It is said to be called also SP 7¥f, Ken-toku or Shin-doku. Its situation is described as many thousand li South-east of the Yueh-chi. ‘The customs of the people are anid to be the same as those of the Yueh-chi. Its climate is damp and hot, The country is near to the great rivers. The people fight riding on elephants, and they are weaker than the Yueh-chi. They practise the course of China with Eastern Turkestan, Journal of the Royal Aalatic Society, 1882, p. 82, note,<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">19</a></sup><sup id="fnref:p307-2"><a class="footnote-ref" href="#fn:p307-2">20</a></sup><sup id="fnref:p307-3"><a class="footnote-ref" href="#fn:p307-3">21</a></sup></p>
+<p>THE YUEH-CHI. 281 - religion of Futo, i.e. Buddha, and refrain from killing, and this forms their custom. The whole region extends from a state of the Yueh-chi called Kéfu, i.e. Kabul, to the West Sea in a South-western direction, and it reaches Eastward another state called Han-ki.</p>
+<p>Then the Han annalist, speaking of the time of that Dynasty, 25-220 A. »., continues: There are in Ken-toku separate castles which are counted by hundreds, and in each castle there is a chief’. ‘There are also separate states which are counted by tens*; and in each state there isa king. Although there is a little ifference, yet all of them are called Ken-toku or Shin-doku.</p>
+<p>At that time (under the Enstern Han Dynasty) they all belonged to the Yueh-chi, who had killed the kings, and appointed generals to govern the people. This seems to have happened about one hundred years after Chang Kien’s embasay, or 20 n.0. At that time the five tribes of the Yuch-chi were united under Kieou-tsieu-kio, who then assumed the title of Kouei-shuang (it may be Gushan or Kopaves of the coins*). He conquered the Kings of Pota and Kipin, and then invaded Tien-chu or India.</p>
+<p>The products of the country are elephants, rhinoceros, tortoise-shell, gold, silver, copper, iron, lead, and tin. The people have rare things, which are found in the country of Tai Chin or Great Chin, because they have communication with those of the Great Chin westward, There are also among the products of India fine linen, good rugs or mats made of wool<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">22</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">23</a></sup> snd far, several kinds of incense, stone honey, black pepper, ginger, and black salt. In the time of the Emperor Hwa (89-108) they often sent messengers to China and presented something, as if it were their tribute. But afterwards those of the Western regions rebelled (against the Emperor of China), and interrupted their communication, until the second year of the period Yen-hsi (159) in the reiga of the Emperor Kwan (147-167). In the fourth year of the same period (161) the foreiga people incessantly came from outside of the wall of a castle on the border at a place called Jitsu-nan. ‘This is an independent and, if we make allowance for Chinese modes of thought and expression, a perfectly trustworthy account of the state of things in India from the first century before to about the third century after Christ.<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">24</a></sup></p>
+<p>NOTE F, p. 90.</p>
+<p>LETTERS ON BUDDHISM. A Conference on Buddhism was hold in June, 1882, at Sion College, to discuss the real or apparent coincidences between the religions of Buddha and Christ, Being unable to assist in person, I addressed the following letters to the Secretary, which were read at the meeting and published afterwards,</p>
+<p>‘T rogrot that it is quite out of my power to be present at the discussion on Thursday. May I venture, however, to say that » discussion on Buddhism in general seems to me almost an impossibility. ‘The name of Buddhism is applied to religious opinions not only of the most varying, but of a decidedly opposite character held by people on the highest and the lowest stages of civilisation, divided into endless sects, nay, founded on two distinct codes of canonical writings. I hardly know any proposition that could be made with regard to Buddhism in general. Divide et tmpera / is the only way that can lead to a mutual understanding on the fundamental principles of Buddha's doctrine, and considering the special qualifications of those who will address your meeting, I should think that an account of what Buddhism is at the present moment in Ceylon, both with the learned and unlearned classes, would be far more interesting and useful than o general discussion on Buddhism. I shall mention the subject to two Buddhist priests who have been reading Sauskrit with 284 me for several years, but their Buddhism is so different from the Buddhism now practised in Ceylon that they would<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">25</a></sup></p>
+<p>LETTERS ON BUDDHISM, 285 works doctrines identically the same as in Christianity, so far from being frightened, I feel delighted, for surely truth is not the less true because it is believed by the majority of the human race’.</p>
+<p>‘I believe we have made some progress during the last views of the origin and growth of ancient religion, but in the religious life of the Hindus themselves, and this not s0 much on the surface as in its deepest foundations. * When I saw how little there was left to me of active life, I invited the co-operation of my friends and colleagues to make, at all events, a beginning in the publication of trustworthy translations of all the more important among the Sacred will see that Buddhism in its various phases has received its share of attention, and that some of its canonical its fall books may now be studied by those who do not read Sanskrit, Pali, or Chinese,</p>
+<p>*Yours very faithfully,</p>
+<p>‘F. Max Mtuuze.’</p>
+<p>NOTE G, p. 187.</p>
+<p>TEXTS ON THE DELUGE.</p>
+<p>The Variha or Boar, Taittirlya-Samhité VIL. 1, 5, r— Xpo vi idém igre ealilim fsit, tismin pragtpatir vAytr bhutvitarat, sf imilm spasyat, tim yarih6 bhiitvilharat, tim visvékarma bhitvil vjamfiré. Siprathata, sil prithivy abhavat, tat prithivyal prithivitvam. —_ asrkmyat pragipatih, a4 devia asriguts, vasin rudrin tyfin. Té devith pragipatim abravan, pré ghylimahé fti, &#36;d "bravit #10 yithihdm yushmiliis tépasiierikeby evdm tapas praginanam ikkhadhvam {ti.</p>
+<p>Tébhyo ’gnim fystanam priyakkhad, eténdydtancns srimyatéti. ‘Td ‘gniniydtaneniisrimyan, té samvataard ékim giim —— tim vasubhyo rudrébhya Adityébhyah prilyakbian, e rakuhadhvar {ti, tim vdeavo rudré Aditya arakshante,</p>
+<p>Taittiriya-Bribmans I. 1, 3, 6 seq.:—</p>
+<p>Kyo vit idim igre salilim Asit. ‘na pragipatir asrimyat 158 Kathim idém syd fti. Sd 'pasyat titi. adhd firkkhat, tisy&amp; upahity6damagyst. ‘It pushkaraperné m Yad 16u tat prithivyal prithivitvém.</p>
+<p>vi idém (ti, téd bhifmyai bhimitvém,</p>
+<p>&#36; Soa Colobrocke, Misccllanoous Essays, i. p. 76; Muir, Original Sanskrit Texts, f. p. 52. Sotapatha-Brilimana XIV. 1, 2, 11:—. Atha varihavihatam, iyaty agre fistd itlyati ha va iyam agre prithivy fsa prademmitri, Tim emfisha iti variha uggaghfina so "sy patih pragipatis tensivainam etonmithunens priyena dhimnd samardhayati kritsnam karoti.</p>
+<p>The Korma or Tortoise.</p>
+<p>Brahmana VIL 5, 1, 5:— Sa yat kirmo niima, etad vai rapam kritvA pragipatih pragi asrigata yad asrigathkarot tad yad akarot tasmiit rinmah vai karmas tasmid &amp;huh earviA pragh kisyapya iti 15%, Sa yah sa kirmo’sau sa fidityah. Thittirlya-Aranyaka I. 23, 12— Yo rasah so ‘pim antarate/ ktirmam bhitam sarpantam tam abravit, mama vai tvanmanash samabhiit. Nety sbravit, pirvam evibam ihiisam iti Tat purushasya purushatvam iti, . The Annual Deluge. Plutarch, De Solertia Animalium (ed. Reiske, 10, p. 37):— Ol piv obv prBoddyor rg Aewmndlavt Gaow mepeorepay dx rie</p>
+<p>Aguepirmy, Birepa yoroOa, xeipiivos pir, dow mddw Page 153. ‘The following passage from the Aitareya-Aranyoke IIT, 1, 2, 2, shows that during a heavy rain people used to say that heaven and earth embraced each other : Tad utapi yatraited balavad anfidgrihnan sandadhad ahor&amp;tre varshati dyiviprithivyan samadhitim ity utipyabul. Seo Sacred Books of the East, vol. i. p. 249: (‘The first half is the earth, the second half the heaven, their uniting the rain, the uniter Parganya.) And so it is when it (Parganya) rains thus strongly, without ceasing, day and night together, then they say also, “ Heaven and earth have come together,””</p>
+<p>NOTE H, p. 194.</p>
+<p>ON PARGANYA IN OBRMAN,</p>
+<p>Tam afraid that Slavonic scholars may think that I have represented the identity of Pargnnya and the Lituanian Perkuna as more certain than it really is. Though I have out one difficulty, namely, the Lituanian guttural tenuis k taking the place of a Sanskrit palatal media, I ought perhaps to have added that the transition of Porkuna into the Old Slav. Peruntt is not free from difficulties either. G. Krek (Einleitang in die Slavischo Litcraturgeschichte, Gratz, 1874, p. 101) still keeps to the old derivation of Perunit (thunder) from a root pr, ferire, and looks upon thesk as a phonetic intrusion, as in Lit. arklas = Old Slav. oralo. Tho name Perkuna, however, seems older than the forms without the k, for it occurs in the Lituanian Dainos (Schleicher, Handbuch der Litanischen Sprache, vol. ii, p. 1 seq.). In Russian the name of Peran is mentioned by Nestor (about 1100 a.D.), while Perkunii still oocurs in old Russian documents of the thirteenth century (Kerk, l.c, p. 101, n. 3). All this is difficult to explain; yet Slavonic scholars would hardly feel inclined to admit two different deities, one Porkunii, the other Perun. Here wo must wait for further researches, particularly with reference to the phonetic laws of the Slavonic But if the identification of Parganya with Perkuna is not quite free from doubt, this is much more the case with another identification of Parganya with the Gothic fairguni, first suggested by Grimm in his Teutonic Mythology, and supported by him, as may be expected, with very powerful argacalled by his name, as we speak of the St. Bernard, instead of the Mount of St. Bernard, and that, still later, the name of the chief mountain may have become the name for mountain in</p>
+<p>‘As relics of the proper name he points out Fergunna, on old name of the Bragebirge, and Virgunia, the tract ‘of wooded mountains between Ansbach and Ellwangen, &amp;c. ‘Tho name of the god, if it had been preserved in Gothic, would have been Fairguneis, and the existence of that name is confirmed by the Old Norse Fisrgyn, fem. gen. Fiirgynior, the of the Earth, the mother of Thor, and by Fidrgynn, masc., gen. Fitrgyns, the father of Frigg, the wife of Ottin.</p>
+<p>A young avd talented scholar, Professor Zimmer, has lately the same view by some very ingenious arguments, in the Zeitschrift fir Deutsches Alterthum, Neue Folge, vol. ii, p. 163 seq. According to him, the Northern nations formed a feminine deity Fidrgyn by the side of the masculine Fiérgynn. This Fivrgyn, as » feminine, was meant for the Earth, just as s wife was Prithivt, the Earth. Gitinn, who took the place of T)r (Dyan), and of the male Fidrgynn (Parganya), wos the husband of Jérd, the Earth, and became naturally the husband also of Fivrgyn, the Berth, while Fidrgynn himself became absorbed in Thérr. Tf therefore Ther is called the first son of Orfinn, this is the same as Parganya being called the son of Dyaws, and if Thérr is called Jaritar burr and Fidrgynjar burr, this is the same as Parganya being called the son of Prithivi, though being her husband also,</p>
+<p>Grimm in his German Dictionary, vol. i. p. 1052, thinks that Grecks and Romans, changing f into hb, Fergunna o Fergunnia by Horeynia, and he traces in the end both berg and burg back to Parganya.</p>
+<p>NOTE I, p. 227.</p>
+<p>ON THE FITAIS OR FATHERS. In Manu the belief in the Pitris or Fathers and the rules for their worship have assumed a most complicated character, and there are many passages that might be quoted by those who hold that in India also a belief in the Fathers came firat, and a belief in the Devas followed afterwards. There are other arguments too that might bo used in support of such a theory, and I wonder they have not been used, though I do not think they ean be upheld against the mass of evidence on the other side. The name of the oldest and greatest among the Devas, for instance, is not simply Dyaus, bat Dyaush-piti, Heaven-Father, and there are several other names of the same character, not only in Sanskrit, but in Greek and Iatin also. Does it not look as if Dyaus, the sky, had become personal and worshipful, only after he had been raised to the estegory of a Pitri, a father, and that this predicate of Father must have been elaborated first, before it could have been used to comprehend the sky, Varuna, and other Devas? This sounds plausible, nor do I deny that there may be some trath in it. But it is not the whole truth, and nothing, I believe, is #0 constant a source of error as this mistaking of some trath for the whole truth. The Vedic poets believed in Devas, gods, if we must so call them, literally, the bright ones; Pitris, fathers; and Manushyas, men, mortals’, Who came first and who came after is difficult to any, but as scon as the three were placed side by side, the Devas certainly<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">26</a></sup> stood highest, then followed the Pitris, and last came the mortals, Ancient thought did not go so far as to comprehend the three under one common concept, but it paved the way to it, Themortals, after passing through death, became Fathers, and the Fathers became the companions of the Devas. This answered for a time—it was some truth, but not the whole ~ truth. In Manu there is a decided advance beyond this point. The world, all that moves and rests, we are told (Manu ITE 201), has been made by the Devas, but the Devas and Danavas were born of the Pitris, and the Pitris of the Rishis. Tho Rishis were originally the poets of the Veda, where their number is given as seven, the Sapta Rishayak*. How they came to be placed above the Devas, and above the Pitris, is difficult to understand ; still so they are, at least at the time of Manu. He gives even their names and genealogy *.</p>
+<p>Manu Hairenyagarbha</p>
+<p>Tis mene, the erren Rishia Virtg = Marla Atri Kavi (Bhrigu) Adgiras Pulastya Vasishtha</p>
+<p>‘Their eons, the Pitris, Somesads Agnishvittes Barhishads Somapas © Havishmats Agyapas Sukalins</p>
+<p>Thetr descendants, Sadhyas Devas Dailyas Brahmanas Kshatriyas Vaisyas Sadras He then mentions the Pitris who belong exclusively to the Brilmanas:</p>
+<p>Agnidagdhas, Anagnidagdhas, Kivyas, Barhishads, Agnishvittas, Ssumyas,</p>
+<p>The first book of Manu tells us of seven Manus (I. 61). These were:</p>
+<p>Sviyambhuva, Sv&amp;rokisha, Auttami, TAmasa, Raivata,</p>
+<p>Kakshusha, Vaivasvate. Sviyambbuva Manu is sid by Kullika to have been the</p>
+<p>Rig-veda IV, 42, &amp; * Many IIT. 198 and 193,</p>
+<p>ON THE PITAIS OR FATHERS, 293 grandson of Brahman or Svayambhd, and would therefore have to be taken as the son of Virfig (I. 32). Butin another place (1.58) we read of Manu Svaéyambbava receiving the law from Brahman, and teaching the code to the Munis (Rishis), viz. Martki and the rest, including Bhrigu. Again, our Manu Sviyambhuva tolls us that ho first created ten Pragipatis, viz.</p>
+<p>Mariki, Atri, Auigiras, Polastya, Pulaha, Kratu, Prakotas,</p>
+<p>. Vasishtla, Bhrigu, Narada, and that these created the seven Manus.</p>
+<p>These Manus are intimately connected with the theory of the Yugas and Kalpas.</p>
+<p>(1) The Krita-Yuga. . = 1,728,000 years</p>
+<p>(2) The Tretd-Yuga. . = 1,296,000 years</p>
+<p>(3) The Dvipara-Yuga . = 864,000 years</p>
+<p>(4) Tho Kali-Yugs . . = 432,000 years</p>
+<p>A Mahiyugs. . . = 4,320,000 years</p>
+<p>A Manu period . . = 306,720,000 years<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">27</a></sup></p>
+<p>NOTE K, p. 242, ox snAppmas, In the Nirnaya-sindhu the Sriddhas are classified under twelve heads *:—</p>
+<p>1. Nitya-sriddha; perpetual, obligatory, daily offerings to ancestors, without the Vaisvadeva offerings*. A man who is unable to offer suyilling ole tony pues this tli cht water,</p>
+<p>2. Naimittike-sriddha; cocasional, as, for instance, the ekoddishta, Le. the ariddha intended for a person lately deceased, and not yet incorporated with the Pitris. This, too, is without the Vaisradeva offering, and the number of Brilmanas invited should be unequal.</p>
+<p>8, Kimyn-srfiddhs; voluntary, or rather, offered for a special object. 4. Vriddhi-ariddha; offered on occasions of rejoicing or prosprity, such a the birth of a sn, de. 5. Sapindana-srkddha; performed when the recently departed is incorporated among the Pitris. For this ariddha four pitras or vessels are required, full of sesame and scented water for argha, and the vessel of the recently deceased person is poured into the vessels of the Pitris, with the two verses ‘ye samfindh.’ It is in one sense an ekoddishta, and for the rest to be performed like the nityn-srfiddha. It can be offered for a woman also*.<sup id="fnref:p321-1"><a class="footnote-ref" href="#fn:p321-1">28</a></sup><sup id="fnref:p321-2"><a class="footnote-ref" href="#fn:p321-2">29</a></sup></p>
+<p>ON SRADDHAS. 295 6. Parvana-srfiddha; performed on parvan day, i.e. new moon, the eighth day, the fourteenth day, and full moon. 7. Goshtht-sriiddha ; in a goshiMt (house of assembly), for the benefit of a number of learned men, 8. Suddhi-widdha; performed for the expintion of some sin, and including the feeding of Brihmanas, It forms part of a priyaskitts, or expiatory rite, 9. Karmiiiga-sraddha; forming part of some other ceremony, such as the Samskiiras or sacraments at birth, &amp;o. 10. Daiva-sraddha; offered for the eake of the Devas, 11. Yiitri-sriddha; performed by o person going on a journey, for his safe return. 12. Pushti-sriddha ; performed for the sake of health and wealth; also called aupatiyika.. The four principal Sriiddbas ave the Parvana, Ekoddishts, Vriddhi, and Sapindana-sriddhas, Srhddhas may be performed in one's own house, or in some secluded and pure place. There are besides certain localities which are considered particularly favourable to the performance of the ancestral rites, and these naturally vary during different periods of Indian history. In the Mahibhirata the following are mentioned as particularly sacred: Kurukshetra, Gay, Gatigi, Sarasvati, Prabhisa, Pushkara. In the Aditya-purtina Gayikehotra is described as five krosns, GayAsiras as one krosa, west of the great river as far as the mountain Gridhresvara, north of Brahmnyfipa, os far os Dakshinamanasa (f). Other localities are mentioned also as particularly unfavourable for the performance of Sriddhas, and a careful study of these places, both favourable and unfavournble to the performanes of Sriddhas, would be very instructive as to the geographical horizon of successive generations, The number of Sriddhas to be performed each year by those who can afford it varies considerably, but ninety-six seems to be a generally received number. M. Bourguin, in his translation of the Dharmasindhn (Journal of the Royal Asiatic Society of Bombay, 1881, p. 22), enumerates them as follows:—‘ Twelve Amf or new-moon rites; four Yuga and fourteen Manu rites (i.¢. on the anniversary days of the beginnings of the fourteen Manvantaras and the four Yugas); twelve Krdnti, corresponding to the twelve passages of the sun into the zodiacal mansions ; twelve Dhriti, performed on the day of the month the sun and the moon are on the same side of either solstice, but of opposite direction ; twelve Pato, performed on the day of the month the sun and the moon are om opposite sides of either solstice and their declination is the fame; fifteen Mahtlaya, great funeral rites and sacrifices performed at the end of the Hindu lunar year in the month of Bhidrapada (which is the last month of the year of the era of Vikramiditya, but not of Sillivihana, showing that Vikramédityo’s era was once followed by all Hindus (1), os now even those who follow Silivihana’s era still perform those rites according to Vikramfditys’s calendar in the month of Bhidrapada) ; five Ashtakaa, performed on the eighth day of five months of the year; five Anvashtskas, performed on the ninth day of five months of the year ; and five Piirvedyah, performed on the seventh day of five months of the year.’ This is summed up in the following verse:</p>
+<p>waTATGraifeagiaaraayreay:</p>
+<p>ware 9 gay: weee: welfare It should be remarked, however, a8 Colebrooke pointed out, that different authorities do not concur exactly in the number, or in the particular days, when the Sriddbas should be sclemnnized.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0284.jpg" alt="Page 284 of the scan: a picture, a plate or a page with little text." loading="lazy" width="388" height="598">
+<figcaption><strong>Scan page 284.</strong> Page 284 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0285.jpg" alt="Page 285 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="598">
+<figcaption><strong>Scan page 285.</strong> Page 285 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0305.jpg" alt="Page 305 of the scan: a picture, a plate or a page with little text." loading="lazy" width="406" height="595">
+<figcaption><strong>Scan page 305.</strong> Page 305 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 284–323 of the <a href="https://www.indianculture.gov.in/rare-books/title=India:_What_Can_it_Teach_Us?/nid=2666199">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p288-1">
+<p>Wagner, zu Schrebers Stugothiors, Suppl. ii. p. 536, Sprache, 1864, p. 11.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>The Rev. W. Houghton writes to say that ésipae cannot possibly be mice in this passage, but only moles, ‘Moles,’ he writes, ‘are —— Preyed on by woascls and other mustelidae, Tho Roman</p>
+<p>thod of catching moles, as described by Palladius, is different in no easential way from the one in use at this day, Heha's proposal therefore is quite d on Natural History grounds, if not on these of philology. Cats will not eat moles, though they may kill them. Tho éepo or fepangs of the Italians has a decided reference&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>Catta in Martialis, 13, 69, seems to be a kind of bird.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>Hehn, Lo. px 402. * Hohn, 1. c. p. 531. and Physiology, 1868, pp. 47-61, came to the conclusion that when the ancient Groeks, such as Aristotle, Aristoa eS ee ee 2 ee ee meant —— te-breasted marten, called is important, fond of honey. Neither ferret (Mustela furc) nor weasel (Mustela vulgaris) will touch honey. The cat, our Felis domesticus, may in extreme cases be brought to kill snakes, bat it will not steal eggs, nor eat honey, nor go into holes, like the yadj or the Mustela, The most useful talent of killing mice was shared by yedj, muetela, weasel, and cat; and when we say, cat and mouse, the Greeks said Mir nai 77, the Romans Mus et mustela.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Herodotus, when speaking of the cat in Egypt, applies the Grock name of aljoupor to it; eae * ee wal wébadra Cciomoeivrer.</p>
+<p>ee ie are foastles, Dincue Prdtizalnaloe, 3p. tsis-doai, 1; Rolleston, La p.50.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>Hehn, Le. p. 402, against Keller, tiber die Geschichte der Grlech. Fabel, p. 902, chatte ; Prov, eat, eata ; Span. gato, gata; Teal. gatto, gnita; Mod.</p>
+<p>. cat; Gacl, cat; Welsh ctth; Russ, kot™, kokea;</p>
+<p>kotka ; Boh. kot, kotd; Lit katé; Finn. kattl; Lapp, ‘Hohn, Le. p.d05, * Grimm, Deutsche Mythologie, p. 684,&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-2">
+<p>Radolph, Die Gettergestalt der Frigg, 1878, p. 87.&#160;<a class="footnote-backref" href="#fnref:p291-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Seo 8. Beal, in the Academy, 1852, p. 331.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>Selected Essays, i. p. 556.&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Colonel Yule calls my attention to the fhet that in Hindi tuid, bildy, and bile, mean cat, dilur, dillawr, and bilaur&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>Colonel Yulo remarks that the Vaifdrya mountains must in one sense have been the northern part of the Ghats, because the&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Professor Weber adopts Pott's etymology of AfpedAct, and Barnoaf's derivation of Belur-tagh from vaidirya (see Omina und Portenta, p, &#36;26), though ho thinks it might be inverted, Ata later time (Ind. Sted. xili, 870) ho profera to think of Bilavaya as connected with Bolur-tigh, See also Dio Indischen Mineralien, von Dr. I. Garbo, p. 85.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>The Bolor, the very existence of which had boon denied, has&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>charms away tigers from the people and their cattle, are aided to the number of village-eérvants. To these may be added the little banker or agricultural capitalist, the shopkeeper, the brazier, the confectionor, the iron-monger, the weaver, the dyer, the astronomer, or astrologer (grimagyotishs) who points out to the people the lucky day for every earthly undertaking, and the prescribed times for all religious ceremonies and observanoes *.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>Mr, Platts, whom I consulted on these names, writes tome: ‘I have now no doubt that the word is gar-pagart (the accent being on pag); and that its correct form is ncangt, or rather aceey the [Skt.] of which fs changed to 7, and the [Skt.] rto { rj both of which are common changes in the Dakkhint. etymology will therefore be:</p>
+<p>fgar=aghreS. BUT. [Skt.] (root of pakarn&amp;) = Fag) ae: fom See BF rt. qo with W 1-8</p>
+<p>7At)-&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>Some other village offclals mentioned fm Sanskrit works are :— Grkma-goduh, the man who milks the cows ; Pax, Ganapatha, 218,</p>
+<p>Grima-ghitin, the village butch » grimasthabahulokaposhaeartham fitakah,</p>
+<p>Grima-preshya, the village messenger, rather deapised.</p>
+<p>Grama-gheshin, the village crier,</p>
+<p>According to Nagesa (Pin. I. 1, 49, ed. Ballantyne, p. 059) the five most common artisans in ao village are the kulala, potter, of Rajputs, descended from a common ancestor, to whom the estate was originally given in rent-free tenure, or at a quit rent, by the existing government, either for his prayers as a priest, or his services as a soldier. Subsequent governments, which resumed unceremoniously the estates of others, were deterred from resuming these by a dread of the curses of the “The communities in which the cultivators are considered as leaseholders, are far more numerous—indeed the of the village communities in this part of Indis are of this description; and where the communities are of ixed character, the cultivating proprietors are considered merely right of occupancy, and are liable to have their lands assessed at the same rate as others holding the same sort of lands, and often pay a higher rate with which pete tae pee ee bye cael&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>Soo Stanialas Jullon, Journal Asistique, 1847, Aodt, pp. 96, 105 bd Manvel de la Cosmographio du moyon age, traduotion de l'ouvrago de Abou Abdallah de Damas. Paris, Leroux, 1874, p, 891,&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>Tholr capital was Lam-shi-kong, Adpaya, Kingsmill, Inter-&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>North-Eastern India ts called Tin-ydt, apparently SthAnesvara; Kingsmill, 1. p, 88, note.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-2">
+<p>Kingemill, 1. p. 74.&#160;<a class="footnote-backref" href="#fnref:p307-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-3">
+<p>Lassen, Indische Altorthumskunde, vol. ii. p. 852 seq.&#160;<a class="footnote-backref" href="#fnref:p307-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>This agrees well with the description of the royal castles or fortresses given in the early Law-books or Dharma-siitras,&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>Tho Dasngrimts of Panini. ? Oldenbderg, Ueber die Datirung der altern indischon MGnz- und Inschriftenreihen, p. 207. Thomas, Journal of the Royal Asintic Soolety, 1877, p. 18, gives # cofn of Hernos, Sakakorranos, where the expression ‘Hpdov reparroivror makes it evident that Kofjavor has nothing to do with Kefpayor.&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>See now Indian Antiquary, April, 1889, p. 125; and Journal Aslatique, Rapport, 1890, No. 1, pp. 58-59 (Juillet-Aoht),&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>*T can have no objection to your reading my letter at your conference, and after receiving your second letter, I feel all the more sorry that I am unable to attend in person, not that I have much faith in public discussions, it being so very diffcult to be quite frank and truthful when you are listened to by hundreds of people, and when success and applause seem for the moment more important than the establishment of facts and the recognition of truth. But I admire the fearless spirit in which you invite public discussion on » subject which bas become a kind of bughear to so many people. I fully sympathise with you, and I think I can say of myself that I have all my life worked in the same spirit that speaks from your letter, so much so that if any of your friends could prove to me what they seem to have said to you, namely, “that Christianity was but an inferior copy of greater original,” I should bow and accept the greater original. That there are startling coincidences between Buddhism and cannot be denied, and it must likewise be admitted that Buddhism existed at least 400 years before Christinnity. Igo even further, and should feel extremely grateful if anybody would point out to me the historical channels through which Baddhism bad influenced early Christianity. I have been looking for such channels all my life, but hitherto I have found none. What I have found is that for some of the most startling and if we once know those antecedents, the coincidences become far less startling. If I do find in certain Buddhist thirty years. I still remember the time when all heathen religions were looked upon as the work of the Devil. We know now that they are stages in o growth, and in a growth not determined by an accidental environment only, but by an original purpose, a parpose to be realised in the history of the human race ss a whole. Even missionaries have begun to approach the heathen in a new and better spirit, They lock for what may safely be preserved in the religion of their pupils, and on that common ground they try to orect [Skt.] purer feith and » better worship, instead of attempting to destroy the sacred foundations of religion which, I believe, exist, or at least existed, in every human heart, See on this subject the wise remarks of the Bishop of Lahore (French), as quoted in the Liberal, July 23, 1882. ‘T send you a report which I have just issued on The Sacred Books of the East, translated by various Oriental scholars, and edited by myself. My object in publishing these translations is exactly the same as yours, namely, to give to those who are interested in the history of religion, facts, instead of theories. «I had spent nearly the whole of my life in publishing the text and commentary of one of the Sacred Books of the East, the Veda, or more correctly the Rig-veda, the most ancient monument of Eastern religion, the root of all the later religious growth of India, in a certain sense, the key also to Buddhism, inasrouch as that religion starts with a denial of the sacred authority of the Veda. The publication of that work has produced a complete revolution, not only in our own } See now ‘Similaritics between Christianity and Buddhism,’ in Physical Roligion, Appendix XV. p, 890.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>Atharva-veda X. 6, 82.&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>4,294,080,000 years</p>
+<p>With fifteen intervals</p>
+<p>of 1,728,000 each. = 25,920,000 years</p>
+<p>4,320,000,000 years,</p>
+<p>which is one short day of Brahman, In this way the tradition about the Fathers and the Mishis avd the Manus and Pragipatis goes on growing, different conceptions being mixed up together, each family or school adding their own legends, till in the Purinas the confusion exceeds all bounds, and the original germs of sense are smothered beneath a thick layer of mere nonsense.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-1">
+<p>See Colebrooke, Life and Essays, vol. ii. p. 196; Wilson, Vishwuparing, p. 814.&#160;<a class="footnote-backref" href="#fnref:p321-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-2">
+<p>Vishnn-purfina, p. 826, * See Yigiavalkyn I. 262-253.&#160;<a class="footnote-backref" href="#fnref:p321-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-vii-veda-and-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. LECTURE VII. VEDA AND VEDANTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. LECTURE VII. VEDA AND VEDANTA
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

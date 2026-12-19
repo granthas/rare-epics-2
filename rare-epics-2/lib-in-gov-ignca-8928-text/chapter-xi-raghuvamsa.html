@@ -1,0 +1,532 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-8928-text/chapter-xi-raghuvamsa.html">
+<link rel="prev" href="chapter-x-meghasandesa.html">
+<link rel="next" href="chapter-xii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. CHAPTER XI. Raghuvamsa. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-chapter-xi-raghuvamsa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. CHAPTER XI. Raghuvamsa.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kalidasa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalidasa-his-period-personality-and-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALIDASA: HIS PERIOD, PERSONALITY AND POETRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. Introductory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-place-of-kalidasa-in-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. The Place of Kalidasa in Life
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-kalidasas-predecessors.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER. III. Kalidasa’s Predecessors.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-india-in-kalidasas-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. India in Kalidasa’s time.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-birth-place-and-the-birth-date.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. The Birth-place and The Birth-date
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-life-of-kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. The Life of Kalidasa.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-kalidasa-the-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. Kalidasa The Man.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-ritusamhara-the-seasons.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. Ritusamhara (The Seasons.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-kumarasambhava.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. Kumarasambhava.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-meghasandesa.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. Meghasandesa.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. CHAPTER XI. Raghuvamsa.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xi-raghuvamsa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. CHAPTER XI. Raghuvamsa.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-chapter-xi-raghuvamsa" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 CHAPTER XI. Raghuvamsa.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-vikramorvasiya.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII. Vikramorvasiya.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-kalidasas-miscellaneous-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV. Kalidasa’s Miscellaneous Works.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-halidasas-successors.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI. Halidasa’s Successors.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-chapter-xi-raghuvamsa" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 CHAPTER XI. Raghuvamsa.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-chapter-xi-raghuvamsa">Chapter 11: CHAPTER XI. Raghuvamsa.<a class="headerlink" href="#chapter-11-chapter-xi-raghuvamsa" title="Permanent link">&para;</a></h1>
+<h2 id="111-chapter-xi-raghuvamsa">11.1 CHAPTER XI. Raghuvamsa.<a class="headerlink" href="#111-chapter-xi-raghuvamsa" title="Permanent link">&para;</a></h2>
+<p>HIS epic poem has been the delight of the young and the old in India. It is the earlies book of Sanskrit study in the case of boys. We of the older generation remember with keen delight our Sansknt studies beginning with the words of the first stanza of the fourth canto @ st gam ean, Truly was this study a gift of severeignty to us by our fathers—a sovereignty of a whole universe of feeling and thought.</p>
+<p>Kalidasa chose. a great theme : as. s-the subjea vil his: epic poem and showed. the greates artistic genius in the ways in which he elaborated and condensed the materials available tohim &gt; The tale of f Ayodhya divine had been rendered by, one of. the ; world-poets who was also one of the greatest sages and saints of the world, To write a poem or 4 ‘play’ on ‘such a theme was to court certain failure. Besides, such an attempt to paint the lily would be a wasteful and ridiculous excess. Yet many poets and dramatists, who had not the keen sense of fitness which Kalidasa had, had assayed such a task in verse and in drama and committed the wasteful and ridiculous excess referred to above and also conspicuously failed in their attempts. Kalidasa’s attempt to present the exploits of the solar line, expanding the achievements of Sri Rama’s predecessors and condensing the life of Sri Rama, enabled him to handle one of the greatest epic themes of the world and at the same time avoid a comparison with the poet-saint whose work had thrilled countless generations and was sure to be an inspiring force for ever. Mr. Ryder says that the Hindus are “connoisseurs of storytelling” and that “the Hindus may fairly claim to be the best story-tellers of the world”. Kalidasa is one of the best of the Indian story-tellers, and Raghuvamsa is the greatest and the best of his stories.”.</p>
+<p>What a glorious line of kings is described by the poet ! Let me quote his own words © Pisqaracagarararnalgaseong op SIR GRRrRR TATE CTIA,</p>
+<p>Taare gardiat aareransarkiary</p>
+<p>VATA WarEreTa AAT II art asaraiat sara Prensa ame faiaaitga sat eRtear 1 iaasereakarat Day Peart was ghadal atarey ages tI</p>
+<p>CUTATS ey |) (1, 5 10.9),;</p>
+<p>I am not able to accept Mr. Ryder's view that Kalidasa really desired to write “the wonderful ory of Rama” but that, fearing comparison with Valmiki's immortal work, wrote a work which is “an epic a poem in which Rama is the central figure, giving’ it” * such unity as it possesses, but which provides Rama™! with a most generous background in thé shape of ~ selected episodes concerning his’ ancestors ‘and his descendants.” This is not the express object of the - poet. He affirms that he is ‘going to write about the kings of Raghu’s line (amare qez), Why should we then imagine’ his unexpressed thoughts and build a fabric of artistic theory thereupon? do not think that the’ poet condensed the story of</p>
+<p>K, 1, 1a, Rama merely out of fear of comparison with Valmiki and added the lives of other Kings to swell out his poem to the regular epic length. In composing his poem-on-God Kumara he did not condense his work because of antecedent long Puranic works on the same theme. Quite naturally he did not try to do again. what had. been done by Valmiki ina way which no later poet could equal or excel. It seems to me that he rightly felt. with the true and unerring artistic instinct which was always his own that the lives of the great kings of the solar,race formed a noble and. heroic epic-theme andthatia poem on the-subject could’ be ’ given to his race as a record: and:as.a: prophecy, as ~ a treasury of racial ideals,andyas)the fore-warning® index-finger of the genius. of the: race warning ther people:for all time against-errors and: excesses which would bring them low in the scale of nations and make them bite the dust. Mr. Ryder says that “‘it is not properly an epic of Ragliu’s line, for many kings of this line are unmentioned.” This again is an™ erroneous view due.to a defedtive poetic tempera ment. without. which the’ poet's heart cannot» be’ known. To use the language of Indian‘aestheticiars: only a_ Sahridaya (man of poetic taste) can: know the Kavihridaya (the heart of the poet), Kalidasa is not a chronicler in verse. He was not writing a kind of Polyolbion. He knew that if he tried to write a verse history of all the kings of the solar race he would be giving to the world a long’ ’ rambling verse chronicle which might be interesting and even poetic but which would not be a great epic poem. A poem on Harischandra would by itself swell into epic dimensions and would further have epic dignity and sublimity enough to dwarf the lives of all the other kings except the life of Sri. Rama. Kalidasa wanted to give his poem true epic” unity ; he did not wish to treat the life of Sri Rama at great length ; and he wished to write an epic about the great epic theme of the lives of the great kings. He achieved this by selecting a few kings ” before and after Sri Rama and by describing a few incidents in their lives. He was. thus enabled to present a unified epic poem which would have Sri Rama as the central figure, which would at the same time describe other great kings -of the solar’ line, which would enable him to amplify his canvas and present the interlinking of urban and forea life and the self-expansion of the Hindu race, and which would not only give to the people a mirror to behold itself and a treasury of the racial ideals but would and as a clear warning to the race for ever.</p>
+<p>It is now clear that Mr. Ryder’s critical remark that “‘the result is a formless plot” is ungenerous and untrue... We must always pause and examine ourselves before we fling remarks carelessly about the peetic intentions and achievements of the truly immortal world-poets of all time. Of course to err is human. But let us apply that rule to ourselves firs. Kalidasa has not given us a rambling plot. He has given us a deliberately well-woven plot and not merely beautiful dtyle and fine presentation of character woven as an embroidery around a defective plot. The kings chosen and the incidents chosen in their lives show Kalidasa’s poetic intent and method. Mr. Ryder himself says that such defectiveness of plot is inevitable in long poems and gives us the ingtance of the /Eneid. His fundamental error is shown in his remark that “the Rama cantos, ten to fifteen, make an epic within an epic’. It seems * to me that Kalidasa conceived of the whole as an ieee a ‘epic poem, and treated the life-Aory of Sri Rama as an integral and supremely beautiful portion of it but only as a portion. Once again I say that if Homer wrote his great epic poem to show how out of trifling causes spring devastating wars and if Virgil wrote his great epic poem to sugges and describe the origin and destiny of the Roman race and. if Dante wrote his great epic poem to present to dwellers on earth the eternal regions of hell and purgatory and paradise and if Milton wrote his poem on the creation and fall of man to vindicate the ways of God to men, Kalidasa’s express object is to describe the lives of perfect kings who were also perfect men so as to picture the eternal racial ideals and warn our kings and our people about their disaster if they departed from those fundamental ideals. With perfect art the poet has placed in the centre the story of Sri Rama who is incarnate Godhead come into the world of men to teach man how _to be perfect men and how by being perfect men to attain the bliss of Godhead. He has called his poem Raghuvamsa and says tamarad aed. He evidently thought that it was the perfection of King Raghu which made the lineage worthy of the incarnation of Raghava (Sri Rama). The very’ word Raghuvamsa is found in the Ramayana in the 9th verse in the 3rd sarga of the Balakanda and in the 11th verse in the Ist sarga of the Yuddhakanda..;</p>
+<p>I am thus of opinion that it is wrong to say that “there is a lack of unity of plot” in the poem. Raghuvamsa is a unitive and integrated epic giving us the ideals of perfect manhood, forming a treasury -of'the racial’ life, and intended as a national warning. ofFhe'verses translated above contain the key-ideas of ithe ‘poem. The ideals of purity from birth, ‘resolute ‘and victorious pursuit of ideals, sovereign guidance over the whole earth, soaring freedom of movement, acquisition for munificence, courtesy and “chivalry and hospitality, punishment for purification, \~ perfec measure in thought and word and deed, and “a disciplined regulation of life from birth to death— “seeking sacred and secular knowledge in youth, "Baking not merely the Bléasures of married life but also its graces and obligations and sanctities for glory of lineage and service of country and of God, "Seeking an austere yet universally helpful old age, “and seeking above all exit from life not through ‘disease but through Yoga—throb in these pages.</p>
+<p>I have said above-that the poem is a record, a<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">1</a></sup> Cow-worship is nota mere fad or: superstition .of a-nerveless and'thin-blooded race, ‘It is»not @ mere glorification of an economic idea, Itisa symbol and va shrine of a great race-idea. The cow-is a symbol of innocence and purity and service and _sinlessness. »dts protection is a symbol of the ‘ideal of chivalry. The very names of God as Gopala and Pasupati show how the ideas for which the cow stands have gone into the vitals of our people. Equally vital.is ithe ideal of the hermitage. We have always -kept our social-Jife sweet and sane and supreme by .linking it with super-social ideals. The rich ream of life-giving ideas flowed all through the entire body social from the heart of the Tapovana. Kalidasa shows how a people upholding these ideals‘deserved and attained universal suzerainty as idealised “in Raghu'slife. Nay, he makes us see‘how-su¢h-a' people ‘and ‘such a lineage alone could/deserve the supreme glory of the incarnation:of God. ‘He shows -us iat tthe same time the devitalisation “of the people ‘by - pleasure and*by a‘turning away from’the greatiideals ‘of the ‘Hindu race. The adeals: of: punityand» of disciplined chastity, of courtesy:and chivalry, ‘andiof piety of renunciation were given up ‘and los. “Fhe result was not only the loss:of universal sovereigntyand _ even self-rule which the race had ceased to deserve but also self-ruination by self-devitalisation.' Instead of kings who cast off the body through Yoga after a fulfilled life which served the people and raised them to the pinnacle of universal overlordship we had King</p>
+<p>Agnivarna who died of consumption. The poet living ‘ina great age of racial glory points to a great age of \~ glory in the past and also warns the people agains 4a possible (and as the events have shown the certain) 3 decline and fall of the Hindu race if they and _ their ' kings departed from the root-ideals of the race.</p>
+<p>It is thus clear to me that the poem has not coe ee come down to us man imperfect form. The epic is \: not, incomplete or mutilated and does not end abruptly as Mr. Ryder says “with this strange scene, half-tragic, half-vulgar". It ends deliberately with _ perfect art. Mr. Ryder, with Arange inconsistency, ; blames Kalidasa for spoiling a fine tragic Story in » Vikramorvasiyam and says at the same time that - Kalidasa should not and would not have ended this ‘oepic poem with a tragic note. The feeble and scanty *otfadition that the poem had twentyfive cantos is'in "lay opinion wrong.. Mr. Ryder says that a literary ‘work should according to:the rules of art. end. with ee i a benedictory epilogue. I am not aware of any such inflexible rule in the case of the Kavyas or ‘epic poems. Mr. Ryder’s guess that the last six cantos may not have been preserved as they were = Mie ate not to be a school text is the wildest of conjectures. If the Agnivarna canto was thought fit to be preserved, why should the later cantos have been left to die? The numerous commentators who have annotated the epic have known only the currant text of nineteen cantos: I have shown above that the close of the poem is not “a lame and impotent conclusion’’ but a deliberate and artistic conclusion.</p>
+<p>I have already shown above how the view that _ Raghuvamsa mus have been wniten before Kumarasambhava is incorrect. The fact that in _ Raghuvamsa the poet describes himself with becoming modesty is no indication at all. The poem is a work of Kalidasa’s ripe maturity. It does not contain the glorious exuberance of feeling and style _ of Kumerasambhava. The Meghasandesa. shows a riper mellowness than Kumarasambhava. But it is in Raghuvamsa that we find the poet taking the widest range of all and - showing life: in all its inter-linkedness of failure and success and of hell and earth and heaven. I am of opinion that it is the latest and. most mature of his poems, just as Sakuntala is the last and most mature of his dramas, -and is; probably his latest work</p>
+<p>Mr. A. B. Keith has made in his Classical ' Sanskrit Literature some curious remarks in regard ‘to Raghuvamsa. He says: “The more mature genius of Kalidasa manifests itself in the Raghuvamsa in his insistence on the Yoga aspect of philosophy rather than on the personal aspect of the divinity in the ‘Kumarasambava. ‘He recognises _ the three Gunas or :constituents, which make up ature in. the Samkhya- Yoga belief and the existence of spirit, but with the Yoga he admits a deity. How precisely he conceived-existence, whether the diver- _ gences of spirit and matter were for him reconciled in the Absolute, we cannot attempt to decide ; what Js important is that he represents his heroes as seeking release from rebirth by the methods of Yoga, mentioning the technical terms ‘Dharana, concentra- ‘tion, and'Virasana, a special posture deemed suited “to aid the attainment of the end desired. ~ He ‘alludes ‘also’ to the magic powers which Yoga’ gives, the-ability to. penetrate a closed door, as well as: the higher attainment desired by .Sita of . reunion with her. beloved in a future life. Vishnu, indeed, inthe &lt;Raghuvamsa receives his meed of devotion, as was: inevitable in an epic of Rama, but Siva remains the highest expression of the poet's conception of divinity, for Siva is a Yogin par excellence, though Vishnu follows in his train". am afraid that this criticism is full of those half-truths which are worse than downright untruths. The Kumarasambhava concentrates on Yoga even more than Raghuvamsa, and some of the finest descriptions of Yoga in all literature occurs in Kumarasambhava. On the other hand the personal aspect of Gods more emphasised in the Story of Rama in Raghuvamsa than in the story of Siva in Kumarasambhava. Mr. Keith seems to feel a mos inexplicable and remarkable ‘doubt about Kalidasa’s Samkhya-Yoga as he calls it. shall show in my second Volume on The Genius of Kalidasa the quintessence of Kalidasa’s religious doctrine. He was a most catholic exponent. of that ‘most eathdlic of ‘all religions—Vedantism. His ‘so-called Samkhya-Yoga is but a phase of his Vedantic.creed and can never be understood without reference to it. Kalidasa never ‘felt puzzled by spirit and matter and the Absolute. He harmonised them perfectly. Mr. Keith speaks with a suppressed lack of conviction and an under-current of unfaith about Kalidasa’s heroes seeking release from rebirth through the methods of Yoga. In the description of Uma he shows the attainment of life's auspicioussmess—as apart from release—by Yoga. His sneer about “‘the magical powers which Yoga gives, the ability to penetrate a closed door” we can afford to pass by. But Kalidasa does not exalt Yoga above Bhakti and Jnana. Nor does he exalt Siva above Vishnu. Mr. Keith's views on these matters are obviously unsound and will be proved to be so in my later volume, ne es</p>
+<p>Equally incorrect is his half-praise of Kalidasa in a later portion of the same volume. He says: “We need not seek in Kalidasa for any solution or suggested solution of the mysteries of life; with the orthodox view of his time he seems to have been duly content.” We can detect here a note of contempt mingling with the note of half-praise. I shall show in my later volume how Kalidasa did not stand up for any rigid and soulless orthodoxy and how’ he ives a satisfactory, solation of.the mysteries of-life..</p>
+<p>oe § “ee</p>
+<p>Nor is there any justification for Mr. Keith's view that in describing Raghu’s conquest of the. world, Kalidasa is giving us ‘“‘a poetic reflex. of the achievements’ of Samudragupta and Chandragupta and suggesting to us their glorious military achievement. He says: ‘Kalidasa extols the sway of the Guptas and the Brahminical restoration by reminding his audience of the glories of the foregone days of the solar,race”. have already shown the hollowness of this theory. We might urge wilh more — plausibility that he referred rather to Vikramaditya’s victories, because at least the word adifya (sun) suggests the solar line of kings.</p>
+<p>With what a perfect opening stanza the poem opens! It says: “To Parvati and Paramesvara who are the parents of the universe and who are in union like speech and thought, I bow ‘for attaining perfect speech and thought.” Is not poetry perfect speech embodying perfeat thought ? I cannot imagine a more perfect commencement for a poem. Yet no -:. less a scholar than Pandit R.. Krishnamachariar. hurled, in his Raghuvamsa Vimarsa, his shafts of ridicule at this commencement .of the poem, saying that it was worthy of a mere Vedic scholar or a pious Brahmin and that the simile employed in the verse is not an illuminative simile worthy of Kalidasa and that thence the stanza must be an interpolation. Yet with a strange self-forgetfulness he begins his own critique with the famous verse of Dandin</p>
+<p>Xceed Ta: Sta Ta yaaTay alg weared sate dart a sead Does it follow that because Kalidasa began Kumarasambhava with Vastunirdesa i.e., a direct reference to the story or because other poets did so, he could not begin a poem with Asirvada or Namaskara {benediction or reverential prostration) ? The classical direction is:</p>
+<p>anitateargrta aft aqgay</p>
+<p>I am referring to such a piece of crude criticigii” to point out the need for a reverential approach ° when dealing with such a master of the poetic art © as Kalidasa. To proceed'to a description’ of the poem itself, the poet plunges straight into the story. King Dilipa is one of the great kings of the solar - race.’ Broad and tall and: strong he was the inear: nation of chivalry... His wisdom was equal’ to ‘his beauty ; his culture was equal to his wisdom’; his activity was equal to his culture; and his attainment” was equal to his activity. Under his lead his subjects went along the narrow path of righteous life as laid’ down by Manu, just as the wheels of a car obediently follow the charioteer’s will. He received taxes from his subjects only to distribute the same in a_ suitable and effective manner for the public weal, just as the sun takes water in the form of vapour only to give it back with a thousandfold blessing in the form of rain. He had a powerful army but his culture and’ prowess brought him victory and prosperity and he had no need to use military force anywhere and at any time. He kept his state secrets well and extended his sway to achieve peace and prosperity. His endeavours became known only after’ successful - attainment. He was measured in speech: though of-unmeasured culture; he was merciful though: matchless in-valour; and he was not vain though he was unrivalled ’in liberality, In fact ‘as good qualities” love one another’s company, one good’ quality ‘after another came to him and’ resided’ in’ hime’ He’ was the real father- of his people as he gave universal education and protected all by his’ justice and pro“ vided employment for the entire nation. His forta walls were the shores of the universal seas; his moats were the oceans themselves ; and he ruled as one city the entire earth which never felt such a unitive rule before: His queen was named Sudakshina.. They had. only one griei—the sorrow of sonlessness.. They left the cares of State in the hands of the ministers of State and started for the: sage, Vasishtha's hermitage to learn from him the means of attaining God's grace resulting in the birth of a noble son to adorn the line and rule the world. They went in their chariot unattended by servants as they did not wish to cause inconvenience to the hermits in the forest. They. went in their chariot through, the jcountry,roads. breathing the sweet and cool and gentle.and fragrant air from. lotus ponds. .., They saw with delight the dancing peacocks and the large-eyed deer. As they went along, the glad and grateful villagers blessed them with brimming eyes and hearts. At sunset they reached Vasishtha’s hermitage. They saw the hermits returning with holy grass’ and’ sweet fruits. The wives of the sages were watering the trees in the hermitage. The deer were freely roaming about or resting there in peace. The king and the queen bowed before “the sage.» The.king told him about kis heartache and prayed for guidance. Vasishta told him that on a former occasion he had unwittingly treated the divine cow Surabhi with disrespe@ and that the latter had cursed him with sonlessness until he pleased and propitiated her own offspring. The sage said: “‘Surabhi’s child Nandini is here. If the queen and yourself tend and please it, your wish will be fulfilled.” At that time the cow returned to the hermitage. It was red in colour like a tender leaf and had a white mark and shone like the sunset lit by the crescent moon. The king and queen. began to carry out the commands of the sage. The second canto describes how during twenty-one days the queen tended the cow at home after due worship and the king accompanied it during its wanderings in the forest. On the twenty-second day the cow was attacked by a lion. The king tried to let loose his shaft to kill the lion but felt his arm become suddenly limp and powerless. The lion then spoke with a human voice saying that he was a servant of Ged Siva and had been appointed, t© guard that forest and live on such animals as. trespassed there. Dilipa perceiving that a fight with earthly weapons would be. ineffectual prayed to the lion to leave the cow harmless and accept his</p>
+<p>KE. 1, 14, Sei 210 KALTIDASA own body. The lion told him; ‘You have universal soverignty and you have also youth and beauty. Why do you sacrifice these for the sake of such a petty thing as acow? If compassion for the cow is-your motive, you save only the cow. But if you live you can protect millions of subjects. If the sage gets"angry you can propitiate him by the gift of crores of such cows. Save your body which is born to enjoy a succession of royal pleasures.” Dilipa replied to this sophistry: “A Khastriya is a man who saves (alaa) others from injuries (a), If I act otherwise what is the use of my sovereignty oreven my lite tainted by the odium of abuse? I cannot please the sage by the gift of other cows. Know this cow to be Surabhi’s child. I offer my body to you. Take it and be satisfied and leave this cow to go unharmed. Do not be kind to this physical body but be kind to my fame-body. do not have any attachment to this perishable physical frame.” The king then placed his body near the lion’s mouth. But the illusion vanished in a tice. The cow told him: “Not even the God of Death can touch me, because of the power of the sage. I merely tested you. I am pleased with thy devotion to the sage and thy compassion for me. Ask for a boon.” The king was overjoyed:and. asked for the boon of a child and was granted: the: boon. The king then returned with the cow to the hermitage. He and his queen drank the cow’s milk and returned to the capital with accomplished vow and attained desire.</p>
+<p>In opening his epic poem Kalidasa was actuated by a high epic motive. The Indian civilisation of which the poem is a presentation and panorama, though wisely urbanised and with attained potencies of political power and refinements of zesthetic culture, EEE was never out of touch with village life and was in wise interlinking with pastoral and forest life. Further, it had its inspiration from the Tapovanas where lived godly men who were beloved of gods: and men. Its idealisation of the cow was-one ofits” special graces and distinctions. Kalidasa desired, as’shown above, to emphasise these aspects ‘and’ hence began with the story of Dilipa. It has been” asked by critics why he began with Dilipa and “not” with the Sun-God himself or with Manu. To my mind it appears that the clue lies in his desire to present by means-of the poem, by means of the art of suggestiveness (Dhvani) of which he is a past master, a mirror to the race to behold itself in its true and essential perfection.</p>
+<p>The third canto describes Raghu’s birth and glory. Raghu was born as the son of Dilipa and Sudakshina. At his birth five planets were in the ascendant—a fact-which is recorded in respect of Sri Rama's horoscope also. The poet records also that at his birth gentle and pure breezes blew and the skies were clear and the world was full of auspiciousness and that such births are for the welfare and happiness of mankind. Even the gods in heaven rejoiced at his birth. The poet then desetibes in detail Raghu’s childhood and youth and education and marriage and anointment as the heir-" apparent. It is noteworthy that with. perfect self-restraint he refrains from describing Raghu’s queen, leaving himself the fullest freedom of such description in regard to Aja, because the story of the love of Aja and-Indumati lends itself to a first-rate poetic handling and elaboration. With Raghu’s aid. Dilipa performed ninety-nine asvamedhas or horse sacrifices. When the hundredth sacrifice was begun<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">2</a></sup> ed: “Just as Hari alone is known as Purushottania and as Siva alone is known as Mahesvara, so the ‘sages know me alone as Satakratu i.e. the performer “of a hundred sacrifices. Yet your father desires “to perform his hundredth ‘sacrifice and eclipse my fame”. Then ensued a great fight between them, Though hit by Indra’s Vajra, Raghu showed wonderful fight, Indra then said: “I am pleased with your prowess. Ask for anything but the. horse:” Raghu then asked him to give to his father the fruit of the sacrifice. Indra agreed and sent his charioteer Matali to inform Dilipa.</p>
+<p>The fourth canto describes the wonderful exploits of Raghu. Dilipa left him in charge of the kingdom and retired to the fore? along with his queen, because such is the family vow (Kulavrata) of the kings of the solar race. Raghu's reign was of a unique glory. Though great kings had preceeded him, yet his qualities were of matchless attradiiveness. He loved his people and was loved by them. He then began his career of world-conquest.’ Als he went in his onward military march, deserts had tanks and lakes dug in them, bridges were thrown acress unfordable rivers, and forests were cleared for settlement and colonisation. Thus conquest and civilisation went hand in hand. He conquered the dominions up to the eastern sea (the Bay of Bengal). He. conquered only the unbending foes and that for the sake of Dharma (saat aqaat and aafasr). He:then went south and conquered the tales up to sancbinclusive of the Pandya kingdom, and received 4mmense presents of pearls from the Pandya King. “He then went westward and northward and conquered the couatries there. He went by the landroute and vanquished the Parasikas (Persians) and the Huns. He planted pillars of victory ( Jayasthambhas) everywhere. » “Then Raghu performed'the great sacrifice of - AWPisvajit (i.c., the conquest of the universe). ~The fifth canto describes it and the later incidents in his reign. After he had given away all his elongings in that sacrifice, Kautsa who was the disciple of Varatantu, went to him to request him to give money for payment as Gurudakshina {teaching fees) .to his master. Kautsa, who was asked by athe king to slate his desire, was sorry that he thad:.come too »late, as he needed four crores.of upeés forgive’-the dame as: leaching fee Lo, rhis teacher. The King told him: “ Let not the world say of me that a request was meant to be made to to me and was not granted. Please wait for two oF three days.” Raghu then prepared for a fight with Kubera, the god of wealth. Learning this Kubera sent a shower of gold into the king's treasury. With it the king satished the waiting sage. By the blessings of the sage a noble child was born to Raghu. Raghu gave the name of Aja to the prince.</p>
+<p>Cantos five to eight deal with Aja and are full of poetic charm. He travels to attend the svayamvara (self-choosing of bridegroom) by -princess Indumati. On his way his party is attacked by a wild elephant.. He kills it, It became -a Gandharva (demigod). The latter praised Aja and stated how he had been cursed to be¢ome :anyj;elephant. He gave to Aja a celestial: weapon, called Sammohana. Inthe svayamvara-hall. of Induman, all the princely suitors sit in thrones. To the,sound of sweet music ‘enters in _a_ litter the. princess i bridal dress. So beautiful she was that she drew-all eyes and hearts, and only the kings’ bodies adorned the thrones. Her maid-servant describes each king to her but she signs to the bearers of the litter iio to move on. Here occurs in the poem the famous ‘simile which has given to the poet the name</p>
+<p>Deepasikha Kalidasa. “‘Just as when a lit lamp is ‘taken down a Street, the houses in front are bright “and those left behind are wrapt in darkness, so the ‘Kings whom Indumati was yet to pass were bright “and eager and happy whereas the Kings whom she ‘had passed were gloomy and depressed.” She even- ‘tually chose Aja as her lord and placed the bridal ‘garland round his neck. Then the marriage of Aja and Indumati took place admis great pomp and rejoicing. When they returned, the discarded Kings ‘gutrounded him on, the way and attacked him. _ -But-he hurled the celestial weapon Sammohana at ‘them’ and stupefied ‘them all and bore away his beautiful bride.</p>
+<p>King Raghu then handed over the kingdom to “Aja and desired to betake himself to the forest. The people loved Aja regarding him as Raghu returned ‘to his youth, and he loved the people and ruled them “with ability and righteousness. When Raghu wished ‘#6 yo to a forest Aja fell at his feet and prayed him 6 say. Raghu then lived in retirement in a hermitage close by. Aja ruled the’kingdom; Raghu ruled himself. Aja sought the counsel of ministers; Raghu ‘sought the counsel of yogis. Aja was incarnate’ prosperity; Raghu was incarnate renunciation. Aja éat on the radiant throne; Raghu sat on the holy grass. Aja rejoiced in activity; Raghu rejoiced in his retirement. Aja concquered the enemies of the land; Raghu subdued the foes of the soul. Each was great in his own line and ia his own way. Aja became ‘one with his people; Raghu became one with God. These verses in the poem are full of sonorous music, and stately thought. In the fulness of time Raghu left his immortal name on earth and went to heaven.</p>
+<p>Some years later a son was born to Aja and was named Dasaratha. Aja was deeply attached to his beautiful queen and used to spend much of his time with her in the palace gardens, One day the sage Narada went to Gokarna to worship at the shrine of God Siva there. He had his Vina on his hand, and as he was going through the upper regions the garland of flowers placed on it fell down. The garland fell on Indumati and she suddenly took ill _ and expired in the lap of the king. Aja was overwhelmed with grief. His lament as described in the eighth canto is full of poignant pathos and is one of the most beautiful episodes in the poem. Aja cried out in grief: “‘Can even soft flowers cause death ? Death comes through any means if Fate has. resolved to smite. The softly-falling snow bears death to the soft lotus flower, I place this -garland on. me.so.that it may slay me as well. But »it-has-no effect on me. Even nectar becomes poison somewhere and poison becomes nectar. Such is God’s command. This garland has become a thunderbolt because of my evil fortune. The thunderbolt has truck the creeper twining round the tree but has not struck the tree itself. You would not be rough to me even when I was in fault. How then ean you leave me thus when I did no .wrong? must) have -been an evil soul or else. you’ would . not ‘have gone away like this once for all. The south wind yet gently stirs your fragrant tresses decorated -with Howers. How can I place on the rough funeral pyre your fair frame fit to lie on downy beds ? These trees and creepers yearn for you. You used to tend them lovingly every day. The Asoka iitree sheds its flowers like tears. You were to me -qwife, queen, minister, disciple and comrade. When . giDeath took you he-took. away every thing..in life vom me’. . Thus-laménted. the: king in, desolation of spirit. Vasishtha sent words of counsel and consolation to him. But these words found no place in. the heart of the king who had lo&amp; his only true arid -precious joy in life. For eight long years he bore (the pangs of grief for the sake of his bov. He then crowned his son as king and left his body at the junction of the Ganga and the Sarayu and went to heaven and met his beloved in the Nandana garden in Indra’s paradise.</p>
+<p>The ninth canto descrilies King Dasaratha and cantos ten to fifteen deal with the tory of Rama. It seems to me thal the highest art of the poet is shown here. He has expanded what is condensed in the Ramayana and has condensed what has been elaborated with wonderful beauty of thought and style in Valmiki's immortal epic. In the ninth canto he has shown how magic felicities of could sound be introduced into metres in Sanskrit. He gives us a splendid description of Dasaratha’s sovereignty and his queens and his memorable hunt during which the sonless King received a curse of separation from his son—a curse which proved a-blessing to him and to the world. There occursin the ninth canto a magnificent description of spring which shows how Kali- \~ dasa’s youthful poetic power as displayed in Ritusamhara has taken a higher range and achieved a higher perfection after the ripening of his powers. - The poet also gives us a carefully executed description of Dasaratha’s hunt. The description is rich in -detail and is worthy of the poet. In the tenth canto ethe poet takes up for description a beautiful scene cleft by Valmiki with a scanty reference. Walmiki was emphasising the humanness of Rama while hinting his supreme divinity, Kalidasa emphasised the divineness of Rama while showing that he was a perfect man. He thus showed the way to laler poet, whe adopted his method and reaped an abundant harvest of spiritual beauty from the field of the story. The description of God Vishnu in the milky ocean is at the ‘same time lovely and sublime. The hymn to God Vishnu in the tenth canto is full incandescent spiritual feeling and is the highest synthesis of Indian religious thought. The poet covers in 8 verses the ftory so perfectly elaborated by Valmiki in six Kandas. But where he could get an opportunity to describe a great scene which was not perfectly and elaborately ‘described by Valmiki, he does not miss itt Such is the description of the contest between Parasurania and Sri Rama. In. fact Kalidasa’s presentation of Sri Rama’s life is a series of vignettes than a-grand painting upon an extended canvas. The poet however embarks upon a most beautiful and poetic description of the return journey of Sita and Rama in the aerial car Pushpaka. Here was a poetic opportunity afforded to him by Valmiki. Further, he had already described North India and its spots of supreme interest in the Meghasandesa. Here was an equally splendid opportunity to describe South India and the poet availed himself of it in an ample measure and showed his wonderful powers of graphic poetic description, Even in this grand description, probably the grandest is the description of the mingled waters of the Ganges and the Jumna in verses 54to 57 in the thirteenth canto. The description of the abandoned Sita in the fourteenth canto gives the poet another splendid opportunity to describe the feelings of the human heart in its bare desolation and its purity and fortitude, and the result is a marvel of the poetic art. The description of Sita’s farewell in the fifteenth canto is another marvel. The poet shows how the fickle people whose blame of Rama led to his abandomnent of Sita were moved to penitent tears on hearing the Ramayana sung by Kusa and Lava. Thus poesy purified by pity their vision which nought else could purify, just as poesy was enkindled by pity in the case of Valmiki's heart itself. Sita appeared in the assembly. The very appearance of that perfection of purity carried emotion to'the national heart. The people stood mite with shamed and sorrowful hearts. In res~ poiise to Sita’s appeal to prove her purity by app- ' earing and bearing her away, the Earth-Goddess appeared in glory and took her, her last look being on her Rama's adored and adoring face. This is one of the greatest scenes in literature and nobly has the poet rendered it, Thus it seems fo me that Kalidasa’s rendering of the story of Rama shows his wonderful genius and his perfect artistic sense.</p>
+<p>Rama then eétablished his brothers and sons, and nephews as kings in different Kingdoms and performed the funeral rites of Dasaratha’s queens and then went to his paradise, preceded by Lakshmana. His other brothers and the citizens of Ayodhya followed him and entered the Sarayu river and rose up and went to paradise. Kusa and Lava had Kusavati and Saravati as their capital cities. One night when Kusa lay awake he saw a female figure in widowed grief. She told him that she was- the presiding deity of the ancient capital Ayodhya which had been deserted since Rama's departure to paradise. Kalidasa evidently took the idea from the presiding deity of Lanka as described in the Ramayana. Then follows a fine description of the deserted city. The goddess begged Kusa to return to the ancient capital city (Kularajadhani). He then transferred his capital to Ayodhya and restored it to ils former splendour. Then follows a fine description of a bath of Kusa and his queens in the Sarayu river. During that bath the jewel got by Rama from Agastya and given to hin by Rama fell into the river and was taken away by the serpent Kumuda’s sister Kumudvati. Kusa then prepared to hurl the Garuda weapon (astra) to kill Kumuda. Kumuda:, at once brought the jewel and also his sister. Kumud-! vati and gave her in marriage to Kusa. The. son of Kusa and Kumudvati was Athithi. Sometime, after his birth Kusa was killed in the process . of / killing a demon. He went to heaven followed by his loving queen. Athithi then became the’ King. The poet describes in extenso the great qualities of the king and the splendours of his coronation.</p>
+<p>In the eighteenth canto we have a brief sketch of twenty one kings who succeeded Athithi one after another. The last canto ¢describes King Agnivaran who spent his life in ignoble dissipation and died a premature and unlamented death through consumption, Whenever he had to show himself to his subjects he used to dangle his foot out of a window. He lived.</p>
+<p>in the palace of art and sense-delights and forgot his people and God. The poet describes in a beautiful verse how song and dance beguiled the King’s passionate hours and how he was always in the soft fetters of maidens’ arms. The poet says that the</p>
+<p>King was absorbed in the joys of the senses (wafuirgagain fafa). How far weare away here from the manly and godly life described in the opening *cyerses of the poem! What an ignoble end! While’</p>
+<p>the other kings flung away their bodies—which had done their meed of service of God and man —by their power of yogic will, Agnivarna died of a wasting<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">3</a></sup> we have one who may be described thus:</p>
+<p>Seisavagiaae Btaa Tae aig Rerda thread aaa:</p>
+<p>His ministers cremated him secretly in a portion of the royal garden. But his queen carried on the Government in a royal and righteous way with the aid of the wise minifters of state, She was pregnant and the people waited for the birth of the child, knowing and expecting that a great ruler will come to rule and protect the land. I have stated and shown above that the poem did not end abruptly and was not left incomplete. What did the poet imply by the ignoble end of Agnivarna, the rule of the queen, and the expectation by the people of a great King tocome &gt;? I have no doubt that living in a great and heroic age he felt—great and fine-strung souls have premonitions of coming troubles and utter poignant words of warning—that the time might come when India’s glory might disappear. It disappeared in Agnivarna’s reign, and India waited for the Messiah to come after Agnivarna. The poet is not afraid of a melancholy and tragical close. As Shakespeare had a period of ebullition of tragic feel-</p>
+<p>E. 1, 15, ing, even so: had Kalidasa. Both passed from radiant youth through observant and pessimistic manhood to a calm and benignant maturity of age. shall show below how the prophecy with which Sakuntala<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">4</a></sup> CHAPTER XII. Malavikagnimitra.</p>
+<p><em>Scan pages 202–237 of the <a href="https://archive.org/details/in.gov.ignca.8928">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p209-1">
+<p>Mfeasury, a.prophecy, and a warning. . I .see-a .great _putpose:in Kalidasa’s beginning: the. poem: with:cow-worship-and 'the’linking, of:the eitly and:the-hermitage.&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>and the horse was set free to roam at will for a year, Indra Stole it. When Raghu taunted him, Indra repli-&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>disease which foiled the skill of the physicians of the’</p>
+<p>King. Instead of “i arasrrasara aaa Aeafiorn oaths atartat aad agers&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>closes has a ring of reachieved faith in the people and their high destiny.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-x-meghasandesa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. CHAPTER X. Meghasandesa.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. CHAPTER X. Meghasandesa.
+</div>
+</div>
+</a>
+<a href="chapter-xii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. CHAPTER XII.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. CHAPTER XII.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

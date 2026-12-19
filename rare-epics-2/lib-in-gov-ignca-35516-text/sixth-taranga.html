@@ -1,0 +1,916 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-35516-text/sixth-taranga.html">
+<link rel="prev" href="fifth-taranga.html">
+<link rel="next" href="seventh-taranga.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. SIXTH TARANGA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-sixth-taranga" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. SIXTH TARANGA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">River of kings (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajatarangini-the-saga-of-the-kings-of-kasmir.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAJATARANGINI - THE SAGA OF THE KINGS OF KASMIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="invitation.html" class="md-nav__link">
+<span class="md-ellipsis">
+INVITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. SIXTH TARANGA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sixth-taranga.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. SIXTH TARANGA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-sixth-taranga" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SIXTH TARANGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="seventh-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH TARANGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-taranga.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH TARANGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-sixth-taranga" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SIXTH TARANGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-sixth-taranga">Chapter 6: SIXTH TARANGA<a class="headerlink" href="#chapter-6-sixth-taranga" title="Permanent link">&para;</a></h1>
+<h2 id="61-sixth-taranga">6.1 SIXTH TARANGA<a class="headerlink" href="#61-sixth-taranga" title="Permanent link">&para;</a></h2>
+<p>“It is not the glory resulting from the vow of subsistence on leaves and air—look! here are the bull and the serpent, who have now been put outside, whose sole subsistence had been that; through love alone has she attained to the half of the Lord of the moving and the moveless”—in this wise as she hears from the mouths of the consorts of the gods her own praises, sweet to the ear, may Aparna protect us. 1</p>
+<p>As he desired that none should over-step the limits Yasaskara, having crossed the Yasaskara courtyard, ordered the ushers to keep the Brahmans at a distance. 2 (939-948</p>
+<p>But when the Brahmans were being intimidated by the stewards the king spoke to them with hands folded hollow “You have conferred the crown onus; you are to be honoured by us like the gods”. 3</p>
+<p>“Since you will be elated with pride that you have gifted away a kingdom you should not, except during hours of business, come near us”. 4</p>
+<p>On hearing this all the people considered him to be inaccessible and forgot the levity bred by close association with him. &#36;</p>
+<p>The forms of administration of former kings which had fallen into abeyance he restored through the power of his intellect as a good poet revives the styles of former poets.</p>
+<p>The land became so free from robbers that shop-doors were kept open at night in the commercial quarters and the high roads became safe for travellers. 7</p>
+<p>As the king devoted himself to superintendence the subordinate officials who used to purloin everything had now no other occupation barring the supervision of agriculture. 8</p>
+<p>The peasants solely devoted to cultivation did not see the king’s palace and the Brahmans absorbed in their own studies had not to bear arms. 9</p>
+<p>The Brahman Gurus did not drink wine while reciting the Sama Veda and the the anchorites did not take wives, children, cattle and corn. 10</p>
+<p>Nor did the stupid Gurus who perform sacrifices with fish and cakes criticize in works of their own composition systems of philosophy and scriptural doctrines. 11</p>
+<p>1. See Taranga I 1.n. Aparna=Pirvati king Yasaskara the use of wine by Brahman priests to. The word Guru in the sense of Purohita during ritual was discontinued; apparently before is still in use amongst Kaémiri Pandits in Kasmit this period it was in vogue. See VIII 1863 n. as well as in the plains of India. It appears from 11-12. In these verses K. comments satirithis verse that during the reign of the Brahman cally on the practice prevailing in Kaémir of</p>
+<p>195</p>
+<p>Nor were there to be seen matrons posing as divinities at Gurudikéa bringing their chastity, dignity, and their husbands into contempt by the shaking of their heads.</p>
+<p>Astrologer, physician, councillor, Guru, minister, ambassador, judge or clerknone in this era was deficient in learning.</p>
+<p>The officials in charge of hunger-strikes having reported that a certain man had sat down for a hunger-strike the king had him brought before himself and he said:— 14</p>
+<p>“I was at one time a wealthy resident here, Sire! by degrees I became indigent through a fortuitous" coincidence.”</p>
+<p>“Being harassed by creditors because of my increasing liabilities I resolved to settle my debts and travel abroad.”</p>
+<p>“Then having sold everything while liquidating my liabilities 1 sold my own house to a wealthy merchant.”</p>
+<p>“Having in mind my wife to whom maintenance was due, a well with steps, however, was alone excepted from the sale of the large premises at the time.”</p>
+<p>“So that she might maintain herself on the rent paid by the gardeners who, in summer, keep flowers, Timbiili leaves and the like in that cool place.” writing theses to support erroneous views.</p>
+<p>quity as is proved by Cinakya’s famous work—on Gurudiksa is a Tantric ceremony for the initiation political science—the Arthasastra. These verses of a Guru or religious preceptor. Women, also show the developed system of book-keeping equally with men, could become Gurus and as and accounts which has been handed down to such received worship from their disciples who our own times from the remote past. coupled their names with that of the deity. The</p>
+<p>19. The leaf of the Piper Betel is the shaking of the head is still commonly practised</p>
+<p>Tambila of the text. Betel is derived from the in the villages. The word for this in the different</p>
+<p>Portuguese betle a corruption of the Malayalam provinces being a corruption of the Samskrt</p>
+<p>Vittila=2a leaf. The modern word Pan is from Dhunana which occurs in the text.</p>
+<p>Samskrt Parna=leaf (See VII 945). Pan-Supari</p>
+<p>14. Priyopavesa is literally sitting down to offered to visitors during a friendly visit or at observe a solemn fast. Fasting oneself to death the termination of an official interview or enterat the door of another to enforce compliance with tainment is an ancient Indian institution. The demand is known in Hindi as sitting ‘dharni.” In</p>
+<p>Mughal emperors adopted this ceremonial tomodern parlance this is a hunger-strike. It would gether with the complete set of forms and “cereseem that hunger-strikes were so common that monies of pomp and circumstance of ancient officials had to be specially appointed to deal with</p>
+<p>India—such as the parasol, the vak-tails, the them.</p>
+<p>chamberlain, the ushers, the court etiquette, the Verses 14-41 deal with an appeal heard by elephant, the use of the water of the Ganga and the king in person. These verses illustrating the the weighing against gold etc. which Bernier judicial system of that period have been carefully who observed them at the court of Delhi has rendered—the translation being literal. Apdescribed to us in detail. Abu-I-Fazl in the Ainpellate courts heard appeals from the court of i-Akbari gives us an account of the private and first instance while the king—the fountain of public life of Akbar who had adopted the etiquette justice—was the final court of appeal. Sitting in and conventions of the old Aryan and Iranian person in judicial matters the king was, as in monarchy. executive matters, assisted by a council. This</p>
+<p>The Tambila was then as now imported into procedure obtained in India from remote anti-</p>
+<p>Ka&#36;mir and must have been very expensive. 196 “Then having wandered in foreign parts and made a little fortune after twenty years 1 returned to this land of my birth.” “Searching for my wife I then discovered that virtuous woman with her body which had lost colour living as a maid servant in other people’s houses.” “When 1, with grief, asked her ‘How camest thou to be reduced to such a pittance</p>
+<p>She related her tale.” 22 although 1 had made provision for thee ?’</p>
+<p>“When I went to the well after you had gone abroad I was prevented by that merchant who had me beaten with cudgels.”</p>
+<p>«Save that what other means of livelihood did 1 have? So saying she fell silent; on hearing this I was submerged in the current of sorrow and rage.”</p>
+<p>«I commenced a hunger-strike after the different judges, at each stage, had allowed the victory to the defendant and 1 had, somehow, been defeated.”</p>
+<p>“T am foolish and 1 am not acquainted with the law but never did 1 sell the well and for that claim this life is at stake.”</p>
+<p>“Thus having lost my property 1am to die at your Majesty’s door for certain; if you are afraid of sin then you should judicially determine the point of substance in person.”</p>
+<p>The king, when thus petitioned by him, having held court by summoning all the judges himself took up the consideration of the real matter in dispute.</p>
+<p>The judges submitted to the king “On several occasions this man’s claim has been considered and dismissed; being fraudulent he has no respect for the law; he should be punished as a forger of document in writing.”</p>
+<p>“The house is sold together with the well with the steps.” Such were the words as they stood in the sale-deed which the king himself now read.</p>
+<p>Then although the members of the court explained “This is quite clear” the inmost heart of the king declared only for the victory of the plaintiff.</p>
+<p>After deliberating as it were for a while the king continued to amuse for some time with various amazing anecdotes the members of the court.</p>
+<p>In the midst of the conversation, from every one he took jewels to examine them and laughingly took from the hand of the defendant his ring.</p>
+<p>Having asked every one with a smile to remain as they were, he went out on the excuse of washing his feet.</p>
+<p>who prepared the leaf with lime, catechu, nut This would explain how the petitioner hoped to and other ingredients; and thus the modern provide an adequate sum for his wife’s maintenkeeper of the Pan shop is called 2a Tamoli in ance. Vide Taranga VII 190-195.</p>
+<p>Northern India. For other references to Tambdila</p>
+<p>There was an officer in charge of the betel-box see VIII 194, 1947, 2054, 2123, 2661. and a servant who carried the gold box and offered it whenever required. Tambulin was the servant</p>
+<p>From there he despatched to the house of the merchant a servant having delivered the ring to him for recognition and gave him an oral message. 35</p>
+<p>The man with the ring demanded fron the chief accountant of the merchant the ledger of the year in which the sale-deed was executed. 36</p>
+<p>It is required by the merchant for the judicial decision to-day.” On hearing this the chief accountant delivered it and retained the ring. 37</p>
+<p>In it the king read in the item of expenditure that ten hundred Dinniras had been paid to the writer of the instrument. 38</p>
+<p>From the payment of this large sum to him who deserved only a moderate fee the king concluded that he was made by the merchant to write sa instead of ra. 39</p>
+<p>Then having shown this round in the council he had the writer summoned and by questioning him after promising a pardon he led the members of the council to a sense of conviction. 40</p>
+<p>At the request of the members of the court the king delivered the house to the plaintiff together with the subject matter of the suit and the defendant was ordered to be expelled from the country. 41</p>
+<p>On one occasion when the king had finished his day’s work and towards the end of the day was about to take his food the usher, nervous owing to the lateness of the hour, announced. 42</p>
+<p>“His Majesty has finished his work and thou wilst have an opportunity for thy petition to-morrow,” though thus informed a Brahman prepared to renounce life is standing outside for an audience.” 43</p>
+<p>The king having stopped the cook the Brahman, for whose admission the order had been given, entered and, with poignant grief, spoke thus:— 44</p>
+<p>“A hundred gold coins which I had earned by wandering in other lands I brought with me on hearing of its good government to my own country when returned.” 45</p>
+<p>“Under your Majesty’s rule the highway being free from robbers I entered the country in comfort and it was at Lavanotsa that being tired, towards evening, I made a halt.” 46</p>
+<p>“Weary, after having journeyed a long way, and fearing no danger, at the foot of a tree in a garden close to the road there, I passed the night.” 47</p>
+<p>“As I was about to get up the money fastened in a purse fell into the water-wheel of a well which was close by but was unnoticed owing to the twining creepers.” 48 42. Verses 42-56 are an illustration of the doubt, was the view of the judges under king king’s judgment in the case submitted by another Yasaskara. hunger-striker. It is interesting to note that in 48. Araghatta=Sce 1 284n, and VIII ancient Rome the words of a stipulation (stipula- 2967. - tio) were strictly construed and the same, no</p>
+<p>“It being difficult to descend I lamented for along time the loss of everything I had; I was about to renounce the body preferring that to complete destitution but was prevented by the people.” 49</p>
+<p>«Thereupon an energetic man willing to take the risk said to me “If I can restore the money to thee what wilst thou give me?” 50 “To him replied: “Helpless as Iam how can pose asthe owner of that sum— “You may give me out of that money anything that pleases you.” SI</p>
+<p>“When after descending he had come up, out of the coins he gave me a couple while he boldly retained ninety-eight for himself.” 52</p>
+<p>“Agreement must be interpreted according to the stipulation while Yasaskara is king”’—thus upon my protesting against this distribution the people argued and I was flouted by them.” i 53</p>
+<p>“I, who have been deprived of livelihood by fraud on account of the sincerity of a polite expression, shall give up my life at your door since you have been a maladministrator.” . 54</p>
+<p>When asked by the king for the name and status of that man he then replied thus. “By his face only is he known to me.” 55</p>
+<p>“In the morning I shall help in securing what is desired” in this wise the king having promised induced him with difficulty to partake of food by his own side. 56</p>
+<p>Then on the following day he pointed out to the king that man standing among the inhabitants of Lavanotsa who had been summoned by messengers. 57</p>
+<p>On being questioned by the king he related everything exactly as it was stated by the Brahman while maintaining that the transaction was founded on the stipulaion.</p>
+<p>Unable to see the difference between the controlling effect of the true terms of the agreement and the facts as they happened those whose wits were swayed by tribulation looked down at the ground. 59</p>
+<p>Then the king having taken his seat in the court declared that out of the coins the Brahman was entitled to ninety-eight while the other to a couple. 60</p>
+<p>To those who asked questions he announced “Difficult to conceive is the course of the high character of justice when it is rushing to destroy injustice which is rampant.” 61</p>
+<p>“As in the evening by entering the fire and the watery orb of the moon with his own lustre which the sun shares with the lamps and the moonlight, and setting them</p>
+<p>56. The king invites the Brahman to partake a Kas&#36;miri Brahman. See the king’s ancestry of food by his own side since he was himself described in V. 469-475.</p>
+<p>199 up he destroys the growing darkness; so, too, justice, which has no other task removes injustice in the same manner.”</p>
+<p>62-63</p>
+<p>“Though difficult to perceive, justice remains ever close to injustice and attacks it swiftly as fire attacks fuel wood.”</p>
+<p>“What your Honour gives let that be given” or such other phrase would have been meet to let fall; “As it pleases you” etc.</p>
+<p>escaped him at that time.” 6s</p>
+<p>“What pleased the greedy man was ninety-eight coins which he did not give him; two out of the coins which he did not desire he gave up.”</p>
+<p>Thus by a close scrutiny of this and other cases he who knew how to distinguish between justice and injustice, being devoted to supervising the administration, ushered the dawn of the Krta Yuga.</p>
+<p>In this manner while he was guiding the people he became an object of ridicule, through his imprudent actions, just as a doctor, who prescribes wholesome diet for another, himself eats without prudence.</p>
+<p>Although he was a scholar versed in the Vedas and accustomed to the use of earth and water for purification he did not get rid of those servants, who had partaken of the food-remnants of the Dombas, from his side.</p>
+<p>He made a pile of money through four prefects of the city who had, each in turn, amassed wealth following in the trail of one another.</p>
+<p>The infantry met their death through the sovereign though he was true to his word and although he had laid his sword before the pedestal of Sri Rime&#36;vara.</p>
+<p>When his eldest brother died he long rejoiced in such a manner that the ‘quick-witted saw in it the administration of a poison of his own invention.</p>
+<p>Raised by the king to the rank of a provincial governor when a Velavitta began to make love to the queens he closed his eyes in the manner of the elephant.</p>
+<p>Through passion a courtesan of the name of Lalli was raised over the heads of all his beloved women of the Pure Interior; she reduced him to helplessness.</p>
+<p>As if because of lack of room in the hearts of women for chaste actions the Creator has placed outside the two beautifully fashioned breasts.</p>
+<p>73. Velavitta=the augur or diviner royal 62. The sun is supposed to infuse its own in the service of the king. Ganjanimilika= light into lamps. Fire is sacred on earth from literally “closing the eye in the manner of the very ancient times. Nothing is known as to elephant;” connivance. Mandalesa is the ruler of the origin of the use of fire though the difficulty a Mandala or province and means governor. of procuring it in early times is shown by the</p>
+<p>In this sense it is repeatedly used in Tarangas VII care with which it was tended in early civilized and VILL communities in Rome, Persia and India.</p>
+<p>75. Suvrtta there is a pun on the word 70. Nagaridhikarin="officer in charge of which means “good conduct” as well as “well Srinagara”.</p>
+<p>shaped” when applied to breasts. 71. The laying down of the sword as an indication of peace was part of a solemn ceremony. Knowing that women who are outwardly pure have the identical way of life whether attached to the highest or the lowest the Creator has assigned to them the condition of the female. 76</p>
+<p>Although petted by the king this Lalla with the lovely eyes, too, went out during the nights for rendezvous with a Candila night-watchman. 77</p>
+<p>Something attractive there must have been in that Candila youth that even the king’s consort, losing control through his power, fell for him. 78</p>
+<p>Perchance she was born in a Candala family or he had knowledge of witchcraft; otherwise how could there have been an incredible liaison of that kind? 79</p>
+<p>In what manner he came to form the liaison with her as to this the particulars were not revealed anywhere. 80</p>
+<p>Solely by observing the exchange of their glances did the love affair of those two sinners soon become apparent to an official named Hadi. 81</p>
+<p>Then having seen the truth of this affair through his spies the king wore himself out by the observance of atonement and took to the skin of the black buck. 82</p>
+<p>Although enraged he did not kill her being infatuated with love and for this very reason fell a prey to disquietude through the strictures of the censorious. 83</p>
+<p>Through association with his followers who had partaken of the food-remnants of the Dombas uncleanness came over Yasaskara just as from the touch of a leper befalls the affliction of leprosy. 84</p>
+<p>“While a commoner as a result of some such pious acts in other existences so1ercignty has been secured by me” reflecting in this wise this king who longed for sovereignty in future births made, as a device, the gift of the insignia of royalty, without any risk, to a Brahman. 85-86</p>
+<p>The king, who loved to make endowments, built a monastery on land inherited from his ancestors for students from the Aryadesa in quest of learning. 87</p>
+<p>Upon the abbot of the monastery the king conferred privileges of royalty, gay with the parasol and the yak-tail, barring the mint and the Pure Interior. 88</p>
+<p>On the strand of the Vitastd the king made a gift to the Brahmans of fifty-five Agraharas equipped with all sorts of material resources. 89</p>
+<p>Then suffering from the disease of dropsy, knowing that his son of the name of of Samgramadeva was not begotten by himself ke had him set aside, and entrusting yak-tails were used as fly-flappers or mounted 83. The insignia of royalty included the with silver in the hands of running foot-men white parasol and the chowri or yak-tail. Chowri etc. as marks of dignity. The minting of coin is derived from the Samskrt canara the name of and the Pure Interior were royal prerogatives the Tibetan yak whose tail forms part of regalia.</p>
+<p>which vested in the king only. Compare the Samskrt saying kedesu camarim hanti (they kill the camara for the tail). The Varnata to the ministers, Ekingas and the grandees he had him annointed king who was the son of his grand-uncle Rimadeva. 90-91</p>
+<p>When the infant, whom it was possible to remove from the throne, was not crowned king those who had been longing to seize the government became hopeless. 92</p>
+<p>That diplomatic scheme of Parvagupta which had ripened in time and was about to rise as 2 new dawn appeared on that day as if it were at the breaking point. 93</p>
+<p>Although he who had bestowed the crown was in the palace and was about to die Varnata did not even by way of asking for news of his health visit him.</p>
+<p>Thereupon filled with penitence the king was distressed and was urged to confer the crown upon Samgrimadeva by the ministers who gave him assurance. 95</p>
+<p>By order of the king Varnata who had been imprisoned for a night was expelled at day-break from the hall of the eight columns which had been barred from outside. 96</p>
+<p>Either from terror or waking the bowels of his servants having moved the hall of audience was reduced to the condition of a latrine. 97</p>
+<p>He who for one day had been the king’s servant of the name of Devaprasiada who was a scion of royalty, through shame, on that occasion laid his sword in the temple of Vijaye&#36;vara. 98</p>
+<p>When Samgrimdeva had been crowned king Yasaskara, whose sufferings had become acute, left the palace and went to a monastery built by himself to prepare for death. 99</p>
+<p>The king to whom the royal servants had solemnly promised to shave their heads and mustaches, to give up wearing the turban, to wear the ochre-brown colour for mourning, and had vowed to lay down the sword as a demonstration of their gratitude was, when his end became certain, deserted even while yet alive. 100-101</p>
+<p>With two thousand five hundred gold pieces fastened to the hem of his garment the king had left his own palace in a dying condition; the five ministers Parvagupta and others robbed him of this, which was exclusively his own private property, while he was yet alive and distributed it among themselves in his presence. 102-103</p>
+<p>While the king, whose inside was consumed by disease, lay writhing in bed in blinding darkness in the interior of a hut in the courtyard of the monastery he saw before him, not having lost consciousness, his servants bent on treachery and when<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">1</a></sup></p>
+<p>Veldvitta, who were in a hurry and who desired to seize the government, killed him by administering poison. 104-106</p>
+<p>From among the king’s wives the saintly queen Trailokyadevi was the sole person who followed her husband in death as its own light follows the luminary. 107</p>
+<p>The king had girded up his loins for the supervision of the caste system. A</p>
+<p>Brahman anchorite of the name of Cakrabhinu in Cakramelaka had committed an atrocious act which having come to the notice of the king, who had declared himself subservient to the law, he was punished with the mark of the dog’s foot being branded on the forehead. His maternal uncle Viranatha, the king’s own minister for peace and war, who was an expert in Yoga being enraged had, it is said, taken revenge.</p>
+<p>By the Gurus who advertised the power of former preceptors in order to arrogate importance to themselves it has been confidently asserted that the tradition that he d ed after seven days is well established. How can this find acceptance since he had long been smitten with the malady? 108-112</p>
+<p>If it be said that this thing happened in the midst of the very ailment the curse of</p>
+<p>Varnata and others might as well in that case have been the cause. 113 4024 L.E. Having enjoyed sovereignty for nine years, in the year twenty-four in the 048 AC. month of Bhidrapada on the third of the dark half he perished. 114</p>
+<p>Then placing the infants guardian the grandmother on the royal throne Parvagupta wielded power with the five ministers Bhiibhata and others. 115</p>
+<p>In course of time having killed the grandmother and the others he thus became powerful by aggrandisement and the sole master in the royal residence. 116.</p>
+<p>As he sparkled with his activities which were a combination of those of kingship and ministerial duties he thus created the mixed impression that he was the Rajah as well as the Rijanaka. 117 Sarigrima- As he himself served the boy-king by handing him food and the like, to the deva simple-minded Parvagupta appeared remote from treachery. 118 (948-949 , . I ALC) Those whom Yasaskara had appointed to positions of honour thinking that they would timidly avoid treason were the very persons who plotted to root out his son.</p>
+<p>119</p>
+<p>To his beard which was tawny like the hair of the camel and which flourished like lawn, Parvagupta, as if he were king, applied the brilliant emollient of saffron.</p>
+<p>120</p>
+<p>109. Branding with the mark of the dog’s It is from Rijinaka that the family name of foot was an ancient punishment. Scc Manu- Razdan amongst the Kaémiri Brahmans is</p>
+<p>Smrti IX 237. derived. This title was continued under Maho-</p>
+<p>117. Rijinaka=a title of high honor in madan rule and was conferred on Mahomadan</p>
+<p>Kasmir which literally means “nearly a king.” officers as is proved by the later chronicles.</p>
+<p>Unable openly to uproot the king owing to the fear of conflict with the Ekangas, for the destruction of the infant he made use of the process of sorcery. 121</p>
+<p>“On the first of Caitra the crown will justly belong to you and your line but if you act otherwise your family and life will soon be destroyed.” 122</p>
+<p>Having thus hearkened during the night to a spirit’s voice and pondering over the futility of witchcraft he was the more perturbed. Fear of the Ekangas, who had become alienated from him, had made him distraught and he so writhed in anxiety with which his mind was obsessed day and night that on a day when popular trathc had ceased owing to heavy snowfall he suddenly mobilized the forces and invested the palace. 123-12</p>
+<p>After killing the loyal minister Rimavardhana who opposed him with his son</p>
+<p>Parvagupta named Buddha, in battle, Parvagupta tied the garland of flowers, brought as a present</p>
+<p>(949-950 by the Velavitta of his father, round the neck and dragged down Samgrimadeva the</p>
+<p>4024 L.E. Crooked-foot from the royal throne. He then assassinated him in another apart-</p>
+<p>949 A.C. ment and having had him thrown in the Vitasta, with a stone fastened to the neck, at night, in the year twenty-four on the dark tenth of Phalguna, that sinner, with sword and armour, took his seat on the royal throne. 126-129</p>
+<p>He who was born in Pirevi&#36;oka the son of Samgrimagupta, who was the son of a clerk named Abhinava, then became king. 130</p>
+<p>Those few who formerly had vowed to make a stand against him—all of them, being afraid of him, the very next morning made their submission. 131</p>
+<p>Ruling Chiefs, Ekangas, ministers, civil servants and Tantrin whose conduct was perfidious, through fear of him, showed unity in treason. 132</p>
+<p>A certain Ekinga named Madanaditya born in the family of Suyya during his levy, through heedlessness, passed wind. 133</p>
+<p>The enraged king had his clothes taken off and humiliated him; after cutting off his hair and beard he became an ascetic. 134</p>
+<p>Even in that plight he had a wife and sons and to this day persons born in that family are dwelling in Tripuresvara. 135</p>
+<p>As king Parvagupta began to make a pile of treasure the officials, the pestilence of the people, were once more urged to be energetic. 136</p>
+<p>Near the site of the Skandabhavana Vihira, even he built the temple of Parvaguptesvara with his riches the wages of sin. 137</p>
+<p>‘The stigma on king Yasaskara’s Pure Interior was removed by one beautiful royal lady of chaste character who was like the white Parvati. 138</p>
+<p>133. Amongst the Rajputs and the military opium was common amongst the Rajputs for the class generally to pass wind is condemned as a prevention of such indiscretion. very serious lack of good manners. The use of 204 whom love had burgeoned since long and who</p>
+<p>Inasmuch as Parvagupta, in had been yearning for union with her, was, by a ruse, rightly deceived by that</p>
+<p>139 saintly lady.</p>
+<p>“When this temple of Yadaskarasvimin which has been left half completed by my deceased husband is fully executed shall be absolved from my vow, and I shall without fail, accord your desire;” thus was he wheedled and addressed by that beauti-</p>
+<p>140-141 ful-browed lady.</p>
+<p>Then waxing with pride, in a very few days, the temple was completed by the</p>
+<p>142 king.</p>
+<p>That saintly consort of the king in the blazing sacrificial fire which was saturated with melted butter, at the finale of the oblations, suddenly offered her body.</p>
+<p>143</p>
+<p>On her who had cast away her life fell magnificent showers of flowers, and on him, who had lusted after her, words loud-mouthed in obscenity.</p>
+<p>144 adventures, campaigns, worries and cares</p>
+<p>Worn out by a life of prolonged d to the disease of dropsy.</p>
+<p>145 Parvagupta became a pilgrim on the roa</p>
+<p>After the efforts made to control physical ailments and mental worries—even after having realised the transient nature of existence, fools do not yet give up</p>
+<p>146 ambition being seduced by the attractions of treacherous fortune.</p>
+<p>He lived in apprehension having been reduced to such a state; yet through some good acts of a former existence which were potent he ended his life in the</p>
+<p>147 sanctuary of Sure&#36;vari.</p>
+<p>In the year twenty-six, on the thirteenth day of the bright Asidha, this king 4026 L.E. suffered separation from the kingdom which he had acquired by treason.</p>
+<p>148 (950 A.C)</p>
+<p>If death were not seen to presage an agonizing and evil fruit in the superphysical existence of the next world who, indeed, would not, by evil deeds, strive to quickly</p>
+<p>149 acquire material prosperity?</p>
+<p>Then his son of the name of Kéemagupta became king in whom the fever of Ksemagupla wealth and youth was heightened by the drinking of spirituous liquor.</p>
+<p>150 (950-938 malignant temperament became, through his association</p>
+<p>This king of naturally with wicked men, like the period of the dark nights with the grim obscurity of the</p>
+<p>151 clouds, still more frightful.</p>
+<p>With raiment and trinkets like his own a hundred villainous sycophants led</p>
+<p>152 by Phalguna attended upon that king.</p>
+<p>pay, induced the queen to surrender. According</p>
+<p>144. Kota, the last Hindu queen of Kasmir to Ferishta Shah Mir agreed to share the throne (1337-38 A.C.), was treacherously deprived of with her as his queen but in the bridal chamber her throne by the Panjabi adventurer Shah Mir the traitor found that Kota had stabbed herself who had risen to power as a servant of the state.</p>
+<p>with a dagger! When finally besieged at Andarkot by the usurper her counsellors, who were in Shah Mir’s</p>
+<p>Though an addict of the vices of dice, liquor and women and although he was robbed by the sycophants still this king was not boycotted by fortune. 153</p>
+<p>When even for just one day Fortune falls in love with the lotus which is red, a lover of honey, has seeds attached to it, and which forms friendship with the honey-sipping bees which rob it of the essence of its calyx how should a king who is passionate, lover of wine, addicted to dice and who forms friendship with winebibbers not prove of interest to her? 154</p>
+<p>The sycophants, Vimana and other sons of Jisnu, possessed his heart and created in him impure tastes like those of a demon. 1431</p>
+<p>Adept in ridiculing others, delighting in love affairs with the wives of others, and with his mind controlled by others the king was engrossed in a series of mischievous acts. 156</p>
+<p>Spitting on the beards of the venerable the king hurled abuses into their ears and blows on their skulls. 157</p>
+<p>Women by friction with the hips, hunters by wandering in the forests, and sycophants by obscene remarks endeared themselves to him. 158</p>
+<p>Replete with harlots, knaves, imbeciles and corruptors of boys the kings assembly was not fit to gain admission for the high-minded. 159</p>
+<p>The sons of Jisnu, the knaves, did they not make the king Kéemagupta dance like a puppet on the apparatus, pulled with strings, by the strolling players? 160</p>
+<p>“You are the rainer of armlets” thus having given the epithet they repeatedly secured the satisfaction of a shower of armlets for their own arms. 161</p>
+<p>By parading the faults of the innocent, by exhibiting novel objects, and by indulging in blows to the proud they gained the favour of the king. 162</p>
+<p>Having placed before him their own wives with the breasts and the interior of the loins visible they plundered at dice the passionate king whom they invited to their houses. 163</p>
+<p>Vying with one another to secure him uninterrupted pleasures of sexual intercourse he was urged in this wise: “After enjoying these ladies may your Highness say if they could be improved upon,” and the shameless ministers induced him to enjoy their own wives and asked him at the end of the sexual intercourse which one had won his heart. Whereupon he gave them riches according to their desire.</p>
+<p>164-165</p>
+<p>Among the flunkeys there were two who were stupid in procuring sexual 154. This is not an easy verse to translate 161. Kankanavarsa is the nickname in the owing to the double meanings of Raga, Rigi, text. For the love of the Kasmiris for nick- Madhupranayavin and Vihitak§asaktir. There is names see I 350; V 253; VI 177; VII 281; VIII a pun on these words which apply as translated 1445. equally to the lotus and the king. pleasures, Hari and Dharjati, who, having protected the chastity of their mothers, were reduced to mendicancy. 166</p>
+<p>By turning their own bodies into a subject for ribald jokes they abandon self-respect and honour, by themselves corrupting their women they make the family sacrifice its purity; they destroy happiness by attachment to service for a long period. If that which is the object of endeavour is the very thing which is rejected I do not know what it is that the sycophants seek through service? 167</p>
+<p>Though he had been minister of Yasaskara Bhatta Phalguna eventually became a dependent of the king. Beshrew the yearning for the enjoyment of luxury!</p>
+<p>168</p>
+<p>He having consecrated Phalgunsviamin and other foundations his sermons were often ridiculed by the king in private. 169</p>
+<p>By suffering blows and the rest of it from the king in order to put an end to disfavour, the aged commander-in-chief, Rakkaka, became the centre of the wicked company. 170</p>
+<p>When upon an attack by assassins the Damara Samgrima had taken refuge in the holy Jayendra Vihira the merciless king, in order to kill him, had it burnt down.</p>
+<p>171</p>
+<p>By robbing the brass from the statue of Buddha from this Vihara which was completely burnt down and having collected a pile of stones from delapidated temples the stupid man thinking his own fame would become permanent by consecrating a god built the shrine of Kéema Gaurisvara in a street of the forum of Srinagara.</p>
+<p>172-173</p>
+<p>A person dies; another on taking his fortune indulges precipitately in rejoicing; he fails to realize that upon his own death it will pass into the treasury of another. A curse on the possessive propensity which, through incomparable delusion, causes blinding darkness. 174</p>
+<p>The spendthrift Kéemagupta granted to the ruler of the Khaéas, for his enjoyment, after taking away villages belonging to the burnt Vihira. 175</p>
+<p>The ruler of Lohara and other fortresses, the prince known as Simharaja, mighty like Indra, gave him his own daughter in marriage. 176</p>
+<p>As his mind became absorbed in Didda, the daughter’s daughter of the Sahi, the king came to be known by the humiliating epithet of Diddaksema. 177</p>
+<p>By the maternal grandfather of the king’s consort, his Majesty Bhima Sihi,<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">2</a></sup> was constructed the noble edifice known as the Bhimake&#36;ava. 178</p>
+<p>Towards Phalguna, the warden of the frontier, for having given his daughter named Candralekha in marriage to the king, Didda was filled with jealousy. 179</p>
+<p>The education which he had from the tutors and the great efforts made in acquiring the art of the javelin became a mockery through the disgraceful use the king made of them.</p>
+<p>180</p>
+<p>His spears which by their unerring aim deserved to be used in warfare were considered worthy by him for the hunting of the jackal to which he was devoted.</p>
+<p>181</p>
+<p>Environed by numerous Dombas and jungle-folk carrying traps he was seen 2 perpetually roving by the people.</p>
+<p>’ 182</p>
+<p>In Dimodariranya, Lalyina and Simiki, and other such localities this lover of fox-hunting spent his life-time.</p>
+<p>183</p>
+<p>Thus on the dark fourteenth the king, while engaged in the chase, saw flames emerging from the mouth of a howling she-jackal. 184</p>
+<p>The sight of this produced fear and trembling; he was seized by the Lata disease with fever which was the cause of his death.</p>
+<p>185</p>
+<p>And he went to die at Varihakéetra where, in the vicinity of Huskapura, he had founded the Srikantha convent and the K&#36;emamatha. 186 178. The temple of Bhima Sahi has been holy places of the pre-Muslim period are now graves of Mahomadan saints and as such continue identified by Sir A. Stein at Bumzu about a mile to receive the veneration of the population who to the north of the sacred springs of Bavan on mostly profess the Arabian faith. This is equally the left bank of the Lidr. Stein writes: “It is true of Afghanistan which for a thousand years now converted into a Mahomadan Ziarat and had been the Holy Land of the Buddhists. At covered inside and outside with a thick coating</p>
+<p>Srinagar and Hadda (Nagarahira) in Afghanistan of plaster which prevents a close examination of the former holy places of the Buddhists are now the details. An accurate description of the buildcentres of Muslim orthodoxy where in lieu of the ing has been given by Bishop Cowie, J. A. S. B.</p>
+<p>bone relics of the Buddha similar relics sacred to (1866) p. 100 sq. The temple is at present</p>
+<p>Islam are now venerated. The unadulterated supposed to be the resting place of 2 Mussulman doctrine of a Teacher cannot become 2 permanent Saint Baba Bamdin Sahib and forms as such a popular religion, for the mass can make little of popular pilgrimage place for the Mahomadans abstractions or an omnipotent deity; they need of the Valley. But a recollection of the original concrete divine powers standing nearer to themcharacter of the building survives in the local tradition, which relates that the saint, who had selves and their lot.</p>
+<p>183. Fox-hunting seems to have been built this shrine for himself was originally 2 Hindu popular in ancient Ka&#36;mir the fox being hunted ascetic (Sidhu). According to the Kasmiri legendon horse-back with the help of dogs. Vide VII ary of the Ziarat, of which I acquired a MS. copy</p>
+<p>171; VIII 699. on my visit in Sept. 1891, the saint before his</p>
+<p>186. Varihaksetra=Varihamala the modern conversion to the true faith, bore the name of</p>
+<p>Baramula which the Ka&#36;miri Brahmans still call ‘Bhumi Sidhi.’&gt; This form must remind us all</p>
+<p>Varihmul. Its famous avenue of Poplars has the more of the name Bhima S&#36;ahi.”</p>
+<p>attracted the notice of tourists ever since the time The valuable notes of Sir A. Stein appended of Bernier who mentions it. to his translation show that numerous shrines and With his body covered with eruptions of the shape of the split lentil on the 4034 L.E. ninth day of bright Pausa, in the year thirty-four, he died. 187 (958 A.C.)</p>
+<p>Kéemagupta’s son, the infant Abhimanyu, thereafter became king under the Abkimanyn guardianship of the queen Didda whose character was devoid of mercy. 188 (958-972</p>
+<p>The ministers for peace and war and of the household as well as the principal functionaries, without any qualms, filled the vacancy in the couch of the king’s consort. 189</p>
+<p>While the land was under the protection of Abhimanyu there suddenly arose a terrible fire from the vicinity of the market of Tunges&#36;vara. 190</p>
+<p>Extending upto Bhikéukipiraka near the temple of Vardhaminasvimin it burnt down the magnificent edifices situated within the Vetila’s measuring line. 191</p>
+<p>By burning down the large mansions defiled by contact with those who had associated with the Dombas and Candilas the fire as it were performed the purification of the land. 192</p>
+<p>The guardian and the mother of the sovereign lending her ear to every one after the wont of women, in the confusion of her wits, was not touched by the thought of what was right and unright. 193</p>
+<p>For having given his daughter to the king she while her husband was alive had formerly a standing grievance against Phalguna the prime minister. 194</p>
+<p>After the death of her husband upon seeing the co-wives follow him in death she, through ostentation, began to prepare to die after him and the prime minister gave her his consent readily. 195</p>
+<p>She was, however, prevented from dying in pursuance of her desire, when near the funeral pyre she repented, by the tender-hearted minister Naravahana. 196</p>
+<p>Thereafter Rakkaka, who by nature was a backbiter, induced in the queen, who was befouled by resentment, a suspicion about the usurpation of the realm on the part of Phalguna. 197</p>
+<p>Having become aware from indications which gave warning of the dislike that she, together with all the ministers, was full of rancour and was bitter at heart Phalguna, too, remained apprehensive. 198</p>
+<p>For he, being vested with all power, had become an eyesore to all and the more so as he was enlightened by statesmanship, heroism, vitality, and other qualities.</p>
+<p>199</p>
+<p>When bearing the ashes of Kéemagupta his son, named Kardamarija, had set out for the Ganga Phalguna, surrounded by a large number of troops, prepared to</p>
+<p>195. The onerous duty lay with the prime e.g. where the Rani was enceinte or when the minister, before a Rani could become a Sat, heir was an infant. See VIII 363. to give or withhold consent for reasons of state reside in Parnotsa until his return. 200-201</p>
+<p>No sooner had he left Srinagara with his treasure and troops and arrived near Kasthavata than Didda, instigated meanwhile by Rakkaka and others, having quickly considered the situation and abandoning requests and the rest of it, on the contrary, despatched on his tracks ushers to murder him. 202-203</p>
+<p>Smarting under the fresh insult the proud man turned back from there and joined by endless soldiers arrived at Varihaksetra. 204</p>
+<p>Hearing of the return of that valiant man who had mustered an army Didda and her ministers apprehending an attack trembled. 205</p>
+<p>Having lamented for a long time the sovereign, who had gone to his rest, in that sanctuary near the feet of Varaha he laid down the sword. 206</p>
+<p>The minister, by delivering up the sword, wiped out the impression that he had contemplated the sin of treason as well as the tribulation of the queen-mother.</p>
+<p>207</p>
+<p>The service of one whose mind is outside the pale of what is proper and improper is a great misfortune; should he grow angry retaliatory action would bring the deep scandal of treachery; since learning or the sword is lacking in virtue in being of any help in such cases, on the part of a discreet person some resentment towards the sciences or the sword is justifiable. 208</p>
+<p>When Phalguna with his army thus left for Parnotsa the ministers rejoiced like boys when the teacher is away. 209</p>
+<p>Thinking over the securing of moral and material prosperity the consort of Kéemgupta, too, kept herself ever wakeful to root out the thorns. 210</p>
+<p>When Parvagupta was aspiring to the throne he had formerly given the hands of his two daughters to Choja and Bhiibhata, the two ministers, who had sworn the oath by libation. From the two ladies were born two sons well-known as Mahiman and Patala, who had been brought up in the royal palace like royal princes. These two, who were still there, longing for the crown took counsel together at this time and conspired with the unbridled Himmaka and the rest. 211-213</p>
+<p>These two powerful men being expelled, by the queen of the weak sex, from the palace were full of resentment. Yet as they continued from their houses to come and go, the queen, on one occasion, sent on the tracks of Mahiman, who had just left the palace, ushers to exile him and thereby openly declared her hostility.</p>
+<p>214-215</p>
+<p>He sought refuge in the house of his father-in-law named Saktisena; on learning this they rushed there also after him. 216</p>
+<p>The ushers were pacified by Saktisena but when they refused to budge he then openly gave shelter to his affrighted son-in-law. 217</p>
+<p>He, having secured an asylum, was joined by Himmaka and Mukula and a man named Eramantaka of Parihisapura; also by. the son of Amrtakara, the well-known Udayagupta, as well as the residents of Lalitadityapura led by Yasodhara. 218-219</p>
+<p>Each one of them brought his contingent which when united made a sensation in the world; they formed a league and waged civil war having joined the party of Mahiman. . 220</p>
+<p>During that great peril the only one minister who, with his relatives, did not forsake the cause of Diddd was the loyal Naravihana. 221</p>
+<p>Then as their forces began to swell the enemy, with the fixed determination to fight, marched upto the precincts of Padmasvamin with glittering accoutrements.</p>
+<p>222</p>
+<p>Thereupon Didda in her nervousness having sent away her son to the Stramatha began to consider the various ways and means of relief from the calamity. 223</p>
+<p>Having soon won over the Brahmans of Lalitadityapura with abundant gold she brought about a rift in the league of the enemy. 224</p>
+<p>“If any one is attacked all should take up the offensive” thus they had declared and sworn by sacred libation with Mahiman, yet they made peace with the queen.</p>
+<p>225</p>
+<p>She, whom none believed had the strength to step over a cattle track,—the lame lady—traversed, in the manner of the son of the wind, the ocean of the confederate forces. 226</p>
+<p>What, when collected, jewels and costly drugs achieve—the end of all trouble —that is possible by parting with it; let Money which has this amazing power have a salute! 227</p>
+<p>Perceiving that honours were esteemed higher than even gifts of gold as bribe, Didda appointed Ya&#36;odhara and the rest to supreme command of the army and other posts. 228</p>
+<p>When through witchcraft she had brought about the death of Mahiman, in a few days over the realm expanded the unbroken sway of the dowager. 229</p>
+<p>On one occasion against the Sahi ruler named Thakkana the commander-in-chief, in anger, made an expedition with his relatives. 230</p>
+<p>Proceeding by rapid marches into that country, inaccessible owing to streams and mountains, he whose power was unbroken by force of arms, captured Thakkana.</p>
+<p>231</p>
+<p>After that ruler had made submission he having taken his hand sprinkled once more with the waters of the coronation the creeper of his fortune. 232</p>
+<p>232. It was customary upon the recovery story of Dyumutsena in the Mahabharata III of a lost kingdom or principality for the prince 298, 11. to have the Abhiseka performed again. See the</p>
+<p>Those who had gained entry, Rakkaka and other villains, during this period made the foolish queen take a dislike for the commander-in-chief. 233</p>
+<p>In the case of a king, the crystal stone, and of a woman who has abandoned chastity, in the absence of their constant companions, love for another enters the heart. 234</p>
+<p>By using language which is in conformity with the mentality of vulgar people and the courtesans the cunning touts possess their minds and exploit them; so also in the case of their lord do those who are menials by birth. 235</p>
+<p>“He is a traitor in saving Thakkana; he has accepted money” such a scandal concerning him she believed to be the very truth because of their self-made allegations. 236</p>
+<p>Now when the commander-in-chief arrived flushed with victory at his residence Didda openly despatched the ushers being bent upon his banishment.</p>
+<p>237</p>
+<p>On hearing of this insult and recalling the pact upon oath Himmaka, Eramantaka and others turned hostile as before. 238</p>
+<p>As before Naravihana and others, too, did not forsake the cause of the queen though” her own army was divided into factions. 239</p>
+<p>When Subhadhara and others had entered the city by storm, once more Didda sent her son to the Bhattaraka-matha. 240</p>
+<p>While the queen barricaded and held the palace in the absence of her son those foolish persons, diddled by destiny, did not at that time uproot her. 241</p>
+<p>The queen’s people mobilized on the very next day and through their power she, in a certain measure, made a display of stability at this time. 242</p>
+<p>Then commenced a battle with the enemy forces which had occupied the region from the precincts of Jaya-bhattarika upto the vicinity of the Siira convent. 243 When the royal forces retreating in panic entered the palace the Ekangis formed into a phalanx at the lion-gate. 244</p>
+<p>In disregard of their bodies they, after stopping the panic-stricken troops, charged the force of the enemy and rolled back some of the foe. 245</p>
+<p>At this juncture Rajakula Bhatta came up penetrating by the rattle of his kettle-drums the force of the enemy and delighting his own side. 246</p>
+<p>At his approach the hostile force which had lost its destructive character disappeared; the gods of war do not ever tolerate the impudence of treason. 247 244. The Lion-gate is the principal gate of entry to the palace or citadel of the king.</p>
+<p>The redoubtable warrior Himmaka who justly bore the reputation that he could sunder iron-fetters and crack boulders—his sword in the thick of the fray when it dealt a blow across the body of Rajakula Bhatta could not cut through</p>
+<p>248-249 even the leather of his cuirass.</p>
+<p>incredible his army became down-hearted;</p>
+<p>Having seen that which was Himmaka was slain and Yasodhara was captured by the soldiers.</p>
+<p>250 battle for 2 moment; when his</p>
+<p>In spite of this Eramantaka sparkled in the sword was broken he fell from his mount and was taken prisoner alive.</p>
+<p>251</p>
+<p>The illustrious Udayagupta who being the king’s kinsman they did not desire to capture in the battle left the big fight and went off somewhere.</p>
+<p>252</p>
+<p>Thus when the queen had gained the victory she instantly punished Ya&#36;odhara, Subhadhara and Mukula, together with their kindred.</p>
+<p>253</p>
+<p>He who had had the tax in distant Gaya on the Ka&#36;miris removed, he, too, the brave Eramantaka, resident of Parihasapura, was thrown into the water of the Vitasta, with a large stone tied round his throat, and made to suffer the fruit of his own evil</p>
+<p>254 action through the queen’s wrath.</p>
+<p>merly, since the year seventy-seven from</p>
+<p>Those perfidious ministers who, for 3977 L.E.</p>
+<p>Abhimanyu had’ deprived sixteen kings, the time of the king Gopalavarman to (901-2 lives, and treasure—all these together with their during sixty years, of their glory, terrible knitting of her eyebrows, were swiftly families and followers, by the mere</p>
+<p>255-258 exterminated by the infuriated Didda.</p>
+<p>become overbearing with arrogance the</p>
+<p>Having annihilated those who had queen appointed Rakka and others to the chief command of the army and other</p>
+<p>259 executive offices.</p>
+<p>In this fashion that eminent minister the loyal Naravihana established the rule</p>
+<p>260 of the dowager over the entire kingdom and made her comparable to Indra.</p>
+<p>on her part, through gratitude, herself invited )that loyal man to</p>
+<p>The queen,</p>
+<p>261 of ministers with the title of Rajanaka. the inner cabinet</p>
+<p>She slept when he had slept, she took no food until he had concluded his meal, she rejoiced in his happiness and when he was depressed she felt dejection in sympathy.</p>
+<p>262</p>
+<p>Samarkand (K’ang country) came as pilgrims to</p>
+<p>254. The tax on pilgrims at Cae was an</p>
+<p>Gaya and that the people of Tokharistan had important source of revenue. King Sa&#36;anka of builr 2 hospice for the accommodation of pilgrims Bengal is said to have replaced the image of from their country. This hospice he describes Buddha by that of Siva in his enemy’s country was distinguished for the excellent management in order to cripple this source of revenue. It is of its affairs. A hospice for the accommodation considered meritorious work to help pilgrims by of the people of Kapisa (district of Kabul) also building rest-houses for them etc. From the existed at Gaya. K. mentions a similar rest-house account of the Chinese traveller I-ching who for the Kaémiris. Sec also VII 1008. performed his pilgrimages in India during the period 671-695 A.C. we learn that the people of</p>
+<p>Until she had enquired after his health, and sought his advice if he stayed indoors, and had sent presents of some of her own things she was not happy. 263</p>
+<p>Formerly there was a palanquin-bearer named Kuyya who had two sons, Sindhu and Bhuyya, the elder of the two Sindhu who had been, it is said, a favourite retainer in the house of Parvagupta had, in due course, obtained the post of treasurer; having secured the charge of the treasury from the queen, little by little, when he had long held the office he was made chief of the treasury by her. He levied new imposts and thus created an executive office which got the appellation of Sindhuganja.</p>
+<p>264-266</p>
+<p>“You have well-nigh been deprived of the government by Naravihana” thus the foul-minded man spoke to the queen whose intellect was easy to guide. 267</p>
+<p>While she was expressing her agreement it so happened that the minister begged her, through affection, to come to his own house to dine. 268</p>
+<p>When she, with her followers, set out to go there she was told by Sindhu “he will surely arrest you” and she asked him “what should be done?” being overcome with fright. 269</p>
+<p>Without saying anything she slipped away unnoticed to the palace and “I had to observe the woman’s rule of health” such was the message which afterwards she sent. 270</p>
+<p>When the queen, with whom courtesy had been maintained, had in that manner left his guidance the affection and understanding with that minister came to an end.</p>
+<p>271</p>
+<p>When the two of them from that very time onwards had eventually withdrawn affection, between the two an extreme dryness was brought about by the intriguers such as there is between sesamum and the oil cake. 272</p>
+<p>The adamant by all the metals, and stone embankments by the waters are unbreakable but nothing can be conceived which is proof against the wicked. 273</p>
+<p>Those who are more ignorant than a child yet more knowledgeable than the preceptor of the gods—we do not know what indeed are the atoms from which they are created. 274</p>
+<p>The crow whose wits have cast away trustfulness believes the young ones of others to be its own; the swan, expert in separating milk from water, is nervous about an empty cloud; a king whose wits have become sharp through the supervision of the people considers the words of a knave to be the truth. Beshrew the dispensation of Fate which is touched by a mixture of cleverness and folly. 275</p>
+<p>That foolish lady deprived of the use of her foot and excluded from reports 272. Niskrsta-snehayoho. There is a pun affection’ and ‘extracting of oil.’ on this word which means ‘withdrawal of became an object of reproach as a Brahman ignorant of ritual becomes an object of reproach through unfamiliarity with the Vedic lore. 276</p>
+<p>To such an extent was Naravihana constantly exasperated by her that smarting under the humiliation he of his own accord renounced life. 277</p>
+<p>When outraged by what is incapable of resistance—to those whose minds are tormented because of their innate lustre and who are seekers after glory what other refuge indeed is there barring death? 278</p>
+<p>Like the night separated from the moon, like speech abandoned by truth, royal splendour ceased to glitter in the absence of Naravahana. 279</p>
+<p>Hardened by brutality she planned to have assassinated the Damara Samgrama’s sons who had proved their valour and who were in her milieu. 280</p>
+<p>To their own place in Uttaraghosa they escaped from fear of her and killed the lord of the marches, Kayyaka, who had made an attack on them. 281</p>
+<p>Fearing an upheaval the queen laid aside the humiliation of this reverse and strove to placate them. Whence can there be dignity in those who are obsessed with their selfish ends? i 282</p>
+<p>But being alarmed they came away from her presence and in the company of Sthanesvara and other leading Damaras once more became bold. 283</p>
+<p>Then through fear of him and owing to Rakka being dead the queen in search of a virile man summoned Phalguna again to her side. 284</p>
+<p>While administering the state affairs he once more began to wear the sword though he had laid it down; in truth difficult to give up is the hankering after power.</p>
+<p>285</p>
+<p>But the wonderful glory of the conqueror of Rijapuri and other territories, like that of an ancient courtesan, became as it were stultified in his declining years. 286</p>
+<p>A great favourite of the queen’s brother Udayardja was his secretary at the Akéapatala the wicked-minded man named Jayagupta. 287</p>
+<p>Other functionaries of brutal habits consorting with him started a plunder in Kasmir as a result of its accumulated evil actions. 288</p>
+<p>And rendered unhappy by the sins of his mother of immoral character Abhimanyu at this time was touched by the disease of consumption. 289</p>
+<p>He was learned, his eyes had the beauty of lotuses, he was honoured by the sons of savants, he had studied the Vedas. He was asparkle with scholarship and youth. 290 276. Queen Didda was lame; Caranahind is in the sense of opening wide the jaw; the meaning an allusion to this defect. There is 2 pun on is to become bold and aggressive. the word carana which means both ‘foot’ and 286. Rajapuri is the modern Rajauri; sec ‘Vedic lore.’ Pandit Ramchandra Kak’s book ‘Antiquities of 283. Jajrmbhire=literally gaped or yawned Bhimbar and Rajauri.’</p>
+<p>215</p>
+<p>To one of such a very pure temperament cooperation with vile conduct proved withering like the heat of the sun to the Sirisa flower.</p>
+<p>291</p>
+<p>This half-moon of the people, on the third of the bright Kartika, in the year</p>
+<p>4048 L.E. forty-eight, was seized by the Rihu of destiny.</p>
+<p>(972 AC)</p>
+<p>292</p>
+<p>Nandignpta</p>
+<p>His son the infant Nandigupta on the one hand set foot on his own throne; on</p>
+<p>(972-973 the other hand in the heart of Diddi increasing sorrow for her son obtained a foothold.</p>
+<p>293</p>
+<p>Sorrow concealed her cruelty and she, through composure, cooled down like the sun-crystal when darkness has screened its radiating heat.</p>
+<p>204</p>
+<p>From that time onwards by her wondrous acts of piety her wealth, though acquired by evil deeds, gained sanctity.</p>
+<p>295</p>
+<p>The commissioner of Srinagara Bhuyya, brother of Sindhu, a man of good</p>
+<p>296 conscience fostered in her philanthropic activity.</p>
+<p>He created in her mind the inestimable love for the people and from that time onwards the queen, who had given up evil ways, came to be respected by all the people.</p>
+<p>297</p>
+<p>The minister who has shed his severity and is capable of securing for a king willing homage, as Hemanta makes the sun enjoyable, is, in truth, difficult to find.</p>
+<p>298</p>
+<p>The queen founded in order to add to her deceased son’s pious acts the shrine of Abhimanyusvamin and the town of Abhimanyupura.</p>
+<p>299</p>
+<p>Further, near Diddipura Diddisvimin was founded by her and a convent as a resort for the people of Madhyadesa, Lata and Saurastra.</p>
+<p>300</p>
+<p>To augment the merit of piety of her husband the “rainer of armlets™ this beautiful woman, who showered gold, founded the town of Kankanapura.</p>
+<p>30I</p>
+<p>She built of white stone another temple of Diddasvimin which gleamed as_if bathed with the waters of the Ganga emerging from its feet.</p>
+<p>302</p>
+<p>As a lodge for the Kasmiris and the people of the plains a Vihira with a very</p>
+<p>Kasmir. He describes his hamlet Khunamusa 291. Sce note Taranga II 83.</p>
+<p>which is now the Rakh (forest reserved for the 294. Samskrt poets love to describe the</p>
+<p>Maharaja) of Khunamoh. sun-stone which radiates the light of the sun and</p>
+<p>Lita=the country between the rivers the moon-stone which melts at the sight of the</p>
+<p>Narmada and the Tiapi. Saudotra makes no moon. K. makes frequent allusions to these meaning. As a conjectural reading 1 have poetic conceits.</p>
+<p>emended it as Saurastra the modern Kathiawad. 298. Hemanta; See V 190; n.</p>
+<p>Kithiawid is mentioned by K. in Taranga III 300. For Madhyadesa sec App. I Foot-note</p>
+<p>328 as having been conquered by king Pravara- 34. Bilhana the Ka&#36;miri poet tells us that his grandfather who was of the Kausika Gotra had sena 11. come from the Madhyadesa and settled io high quadrangle was constructed by this charming and fortunate lady. 303</p>
+<p>She built a shrine called the shrine of Simhasvamin after her father Simharaja as well as a convent for the residence of the Brahmans of the plains. 304</p>
+<p>By her pious acts such as the consecration of the chapels of Visnu and convents the confluence of the Vitastd and the Sindhu was made very sacred by her. = 305</p>
+<p>It is needless to enumerate her manifold good works in the various localities; she consecrated sixty-four foundations, such is the report. 306</p>
+<p>Nearly all the temples of the gods the encircling walls of which had been damaged by fire were saved from dilapidation by the queen and provided with stone enclosures. 307</p>
+<p>She who carried the lame queen during games and promenades—a woman named Valgi, a load carrier, had the Valga convent built. 308</p>
+<p>Although residing in the sacred pool and observing the vow of silence the Timi fish is addicted to eating up its kind; the peacock while living solely on drops from the cloud daily swallows the snakes; the stork ostensibly given to meditation makes a meal of the unsuspecting fishes which approach the edge; even while acting piously there can be no certitude about a relapse into evil in the case of sinners. 309</p>
+<p>That faithless woman became calm after her grief within a year and longing for pleasures of life made use of sorcery against that infant grandson of hers. 310</p>
+<p>In the year forty-nine on the twelfth of Margairsa, during the bright half, he was 4049 L.E. (973 A.C) put to death by her who was bent upon the crooked path. 311</p>
+<p>Her grandson named Tribhuvana, in the year fifty-one, on the fifth day of bright Tribbuvana (973-975 Margasirsa, was killed in the same way by her. 312</p>
+<p>Thus on the road to death called the throne was wantonly placed by the cruel 4051 L.E. woman her last grandson named Bhimagupta. 313 (975 A.C)</p>
+<p>At this juncture the aged Phalguna, too, died through respect for whom Bhimagupta (975-980-81 Didda had camouflaged her cruelty and immorality. 314</p>
+<p>She now became with her open misdeeds and excesses a hundredfold terrifying like a personified tusker in rut who has torn off his face covering. 315</p>
+<p>Even in the case of those who are born in high families, alas! the natural bent of women, like that of rivers, is to follow the downward course. 316</p>
+<p>From the supreme lord of the rivers, the illustrious ocean, Lak&#36;mi takes her birth, of the plains ‘Desi” See VII 97, 861; VIII 3058. 303. Daisika=an inhabitant of the Desa</p>
+<p>309. “If thou hearest,” says an Arabian or the plains. This term which distinguishes proverb, “that a mountain has been moved, the dweller of the plains from the people of the believe it; but if thou hearest that a man has hills is in common use to this day in the Kumaon changed his character, do not believe it.” Hills where the hill people (Pahadi) call the people she dotes perpetually on a lotus born in a pool which has an insignificant store of water ; women even though born in high families become the enjoyment of the vulgar. 317</p>
+<p>A Khasa of the name of Bina born in the village of Baddivasa in Parnotsa had a son named Tunga. He had come as a grazier of buffaloes. Having entered Ka&#36;mir with his five brothers Sugandhisiha, Prakata, Naga, Attayika and Sanmukha he had secured a job as bearer of despatches. He happened to come within the range of vision of the queen while he was by the side of the minister for peace and war and he captivated her heart. 318-320</p>
+<p>He was secretly admitted by a procuress and the youth because of what was willed to happen became even her favourite who had enjoyed numerous lovers. 321</p>
+<p>In her passion for Tunga the sinful queen thereafter abandoned shame and had Bhuyya, who had turned his face away, killed by administering poison. 322</p>
+<p>A curse on those inconsiderate and wicked masters with unstable minds who praise without reward when gratified and in the event of a fault inflict loss of life and property. 323</p>
+<p>The son of Rakkaka, Devakalada, the Velavitta was appointed by her to the office of Bhuyya; he acted as procurer and as a shameless sycophant. 324</p>
+<p>When even such as Kardamarija, the lord of the marches, and other brave men resorted to pimping of what account were the rest? 32%</p>
+<p>When after living for four or five years in the royal residence the mind of the boy Bhimagupta began to develop in understanding, to a certain extent, he perceived that the administration of the kingdom as well as the ways of the grandmother were deplorable and he was minded to have them put right. To her who was deficient in limb and moral character, and pitiless by nature and whose mind was easily led he now became an object of anxiety. 326-328</p>
+<p>For Abhimanyu’s wife had secretly introduced this son who was born in a high family; that is how he was of such calibre. 329</p>
+<p>Then she becoming suspicious, upon the counsel proffered by Devakalasa, being stripped of shame, quite openly kept Bhimagupta as a prisoner. 330</p>
+<p>The doubt about the secret treason against Nandigupta and others which the people had was dispelled by her by this her overt act. 331</p>
+<p>After various tortures having done Bhimagupta to death, in the year fifty-six, she</p>
+<p>4056 L.E.</p>
+<p>{980-81 herself became the occupant of the royal throae. 332</p>
+<p>Didda</p>
+<p>(980/1-1003 317. The birth of the goddess Lak&#36;mi 332. The Chinese Empress the Dowager (Fortuna) is from the ocean. She is one of the Hu of the Wei dynasty had ruled northern China ‘fourteen jewels’ which came up during the by poisoning her son and setting up puppets on churning of the ocean. The flower sacred to the throne. At last the officials growing weary Laksmi is the lotus. of her debauches revolted and drowned her.</p>
+<p>The increasing passion of the queen had imparted arrogance to Tunga day after day and he now became the prime minister and dominated over everybody. 333</p>
+<p>With his brothers Tunga had made the former ministers fade; they endeavoured to organise revolution in the realm being disaffected. 334</p>
+<p>They after having taken counsel together invited to Ka&#36;mir a man of relentless valour the redoubtable Vigraharija, Didda’s brother’s son, who was a ruling prince.</p>
+<p>335</p>
+<p>On arrival, with a view to cause disintegration in the realm, the shrewd man soon induced the Brahmans of the principal Agrahdras to enter upon a hunger-strike. 336</p>
+<p>When the Brahmans had formed a union the whole population also was in an upheaval and began to search for Tunga day after day in different places desirous of killing him. 337</p>
+<p>Having concealed Tunga within closed doors in some apartment Didda remained in apprehension of an attack. 338</p>
+<p>With gifts of gold Sumantaka and the other Brahmans were won over by her whereupon the hunger-strike terminated. 339</p>
+<p>In this way when she had averted the big crisis by bribery Vigraharaja, with his power broken, retreated as he had come. 340</p>
+<p>Then having consolidated their positions Tunga and the rest became masters and, in time, killed Kardamarija and the others who had manufactured the insurrection.</p>
+<p>341</p>
+<p>Sulakkana, the son of Rakka, as well as other principal ministers of state were banished when they were angry and permitted to re-enter by them when pleased. 342</p>
+<p>Vigraharija, whose hostility had been waxing, by despatching secret emissaries, induced the Brahmans once more to seek death by fasting. 343</p>
+<p>In the hope of receiving bribes the Brahmans who had once more commenced a hunger-strike were attacked by Tunga, who had acquired stability, and driven out.</p>
+<p>344</p>
+<p>Living secretly in their midst was one Aditya, a Katakavirika and favourite of It was this Empress, a pious Buddhist, who had her every whim. She appointed a young priest sent Sung Yun and Hin-sheng (518-522 Ac) to be the abbot of the monasteries of Lo-yang to collect Mahdyanist texts in Afghanistan “giving him official license to enter and leave the and Gandhira. palace at any hour of the day and night.” Piety In the annals of the T’angs there was Wu went hand in hand with her sudden bursts of Tse-T’ien the prototype of Queen Didda in China. cruelty and lust. Jt was she who from 672 to She murdered her own child, deposed another 675 a.c. caused to be sculptured in the grottos of son and proclaimed herself “Emperor” in 690 Lungmen the celebrated Great Buddha of the A.C. She crushed revolts and cut off the heads Rocks with his company of Bodhisattvas, monks of those who rebelled against her, and satisfied and Lokapalas. Vigrahardja; he was compelled to flee and was killed. 345</p>
+<p>Wounded by sword, the chamberlain named Vatsarija, too, while escaping was taken alive by Nyankotaka and others. 346</p>
+<p>And those Brahmans who had accepted gold, Sumantaka and others, too, were all of them arrested by Tunga and lodged in the prison-house. 347</p>
+<p>At this time with the death of Phalguna the ruler of Réjapuri having become truculent, against that territory a campaign was undertaken in anger by all the ministers. 348</p>
+<p>Falling upon them ina gorge the brave rajah of Rajapuri named Prthvipila annihilated the Kasmiri forces. 349</p>
+<p>Sipitaka and Hamsrdja the two ministers perished in that place; Candra and others had to witness a débide where death would have been a balm. 350</p>
+<p>Thereupon by another route the valiant Tunga, together with his brothers, suddenly entered Rajapuri and entirely burnt it down. 351</p>
+<p>Through this strategic measure the rajah Prthvipila was ruined and the army of the surviving ministers was rescued from the defile. 352</p>
+<p>Being powerless the rajah paid tribute to Tunga by whom at this time the lost cause was thus repaired. 353.</p>
+<p>Upon his entry into Stinagari Tunga undertook the chief command of the army and caused the annihilation of the Damara hosts with lion-like exploits. 354</p>
+<p>Didda, on her part, nominated her brother Udayarija’s son named Samgrama as the crown prince, after testing him, without misgiving. 355</p>
+<p>For she, when all her brothers’ sons, who were of tender age, had assembled before her with a view to test them, let fall in front of them a lot of apples. 356</p>
+<p>“How many fruits can each one secure in here” thus spoke she and in this wise she caused among those princes a scramble. 357</p>
+<p>She saw that they had few fruits and had received blows; Samgriamaraja, however, was in possession of not a few fruits and was unscathed. 358</p>
+<p>He was asked by her in her surprise how he while securing numerous fruits had escaped injury whereupon he replied to her as follows :— 359</p>
+<p>“By making them engrossed in the struggle with one another while remaining apart I secured the fruits and at the same time was not hurt.” 360</p>
+<p>“In the case of those who involve others into misfortune and stand by vigilant, free from difficulties, what successes for their selfish ends do not fall to them?” 361</p>
+<p>356. Pilevata=apple.</p>
+<p>Hearkening to this statement which was the herald of prudence she who was timid, as is the nature of woman, reckoned this to be fitness for the throne. 362</p>
+<p>To the hero it seems that the objective should be attained by heroism and so to the timid by caution otherwise there would be no difference between them. 363</p>
+<p>Wood albeit devoid of fire may suffice for the relief of monkeys from cold and water and wind for the purification of the coats of antelopes which purify by fire; the realization of the purpose of a living being who is determined thus depends upon his disposition; in things there is, in reality, no innate principle whatever. 364 4079 L..E.</p>
+<p>When in the year seventy-nine on the eighth day of the bright Bhadrapada that (10c3 A.C) queen departed to heaven the crown prince became king. 365</p>
+<p>Through the connections of their consort this is the third reversion of the lineal descendants of kings, a wonder of the world, which has occurred in this realm. 366</p>
+<p>In this land abounding in wealth and prosperity the illustrious family of Sitavihana gained ascendancy like the mango sapling in a pleasure park which has been sprinkled with water by the cloud after a conflagration has burnt down the inferior trees. 367</p>
+<p>Then he whose resolute character was hidden by his gentleness, Samgrimarija, lightly bore upon his arms the entire land as upon his hoods, which have the beauty of lotus stalks, does the lord of serpents while keeping his hisses beneath them. 368 Thus ends the Sixth Taranga of the Rajatarangini the composition of Kalbana, son of the noble Lord Canpaka the great KasSmiri minister.</p>
+<p>030080 a0 800d</p>
+<p>TQ 0</p>
+<p>RTI</p>
+<p><em>Scan pages 237–263 of the <a href="https://archive.org/details/in.gov.ignca.35516">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p244-1">
+<p>for two or three days more life did not leave him the friends, relatives, servants and</p>
+<p>102-103. The custom of proceeding during which offered security to one who had sought an illness to a sanctuary to die still survives in</p>
+<p>shelter there and immunity from attack, even parts of India. In Nepal the custom of going</p>
+<p>when royal displeasure was incurred, was similar</p>
+<p>to that which prevailed amongst the Byzantine to the sanctuary of Pasupati is still prevalent. The Tirtha or sanctuary was also an asylum in</p>
+<p>Greeks. See Taranga VII 708; VIII 2344, 3295. old Kasmir and the privilege of the sanctuary&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>177. Didda is a term of respect for the the present day. When she repented at one time elder sister (VIII 225) which still survives among for her sins she founded shrines and monasteries Kaémiri Brahmans. This romantic grand- and her piety recalls that of the Brunhilds, the daughter of the Sahis was a remarkable woman Fredegunds and the Irenes in the West. and stories of her amours survive in Kasmir to&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fifth-taranga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. FIFTH TARANGA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. FIFTH TARANGA
+</div>
+</div>
+</a>
+<a href="seventh-taranga.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. SEVENTH TARANGA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. SEVENTH TARANGA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

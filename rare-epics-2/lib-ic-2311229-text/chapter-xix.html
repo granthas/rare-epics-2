@@ -1,0 +1,609 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-ic-2311229-text/chapter-xix.html">
+<link rel="prev" href="chapter-xviii.html">
+<link rel="next" href="chapter-xx.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. CHAPTER XIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-chapter-xix" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Through Town and Jungle (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="through-town-and-jungle-an-and-jungle-fourteen-thousand.html" class="md-nav__link">
+<span class="md-ellipsis">
+THROUGH TOWN AND JUNGLE: AN AND JUNGLE Fourteen Thousand Miles Awheel Among the Temples and People of the Indian Plain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+Dedication
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Illustrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-chapter-xix" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 CHAPTER XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-chapter-xix" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 CHAPTER XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-chapter-xix">Chapter 19: CHAPTER XIX<a class="headerlink" href="#chapter-19-chapter-xix" title="Permanent link">&para;</a></h1>
+<h2 id="191-chapter-xix">19.1 CHAPTER XIX<a class="headerlink" href="#191-chapter-xix" title="Permanent link">&para;</a></h2>
+<p>Famine, Scenery, and People in the Bhil Country —Dabhoi — Story of its Founding —</p>
+<p>Fine Hindu Sculpture— Ahmedabad the City of Dust—Its Unique Indo-</p>
+<p>Mohammedan Architecture—Vicissitudes under Many Rulers.</p>
+<p>ARLY in February 1899 we passed through the Bhil country from</p>
+<p>Rutlam to Ahmedabad. The Bhils are a-wild semi-barbarous people, adhering in the more remote jungle villages largely to the aboriginal ways and ideas of their ancestors. They are tall, sparely built, with a skin as dark as that of the Madrasi, and in features resemble the Todas.</p>
+<p>The scourge of famine was already tightening its grip on the province. The rains had failed. The sun had burned day after day for months in a cloudless sky. The springs, wells, and rivers, were mostly dry, the earth parched, and vegetation sere and yellow. Water had become scarce in the villages, many of the usually well-supplied tanks being reduced to small muddy pools at which the women filled their chattis as long as any water remained.</p>
+<p>Often for miles no human being was visible; then we would meet a number of gaunt, emaciated men and women walking silently along the road bearing packages of dried leaves or scrub-wood to the next hamlet. Children with legs like pipestems were also in the procession tottering under burdens far too heavy for their age and weak condition. Some of the people were limping toilfully along, so thin that the outlines of collar-bones and ribs could be distinctly seen beneath the skin. Many salaamed almost to the ground, and begged piteously as we passed them. They talked but little. T hey felt the pinch of famine and the heat and burden of the day too much to indulge in the noisy chatter usual with the Indian populace.</p>
+<p>In contrast to the famine-stricken people well-to-do women were now and then met. They wore the sari of South India short and scantily draped, while their arms from the wrists to above the elbows and legs from the ankles half-way to the knees were encircled by wide brass or silver bangles, giving them a weird barbaric appearance.</p>
+<p>At two railway stations, where we sought shelter at night, the stationmasters warned us against proceeding by the road lest the people might prove dangerous, as they had recently made loots on the grain depots in that region, necessitating military interference. As we had on other occasions found stationmasters timorous as to matters outside railway compounds, we did not allow this well-meant advice to affect</p>
+<p>HINDU GATEWAY, ISLAND OF MANDATA. our movements, and we saw nothing in the people to justify the caution given.</p>
+<p>Stranger than the people was the landscape of the rolling country through which the badly kept road wound in various gradients, plunging here into a green jungle forest, grazing there the heat-steeped scarps of a grassless mountain. There are all kinds of jungle in India from the deep palm reaches of Mysore and Travancore, where snaky creepers and ardent parasites threaten to overwhelm legitimate tree growth, to the treeless deserts of Rajputana and the long tracks of broken earth in Ladakh and Nubra, domain of the wild yak which lives on boortsa and withered grass ; but none is more characteristic than the Central Indian jungle.</p>
+<p>Most of the trees in this region were deciduous, and, although the temperature in the shade rose to go° and 95° after midday, as it was still winter, they were as bare of leaves as those of Northern Europe. This lifeless wintry aspect of the greater part of the vegetation associated with a temperature of midsummer in Southern Europe produced a peculiar impression on the mind..</p>
+<p>In some places the distant hills, which on account of their rocky barren soil were thinly clad with small trees, presented a pinfeathery appearance. In others long stretches of heavy forest covered hill and valleys with a film of vieille rose. This exquisite colour-veil shrouding and lending a charm to a landscape, that otherwise would have been dreary, was as intense at midday as at sunrise.</p>
+<p>This effect was produced by the abundance of a large tree with a clean bright-pink bark, which in the complete absence of leaves showed up most strikingly. These noble skeletons grew strong and true throwing out from the central trunk curling branches of infinite grace.</p>
+<p>Among these was seen here and there a kingly banyan, green and glistening, throwing down its tangled rootlets into the sterile soil, and further on the dak-tree just fashioning its spring garb of flaming red, while everywhere sprinkled among the others grew the ubiquitous babul so deadly to cycle tyres, its delicate branches heavy with newly born leaves mingled with sheaves of long grey thorns.</p>
+<p>To a European the study of trees in an Indian jungle resembles that of people in the untravelled Orient. The types are new, often bizarre, but always natural, and in their naturalness lies a great part of their charm. To clothe a savage in European costume is to make him commonplace. To prune a tree is to shear it of its glory. Many of the trees of Europe and particularly those of the Riviera, like the fair dames of Monte Carlo, look as if they were turned out of an artificial “ magazin des modes de Paris.”</p>
+<p>One soon tires of the conventional effects produced by landscape gardens, but not so with the Indian jungle, where nature performs her work in a more artistic manner, bringing together trees and other vegetation in an_ infinite variety of combinations, which are never inharmonious in their diversity and all the more charming, because developed under natural conditions and not forced by art.</p>
+<p>In the middle of this curious land of cadaverous people and spectre trees we came on a small village of squalid thatch huts built about a large and showy palace of art-annihilating proportions and colour. The drooping people, the comfortless dwellings, and dry silent nature, were all harmonious compared with this dissonant excrescence put up by a native nawab in the heart of the jungle. Just beyond we stopped at a small railway station to fill our water-flasks and quench our severe thirst. Whilst chatting with the native stationmaster we gleaned the following information.</p>
+<p>“Yes,” he said, “the people are starving and thirsty too, and by April the little water now available will be exhausted.” Then he asked,</p>
+<p>WOMEN OF WILD TRIBES, WESTERN GHATS, “Did you notice the palace of the Raja?” and added, his eyes gleaming apparently with pride, “It was built wholly from the taxes paid by the people. Think sahib, the head of this small state has an annual income of 1,700,000 rupees paid in taxes by his people.”</p>
+<p>He had nothing to tell of the building of tanks or wells or of the starting of famine relief camps by this prince of the wilds, but much of the rupees he drew from the tife-toil of his suffering peasantry. There are many chiefs in India, who in time of famine come forward freely with aid, but the one in question evidently did not belong to this class.</p>
+<p>At Dabhoi in the state of Baroda some of the finest and most elaborate Hindu sculpture in India is found. This is all the more remarkable in that it is used to decorate the defensive wall surrounding the city. The early and only history of the founding of Dabhoi, while it savours of tradition, may have a basis in tact.</p>
+<p>A Hindu Raja, Sandara Jai Singh, reigned in Putton or Patan on the Godavery river. Among his numerous wives Rattanalee was the most attractive and his favourite, although in several years of married life she had had no child. When at length it became known that she was expecting an heir, the anger of the other ladies of the harem knew no bounds, and they taxed their ingenuity to make her existence miserable. At last she left the Raja’s palace to go to a distant temple on the Nerbudda to make sacrifice. After long travel she reached a sacred grove and lake on the spot where Dabhoi now stands, ten miles from the Nerbudda river.</p>
+<p>A hermit living there, on being admitted to her presence, told her she would do well to remain there until after the birth of her child. This she did and a son Visildow was born. When news of his birth was carried to the Raja, the latter declared him his heir. The mother liking the place and fearing the jealousy of the other wives, if she returned to Putton, asked to remain where she was. The Raja consented, ordered the lake enlarged, groves planted, and a city with splendid walls and temples to be built.</p>
+<p>Artists of reputation were selected to design and superintend the work, and at their head a noted architect was placed, who lived to see the splendid walls and gates of Dabhoi finished thirty-seven years after they were begun. At that time Visildow had succeeded his father on the throne of Putton, but he preferred to live at his birthplace. When everything was completed, Visildow asked the architect what reward he would have for work of such merit. The latter replied he had no desire for money or jewels, but, as the city had no particular name, he would feel amply rewarded if his own name Dubowey were given to it. His request was granted, and the name but little altered remains to the present day.</p>
+<p>In the absence of any apparently better reason for rearing such magnificent walls and towers on a spot, which is dismally sandy and unattractive in the dry season, and was in Forbes’s time during the rains converted into a lake around the walls, so that communication with the outer world was cut off, and the cattle were said to swim across it at dawn and return in the same manner at sunset, some such vagary 1s quite likely to have been the raison d’étre of Dabhoi.</p>
+<p>For years a fanatical Hinduism held sway in the city, until an incident almost as romantic as the one above narrated occurred, which unfortunately brought it under Mohammedan control. During the Hindu supremacy no Moslems were allowed to live in the city or bathe in the great tank. At last a high class Mohammedan woman named Mamah Doocree and her son came there on their way to Mecca. The boy unaware of any trespass bathed in the sacred tank, for which act of sacrilege the Raja caused both his hands to be cut off. From the effects of this cruelty he died, and his mother giving up her further journey</p>
+<p>HIRA GATE, DABHOI. returned to her country and induced the king to declare war against Dabhoi. After years of siege the city fell, when the Mohammedan sparing the gates destroyed three sides of the fortress, which had been a very strong as well as magnificent structure.</p>
+<p>Mamah Doocree, who died during the siege, was buried in a grove near the Diamond Gate and“révered as a saint. Dabhoi remained in the possession of the Moslems for two hundred years and then fell into the hands of the Mahrattas. During the Mahratta war in the latter"part of the eighteenth century Colonel Goddard marched against it. /While</p>
+<p>Ss, ug Pee ane KALIKA MAHTA TEMPLE, OUTSIDE HIRA GATE, DABHOI, he was preparing to besiege it the Mahratta troops evacuated it in the night, and the English took possession. Colonel Forbes was placed in charge of the city and remained there many years. He reports the population at that time as being about forty thousand, and speaks of the great beauty of the buildings, which indicated that the city had formerly been one of importance.</p>
+<p>The walls and gates are a special feature at Dabhoi. The former are massive and still grand. The platforms above the gateways are supported by rows of brackets, each projecting beyond the one below, so</p>
+<p>KALIKA MAHTA TEMPLE, INSIDE HIRA GATE, DABHOL. that the upper rows nearly meet, thus producing the effect of an arch. In the depth of the wall, which is very thick, these bracketed arches are repeated six times, and they are covered by flat stones which form the roof or platform.</p>
+<p>The Hira Gate, formerly a priceless gem of architecture and sculpture but now much damaged, is three hundred and twenty feet long and proportionately high. Rows of splendidly carved elephants decorate the base, and above the friezes groups of warriors, foot and horse, and fighting elephants representing scenes from the epics=are carved with remarkable knowledge and power, BAe ARR TRAE<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">1</a></sup></p>
+<p>The chief temple now remaining is the Kalika Mahta at the Hira Gate, which for sculptured balconies, projecting friezes in three members, where half rosettes, chakwas or geese, and prancing elephants, figure, is unequalled by any other in India. Nowhere have we seen such animal carvings. Lions, camels, elephants, birds, and serpents, are executed with equal vigour. Serpents are a favourite decoration, which was natural as they played a prominent réle at Dabhoi. Forbes speaks of the town being infested with cobras and other venomous vipers during the rains.</p>
+<p>On the Kalika Mahta is a curious scene of Durga slaying the giant Mahisha, which has been called Adam and Eve. On the inner west face of the temple is a damaged, not very graphic representation of the “Churning of the Ocean.” Instead of a long sculptured sea, as at the temple of Angkor Wat in Siam, the ocean is here condensed into a chatti, from which it is seen to overflow.</p>
+<p>Dabhoi, which has dwindled to sixteen thousand inhabitants, and is called a fairly flourishing town, is to the stranger within its gates but a series of deep sandy lanes, which are wearisome to plod through. With exception of a few fine balconies the buildings are without character.</p>
+<p>Ahmedabad was called Guerdabad or the “City of Dust” by Shah Jehan, and Colonel Forbes refers to the great heat and dust in this city before the rains. Since then no change has occurred, and it has the reputation at the present day of being one of the dustiest of Indian cities. Considering the superlatively interesting character of its buildings this city ought to possess at least one hotel, where visitors could pass with a fair degree of comfort the three or four days needful to examine properly the treasures in and around it, but such is not the case.</p>
+<p>As it is, a stay of one or two days in the crowded noisy station “ retiring-rooms ” is as much as the average person can endure, and one is glad to get away though unsatisfied with the cursory examination of the rare art, which the short time has permitted.</p>
+<p>On our second visit, having learned there was a dak bungalow, we rode a considerable distance in the early morning to find it and see what accommodation it might offer. We found it at last and aroused a dishevelled bearer, who showed us two filthy rooms, in which six or eight natives of the sweeper type were lying about asleep. Such a place was impossible, so we returned to the station. If some one would build and keep a good hotel at Ahmedabad, he would confer a great favour on visitors, and probably the venture would result to his advantage. RANI CIPRI MOSQUE AHMEDABAD</p>
+<p>Ahmedabad has the peculiar charm that attaches to a number of Indian cities like Jaunpur, Mandu, and Bijapur, of possessing an art all its own, that developed with the growth of the city and declined with it, never taking root nor rising into prominence elsewhere. This home of exquisite Indo-Mohammedan architecture, like Gwalior, owed its rise to a vagary of a Sultan, who when hunting took a fancy to the spot, and resolved to found a magnificent city, which should be named after himself. Thus Sultan Ahmed Shah, who evidently cared nothing for dust, began to build Ahmedabad in 1426 on the ruins of a much older city.</p>
+<p>During his reign and that of his successor Mahmud Begada the city reached the acme of its building prosperity and covered, says tradition, thirty square miles. Now it covers barely six. Art, science, agriculture, and commerce, were encouraged by the founder. He built splendid choultris for the accommodation of merchants from all parts of India and the world, as well as many beautiful mosques and public buildings, including the Jumma Musjid.</p>
+<p>After Begada’s time the city passed through five periods of greatness, two of decay, and one of revival. This last was in 1572, when the Moguls who governed it through viceroys brought it up after a decline of sixty years and held it in fair prosperity until 1707, after which a hundred and ten years of decline and disturbance followed under the later Moguls and Mahrattas. Akbar and his immediate successors did much to keep up its beautiful buildings and to make it probably the most splendid city of India or, as some claim, of the world. '</p>
+<p>Its streets very different from the narrow lanes of to-day were broad enough for ten bullock-carts to drive abreast, and the number of mosques then existing is cited at a thousand. Silks, brocades, and cotton, from Ahmedabad were prized in all Oriental countries including China, while drugs, wheat, indigo, and beads, were also largely exported.</p>
+<p>From Arabia horses, coffee, and rose-water, and from Africa gold, amber, and Wax, were brought to enrich its bazaars. In spite of its prosperity Jehangir said of it in 1618, “What beauty and excellence can the founder of the city have seen in this wretched land with its dust laden air, hot winds, dry river-bed, and thorn-covered suburbs ?” ater auras death the rule of the Mahratta brought discord and rioting. Trade diminished rapid] rosperi i population dwindled to a hundred ‘housed. The walle chick were allowed to fall to decay. Such was nate - sin cites, itich y. as the state of things when the British<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">2</a></sup> obtained control of the city in 1781. In 1832 by means of a tax levied on ghee the walls were put in good condition at a cost of £25,000.</p>
+<p>During the great building period sandstone was brought from Ahmednagar sixty miles north-east and a finer stone from Katyawar, while ornamental pieces were secured from the ruins of Chandravati, and marble from Makran north of Ajmere. The workmen, chiefly Hindus, came from Gujarat and Malwa and were skilled builders.</p>
+<p>OF the master minds who directed the work nothing is known with certainty, but it can scarcely be doubted, that the beautiful Indo- Mohammedan style seen at Ahmedabad owed its inspiration to architects and artists, who in the time of the first two sultans came from Western India with centuries of cultivation behind them.</p>
+<p>Sprinkled among these were artists of ability from all parts of the world, who doubtless played a part in influencing the taste displayed in the building art. Asa result a style was developed, which, although Mohammedan in form and in the use of tracery instead of figures, was, in the absence of arches, in the handling of light and shade, and in profuse but delicate carving, essentially Hindu.</p>
+<p>The sialler mosques such as the Rani Cipri are the more beautiful, and their salient feature is the minaret, used in Egypt two hundred and fifty years earlier, but carried out here with a perfection scarcely seen there at the best period. At Delhi and Mandu minarets were unknown, the nearest approach to them being victory towers.</p>
+<p>At Ahmedabad the minaret Starting from the ground runs in buttress-like form to the mosque roof, admirably broken in outline with arched panels of trellis work and belts of rarest tracery, which relieve the usual barren mosque front completely. In comparison with these the heavy structures at Jaunpur and many at Delhi and Agra seem abominations.</p>
+<p>Above the roof the minaret tapers to an airy graceful tower, ornamented by galleries supported by elaborate carved brackets and encircled by fairy balustrades. In this use of the minaret as a part of the main structure rather than as a sort of lighthouse accompaniment, as in case of the Taj Mahal, the mosque becomes a temple of rare beauty, which it cannot be considered to be in other parts of India or in most Oriental countries. To realise how completely Hindu or Jain these minarets really are, one has only to compare their bases with the vimanah bases of any of the best Gujarat Hindu temples,</p>
+<p>The open cut stone screens used in tombs and to fill arches and spaces between columns, and the perforated windows such as the celebrated demi lune window of the Sydie Seyd mosque are among the UNFINISHED MINARET SHAIK HASSAN, AHMEDABAD. special features of the Ahmedabad style. The Ahmedabad artists worked wonders in this sort of ornament, surpassing in intricacy and grace of design most work of the kind elsewhere.</p>
+<p>Into the tracery patterns they often worked vines, palms, and leafless trees. Indeed it would seem as if the designers had been impressed with the charm of the pink skeleton trees of the Bhil country, for, although conventionalised after the Mohammedan manner, similar</p>
+<p>PIGEON HOUSE, AHM EDABAD, spreading arboreal motifs are used in screens and windows. Probably they copied what they saw in nature, much as the South Indian cavetemple architects appeared to have imitated natural formations of the hillsides in designing their shrines,</p>
+<p>The tombs and mosques in their ow n often well-kept enclosures-are scattered all over the dusty city, and he must be an active student-who can examine most of the best of them in two days. Several fine specimens of the famous Gujarat public wells or baolis, enclosed by massive rectangular walls running down forty or fifty feet into the earth and ornamented with carving, are found here. To visit them one must leave one’s carriage and wade a distance through sand, for sand as well as dust renders some things at Ahmedabad difficult of access. The Dada Hari with richly sculptured walls is one of the handsomest baolis in Ahmedabad or even in Gujarat.</p>
+<p>The form of the domes used is somewhat disappointing. These are built too flat resembling inverted teacups. The effect is most obvious where several domes are placed near together. Dome building was not a strong point with Ahmedabad architects.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0345.jpg" alt="Page 345 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 345.</strong> Page 345 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0347.jpg" alt="Page 347 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 347.</strong> Page 347 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0349.jpg" alt="Page 349 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 349.</strong> Page 349 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0351.jpg" alt="Page 351 of the scan: a picture, a plate or a page with little text." loading="lazy" width="932" height="578">
+<figcaption><strong>Scan page 351.</strong> Page 351 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0353.jpg" alt="Page 353 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 353.</strong> Page 353 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0355.jpg" alt="Page 355 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="932">
+<figcaption><strong>Scan page 355.</strong> Page 355 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 340–357 of the <a href="https://www.indianculture.gov.in/rare-books/title=Through_Town_and_Jungle:_Fourteen_Thousand_Mile.../nid=2311229">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p349-1">
+<p>a nae MINARET [Skt.] KHAN MOSQUE, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>heat 7 = i " “</p>
+<p>[Skt.] ae</p>
+<p>INTEL, DETAIL RANI [Skt.] MOSQUE, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xviii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. CHAPTER XVIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. CHAPTER XVIII
+</div>
+</div>
+</a>
+<a href="chapter-xx.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. CHAPTER XX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. CHAPTER XX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

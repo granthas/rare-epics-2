@@ -1,0 +1,540 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-9085-text/narada-s-instruction-to-prachinabarhis.html">
+<link rel="prev" href="instruction-by-narada-to-dhruva.html">
+<link rel="next" href="narada-s-instruction-to-prachetas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. Narada's Instruction to Prachinabarhis - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-naradas-instruction-to-prachinabarhis" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. Narada's Instruction to Prachinabarhis
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sribhagavatam parts 1 to 9 and 12 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Page
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Section II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kapila-s-instruction-to-devahuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Kapila's Instruction to Devahuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="instruction-by-narada-to-dhruva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Instruction by Narada to Dhruva
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. Narada's Instruction to Prachinabarhis
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="narada-s-instruction-to-prachinabarhis.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. Narada's Instruction to Prachinabarhis
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-naradas-instruction-to-prachinabarhis" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 Narada's Instruction to Prachinabarhis
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="narada-s-instruction-to-prachetas.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Narada's Instruction to Prachetas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="instruction-by-bharata-to-rahugana.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Instruction by Bharata to Rahugana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prahlada-s-instruction-to-his-comrades.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Prahlada's Instruction to His Comrades
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-naradas-instruction-to-prachinabarhis" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 Narada's Instruction to Prachinabarhis
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-naradas-instruction-to-prachinabarhis">Chapter 12: Narada's Instruction to Prachinabarhis<a class="headerlink" href="#chapter-12-naradas-instruction-to-prachinabarhis" title="Permanent link">&para;</a></h1>
+<h2 id="121-naradas-instruction-to-prachinabarhis">12.1 Narada's Instruction to Prachinabarhis<a class="headerlink" href="#121-naradas-instruction-to-prachinabarhis" title="Permanent link">&para;</a></h2>
+<p>the last is dear to Bhagavan. (v. 54 and 55.) He may, be worshipped in an image made of some substances as gold, silver or copper; if this be not available, the worship may be done on the ground or in water. The mind should be under control and not be allowed to wander; even when he does not do yoga, his mind should dwell on the object of meditation. He should control his tongue and live with moderation on what is obtained in the forest. (v. 56.) He should think of what Bhagavan did in His avatdras with His unthinkable will. These will please His mind. He should do such service to Bhagavan as was done by those that went before Him. In doing this, his mind should dwell on the mantra referred to. (v.57 and 58.) In this manner Bhagavan should be worshipped with love and sincerity, with the body, the mind and the tongue. He will then develop love for Himself and give him whatever good he desires, whether it be dharma, wealth or enjoyment. One, that is disgusted with the satisfaction of the senses, should do continuous, vivid and loving meditation on Him in order to attain release. (v. 59 to 61.)</p>
+<p>(4) NARADA’s INSTRUCTION TO PRACHINABARHIS</p>
+<p>(8k. IV, Ch. XXV to XXLX)</p>
+<p>(See para 73)</p>
+<p>939. Narada depicted the life of one lead by his mind, in the form of an allegory. This is related in 356 SRI BHAGAVATAM chapters XXV to XXVIII. It is as follows: There was a famous king named Puranjana. He had a companion, whose name and actions were unknown. The king wandered over the world in search of a suitable city for himself, in which he might obtain sense enjoyment. He found several cities, but did not consider them to be suitable. He therefore became sad. (Ch. XXV,v.10 to 12.) At length he found a city on the southern slopes of the Himalayas. It had nine gates, and had all the elements of a city, viz., walls, mote, doors and windows, gardens, storied houses with towers of gold, silver and iron, halls, high roads, gambling houses, markets, resting places, flags, and terraces made of coral. The stories of houses were made of gems of various kinds, and the city appeared as pretty as bhogavati, the city of the lord of the serpents in the patala world. (v. 13 to 16)! The king saw a most beautiful lady in a garden outside the city. She had ten servants, each of whom had a hundred female attendants. She was being guarded by a five-hooded serpent. She was able to take any form that she pleased; she had attained maturity, and was looking out for a husband (v. 20 and 21.) The king addressed her thus “ Who are you? lotus-eyed lady ! To whom do you belong? Whence have you come to this</p>
+<p>'y. 17 to 19 describe the garden; and 22 to 24 describe the appearance of the lady. These are omitted as unnecessary.. city ? What do you wish to do? Who are these eleven servants,! that follow you? Who are these maidens ? Who is the serpent that goes before you? Are you Bhidevi, Parvati, Sarasvati or Lakshmi? Where is your lotus flower? Has it fallen from your hand? Are you seeking your husband? Does he dwell in the forest alone like a sage intent on meditation? (v. 25 to 28.) You cannot be any of these; for you touch the ground with your feet. Will you adorn this city with me, a8 Lakshmt adorns the highest heaven along with Vishnuwith me a very brave man capable of doing anything. (v. 29.) Your side glance has conquered my senses. Armed with your coyness, lovely smile and playful eyebrows, the lord of love (Cupid) makes me suffer. Be pleased’ to show your grace to me. Raise your head and show your face with fine eye brows, and eyes with pretty pupils, with blue hair hanging from the head, and with sweet words. It is not turned towards me from your coyness” (v.30 and 31.) The maiden was equally smitten with love, and replied with a smile “T do not know Him well, who has made you and me, and gave us names. I see you, who are now in this city. I know nothing else, nor the maker of this city, which is your abode. (v. 32 to 34.) These men and women are my companions. This serpent guards this city when I sleep. My luck has brought you here. You desire enjoyment from sense objects. I will procure the same<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">1</a></sup> 358 SRI BHAGAVATAM for you along with my companions. .(v. 35 and 36.) Live in thie city with nine gates for hundred years receiving the enjoyment procured by me. Why should I give happiness to one other than yourself? You appreciate the pleasure of sexual intercourse; you know the means by which sense enjoyment may be obtained; you do not fear death, and you know what happiness can be obtained hereafter in svarga. Other persons do not possess these qualifications, and are like beasts. (v. 37 and 38.) In this householder's life dharma, viz., the means in the form of sacrifices to enjoyment in the svar world, wealth, enjoyment in this world, the happiness of fondling children, lasting fame and the worlds which yield unalloyed happiness are available. Those, that are in the path of ntvrith (doing karma without longing for fruit) cannot attain these. (v. 39.) The householder’s life is stated to be the support of rishis, devas, pitris, men, all other beings and the householder himself. Which woman like me will not accept you as husband—you who are well known, liberal and possessed of a lovely form, and who have been brought to me by Providence? (v. 40 and 41.) Which woman's mind will not be attached to your arms, which are pretty like the body of a serpent? You go about in order to completely destroy the sufferings of helpless people with your merciful look and smile.” (v. 42.) Puranjana and the maiden accordingly entered the city, and “f lived in it happily as king and queen for a hundred =: : -years. Minstrels sang his praises, and surrounded by women he played in tanks in the adshadha month (July to August), (v. 43 and 44.)</p>
+<p>240. In this city seven gates had been made above and two below to enable whoever was its lord, to go to a particular tract of country by a particular gate. (Ch, XXV, v. 45.) Of these, five were in the east of the city, one in the south, one in the north and the remaining two in the west. (v. 46.) Their names and the tract of country to which they led and the companions with whom the lord of the city went out, are shown in a tabular form below: NaME OF THE TRACT OF NAME OF</p>
+<p>GATE Its SITUATION ‘Gouwrry CoMP ANION Khadyota East Vibhrajita Dyumat v (v. 47) pea } ” Saurabha Avadhaita reds</p>
+<p>(wv. 48)</p>
+<p>Apana Fasajna REN oe " Bahfidana Fipana</p>
+<p>(v. 49) Pitriha South South Panechala Sretadhare Devaht : North North Panchala %7"“(aonare</p>
+<p>(v. 50 and. Asurt West Gramyaka Durmada</p>
+<p>(v. 52) Nirriti 7 Faisasa Lubhdhaka</p>
+<p>(v. 53) There were two other gates named Andha, and they were like the nest formed by the silk-worm without the- 360 SRI BHAGAVATAM means of egress. By one of them the lord of the city went, and by the other he did actions. (v. 54.)</p>
+<p>241. When Puranjana entered the woman's apartment of his palace with his companion named Vishiichi, he experienced delusion, clear vision or pleasure, as the case might be, which were caused by his wife and children. (Ch. XXV,v. 55.) He did not know the truth ; his mind was led by desire ; and to procure the objects desired, he was ever engaged in doing actions of various kinds. He was deluded by Bhagavan’s maya. He followed whatever his wife did. (v. 56.) Thus he drank liquor with her and was intoxicated; he ate with her; sang with‘her; cried with her; laughed with her; spoke with her; ran with her; atood with her; lay down with her; sat with her; heard with her; saw with her; smelt with her; touched with her; grieved with her; was delighted with her and was pleased with her. Thus he was deluded by his wife. Not one of the noble qualities - peouliar to him appeared. He foolishly followed her in spite of himself, as a parrot brought up by a woman follows her will. (v. 57 to 62.)</p>
+<p>942. One day the king took a large bow, and went out to hunt in a fast-going chariot. It had five horses, two ishds (yokes), 1wo wheels, one axle, three flags, five ropes, one rein, one charioteer, one seat for its lord, two poles, five weapons, seven coverings and several golden ornaments, and it was capable of going in five ways. He had a golden coat of arms ({kavacha) and carried a bag full of inexhaustible arrows, followed by eleven armies, and reached a forest named panchaprastha (Ch. XXVI, v. 1 to 3.) He went out without his wife, whom he had never left before, and was engaged in hunting in the forest. (v. 4.) There he killed many animals without mercy with sharp arrows. (v. 6.) In doing so, he disregarded the restrictions laid down by the sdstra, which are: that the animals to be killed should be those permitted by the sastra; they should be animals roaming in the forest; they should be killed only for performance of sraddhas, that the meat procured by killing them should not be mere than sufficient for the purpose. This permission is given only toa king. (v. 7.) Whoever observes these restrictions commits no sin; but one that disregards them loses knowledge of the truth, falls into samsdra, and is bound. In the end he enters hell. (v. 8.) The havoc caused was such, that merciful men could not bear to see. (v. 9.) The king suffered from thirst, hunger and fatigue; returning home he bathed, took his meal, and sat down. He adorned himself with sandal paste, a garland of flowers, and incense, and then thought of his wife. (v. 11 and 12.) Then he did not see her in her apartment. He then asked his servants whether his wife and attendants were doing well as before. (v. 13 and 14.) He said “That house in which the mother or a devoted wife is not present does not shine. Who will live in that house leading an unhappy life, like one in a chariot without its full equipment. (v. 15.) Where is that lady, who will tell me what I should do, 362 SRI BHAGAVATAM and lift me out of the sea of sadness, into which I have fallen ?” (v. 16.) They replied that his dear lady was lying on the bare ground, as he might see, in another apartment, but that they did not know what she purposed to do. (v. 17.) Puranjana saw his wife, as she was described, and was distressed in his mind, and became extremely sad. He did not know the cause of her anger. He tried to soften her with sweet words, making her sit on his lap, and pressing both her feet. (v. 18 to 20.) He said “ Those servante are sinful indeed, that are not punished by their masters for their misdeeds with the thought ‘these are my servants’. The punishment of the servants by their masters is a great blessing to them. One, that does not realise this fact, and does not accept the punishment cooly, isa mere child. (v. 21 and 22.) You are my mistress, Show me your face pretty with intense love and shyness, with smiling look, and with fine brows and high nose, with pretty curls of hair hanging from your head, and with sweet words. I will punish him, who has offended you, provided that he is not a brahmana. I do not see any one in the three worlds, who will not fear me, except the servants of Bhagavan. (v. 23 and 24.) Your face has not been washed, and is not clean: it has not the usual mark on the forehead ; it is without the usual colour, and does not indicate cheerfulness ; it is fearful with anger; your breasts have been affected with grief, and your underlip, usually pretty like the bimba fruit, is without the redness of kunkuma paste (v. 25); I never saw such a change before; perhaps my misdeed consists in going on an expedition without obtaining your permission; my fondness for it made me forget myself. I am your friend. Be pleased to show your grace to me. I am attacked with Cupid's arrows, and have become weak. Which woman will not satisfy a husband, who is in this plight, and who is under her control?” (v. 26.) In this manner, the lady brought Puranjana under her control by her playfulness, and made him and herself happy. . (Ch. XXVII, v. 1.)</p>
+<p>943. In the embrace of his wife, he did not know how time passed, and whether it was day or night. He thought only of her, but never of himself or of Bhagavan, his inner ruler. His youth passed like a half a minute. He had one thousand one hundred sons, and one hundred and ten daughters. The sons were married to suitable wives, and the daughters to suitable husbands. Each son had hundred sons, by all of whom the country Panchala was filled. (Ch. XXVII, 3 to 9.) His mind was firmly rooted in his sons, who were to divide the property among themselves, in his home, in his treasure, and in his servants; and he was bound to sense enjoyment. He performed dreadful sacrifices to please the devas, pitris, and the lord of the bhitas, killing many animals as you (Barhishman) have done. (v. 10 and 11.)</p>
+<p>944, When Puranjana was thus engaged, that Kala (time) arrived, which is disliked by men and women. Kala was the leader of the gandharvas and was known as chanda-vega (one possessed of great speed). He had three hundred and sixty strong man-servants, and the same number of maid-servants (gandharvts). Of the latter some were white and others black. All the servants destroyed cities filled with objects of sense enjoyment. When chanda-vega began to attack Puranjana’s city, the ever-wakeful guardian of the city resisted him and his servants single handed, fighting with them with twenty-seven arrows for a hundred years. At the end of this period he found that his strength had been dwindled, and was filled with great anxiety for himself, his city and its residence. (Ch. XX VII, 12 +017.) All this time Puranjana received the tribute brought to him by his servants from the panchala country, and controlled by his wife, he was plunged in sense enjoyment. He had no fear of the danger that awaited him. (v. 18.) Time (kala) had a daughter, who wandered over the three worlds in search of a husband ; but no one accepted her. Having no beauty of person, she was known as durbhaga (one without beauty). The only exception was the king Piru, the son of Yaydti, pleased with whom she gave him a boon; at one time in the midst of her wanderings, she met me (Ndrada) coming to earth from the world of Brahma, and though she knew that I have taken the vow of celibacy, she approached me, being deluded with sexual passion. Enraged at my non-compliance with her desire, she pronounced a very severe unbearable curse, saying “as you turn away your face from my request, you shall never stay at one place for long.” At my suggestion, she went to the lord of the yavanas named Bhaya (fear) and requested him to be her _ husband. (v.19 to 23.) She said “ Any request made to you by any one does not prove abortive. One that does “not offer what is permitted by the world, and by the veda, and one that does not receive such an offer—both are ignorant and are obstinate. Good men grieve for them. Hence accept me, who offer myself to you. Ba merciful to me. To feel pity for the suffering is the duty of a powerful man.” (v. 24 to 26.) On hearing these words of the daughter of time, the lord of the yavanas replied with a smile, desiring to do what is beld as sacred by the veda. “ After due consideration I have arranged that the whole world should be your husbands ; but owing to your want of beauty, no one will accept you. Hence approach them unperceived by any one, and enjoy them in accordance with their karma; I will send my army with you, with which you will destroy the world. This prajvdra is my brother. Be you my sister. With both of youl will wander over the world with my army unperceived by any one.” This arrangement was accordingly carried out. (Ch. XXVII, v. 27 to 30 and Ch. XXVIII, v. 1.)</p>
+<p>945, In due course they forcibly besieged Puranjana’s city filled with earthly enjoyment, and guarded by the now decrepit serpent. (Ch. XXVIL, v. 2.) Time’e daughter forcibly entered the city. When overcome by her, a person at once loses his sirength. (v. 3.) The soldiers of yavana entered it by all its gates, and sorely afflicted the whole of it. (v. 4.) Puranjana seeing the plight of the city, which he regarded as his own, was. filled with anxieties of various kinds. (v. 5.) Beauty faded from his face, and his power of discrimination 366 SRI BHAGAVATAM disappeared. Though all his possessions were seized by the gandharvas and yavanas, his desire for enjoyment still remained, and he was miserable on that account. (v. 6.) His sons, grandsons, ministers and servants had no longer any regard for him, and disobeyed his orders. Even his wife's love for him disappeared; yet he fondled his wife and children. He. did not know what to do in the circumstances, and prepared to abandon the city against his will. (v. 7 to 10.) Prajvara, the elder brother of Bhaya, wished to please him, and burnt the whole city. Puranjana suffered with the residents of the city, and with his. family. (v. 11 and 12.) The guardian of the city was. no longer able to protect it. He was filled with much suffering, and his body shook with pain. (v. 13.) He resolved to get out of the city, as a serpent gets out of a hole in a burning tree. (v. 14.) Puranjana cried from grief, regarding as his own, his daughters, sons, grandsons, daughters-in-law, sons-in-law,. attendants, and what remained of his property. At the moment of separation, he thought of his wife thus. (v. 15 to 17.) “ When I have reached another world, how will.my wife deprived of my protection, live, and how will she grieve for her children ? (v. 18.) She loved me much; she would not take her meal or bathe before me. If I was angry, she would be frightened, and when I threatened her, she would hold her tongue from fear. (v. 19.) She would instruct me, when I was perplexed; when I went abroad, she would become thin with sorrow. Will she, the mother of brave sons, lead a householder’s life, when I am gone or will she die after me? How will my poor sons and daughters live deprived of my support? Will they not suffer like a broken ship on the open sea ?” (v. 20 and 21.) While Puranjana was thus lamenting, Bhaya advanced towards him resolving to seize him. Bhaya’s followers carried him like a beast to a place, that he had earned by his karma, and his relations ran after him crying in great agony. (v. 22 and 23.) The serpent followed him abandoning the city, which then fell to pieces, and began to decompose. (v. 24.)</p>
+<p>246. Puranjana was forcibly dragged by a powerful Favana. He became unconscious, and did not remember his companion and well wisher. (Ch. XXVIII, v. 25.) The goats, that were killed by him mercilessly in the performance of sacrifices, angrily cut him with their axe-like horns, remembering the injury that he had - done to them. (v. 26.) He was plunged in utter darkness, lost consciousness, and suffered agony for long long years. As he died, thinking of a woman, he was born as a daughter of the king of Vidarbhas. {v. 27 and 28.) When she came of age, her father proclaimed that she was a prize to be won by bravery. Malayadhvaja the king of the Pindyas defeated the kings, who competed with him for her hand, and married her. (v. 29.) He had by her a daughter, and after her.seven sons, who became the lords of the dravida country. (v. 30.) Each of the sons had ten thousand (arbudam) sons, and the descendants will enjoy this earth during the current manu-antara and 368 SRI BHAGAVATAM after. (v. 31.) The risht Agastya married the daughter, and his son was Dhrita-vrata, whose son was Idhma-vaha. (v. 32.) Malayadhvaja divided his kingdom among his sons, and desiring to worship Krishna, went to the Malaya hill. (v. 33.) His wife followed him as the rays follow the moon, abandoning her home, sons, and enjoyment. (v. 34.) Her husband daily bathed in the pure water of the Tamraparnt, and washed the inside and outside of his body. (v. 35.) He lived on roots, pure leaves, grasses and water, and did severe tapas, wasting his body thereby. (v 36.) He bore with equanimity the pairs—heat and cold, wind and rain, hunger and thirst, pleasure and pain and welcome and unwelcome things, and looked upon all alike. (v. 37.) By doing karma yoga and jndna yoga, he threw out the impurities of his mind. By the virtues, yama and ‘ntyama he conquered his pra@ga, his senses and the mind. He then united himself (a@tma@) with Brahma (Bhagavan). (v. 38.) He stood at the same place motionless like a post for one hundred divine years, and finding pleasure in Bhagavan Vasudeva alone, knew nothing else. (v. 39.) He perceived Bhagavan, the witness of whatever passes in this world, as pervading himself, and also as being other than himself. He perceived also all things in the world, as perishable as things seen in dreams, and withdrew his mind from them. (v. 40.) Remembering the instruction given by Bhagavan, the guru of all, he perceived Bhagavan in “» himself, and himself in Bhagaviin, and continued this meditation till the very end. (v. 41 and 42.) His wife served her husband with devotion giving up all enjoyments. She wore the bark of trees as her raiment; her hair was matted and her body became thin by the kind of life that she led. She shone by her husband's side, like the flame of a lamp without smoke, burning by the side of an extinguished fire. (v. 45 and 44.) She did not know that he (ber husband) had departed, but continued to serve him, thinking that he sat firmly on his seat. (v. 45.) But when she found no heat in his feet, while she began to worship them as usual, she learnt the truth, and her heart was broken, like that of ‘a she-stag that had fallen out of her herd. (v. 46.) Falling at her husband’s feet and wetting her breast with tears she cried “ Rise Oh King! Rise. Protect this earth, which is surrounded by the ocean, and which is afraid of unworthy kings acting like thieves.” (v. 47 and 48.) She then raised a funeral pile, and cremated her husband thereon. She then made up her mind to die with him. (v. 49 and 50.)</p>
+<p>947. At this stage a brdAmana, an old friend, came up and comforting her with sweet words, said (Ch. XXVIII, v. 51.) “Who are you? To whom do you belong? Who is this person, who lies, and about whom you grieve? Do you know Me, your companion, by whose will you have gone through these changes? (v. 52.) Do you know that you had an unknown companion ? Intent on earthly enjoyment, and seeking a city to dwell in, you left Me and wentaway. (v.53.) You and I were swans living in the Minasa lake. We lived together for thousands of years without a dwelling 370 SRI BHAGAVATAM place. (v. 54.) You left Me, your relation, with your mind on worldly enjoyment, and wandering over the earth, you found a city made by a woman. (v. 55.) It had five gardens, nine gates, a guardian, three forts, six houses and five markets. It was made up of five things, and was ruled over by a woman. (v. 56.) The five gardens were the five classes of sense objects ; the nine _ gates were the nine organs of the body beginning with the eye; the three forts were fire, water and earth; the houses were the mind and the senses of perception; the five markets were the five senses of action; the things which made up this city were the five bhitas. Buddhi ruled the city, and controlled by her, you entered the city and forgot yourself. (v. 57 and 58.) There, being in contact with a woman, you had sense enjoyment, and forgot yourself and Bhagavan. By attachment to her, you have attained this undesirable condition, viz., being born as a woman. (v. 59.) You are not the daughter of the king of vidharbas; this brave man is not your friend; you were not the husband of Puranjani, by whom you were restrained in the city with the nine gates. (v. 60.) By My maya (will) you regarded yourself as a man in your former birth, and as a devoted wife in this birth; you were neither; for you and I are-pure dtmas, who perceive our true nature. (v. 61.) Lam yourself ; you are not another at any time; I am therefore only yourself. Wise men do not see even the least difference between us. (v. 62.) A person looking at a mirror, -orthe eye of andther, sees his reflection therein; but there are not two persons; the differences between us is similar’” (v. 63.) Thus instructed by the brahmana, the atma regained knowledge of himself, which he had lost by wandering from his companion. (v. 64). Narada, concluded his teaching in these words, “Oh Bharhishman! I have given you this instruction in the form of an allegory. Bhagavan, the creator of the world, is immensely pleased with knowledge imparted in the form of a parable.” (v. 65.)</p>
+<p>‘This identity stated in the two verses is with reference to the relation of a@tma and body, the unknown companion being the aima and the dtma being the body. It is usual in the world to speak of the dma and the body as one. This must be the correct explanation for the speaker referred to himself as the old friend of the person spoken to. F) Printed by A. K. Sitarama Shastri, at the Wasanta Press, Adyar, Madras.</p>
+<p>248, Bharhishman did not understand the allegorieal story fully, and at his request Narada explained it as follows:</p>
+<p>(i) Puranjana is an dtma that has entered into a body (Pur), which may have one foot, two, three, four or many feet, or which may have none. (Ch. XXLEK, wv. 2.) The being known by the term companion is Isvara, the ruler of all, and men generally do not know Him, either by name, by His actions or by His qualities. (v. 3.) When the aéma desires to fully enjoy the qualities of material objects, he regards the body with nine openings, with two hands and with two feet, #.e., a human body, as a suitable dwelling place. (v.4.) The lady, who was seen near the city, is buddhi, by which one regards his body as himself, and what is connected with it as hisown. With this buddht, the atma remaining in the body enjoys sense objects with his senses. (v. 5.) The lady's servants are the ten senses divided into two groups, viz., senses of perception and senses dealing with action; their attendants are the activities of the senses ; and the five-hooded serpent is pragja with its five-fold activities. (v. 6.) What was referred to by the term Brihat-bala is the mind, that controls both groups of senses. The panchala country represents the five classes of sense objects, which are found all round the body. (v.7.) The nine gates of the city are the two eyes, the two nostrils, the two ears, the mouth, and the sex and excretory organs. The dima goes through each pair of organs along with the sense to enjoy sense objects. (v. 8.) The five openings in the 374° SRI BHAGAVATAM east are the two eyes, the two nostrils and the mouth; the openings in the south and the north are the right and left ears (v. 9); and the openings in the west are the sex and excretory organs. The opening known as khadyota and advirmukhi found in one place are the two eyes; the country wibhrajita is the colour and shape of objects, and the companion is the sense of sight. The dima goes about through the two openings with the sense of sight, and perceives the colour, form, and shape of objects. (v. 10.) The openings known as Nalin! and nalint are the two nostrils; the country sawrabha is the smell of objects, and the companion avadhiita is the sense of smell. The opening known as mukhyf is the mouth; the countries known as dpana and bahiidana are respectively speech and food of various kinds. The companion rasajna is the sense of taste, and vipana is vak, sense of speech. The openings known as pitrihi and devahi are the right and left ears. (v.11 and 12.) The country panchdla is the sdstra dealing with pravritti and nivrittt karmas, i.e., actions done to procure fruit, and those done merely as the worship of Bhagavan. The companion Srutadhara is the sense. of hearing. By knowing the pravritti karmas, and doing them, one goes to the moon by the pitriyaina; by knowing the nivrittt karmas and doing them, one goes to the highest heaven by the devayana. (v. 13.) The opening dsurt is the sex organ. The country grdmyaka is sexual intercourse, and the companion durmada is the sense .,. connected therewith, and the opening nirriti is the -.-anus. The country vaisasa is the suffering in hell, and the companion lubdhaka. is the sense connected with excretion, The two gates known as andha are the two hands and the two feet. By the former, the dima does work, and by the latter he goes about. (v. 14 and 15.)</p>
+<p>(ii) The woman’s apartment referred to in para 941, is the heart, and vishiichi' is the mind, According as the mind is influenced by its three gunas, the atma experiences delusion, clear vision or pleasure. {v. 16.) Buddhi is the mind when it resolves ; when actions are done by it under the influence of the gunas, the dtma, who is not a doer, and who Is merely a witness, imagines that he does them. (v7. 17.)</p>
+<p>(iii) The chariot referred to in para 242 is the body; the horses are the senses; the speed of the chariot is the speed with which one year follows another; the two wheels are good and evil deeds; the three flags are the three gunas of the body; the five ropes are the five activities of the prana; the rein is the mind; the charioteer is the buddhs ; the seat is the heart ; the two pvles are grief, and loss of consciousness; the five weapons are the five classes of sense objects; the seven coverings are the seven dhatus (elements) that make up the body; the five ways are the five senses concerned with action. (v. 18 and 19.) Puranjana going out to hunt is the dtma, who is attached</p>
+<p>? When the mind is influenced by tamas, there is delusion; when by satva, there is clear vision; when by rajas, there is pleasure from sense enjoyment. 376 SRI BHAGAVATAM to outside sense objects and runs after a miraj. The eleven armies ure the mind and the senses; the hunting in the forest is finding amusement in inflicting five kinds of injuries. (v. 20.)</p>
+<p>(iv) The chanda-veka referred to in para 244, is the year, by which time is measured. The gandharvas are the days, and the gandharvis are the nights, and they by their rotation cut off a portion of the embodied atma’s life, consisting of three hundred and sixty days and three hundred and sixty nights. (v. 21.) The daughter of time is old age, which is disliked by the whole world. Bhaya is death, (Mrityu) and he accepted her (old age) as his sister (companion) for the destruction of the atmé’s body. (v. 22.) The yavanas, who formed its army, are bodily ailments and mental sufferings. Prajedra is fevers of various kinds, which afflict the body. (v. 23.)</p>
+<p>249. After explaining the allegory Narada continued (1) SAMSARA AND THE CAUSE OF ITS CONTINUANCE</p>
+<p>Thus the dima with his mind full of tamas dwells in the body for a hundred years, afflicted with sufferings caused by the devas, bhittas, and his own body. (v. 24.) He regards the attributes of priina, the senses and the mind as pertaining to himself, though in his nature he is without the three gunas. He regards the body as himself, and those connected “with it as his, and ever thinking of the drops of enjoyment, which sense objects yield, he prompts the body to act. (v. 25.) When the atma, who sees himself, forgets his own nature and Bhagavan, who is his guru, and becomes attached to the qualities of matter (prakriti), he causes the body to do karmas of various kinds in spite of himself; and according as those actions are influenced by satva, rajas and tamas, he attains re-birth, (v. 26 and 27.) With the satva quality he attains bodies in which clear vision mostly appears; with rajas, bodies which bring pain in succession, and with tamas, bodies, in which much grief will be experienced. (v. 28.) He is born as a Man, as a woman or as a neuter, and as a deva, as a human being, or as a beast according to his karma. (v. 29.) A dog suffering from hunger, goes helplessly from house to house, and receives what it has earned by its karma—either a thrashing or food. Similarly, an atma with his mind on desirable objects wanders on high or low roads; he goes up and is born as a deva; he comes down and is born as @ beast ; or he occupies a middle position being born as a human being; he experiences what his karma yields, either welcome or unwelcome things. (v. 30 and 31.)</p>
+<p>(2) FOTILITY OF ATTEMPTS TO GET RID</p>
+<p>OF PRAKRITI</p>
+<p>It may be thought, that one may get rid of suffering by doing the penance prescribed for wiping out the karma, that yields the suffering. This hope 378 SRI BHAGAVATAM is misplaced; for he can never be disconnected with one or another of the three kinds of suffering. (v. 32.) One bearing a heavy load on his head places it on his shoulder, but he does not get rid of the pain, which is shifted from the head to the shoulder. Similarly are all the penances prescribed for the removal of suffering. (v. 33.) Mere karma (that is karma not done as worship of Bhagavan) cannot completely wipe out another karma; for both the removing karma, and the karma to be removed are affected by ignorance. The attempt is as futile as to hope that the suffering caused by one dream, as perceiving the cutting off of the head, can be removed by another dream. ({v. 34.) The only satisfactory means of getting rid of karma is to subdue the mind, which identifies the atma with the body, and regards atmés as divided into classes. Though the attributes of the body are not found in the dtmds, yet so long as the mind is not subdued, the delusion will not disappear, as the suffering caused in a dream is not removed, until one rises from it. (v. 35.)</p>
+<p>(3) THE MEANS OF ENDING SAMSARA</p>
+<p>The only way to end sufferings coming in succession to the amd, who is by nature bliss, is by intense love (parama-bhakti) for Bhagavan, the guru of all. This is created by loving meditation on Bhagavan (Vasudeva) for Himself, and not for any fruit, The \~ intermediate stages are the attainment of desireless- _ mess, and the intense desire to see Bhagavan, and His appearance fora minute. (v. 36 and 37.) This meditation will soon come to one by hearing with fervour thestories of Bhagavan’s noble deeds, and by ever reading them. Where sddhus reside, loving Bhagavan with pure mind, and engrossed in the hearing and reciting of His stories, there streams flow from their meuths filled. with the nectar of those stories. Those that drink from the streams ‘with attentive ears without satiety are not touched by hunger and thirst, fear, grief and delusion. The adtmas, that are afflicted with the sufferings, that are inevitable in the embodied condition, find no pleasure in this ocean of nectar in the form of Bhagavan’s. stories. (v. 38 to 41.)</p>
+<p>(4) DIFFICULTY IN PERCEIVING BHAGAVAN</p>
+<p>AS HE IS</p>
+<p>The highly placed Brahma, Rudra, the first Manuw,. the prajapatis beginning with Daksha, Sanaka and his brothers, leading a life of celibacy, and myself (Narada) —all of us do not realise Bhagavan as He is, though we know the veda. Brihaspati, Vyasa and others, labour: under the same difficulty, even though they adopt the means therefor as tapas, learning and meditation. If this be so in the case of such great personages, how can ordinary men perceive Bhagavan as He is ?—men, who not understanding the real intention of the endless veda,. worship the devatds, described in mantras as vajra-hasta (having vajra in his hand) and the like. (v. 42 to 45,). 380 SRI BHAGAVATAM When Bhagavan pleased of himself,! extends His grace to one, he abandons his belief in the efficacy of worldly actions, and in the sacrifices pointed out in the earlier portion of the veda, as the means to enjoyment. (v. 46.)</p>
+<p>200. Narada then advised Barhishman to disregard the karmas pointed out in the earlier portion of the veda as the means of attaining enjoyment in the heaven world. He said ‘Do not from ignérance regard the karmas prescribed in the earlier portion of the veda, as worthy of being done. They will bring enjoyment in the heaven world. The description of the fruits is pleasing to the ear, but does not touch what is real enjoyment. (v. 47.) Those, whose minds are deadened by the qualities rajas and tamas, describe the veda as prescribing mere karma, but they do not know its real intention. They do not know their own aiméas, in</p>
+<p>‘This does not mean that Bhagavan is partial to one and indifferent to another. From His intense love for all, He is ever on the watch to find an excuse for interference. This is afforded by a good dead done by a person without his * being aware of it, by a good deed of which he is aware, but which he does not intend, and by a good deed which is subsidiary to any action done by him. The first is known as yidrichhika. The second prasangika, and the third as dnushangika. An example of the first is the watering of a tulast plant in a plot of vegetables without the knowledge of the tulast's existence. An example of the second is when he knows the existence of the tulast plant, and its receiving irrigation with the vegetable, but still he does not intend watering it, which is inevitable. An example of the third is - one's going to a town for making purchases, which 'is his principal object and his wishing to go to a temple to Witness a festival which is a subsidiary object. whom Bhagavan abides as their inner ruler. (v. 48.) You have completely covered the earth with kusa grass pointing to the east, and killed many animals, You are without humility, and regard yourself as a great personage; but you do not know what the karmes really aim at. That is karma which pleases Bhagavan; that is vidhya (knowledge) by which one knows Him as He is (v. 49); He is the ama of embodied beings; He is the world-cause and its ruler; and His feet alone afford protection, and by them alone men can attain what is good for them. He is dearest to those that love Him. Those, that seek Him as their refuge, have no cause whatever to fear. One that knows this is a knowing man (Vidvan). He is fit to be a guru, and should be regarded with the same respect as Bhagavan is.” (v. 50 and 51.)</p>
+<p>951. Narada asked Barhishman, whether all his doubts were solved by the instruction imparted to him, and went on to state a parable. (v. 52.) It was as follows. “In an dsrama_ full of flowers a he-deer was biting a bit of grass here and a bit there, in the company of a she-deer, whom he loved dearly. His ears were fixed on the songs of a group of bees. He went forward not minding the wolves, that were aiming at his prana. He was pierced with an arrow shot by a hunter from behind.” (v, 53.) Narada explained its meaning as follows, The flowers represent women; and the dsrama full of them is the householder’s life. The he-deer is an aima. Its biting a bit of grass, etc., represents his search after drops of enjoyment afforded by karma like 382 SRI BHAGAVATAM the gratification of the tongue and of the sex organ. The song of bees are the sweet words spoken by women; the wolves aiming at his praya are the days and nights, that cut short his life; the hunter, that comes behind, is the god of death seizing the adtma unperceived, and the arrow is death. (v. 54.) Narada advised his disciple to consider the parable well, to disregard the superficial meaning of the veda, to fix the mind in the heart within him, to abandon the householder’s life and the speech of worldly men, to retire from the world, step by step, and to please Bhagavan who is the refuge of all atmas.</p>
+<p>292, Barhishman had a doubt on the subject of karma. It disappears as soon as it is done; how can it yield a fruit to be enjoyed in another world in another body? (v. 58 and 59.) Narada solved it as follows</p>
+<p>(i) The mind, with which one does karma here, goes with him to another world, though the gross body is left behind, and with the same mind he experiences its fruits in that world. When one dreams, he leaves his body lying on his bed in the care of prana, and taking up a new body either like his own or any other, he experiences with his mind the fruits of his karmas, then given to him by Bhagavan. Similarly karma may be done in one body, and its fruit be experienced in another.’ (v. 60 and 61.) One states, that he is this</p>
+<p>‘The same @fma, that does a karma, experiences its NaN - frait ; and Bhogavin, who sees the karma, and gives the or that, i.e, that he is a brahmana, or a kshatriya, and the like, and identifying himself with the body, does actions regarding them as his own. These actions subsist in the form of pleasure or displeasure of Bhagavan, which they create; and these lead to rebirth. (v. 62.)</p>
+<p>(ii) In addition to yielding fruit in the form of enjoyment or suffering, karma creates a tendency in the mind, which is known as vdsand. This under proper stimulus leads to desire; and desire leads to action of the same kind as the previous one. Hence as one’s state of mind may be inferred from the action of his senses, whether they perceive or do action, so the karma done by him in a previous body may be inferred from his present state of mind. (v. 63.) No object, that has not been heard about, or perceived by any means, comes to one’s mind. Only what has been seen, heard about or perceived by other means, is thought of. (v. 64.) Yet sometimes an object, which has not been seen, heard about or perceived by any other means, may appear in his mind. It should then be inferred, that fruit, is the same. What is needed is an instrument, which is available in the form of the mind, and this goes with the @tma from one body to another. Though the karma disappears when it is done, it creates pleasure or displeasure in Bhagavan, who wills to reward or punish the doer atthe proper time. Others interpose between the karma and its fruit a capacity in the doer of the karma, and this is called apfirva by the mimamsaka and adrishta by the vatseshika, 384 SRI BHAGAVATAM this was experienced in a previous birth. The mind reveals what one was before, what he now is, and what he will be in the future. No other evidence is needed. All the objects perceived by the senses appear in the mind in order from vdsana, and disappear in order. So long as one dwells in a body, he is never Without a mind. (v. 65 to 68.)</p>
+<p>(iii) The strength of vasand is so great, that even when the mind is under the influence of the satva quality, and begins to meditate on Bhagaviin, ignorance in the form of ahankara and mamakara is seen, and dims the perception of the good, as darkness dims the light of the rising moon, (Ahamkara is the thought that the dtmd is the body ; and mamakara is regarding things connected with the body, as belonging to the adtma.) This ignorance will continue, so long as the eternal dma is influenced by the three gunas of the mind, so long as the buddhi, the mind and the senses are not subdued, and so long as the true nature of sense objects is not realised. (v. 69 and 70.) One does not perceive his body in deep sleep, in trance, in great grief, in high fever and in death. If this be so in the ease of the body, which is capable of perception by the senses, why should one wonder that the Atma that cannot be so perceived, does not appear in his true nature, so long as the strength of the vasand is not weakened ?</p>
+<p>203. In conclusion, Narada summed up the essential points in his teaching as follows “That which is made up of the five bhitas, exhibits three. qualities, and is a seat of sixteen things—the mind, the ten senses and the five pranas’—is the body. He that possesses jana as an attribute and perceives thus, ‘I know’ is the dtma. (v. 74.) He takes up a body, when he is born, and abandons it, when he dies. Thus he takes up numberless bodies and throws them up. Being united to a body, he feels delight when he expects a welcome thing, and fears when it is unwelcome; when the body taken is to his liking, he feels pleasure ; when it is otherwise, he feels pain; when he abandons it, he feels grief. (v. 75.) He does not perceive the mind, and the ten senses, when he is in his mother’s womb and when he is a child, as the moon is mot perceived on the new-moon day. Similarly; the atma is not perceived by the ignorant man as distinct from the body ; but the dima exists as a separate entity, .as the body, the mind and the ten senses, and the moon are in existence. The body is not seen in deep sleep, and ‘in the three other conditions, because the attribute jnana of the atma then contracts. The mind and the ten senses are not perceived, because they are not in full working order; and it is only when they work, that they reveal themselves. As the dtma@ grows up, he perceives them all, because all of them do work. The moon is mot perceived as it has no light on the new-moon day.<sup id="fnref:p432-1"><a class="footnote-ref" href="#fn:p432-1">2</a></sup> 386 SRI BHAGAVATAM Similarly, the afméd is not perceived as a separate entity, because the attribute jfiana contracts under the influence of karma. (v. 72.) The following question will then arise. When the body is not perceived in deep sleep,. and the dtmé is not therefore identified with it, whether samsira has come to an end? For the identification of the atma@ with the body is the root, from which samsara springs. The reply is no; for wvisana@ which gives rise to desire and action, still subsists. Samsdra is real, ‘though it springs from misconception as to the nature of the atma, as dream perception brings suffering to the dreamer, though the things then perceived by him do. not exist in the sense that they are not perceived by others, and that they vanish when he wakes up. (v. 73.) As the worm that lives in grass is unwilling to leave the bit of grass to which it sticks and remains. on it, so the dtma is unwilling to leave the body at death. This unwillingness continues, so long as the dima under the iniluence of karma does not perceive, that he is other than the body. (v. 76.) The mind alone is the cause of samsdra of dtmas. When the dtma dwells with his mind on the object previously enjoyed, he does actions every now and then; by karma, he identifies himself with the body, This leads again to karma. Thus the a@tmai is bound. (v.77 and 78.) Hence in order to get rid of samsara you should Ree. meditate on Bhagavan as being everything to you, .. seeing that He is the atma of all, and that He is the cause of the evolution, sustenance and dissolution of the “world. (v. 79.)</p>
+<p>(8k. IV, Ch. XXX)</p>
+<p>(See para 75 supra)</p>
+<p>254. When Prachetas retired from the world, and went to do tapas, Narada gave them the following</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0419.jpg" alt="Page 419 of the scan: a picture, a plate or a page with little text." loading="lazy" width="548" height="867">
+<figcaption><strong>Scan page 419.</strong> Page 419 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 402–433 of the <a href="https://archive.org/details/in.gov.ignca.9085">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p404-1">
+<p>i'This includes the mind along with the ten attendants who are the ten senses.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p432-1">
+<p>‘Though pripa is one, yet it is regarded in the verse as a separate entity with reference to each of its fivefold activities.&#160;<a class="footnote-backref" href="#fnref:p432-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="instruction-by-narada-to-dhruva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. Instruction by Narada to Dhruva">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. Instruction by Narada to Dhruva
+</div>
+</div>
+</a>
+<a href="narada-s-instruction-to-prachetas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. Narada&#39;s Instruction to Prachetas">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. Narada's Instruction to Prachetas
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

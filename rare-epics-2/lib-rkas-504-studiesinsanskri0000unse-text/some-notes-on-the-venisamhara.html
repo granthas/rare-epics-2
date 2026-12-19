@@ -1,0 +1,456 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-2/rare-epics-2/lib-rkas-504-studiesinsanskri0000unse-text/some-notes-on-the-venisamhara.html">
+<link rel="prev" href="ideal-of-brahmanism-as-reflected-in-the-manusmrity.html">
+<link rel="next" href="publications-of-members-of-the-sanskrit-literary-association.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=737d202408"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Some Notes on the Venisamhara - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-some-notes-on-the-venisamhara" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Some Notes on the Venisamhara
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Studies in Sanskrit Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-sanskrit-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+STUDIES IN SANSKRIT LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="secretary-s-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+SECRETARY'S NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KALIDASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rigvedic-yama.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RIGVEDIC YAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="untouchability-in-the-manusmriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ‘UNTOUCHABILITY’ IN THE MANUSMRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideal-of-brahmanism-as-reflected-in-the-manusmrity.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Ideal of Brahmanism as reflected in the Manusmrity
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Some Notes on the Venisamhara
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="some-notes-on-the-venisamhara.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Some Notes on the Venisamhara
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-some-notes-on-the-venisamhara" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Some Notes on the Venisamhara
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="publications-of-members-of-the-sanskrit-literary-association.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLICATIONS OF MEMBERS OF THE SANSKRIT LITERARY ASSOCIATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-some-notes-on-the-venisamhara" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Some Notes on the Venisamhara
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-some-notes-on-the-venisamhara">Chapter 5: Some Notes on the Venisamhara<a class="headerlink" href="#chapter-5-some-notes-on-the-venisamhara" title="Permanent link">&para;</a></h1>
+<h2 id="51-some-notes-on-the-venisamhara">5.1 Some Notes on the Venisamhara<a class="headerlink" href="#51-some-notes-on-the-venisamhara" title="Permanent link">&para;</a></h2>
+<p>The date of Bhatta Narayana</p>
+<p>Bhatta Narayana must have flourished some t ime between 650 and 750 A.D.</p>
+<p>Proofs:—- J. Venisarnhara has been drawn upon by thetoricians from the times of Vamana. The most eminent ofthese are (rt) Vamana (2) Anandavardhan (3) Mammata and (4) Vis’vanith. Now Vaman and Anandavardhan lived some time between 750 and 800 A. D. and S40 and 870 A.D. respectively. Hence it follows that if these writers quote from the Venisarhara, the play must be written some time before 750 A. D.</p>
+<p>II. According to Cunnigham’s calculations the Sena Dynasty reigned in Beugal from 650 A.D. to too8 A. D. Now Adis’ir is traditionally regarded as the first king of the Dynasty. Now the chronicles of Bengal give us the information that Bhatta Narayana was invited by king Adis‘ar. Hence it follows that Bhatta Narayana a contemporary of Adis’tr must have lived about 650 A. D.</p>
+<p>II. Buddhism was getting the upper hand at Kanouja in the secon: half of the seventh century A. D. Now it seems probable that Bhatta Naravana, a resident of Kanouja, migrated to Bengal to escape persecution at the hands of the rival creed. Again, from a study of the drama it appears that the author is a staunch follower of Brahmanism. Hence, the cause of his migration and the rise of Buddhism form a reasonable link and we can ascribe to Bhatta Narayana the date discussed above.</p>
+<p>IV. The style of the Venisarnhara makes our position still stronger. With all his high sounding words, long compounds, clumsy syntax, and stiffness of being understood he closely approaches Bhavabhiiti. The style of the latter isa finished product while our author is in the making. Bhavabhiti is known to have lived between 675 and 725 A.D. Therefore the date fixed by us compares very well with the one obtained now.</p>
+<p>We may here refer to a few results obtained by scholars. (a) Rajendra Lal Mitra gives 1072 A. D. as the correct date of our author. This is not probable because Vamana who belongs to the 8th century A.D. quotes from the Venisamhara. (b) Prot. Wilson gives the date as lying somewhere between the 8th or the gth century A.D. This calculation of the scholar is most creditable as he wrote in 1827 A.D. (¢) J. Grill gives as the 6th or the 7th century A. D. as the probable date. This is too carly a date for our author. For, Bana who flourished in the first half of the seventh century and who gives a list of eminent writers that preceded him, has not referred to our author. Looking to the immense popularity of the Venisarhhara from the earliest times, it seems reasonable to say that Bana, had he known our author, would have referred to him. (d) Prof. A. B. Gajendragadkar discussess the problem and comes to the same conclusion as arrived at by us. Some information about the auther :—</p>
+<p>(4) Bhatta Narayana a Vaisnavité: (i) It seems probable from the general atmosphere of the drama that our author was a Vaisnavité (ii) Of the three verses forming the Nandi two are dedicated to Visni. (iii) Whenever a reference to Krisna is made it is done with great reverence; é. g. Sutracdhar refers to Krisna as anaqar AHS AMEVAAT Elafaery: AMAA CyAay FeayAy etc, ¥59%.] in the second act refers to the army of the Pandavas as being practically invincible because it is Wazqpasray; wWalgr in the last act says Hie aNaar ae Rea and a4 alae zz1a amqieqaa: 1 (iv) Adis’ur who is supposed to have invited Bhatta Narayana was a Vaisnavité. It isin the nature of th! ngs that a Vaisnava King should invite a Vaisnava Brahmin.</p>
+<p>(0) Bhatta Naravana a Brahmin : (i) It is true that Bhatta Narayana is called a mantis, alion. But heis trad:- tionally supposed to be the ori igimator of a dynasty of kings (faatas ) and hence the title js not ill- fitting. (ii) the pretix wz clearly indicates the caste of the author. (i111) He was the leader of the five brahmins invited by Adis ur, (iv) The reference to the blood of a brahinin as burning the neck mi; iV pont to the author’s inclination towards bral mins ( Tapa: MATT TATA AT Ne zzz 7 Aaa 1; IIL act ) (v) In devel oping the characters of #47 Yq and #41 our author shows a partitlity for the former in sett: ne himin best colours while he brings down the latter by aseribing hm qualities that are very low. (vi ) Prof. Gajendragadkar points out another reason whch makes our position stronger still. The entisalmMnara has no (ATT. ralmas ke the year 17, the gazzwafes, the gzitiaa, etc., which have been written by Brahmins have no faza®, while others like zteatadt, etc. which are written by a#/aqs have got maqgie Hence Agata must have been a Brahmin.</p>
+<p>To be more exact, Bhatta Narayana was a Gauda Saraswata Brahmin.</p>
+<p>(c) Of the various sciences and arts our author seems to be more conversant with the a@arr and aaataiar. The typical way in which he compares the battle with the sacrifice, the performance of the funeral ceremonies in the VI act and the references to them in the V act, all show his knowledge in orthodox ritualism. The very immense popularity with the rhetoricians and the various dramatic appliances lke the skillful use of a fasnean ora gaan, the qeargsay, the qz1aqq entrance etc. show that our author had made a deep study of the starzaet and the aerate which forms a part of the sisaizaia. It isdoubtful from his confusive references to the incidents and events in the Mahabharata (e. g. &#36;#29eu ARTE AAea TMA TART ATU TA ATR a Tqaa ni6u I act; FTAA ZSCOAE HASTA TAT SEAT ATE TTT: ') as to how deep was his study of the great epic. But in so far as the successtul execution of the composition of the play without much conflicting with the original story is concerned our author has fared very well and to that extent his study of the epic is to be credited. Time and Place of the Dramatic Action</p>
+<p>Act.I. Place: agfatét’s palace, time 8 A.M. to Io A.M,</p>
+<p>The drama begins with the 1st day of the Great</p>
+<p>War i.e. the 13th day of aytate ged. ACT.</p>
+<p>Place: fasReaR in the Beat. Thea arpa until the hurricane incident and zleTaa afterwards.</p>
+<p>Lime: Morning 8 a.m. to IT A.M. of the fourteenth day of the war. eg was taken out on the tenth day, stimyueg killed on the thirteenth, and #yzy on the fourteenth day of the war. We get a reference to the killing of WqZY on that day. ACT. ITT.</p>
+<p>Place: gaa in the camp of demons; the lamentations of aaAqIRy] and conversation between sq4eqraq and FT near the battle-field; The quarrel scene under the shade of a equya tree.</p>
+<p>Lime: Mid-day and after noon, about 1 P. w. to 3 P.M. on the fifteenth day. zjst was killed on the fifteenth day. MCT.</p>
+<p>Place: Near the battlefield in the beginning. Under the shade of the =qarq tree afterwards til] the end.</p>
+<p>Time: About 3 Pp. mM. to 5 P. M. on the fifteenth day. ACT. Place: Under the shade of the =qagTq tree. Time; 5 P.M. to 6-30 P. M. on the same din. We get a reference to the setting of the sun. It should be noted that the events in the third, fourth and the fifth act all happen on the 15th day. ACT. Place: afafar’s camp ata distance from the battlefield and and on the banks of the ateqay river.</p>
+<p>Time. 3 to 5 P.M. on the eigteenth day of the battle.</p>
+<p>Thus we see that the time of dramatic action is co-terminous with that of the Great War. The hero: Does he exist ?</p>
+<p>From the point of view of techuical considerations afaiae is the hero. From the point of view of dramatic considerations 4 isthe hero. From the point of view of characterization gqfaa is the hero. The Venisarnhara is a drama based upon the main story of the Mahabharata. In the epic all these three characters play an equally important part. It is therefore natural that the same situation should be transferred and found in our play. Asa matter of fact, the author does not seem to have bothered himself much on this point. To him gfatgt, the general hero of the Mahabharata, isthe hero in the play. But the incidents in the drama have not given him much scope to present yiaigt before us in a prominent way. wiqea is the character connected with the title of the play, connected with the avenging of Draupadi’s insults and as such connected with the main purpose of the drama. But sqiqaq too, received great pains at the hands of our author. The character of qaraa develops through the various acts and is presented before us under the stress of various emotions and thus appears magnificent. Many noble traits in earqa’s character are disclosed and he occupies the scage fora greater amount of time than the other two characters do. It seems, from all these considerations, more advisab.e to suppose that there isno hero in the play in the truest sense of the term but three heroes in a general sense of the term. tad</p>
+<p>The changes introduced by Bhatta Narayana in the original source</p>
+<p>No body can entertain any doubt about the source of the Venisamhara, viz. the Mahabharata. Our work is only to see the changes introduced by our author therein. We shall here take these into consideration one by one :—</p>
+<p>I. In the waarra itis #aa who goes on a mission of peace with acondition of five villages, Krisna is sent afterwards as the last man with no set conditions. But in our play the author has combined the two incidents for the sake of dramatic brevity. The change, therefore, speaks of the dramatic genius of our author.</p>
+<p>2. s9eyia of the verse 16 in the first act is a creation of the author himself. True it js that it is an ingenious one. But considering that it makes WVajar a politician, which he never professed to be, the author is not true to the noble character of gfafar. afar a nmaraT and an swaerT could never have entertained an idea of double-dealing policy. This incident shows the lack of insight into characters of the ggraita on the part of yzarrran.</p>
+<p>3. The whole of the IT act isa creation of werarrrazar. The events of this act are unconnected with the action of the play. We feel rather strange to read between these lines of Jove scenes in a drama which is so completely surcharged with heroic atmosphere and scenes from hattlefield. But our author, with his mind bent on introducing as many sentiments as possible and particularly the sentiment of love—perhaps a result of his study sf rhetorics—some how or other manages to depict the love sentiment. It is however, neither planned in a noble way nor executed skillfully. The type of love, we meet with here, isa low one and one acquainted with the high ideals of love and love-making as depicted by Kalidas or Bhavabhiti cannot but entertain a low opinion obout these Jines. The only releiving point in the innovation is the character of wiagadt which shines forth brightly in the morbid atmosphere.</p>
+<p>4. The g¥are in the ITI act is again a creation of the author. This scene, which reminds us of aayqta’s description of a cemetery in the aredtaraa, describing as it does the hideous action of demons, gives us an idea of the progress of the battle. We are told that aqua, =z, aziz, WiTAgT, etc. are killed and gzim~a has breathed his last. Near the end of the scene we are also told that gjor is being killed by Zee. Then again, by the introduction of an order from fafear, the demon-queen, to the t1@@, dia is absolved of the sin of drinking human blood. From these points, the yam is a success.</p>
+<p>s. The quarrel scene: In the Mahabharata, the quarrel first takes place between Ut and #7 and syaearA is involed afterwards: the incident moreover takes place before the death of gm. But the author has introduced many changes in the original to make the situation more intensified, to enhance the character of svaeama and to lower that of ROT. By the by, we meet in these passages Wi ith the great force of writing, which our author ts endowed with. The heroic utterances of STaeMAT as well as @#or have been almost classical in sanskrit literature. Verses: at q: qe aaa STATE: Wear AMAL... RpaeTeAeT aay cay aiTawea- ReaHSET 22 and gat ar @agat ar ay ar azar WAFASA Saat HS Heq yzyqa S| qaqa 35 may be noted in this connection,</p>
+<p>7. Act IV, being of descriptive nature mainly follows the original.</p>
+<p>8. The fifth act is an outcome of the poet’s brain. Herein we find that quality in him which helped him to show us the pathetic in life. It is true that the act serves no purpose in the progress of the drama and that none of the characters except that of sara appear before us to any advantage. But the fifth act, with the pathetic appeal of an helpless mother : yfz CTACITAIAISUG ach Ata aTeay qua MST FAIA Ty=qy ar ; with the heroic reply of gafaq to his parents: 41@aqgaar gayi earenaiaee:...azq anni arar Jt azaeaaT 1 ; with qqrqa’s unconquerable self-respect as expressed int ar aa Raa Aiea Ha TACHA TH; with the great love of gafa4 for Horas expressed in'wq Soba areqa Saray ana za TPIRANT SHASTA ara Hy PUT ue i or asin STASS MUAY Weey waa THe AATCTEa gefaeT K: Hor. a: BWAT: 1 38 u, throws great light on the poetic qualities of WEAN and the happy expression with which he was gifted when he is at his best. But also in the same act we read such lines as weaa Aart weNT Aiwa: alana HATTISAM SIFY Roley wy AWATAMATUT EST 1 *7 Wand it seems he wants to say, ‘see how trivial can I be if [ Wish’.</p>
+<p>(9) In the last act we find two innovations introduced by the author: one is about the new vow of Wa to kill qutaat before the dawn of the next day and the second is about the san incident.</p>
+<p>The purpose of introducing these changes it seems, is to heighten the dramatic interest. The author is here working up for a climax. On the one hand he is preparing ZaTat and Ziqzi to burn themselves, believing the words of aja. in the guise of an ascetic, and on the other hand he is developing the fight between wa and qaraa. There is a race as it were to hurry up to the scene of action. A moment's delay on the part of iq would entail the death on gfarat and Age and would mean 2 death-blow to the qiagas. But in working up this climax, the author has drawn too much on our credulity and patience. The funeral ceremonies performed by gfatst are too prolonged to sustain our interest and the things hang loosely. Also, it is difficult to understand how gfatwt can believe in the words of a stray ascetic and prepare himself to die without any further investigation in the matter. The author has thus failed in creating the intended impression upon our mind in reaching his climax.</p>
+<p>On the whole it seems that our author has great dramatic as well as poetic qualities. Jn the course of the six Acts we meet with many a dramatic situation and poetic passage. But our author fails in presenting before us a systematic whole. The details of a work of art may be very good but the general impression created may not appear to be so due to a want of a sense of proportion, a sense of systematization and a sense of skilful presentation. _ Bhatta Narayana cannot be classed with Bhavabhiti or even with Sriharsha, not because he lacked in dramatic or poetic qualities but because he was no genius at systematic presentation. )</p>
+<p>R. N. Gurav, B. A.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">1</a></sup></p>
+<p>PUBLICATIONS OF MEMBERS OF THE SANSKRIT LITERARY ASSOCIATION wn WARADII</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="814" height="1297">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 67–79 of the <a href="https://archive.org/details/rkas.504.studiesinsanskri0000unse">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p79-1">
+<p>Printed by K. R, Bhise at the Karnatak Printing Works, Dharwar</p>
+<p>and Published by R, N. Gurav, 8, a, (Hons.) Fellow, at the</p>
+<p>Karnatak College, Dharwar.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ideal-of-brahmanism-as-reflected-in-the-manusmrity.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Ideal of Brahmanism as reflected in the Manusmrity">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. Ideal of Brahmanism as reflected in the Manusmrity
+</div>
+</div>
+</a>
+<a href="publications-of-members-of-the-sanskrit-literary-association.html" class="md-footer__link md-footer__link--next" aria-label="Next: PUBLICATIONS OF MEMBERS OF THE SANSKRIT LITERARY ASSOCIATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PUBLICATIONS OF MEMBERS OF THE SANSKRIT LITERARY ASSOCIATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
